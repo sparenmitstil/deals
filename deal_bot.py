@@ -131,6 +131,8 @@ def load_config() -> dict:
         "nicht_erneut_posten_tage": 7, "neu_seit_stunden": 26, "max_rabatt_prozent": 85,
         "bulletpoints": 3, "bulletpoint_max_zeichen": 120,
         "telegram_kanal": "", "telegram_kanal_link": "", "telegram_freigabe": True,
+        "min_preis_euro": 5, "deals_suche": True, "deal_seiten": 4, "deal_max_rang": 20000,
+        "deal_max_preis_euro": 1500,
     }
     for k, v in defaults.items():
         cfg.setdefault(k, v)
@@ -205,6 +207,11 @@ class KeepaClient:
     def bestsellers(self, category_id: int) -> list[str]:
         data = self._get("bestsellers", {"category": category_id, "range": 0}, cost=LIST_COST)
         return list((data.get("bestSellersList") or {}).get("asinList") or [])
+
+    def deals(self, selection: dict) -> list[str]:
+        """ASINs aus Keepas Deal-Übersicht (bis zu 150 pro Seite, 5 Tokens)."""
+        data = self._get("deal", {"selection": json.dumps(selection)}, cost=5)
+        return [d.get("asin") for d in ((data.get("deals") or {}).get("dr") or []) if d.get("asin")]
 
     def products(self, asins: list[str], buybox: bool) -> list[dict]:
         out: list[dict] = []
@@ -292,6 +299,8 @@ def evaluate(points: list[tuple[int, int]], now_min: int, cfg: dict) -> dict | N
     a = analyze(points, now_min)
     if not a or a["seit_min"] > cfg["neu_seit_stunden"] * 60 or a["preis"] >= a["referenz"]:
         return None
+    if a["preis"] < cfg.get("min_preis_euro", 0) * 100:
+        return None
     discount = a["rabatt"]
     if discount <= required_discount(a["preis"], cfg) or discount * 100 > cfg["max_rabatt_prozent"]:
         return None
@@ -299,6 +308,8 @@ def evaluate(points: list[tuple[int, int]], now_min: int, cfg: dict) -> dict | N
 
 
 def near_miss_reason(a: dict, cfg: dict) -> str:
+    if a["preis"] < cfg.get("min_preis_euro", 0) * 100:
+        return f"unter {cfg['min_preis_euro']} €"
     if a["rabatt"] * 100 > cfg["max_rabatt_prozent"]:
         return "vermutlich Datenfehler"
     if a["rabatt"] <= required_discount(a["preis"], cfg):
@@ -326,6 +337,14 @@ def first_image(product: dict) -> str | None:
 
 # =========================================================================== Posts
 
+def rank_line(d: dict, html_mode: bool = False) -> str:
+    cat = html.escape(d["kategorie"], quote=False) if html_mode else d["kategorie"]
+    rang = d.get("rang")
+    if rang and rang <= 1000:
+        return f"🏆 Bestseller Nr. {rang} in {cat}"
+    return f"📦 {cat}"
+
+
 def affiliate_link(asin: str, cfg: dict) -> str:
     return f"https://www.amazon.de/dp/{asin}?tag={cfg['partner_id']}"
 
@@ -349,7 +368,7 @@ def build_caption(deal: dict, cfg: dict) -> str:
         "#Anzeige · Amazon-Deal",
         "",
         f"*{deal['titel']}*",
-        f"🏆 Bestseller Nr. {deal['rang']} in {deal['kategorie']}",
+        rank_line(deal),
         "",
         f"Vorher: ~{euro(deal['referenz'])}~ (Tiefstpreis der letzten 30 Tage)",
         f"Jetzt: *{euro(deal['preis'])}* (−{pct} %)",
@@ -387,7 +406,7 @@ def make_deal(product: dict, result: dict, rank: int, category: str, now: dt.dat
 
 # =========================================================================== Zustand
 
-STATE_FILES = ("listen", "warteschlange", "plan", "gepostet", "zaehler", "telegram")
+STATE_FILES = ("listen", "warteschlange", "plan", "gepostet", "zaehler", "telegram", "dealsuche")
 
 
 def load_json(path: Path, default):
@@ -452,7 +471,7 @@ def refresh_lists(state: dict, cfg: dict, client, now: dt.datetime, budget: Budg
     lists = state["listen"]
     lists.setdefault("listen", {})
     # Neu laden, wenn älter als 7 Tage oder wenn die Kategorie-Einstellungen geändert wurden
-    signature = json.dumps([cfg["kategorien"], cfg["kategorien_ausschliessen"], cfg["max_kategorien"]], ensure_ascii=False, sort_keys=True)
+    signature = json.dumps(["v2", cfg["kategorien"], cfg["kategorien_ausschliessen"], cfg["max_kategorien"]], ensure_ascii=False, sort_keys=True)
     stale_cats = (
         not lists.get("kategorien_stand")
         or now - parse(lists["kategorien_stand"]) > dt.timedelta(days=7)
@@ -461,7 +480,10 @@ def refresh_lists(state: dict, cfg: dict, client, now: dt.datetime, budget: Budg
     if stale_cats and budget.take(1):
         roots = client.root_categories()
         chosen, missing = choose_categories(cfg, roots)
+        excluded = [norm(x) for x in cfg["kategorien_ausschliessen"]]
         lists.update(
+            namen_nach_id={str(cid): c.get("name", "") for cid, c in roots.items()},
+            ausgeschlossen_ids=[cid for cid, c in roots.items() if any(x and x in norm(c.get("name")) for x in excluded)],
             kategorien=[[cid, name] for cid, name in chosen],
             fehlend=missing,
             alle_namen=sorted(c.get("name", "") for c in roots.values() if c.get("name")),
@@ -503,6 +525,110 @@ def universe(state: dict) -> tuple[list[str], dict[str, tuple[str, int]]]:
     return order, where
 
 
+def product_rank_cat(p: dict, state: dict, where: dict) -> tuple[str, int | None]:
+    """Kategorie und Bestseller-Rang eines Produkts (aus den Listen oder aus Keepa)."""
+    if p.get("asin") in where:
+        return where[p["asin"]]
+    names = state["listen"].get("namen_nach_id", {})
+    name = names.get(str(p.get("rootCategory")), "") or "Amazon"
+    csv = p.get("csv") or []
+    ranks = csv[3] if len(csv) > 3 and csv[3] else []
+    rank = ranks[-1] if len(ranks) >= 2 and ranks[-1] > 0 else None
+    return name, rank
+
+
+def record_product(p: dict, state: dict, cfg: dict, now: dt.datetime, where: dict) -> bool:
+    """Bewertet ein geprüftes Produkt: Treffer in die Warteschlange, sonst ggf. „knapp verpasst“."""
+    asin = p.get("asin")
+    if not asin:
+        return False
+    today = now.astimezone(BERLIN).date()
+    queue = state["warteschlange"]
+    near = state["zaehler"].setdefault("knapp", {})
+    points = price_series(p, cfg["preistyp"])
+    now_min = to_keepa_minutes(now)
+    result = evaluate(points, now_min, cfg)
+    info = analyze(points, now_min)
+    name, rank = product_rank_cat(p, state, where)
+    new = False
+    if result and not blocked(asin, result["preis"], state, today, cfg):
+        new = asin not in queue
+        queue[asin] = make_deal(p, result, rank, name, now, cfg) | {"gefunden": queue.get(asin, {}).get("gefunden", iso(now))}
+        near.pop(asin, None)
+    else:
+        if asin in queue:
+            del queue[asin]  # Preis nicht mehr gut genug
+        if info and info["rabatt"] > 0 and not result:
+            near[asin] = {
+                "titel": short_title(p.get("title") or asin, 70), "kategorie": name, "rang": rank,
+                "preis": info["preis"], "referenz": info["referenz"], "rabatt": info["rabatt"],
+                "grund": near_miss_reason(info, cfg), "geprueft": iso(now),
+            }
+        else:
+            near.pop(asin, None)
+    return new
+
+
+def trim_near(state: dict) -> None:
+    near = state["zaehler"].get("knapp") or {}
+    state["zaehler"]["knapp"] = dict(sorted(near.items(), key=lambda kv: -kv[1]["rabatt"])[:15])
+
+
+def scan_deals(state: dict, cfg: dict, client, now: dt.datetime, budget: Budget) -> int:
+    """Durchsucht Keepas Deal-Übersicht (ganzer Katalog) und prüft die Treffer genau."""
+    if not cfg.get("deals_suche", True) or budget.left < 5 + 20:
+        return 0
+    ds = state["dealsuche"]
+    pages = max(1, int(cfg.get("deal_seiten", 4)))
+    page = int(ds.get("seite", 0)) % pages
+    min_pct = max(10, int(min(s["min_rabatt_prozent"] for s in cfg["rabatt_stufen"])))
+    selection = {
+        "page": page,
+        "domainId": KEEPA_DOMAIN_DE,
+        "priceTypes": [PRICE_INDEX[cfg["preistyp"]]],
+        "dateRange": 2,  # Vergleich mit dem Durchschnitt der letzten 31 Tage
+        "deltaPercentRange": [min_pct, 95],
+        "currentRange": [int(cfg.get("min_preis_euro", 0) * 100), int(cfg.get("deal_max_preis_euro", 1500) * 100)],
+        "salesRankRange": [1, int(cfg.get("deal_max_rang", 20000))],
+        "isRangeEnabled": True,
+        "isFilterEnabled": True,
+        "hasReviews": True,
+        "filterErotic": True,
+        "singleVariation": True,
+        "sortType": 4,  # größter Rabatt zuerst
+    }
+    excluded = state["listen"].get("ausgeschlossen_ids") or []
+    if excluded:
+        selection["excludeCategories"] = excluded
+    budget.take(5)
+    asins = client.deals(selection)
+    ds["seite"] = (page + 1) % pages if len(asins) >= 150 else 0
+    checked = ds.setdefault("geprueft", {})
+    cutoff = now - dt.timedelta(hours=24)
+    for a in [a for a, t in checked.items() if parse(t) < cutoff]:
+        del checked[a]
+    recent = now - dt.timedelta(hours=6)
+    plan_deals = state["plan"].get("deals", {})
+    todo = [a for a in dict.fromkeys(asins)
+            if a not in plan_deals and (a not in checked or parse(checked[a]) < recent)]
+    per = tokens_per_product(cfg)
+    todo = todo[: budget.left // per]
+    if not todo:
+        log(f"Deal-Suche Seite {page + 1}: {len(asins)} Deals, nichts Neues zu prüfen")
+        return 0
+    budget.take(len(todo) * per)
+    products = client.products(todo, cfg["preistyp"] == "BUY_BOX")
+    _, where = universe(state)
+    found = 0
+    for p in products:
+        if p.get("asin"):
+            checked[p["asin"]] = iso(now)
+        found += record_product(p, state, cfg, now, where)
+    trim_near(state)
+    log(f"Deal-Suche Seite {page + 1}: {len(asins)} Deals, {len(products)} genau geprüft, {found} neue Kandidaten")
+    return len(products)
+
+
 def scan_products(state: dict, cfg: dict, client, now: dt.datetime, budget: Budget) -> int:
     order, where = universe(state)
     if not order:
@@ -516,36 +642,12 @@ def scan_products(state: dict, cfg: dict, client, now: dt.datetime, budget: Budg
     budget.take(k * per)
     products = client.products(batch, cfg["preistyp"] == "BUY_BOX")
     state["zaehler"]["cursor"] = (cursor + k) % len(order)
-    now_min = to_keepa_minutes(now)
-    today = now.astimezone(BERLIN).date()
     queue = state["warteschlange"]
-    near = state["zaehler"].setdefault("knapp", {})
     found = 0
     for p in products:
-        asin = p.get("asin")
-        if not asin or asin not in where:
-            continue
-        points = price_series(p, cfg["preistyp"])
-        result = evaluate(points, now_min, cfg)
-        info = analyze(points, now_min)
-        if info and info["rabatt"] > 0 and not (result and not blocked(asin, result["preis"], state, today, cfg)):
-            name, rank = where[asin]
-            near[asin] = {
-                "titel": short_title(p.get("title") or asin, 70), "kategorie": name, "rang": rank,
-                "preis": info["preis"], "referenz": info["referenz"], "rabatt": info["rabatt"],
-                "grund": near_miss_reason(info, cfg), "geprueft": iso(now),
-            }
-        elif asin in near:
-            del near[asin]
-        if result and not blocked(asin, result["preis"], state, today, cfg):
-            name, rank = where[asin]
-            if asin not in queue:
-                found += 1
-            queue[asin] = make_deal(p, result, rank, name, now, cfg) | {"gefunden": queue.get(asin, {}).get("gefunden", iso(now))}
-        elif asin in queue:
-            del queue[asin]  # Preis nicht mehr gut genug
-    keep = sorted(near.items(), key=lambda kv: -kv[1]["rabatt"])[:15]
-    state["zaehler"]["knapp"] = dict(keep)
+        if p.get("asin") in where:
+            found += record_product(p, state, cfg, now, where)
+    trim_near(state)
     log(f"{len(products)} von {len(order)} Bestsellern geprüft, {found} neue Kandidaten, {len(queue)} in der Warteschlange")
     return len(products)
 
@@ -604,7 +706,7 @@ def schedule(state: dict, cfg: dict, client, now: dt.datetime, budget: Budget) -
     for d in plan["deals"].values():
         if d["status"] == "offen":
             per_cat[d["kategorie"]] = per_cat.get(d["kategorie"], 0) + 1
-    ranked = sorted(queue.values(), key=lambda d: (-d["rabatt"], d["rang"]))
+    ranked = sorted(queue.values(), key=lambda d: (-d["rabatt"], d.get("rang") or 10**9))
     ranked = [d for d in ranked if not blocked(d["asin"], d["preis"], state, today, cfg)
               and per_cat.get(d["kategorie"], 0) < cfg["max_posts_pro_kategorie"]]
     shortlist = ranked[: len(free) * 3]
@@ -616,7 +718,7 @@ def schedule(state: dict, cfg: dict, client, now: dt.datetime, budget: Budget) -
         if d["preis"] is None:
             queue.pop(d["asin"], None)
     usable = [d for d in shortlist if d["preis"] is not None and now - parse(d["geprueft"]) <= dt.timedelta(minutes=FRESH_MINUTES + 60)]
-    usable.sort(key=lambda d: (-d["rabatt"], d["rang"]))
+    usable.sort(key=lambda d: (-d["rabatt"], d.get("rang") or 10**9))
     for s in free:
         pick = next((d for d in usable if per_cat.get(d["kategorie"], 0) < cfg["max_posts_pro_kategorie"]
                      and (not plan["deals"] or d["kategorie"] != last_category(plan, s))), None)
@@ -780,7 +882,7 @@ def tg_caption(d: dict, cfg: dict) -> str:
             "#Anzeige · Amazon-Deal",
             "",
             f"<b>{esc(title)}</b>",
-            f"🏆 Bestseller Nr. {d['rang']} in {esc(d['kategorie'])}",
+            rank_line(d, html_mode=True),
             "",
             f"Vorher: <s>{euro(d['referenz'])}</s> (Tiefstpreis der letzten 30 Tage)",
             f"Jetzt: <b>{euro(d['preis'])}</b> (−{pct} %)",
@@ -952,6 +1054,10 @@ def run(cfg: dict, client, now: dt.datetime, site_url: str = "", topic: str = ""
         try:
             if scanning:
                 refresh_lists(state, cfg, client, now, scan_budget)
+                deal_share = scan_budget.left * 2 // 3
+                deal_budget = Budget(deal_share)
+                state["zaehler"]["produkte"] += scan_deals(state, cfg, client, now, deal_budget)
+                scan_budget.left -= deal_share - deal_budget.left
                 state["zaehler"]["produkte"] += scan_products(state, cfg, client, now, scan_budget)
                 changed = True
         except OutOfTokens:
@@ -1093,7 +1199,7 @@ def render_site(state: dict, cfg: dict, now: dt.datetime, download: bool = True)
             rows.append(
                 f'<li><a href="{html.escape(affiliate_link(asin, cfg))}">{html.escape(n["titel"])}</a><br>'
                 f'<span>−{int(n["rabatt"] * 100)} % · {euro(n["preis"])} statt {euro(n["referenz"])} (30-Tage-Tiefstpreis) · '
-                f'{html.escape(n["kategorie"])} Nr. {n["rang"]} · {html.escape(n["grund"])}</span></li>'
+                f'{html.escape(n["kategorie"])}{(" Nr. " + str(n["rang"])) if n.get("rang") else ""} · {html.escape(n["grund"])}</span></li>'
             )
         blocks.append("<h2>Knapp verpasst heute</h2><p class='hint'>Die stärksten Preise unter dem 30-Tage-Tiefstpreis, "
                       "die eine Regel nicht geschafft haben. Hilft beim Einstellen der Rabatt-Schwellen.</p>"
