@@ -1,6 +1,158 @@
 {
- "cursor": 2173,
+ "cursor": 1048,
  "datum": "2026-12-08",
- "produkte": 2173,
- "tokens": 3525
+ "knapp": {
+  "B000KJOC1O": {
+   "geprueft": "2026-12-08T18:37:36+00:00",
+   "grund": "Senkung schon 253 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 329,
+   "rabatt": 0.13192612137203164,
+   "rang": 1,
+   "referenz": 379,
+   "titel": "tesafilm Transparent Klebeband - 10 m x 19 mm - 8 Rollen"
+  },
+  "B0068O3JZK": {
+   "geprueft": "2026-12-08T18:37:36+00:00",
+   "grund": "Senkung schon 942 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 139,
+   "rabatt": 0.3015075376884422,
+   "rang": 97,
+   "referenz": 199,
+   "titel": "WUNDER-BAUM Auto-Lufterfrischer I Anhänger für langanhaltenden Duft…"
+  },
+  "B00KZHMZ1K": {
+   "geprueft": "2026-12-08T18:37:36+00:00",
+   "grund": "Senkung schon 42 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 1168,
+   "rabatt": 0.15971223021582737,
+   "rang": 40,
+   "referenz": 1390,
+   "titel": "Fender Blues Deluxe Mundharmonika, diatonisch, 10-Loch, Tonart C"
+  },
+  "B01KLXFBVI": {
+   "geprueft": "2026-12-08T18:37:36+00:00",
+   "grund": "Senkung schon 272 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 1999,
+   "rabatt": 0.14206008583690988,
+   "rang": 27,
+   "referenz": 2330,
+   "titel": "Remington Haartrockner Profi Ionen PROluxe (2400W"
+  },
+  "B093CBBKG8": {
+   "geprueft": "2026-12-08T18:37:36+00:00",
+   "grund": "Senkung schon 186 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 999,
+   "rabatt": 0.16680567139282731,
+   "rang": 31,
+   "referenz": 1199,
+   "titel": "DURACELL Optimum AA Alkaline-Batterien (12 Stück) 1.5V, LR06"
+  },
+  "B09F3PDWKG": {
+   "geprueft": "2026-12-08T18:37:36+00:00",
+   "grund": "Senkung schon 61 h alt",
+   "kategorie": "Elektro-Großgeräte",
+   "preis": 2799,
+   "rabatt": 0.1331681635181171,
+   "rang": 19,
+   "referenz": 3229,
+   "titel": "ICQN Backblech & Gitter Set 422 x 375 x 30 mm"
+  },
+  "B09J17W5YC": {
+   "geprueft": "2026-12-08T18:37:36+00:00",
+   "grund": "Senkung schon 184 h alt",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 529,
+   "rabatt": 0.32953105196451205,
+   "rang": 95,
+   "referenz": 789,
+   "titel": "Best Body Nutrition Zerop Getränkekonzentrat Eistee Pfirsich, 500 ml"
+  },
+  "B0CQ8CR1PX": {
+   "geprueft": "2026-12-08T18:37:36+00:00",
+   "grund": "Senkung schon 106 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 699,
+   "rabatt": 0.18053927315357565,
+   "rang": 97,
+   "referenz": 853,
+   "titel": "Ravensburger Puzzle Challenge: Pokémon"
+  },
+  "B0CTCFWBQC": {
+   "geprueft": "2026-12-08T18:37:36+00:00",
+   "grund": "Senkung schon 400 h alt",
+   "kategorie": "Haustier",
+   "preis": 823,
+   "rabatt": 0.3135946622185154,
+   "rang": 8,
+   "referenz": 1199,
+   "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
+  },
+  "B0D845VTG7": {
+   "geprueft": "2026-12-08T18:37:36+00:00",
+   "grund": "Senkung schon 68 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 783,
+   "rabatt": 0.25,
+   "rang": 22,
+   "referenz": 1044,
+   "titel": "OSRAM Cool Blue Intense H7, Auto/LKW"
+  },
+  "B0D9WDQ5SC": {
+   "geprueft": "2026-12-08T18:37:36+00:00",
+   "grund": "Senkung schon 39 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 68,
+   "rabatt": 0.1392405063291139,
+   "rang": 14,
+   "referenz": 79,
+   "titel": "Yeauty Energy Elixir Eye Pad Mask - Anti-Aging Augenpads mit Vitamin C"
+  },
+  "B0DCGGCRHQ": {
+   "geprueft": "2026-12-08T18:37:36+00:00",
+   "grund": "Senkung schon 86 h alt",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 5929,
+   "rabatt": 0.1407246376811594,
+   "rang": 30,
+   "referenz": 6900,
+   "titel": "Philips Sonicare 5500 elektrische Zahnbürste"
+  },
+  "B0FJFRF6SM": {
+   "geprueft": "2026-12-08T18:37:36+00:00",
+   "grund": "Senkung schon 43 h alt",
+   "kategorie": "Garten",
+   "preis": 399,
+   "rabatt": 0.11725663716814161,
+   "rang": 98,
+   "referenz": 452,
+   "titel": "TFA Dostmann Digitales Mini Luftfeuchtigkeitsmesser Innen"
+  },
+  "B0FTWZW79D": {
+   "geprueft": "2026-12-08T18:37:36+00:00",
+   "grund": "Senkung schon 266 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3999,
+   "rabatt": 0.1111358079573238,
+   "rang": 46,
+   "referenz": 4499,
+   "titel": "LEGO Star Wars 40806 Lebkuchen AT-AT"
+  },
+  "B0FXH3YJFD": {
+   "geprueft": "2026-12-08T18:37:36+00:00",
+   "grund": "Senkung schon 117 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 2326,
+   "rabatt": 0.12523505077096653,
+   "rang": 31,
+   "referenz": 2659,
+   "titel": "USAopoly | Flip 7 Deluxe | Kartenspiel"
+  }
+ },
+ "produkte": 3348,
+ "tokens": 4700
 }
