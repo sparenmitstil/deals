@@ -260,13 +260,8 @@ def price_series(product: dict, preistyp: str) -> list[tuple[int, int]]:
     return points
 
 
-def evaluate(points: list[tuple[int, int]], now_min: int, cfg: dict) -> dict | None:
-    """Ist der aktuelle Preis ein Deal?
-
-    Vergleichspreis ist der niedrigste Preis in den 30 Tagen vor der Preissenkung
-    (§ 11 PAngV). Deal nur, wenn die Senkung frisch ist und der Rabatt die Stufe
-    aus config.json übertrifft.
-    """
+def analyze(points: list[tuple[int, int]], now_min: int) -> dict | None:
+    """Aktueller Preis, Tiefstpreis der 30 Tage vor der letzten Preisänderung und Abstand dazu."""
     if not points or points[-1][1] <= 0:
         return None
     cur_p = points[-1][1]
@@ -274,23 +269,42 @@ def evaluate(points: list[tuple[int, int]], now_min: int, cfg: dict) -> dict | N
     while i > 0 and points[i - 1][1] == cur_p:
         i -= 1
     if i == 0:
-        return None
+        return None  # Preis im ganzen Verlauf unverändert
     drop_t = points[i][0]
-    if now_min - drop_t > cfg["neu_seit_stunden"] * 60:
-        return None
     window_start = drop_t - 30 * MINUTES_PER_DAY
     if points[0][0] > window_start:
-        return None  # weniger als 30 Tage Verlauf
+        return None  # weniger als 30 Tage Verlauf: kein sicherer Vergleichspreis
     ref_prices = [p for j, (t, p) in enumerate(points[:i]) if points[j + 1][0] > window_start and p > 0]
     if not ref_prices:
         return None
     ref = min(ref_prices)
-    if cur_p >= ref:
+    return {"preis": cur_p, "referenz": ref, "rabatt": 1 - cur_p / ref, "seit_min": now_min - drop_t}
+
+
+def evaluate(points: list[tuple[int, int]], now_min: int, cfg: dict) -> dict | None:
+    """Ist der aktuelle Preis ein Deal?
+
+    Vergleichspreis ist der niedrigste Preis in den 30 Tagen vor der Preissenkung
+    (§ 11 PAngV). Deal nur, wenn die Senkung frisch ist und der Rabatt die Stufe
+    aus config.json übertrifft.
+    """
+    a = analyze(points, now_min)
+    if not a or a["seit_min"] > cfg["neu_seit_stunden"] * 60 or a["preis"] >= a["referenz"]:
         return None
-    discount = 1 - cur_p / ref
-    if discount <= required_discount(cur_p, cfg) or discount * 100 > cfg["max_rabatt_prozent"]:
+    discount = a["rabatt"]
+    if discount <= required_discount(a["preis"], cfg) or discount * 100 > cfg["max_rabatt_prozent"]:
         return None
-    return {"preis": cur_p, "referenz": ref, "rabatt": discount}
+    return {"preis": a["preis"], "referenz": a["referenz"], "rabatt": discount}
+
+
+def near_miss_reason(a: dict, cfg: dict) -> str:
+    if a["rabatt"] * 100 > cfg["max_rabatt_prozent"]:
+        return "vermutlich Datenfehler"
+    if a["rabatt"] <= required_discount(a["preis"], cfg):
+        return f"Rabatt zu klein (braucht mehr als {int(required_discount(a['preis'], cfg) * 100)} %)"
+    if a["seit_min"] > cfg["neu_seit_stunden"] * 60:
+        return f"Senkung schon {a['seit_min'] // 60} h alt"
+    return "schon gepostet oder eingeplant"
 
 
 def still_valid(points: list[tuple[int, int]], ref: int, cfg: dict) -> int | None:
@@ -504,12 +518,24 @@ def scan_products(state: dict, cfg: dict, client, now: dt.datetime, budget: Budg
     now_min = to_keepa_minutes(now)
     today = now.astimezone(BERLIN).date()
     queue = state["warteschlange"]
+    near = state["zaehler"].setdefault("knapp", {})
     found = 0
     for p in products:
         asin = p.get("asin")
         if not asin or asin not in where:
             continue
-        result = evaluate(price_series(p, cfg["preistyp"]), now_min, cfg)
+        points = price_series(p, cfg["preistyp"])
+        result = evaluate(points, now_min, cfg)
+        info = analyze(points, now_min)
+        if info and info["rabatt"] > 0 and not (result and not blocked(asin, result["preis"], state, today, cfg)):
+            name, rank = where[asin]
+            near[asin] = {
+                "titel": short_title(p.get("title") or asin, 70), "kategorie": name, "rang": rank,
+                "preis": info["preis"], "referenz": info["referenz"], "rabatt": info["rabatt"],
+                "grund": near_miss_reason(info, cfg), "geprueft": iso(now),
+            }
+        elif asin in near:
+            del near[asin]
         if result and not blocked(asin, result["preis"], state, today, cfg):
             name, rank = where[asin]
             if asin not in queue:
@@ -517,6 +543,8 @@ def scan_products(state: dict, cfg: dict, client, now: dt.datetime, budget: Budg
             queue[asin] = make_deal(p, result, rank, name, now, cfg) | {"gefunden": queue.get(asin, {}).get("gefunden", iso(now))}
         elif asin in queue:
             del queue[asin]  # Preis nicht mehr gut genug
+    keep = sorted(near.items(), key=lambda kv: -kv[1]["rabatt"])[:15]
+    state["zaehler"]["knapp"] = dict(keep)
     log(f"{len(products)} von {len(order)} Bestsellern geprüft, {found} neue Kandidaten, {len(queue)} in der Warteschlange")
     return len(products)
 
@@ -668,7 +696,7 @@ def run(cfg: dict, client, now: dt.datetime, site_url: str = "", topic: str = ""
         state["gepostet"] = {k: v for k, v in state["gepostet"].items() if dt.date.fromisoformat(v["datum"]) >= cutoff}
         changed = True
     if state["zaehler"].get("datum") != today.isoformat():
-        state["zaehler"].update(datum=today.isoformat(), tokens=0, produkte=0)
+        state["zaehler"].update(datum=today.isoformat(), tokens=0, produkte=0, knapp={})
     old = now - dt.timedelta(hours=24)
     for asin in [a for a, d in state["warteschlange"].items() if parse(d["gefunden"]) < old]:
         del state["warteschlange"][asin]
@@ -822,6 +850,19 @@ def render_site(state: dict, cfg: dict, now: dt.datetime, download: bool = True)
             blocks.append(deal_card(d, d["slot"], True))
             payload[d["asin"]] = {"text": d["text"], "img": d.get("bild")}
 
+    near = sorted((counter.get("knapp") or {}).items(), key=lambda kv: -kv[1]["rabatt"])[:10]
+    if near:
+        rows = []
+        for asin, n in near:
+            rows.append(
+                f'<li><a href="{html.escape(affiliate_link(asin, cfg))}">{html.escape(n["titel"])}</a><br>'
+                f'<span>−{int(n["rabatt"] * 100)} % · {euro(n["preis"])} statt {euro(n["referenz"])} (30-Tage-Tiefstpreis) · '
+                f'{html.escape(n["kategorie"])} Nr. {n["rang"]} · {html.escape(n["grund"])}</span></li>'
+            )
+        blocks.append("<h2>Knapp verpasst heute</h2><p class='hint'>Die stärksten Preise unter dem 30-Tage-Tiefstpreis, "
+                      "die eine Regel nicht geschafft haben. Hilft beim Einstellen der Rabatt-Schwellen.</p>"
+                      f"<ul class='near'>{''.join(rows)}</ul>")
+
     warn = ""
     if lists.get("fehlend"):
         warn += "<p class='warn'>Diese Kategorien aus config.json gibt es so nicht: " + html.escape(", ".join(lists["fehlend"])) + ". Die richtigen Namen stehen ganz unten.</p>"
@@ -902,6 +943,11 @@ button, .btn {{ font:inherit; font-size:.92rem; border:1px solid var(--line); ba
 button.primary {{ background:var(--g); border-color:var(--g); color:#fff; font-weight:600; flex:1 1 100%; justify-content:center }}
 .warn {{ background:#fff4d6; border:1px solid #f0d58a; border-radius:10px; padding:8px 12px; font-size:.9rem }}
 footer {{ padding:0 16px 40px; color:var(--mut); font-size:.8rem }}
+.hint {{ margin:0 4px 8px; color:var(--mut); font-size:.85rem }}
+.near {{ list-style:none; margin:0; padding:0 }}
+.near li {{ background:#fff; border:1px solid var(--line); border-radius:12px; padding:10px 12px; margin:8px 0; font-size:.9rem }}
+.near li span {{ color:var(--mut); font-size:.82rem }}
+.near a {{ color:var(--ink); font-weight:600; text-decoration:none }}
 #toast {{ position:fixed; left:50%; bottom:22px; transform:translateX(-50%); background:#1d2320; color:#fff; padding:10px 16px; border-radius:10px; font-size:.9rem; opacity:0; transition:opacity .2s; pointer-events:none; max-width:90vw; text-align:center }}
 #toast.on {{ opacity:1 }}
 </style></head>
