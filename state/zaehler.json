@@ -1,5 +1,5 @@
 {
- "cursor": 1048,
+ "cursor": 1528,
  "datum": "2026-12-08",
  "knapp": {
   "B000KJOC1O": {
@@ -42,6 +42,16 @@
    "referenz": 2330,
    "titel": "Remington Haartrockner Profi Ionen PROluxe (2400W"
   },
+  "B081NPMBZN": {
+   "geprueft": "2026-12-08T19:01:32+00:00",
+   "grund": "Senkung schon 45 h alt",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 169,
+   "rabatt": 0.2928870292887029,
+   "rang": 65,
+   "referenz": 239,
+   "titel": "Knoppers, gefüllte Waffelschnitten mit Haselnüssen - 8 x 25 g"
+  },
   "B093CBBKG8": {
    "geprueft": "2026-12-08T18:37:36+00:00",
    "grund": "Senkung schon 186 h alt",
@@ -71,6 +81,16 @@
    "rang": 95,
    "referenz": 789,
    "titel": "Best Body Nutrition Zerop Getränkekonzentrat Eistee Pfirsich, 500 ml"
+  },
+  "B0BG8SB2L5": {
+   "geprueft": "2026-12-08T19:01:32+00:00",
+   "grund": "Senkung schon 146 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 560,
+   "rabatt": 0.4004282655246253,
+   "rang": 56,
+   "referenz": 934,
+   "titel": "Osram LED Base Classic B 60 Filament Warmweiß 2700 K 5,5 W"
   },
   "B0CQ8CR1PX": {
    "geprueft": "2026-12-08T18:37:36+00:00",
@@ -122,37 +142,17 @@
    "referenz": 6900,
    "titel": "Philips Sonicare 5500 elektrische Zahnbürste"
   },
-  "B0FJFRF6SM": {
-   "geprueft": "2026-12-08T18:37:36+00:00",
-   "grund": "Senkung schon 43 h alt",
-   "kategorie": "Garten",
-   "preis": 399,
-   "rabatt": 0.11725663716814161,
-   "rang": 98,
-   "referenz": 452,
-   "titel": "TFA Dostmann Digitales Mini Luftfeuchtigkeitsmesser Innen"
-  },
-  "B0FTWZW79D": {
-   "geprueft": "2026-12-08T18:37:36+00:00",
-   "grund": "Senkung schon 266 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 3999,
-   "rabatt": 0.1111358079573238,
+  "B0DFCQ682Y": {
+   "geprueft": "2026-12-08T19:01:32+00:00",
+   "grund": "Senkung schon 105 h alt",
+   "kategorie": "Haustier",
+   "preis": 499,
+   "rabatt": 0.44493882091212456,
    "rang": 46,
-   "referenz": 4499,
-   "titel": "LEGO Star Wars 40806 Lebkuchen AT-AT"
-  },
-  "B0FXH3YJFD": {
-   "geprueft": "2026-12-08T18:37:36+00:00",
-   "grund": "Senkung schon 117 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 2326,
-   "rabatt": 0.12523505077096653,
-   "rang": 31,
-   "referenz": 2659,
-   "titel": "USAopoly | Flip 7 Deluxe | Kartenspiel"
+   "referenz": 899,
+   "titel": "Vitakraft Adventskalender 2026, Hundeleckerli"
   }
  },
- "produkte": 3348,
- "tokens": 4700
+ "produkte": 3828,
+ "tokens": 5180
 }
