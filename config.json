@@ -3,10 +3,10 @@
   "kanal_link": "https://whatsapp.com/channel/0029VbEZ6oFA2pLCSnPoPB0Q",
 
   "kategorien": "alle",
-  "kategorien_ausschliessen": [
-    "Bücher", "Kindle", "eBook", "Hörbücher", "Audible", "Zeitschriften",
+    "kategorien_ausschliessen": [
+    "Bücher", "Kindle", "eBook", "Hörbücher", "Audible", "Zeitschriften", "Magazine",
     "Apps", "Musik-Downloads", "Digitale Musik", "Musik-CDs", "Prime Video",
-    "Gutscheine", "Alexa Skills", "Software-Downloads"
+    "Gutscheine", "Alexa Skills", "Software-Downloads", "Sonstiges", "Kredit"
   ],
   "max_kategorien": 30,
   "top_n_pro_kategorie": 100,
