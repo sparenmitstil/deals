@@ -1,5 +1,5 @@
 {
- "cursor": 1808,
+ "cursor": 2026,
  "datum": "2026-12-08",
  "knapp": {
   "B0068O3JZK": {
@@ -102,6 +102,16 @@
    "referenz": 1199,
    "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
   },
+  "B0CYWFH5Y9": {
+   "geprueft": "2026-12-08T19:27:05+00:00",
+   "grund": "Senkung schon 459 h alt",
+   "kategorie": "Games",
+   "preis": 5999,
+   "rabatt": 0.3548768684804817,
+   "rang": 85,
+   "referenz": 9299,
+   "titel": "Turtle Beach Stealth 600 Schwarz Xbox Kabelloses Gaming Headset w/…"
+  },
   "B0D845VTG7": {
    "geprueft": "2026-12-08T18:37:36+00:00",
    "grund": "Senkung schon 68 h alt",
@@ -111,16 +121,6 @@
    "rang": 22,
    "referenz": 1044,
    "titel": "OSRAM Cool Blue Intense H7, Auto/LKW"
-  },
-  "B0D9WDQ5SC": {
-   "geprueft": "2026-12-08T18:37:36+00:00",
-   "grund": "Senkung schon 39 h alt",
-   "kategorie": "Kosmetik",
-   "preis": 68,
-   "rabatt": 0.1392405063291139,
-   "rang": 14,
-   "referenz": 79,
-   "titel": "Yeauty Energy Elixir Eye Pad Mask - Anti-Aging Augenpads mit Vitamin C"
   },
   "B0DCGGCRHQ": {
    "geprueft": "2026-12-08T18:37:36+00:00",
@@ -153,6 +153,6 @@
    "titel": "RUF Glitzerglasur Rot – gebrauchsfertig zum Verzieren, 150 g"
   }
  },
- "produkte": 4108,
- "tokens": 5462
+ "produkte": 4326,
+ "tokens": 5680
 }
