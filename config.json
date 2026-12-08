@@ -38,13 +38,13 @@
     }
   ],
   "max_rabatt_prozent": 85,
-  "max_posts_pro_tag": 15,
+  "max_posts_pro_tag": 25,
   "posten_von": "10:00",
   "posten_bis": "22:00",
-  "max_posts_pro_kategorie": 4,
+  "max_posts_pro_kategorie": 6,
   "nicht_erneut_posten_tage": 7,
   "preistyp": "AMAZON",
-  "neu_seit_stunden": 26,
+  "neu_seit_stunden": 168,
   "bulletpoints": 3,
   "bulletpoint_max_zeichen": 120,
   "reaktionen": [
@@ -63,5 +63,10 @@
   ],
   "telegram_kanal": "@sparenmitstil",
   "telegram_kanal_link": "https://t.me/sparenmitstil",
-  "telegram_freigabe": true
+  "telegram_freigabe": true,
+  "min_preis_euro": 5,
+  "deals_suche": true,
+  "deal_seiten": 4,
+  "deal_max_rang": 20000,
+  "deal_max_preis_euro": 1500
 }
