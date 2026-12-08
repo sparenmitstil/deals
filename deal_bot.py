@@ -436,7 +436,13 @@ class Budget:
 def refresh_lists(state: dict, cfg: dict, client, now: dt.datetime, budget: Budget) -> None:
     lists = state["listen"]
     lists.setdefault("listen", {})
-    stale_cats = not lists.get("kategorien_stand") or now - parse(lists["kategorien_stand"]) > dt.timedelta(days=7)
+    # Neu laden, wenn älter als 7 Tage oder wenn die Kategorie-Einstellungen geändert wurden
+    signature = json.dumps([cfg["kategorien"], cfg["kategorien_ausschliessen"], cfg["max_kategorien"]], ensure_ascii=False, sort_keys=True)
+    stale_cats = (
+        not lists.get("kategorien_stand")
+        or now - parse(lists["kategorien_stand"]) > dt.timedelta(days=7)
+        or lists.get("kategorien_signatur") != signature
+    )
     if stale_cats and budget.take(1):
         roots = client.root_categories()
         chosen, missing = choose_categories(cfg, roots)
@@ -445,6 +451,7 @@ def refresh_lists(state: dict, cfg: dict, client, now: dt.datetime, budget: Budg
             fehlend=missing,
             alle_namen=sorted(c.get("name", "") for c in roots.values() if c.get("name")),
             kategorien_stand=iso(now),
+            kategorien_signatur=signature,
         )
         log(f"Kategorien ({len(chosen)}): " + ", ".join(n for _, n in chosen))
         if missing:
