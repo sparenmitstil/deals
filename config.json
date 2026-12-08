@@ -17,8 +17,8 @@
   "listen_aktualisieren_pro_lauf": 3,
 
   "rabatt_stufen": [
-    { "angebotspreis_ueber_euro": 100, "min_rabatt_prozent": 25 },
-    { "angebotspreis_ueber_euro": 0, "min_rabatt_prozent": 15 }
+    { "angebotspreis_ueber_euro": 100, "min_rabatt_prozent": 20 },
+    { "angebotspreis_ueber_euro": 0, "min_rabatt_prozent": 10 }
   ],
   "max_rabatt_prozent": 85,
 
