@@ -1,16 +1,16 @@
 {
- "cursor": 310,
+ "cursor": 555,
  "datum": "2026-12-08",
  "knapp": {
-  "B000RW2DUQ": {
-   "geprueft": "2026-12-08T20:03:44+00:00",
-   "grund": "Senkung schon 341 h alt",
-   "kategorie": "Musikinstrumente & DJ-Equipment",
-   "preis": 2200,
-   "rabatt": 0.2086330935251799,
-   "rang": 93,
-   "referenz": 2780,
-   "titel": "Behringer ULTRA METAL UM300 Heavy Metal Distortion Effektpedal"
+  "B000NDB55S": {
+   "geprueft": "2026-12-08T20:24:00+00:00",
+   "grund": "Senkung schon 211 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 508,
+   "rabatt": 0.5919678714859438,
+   "rang": 5475,
+   "referenz": 1245,
+   "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
   },
   "B0068O3JZK": {
    "geprueft": "2026-12-08T20:03:44+00:00",
@@ -21,6 +21,16 @@
    "rang": 97,
    "referenz": 199,
    "titel": "WUNDER-BAUM Auto-Lufterfrischer I Anhänger für langanhaltenden Duft…"
+  },
+  "B00BCJTUWC": {
+   "geprueft": "2026-12-08T20:24:00+00:00",
+   "grund": "Senkung schon 267 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 722,
+   "rabatt": 0.3314814814814815,
+   "rang": 3805,
+   "referenz": 1080,
+   "titel": "Kopp ATHENIS 1-fach Glas-Abdeckrahmen in Mint"
   },
   "B00FFW6UV6": {
    "geprueft": "2026-12-08T20:03:44+00:00",
@@ -42,15 +52,15 @@
    "referenz": 239,
    "titel": "Knoppers, gefüllte Waffelschnitten mit Haselnüssen - 8 x 25 g"
   },
-  "B093CBBKG8": {
-   "geprueft": "2026-12-08T18:37:36+00:00",
-   "grund": "Senkung schon 186 h alt",
-   "kategorie": "Elektronik & Foto",
-   "preis": 999,
-   "rabatt": 0.16680567139282731,
-   "rang": 31,
-   "referenz": 1199,
-   "titel": "DURACELL Optimum AA Alkaline-Batterien (12 Stück) 1.5V, LR06"
+  "B0941799WF": {
+   "geprueft": "2026-12-08T20:24:00+00:00",
+   "grund": "Senkung schon 180 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 699,
+   "rabatt": 0.5003573981415297,
+   "rang": 21017,
+   "referenz": 1399,
+   "titel": "Bosch EXPERT M480 Schleifnetz, 80x133mm, K320, 10-tlg."
   },
   "B09J17W5YC": {
    "geprueft": "2026-12-08T20:03:44+00:00",
@@ -61,16 +71,6 @@
    "rang": 95,
    "referenz": 789,
    "titel": "Best Body Nutrition Zerop Getränkekonzentrat Eistee Pfirsich, 500 ml"
-  },
-  "B09ZL9W2MD": {
-   "geprueft": "2026-12-08T19:15:44+00:00",
-   "grund": "Senkung schon 175 h alt",
-   "kategorie": "Elektronik & Foto",
-   "preis": 921,
-   "rabatt": 0.1657608695652174,
-   "rang": 70,
-   "referenz": 1104,
-   "titel": "eneloop, AAA/Micro Ni-MH Akku, 4er-Pack"
   },
   "B0BG8SB2L5": {
    "geprueft": "2026-12-08T19:01:32+00:00",
@@ -112,15 +112,15 @@
    "referenz": 9299,
    "titel": "Turtle Beach Stealth 600 Schwarz Xbox Kabelloses Gaming Headset w/…"
   },
-  "B0D845VTG7": {
-   "geprueft": "2026-12-08T18:37:36+00:00",
-   "grund": "Senkung schon 68 h alt",
-   "kategorie": "Auto & Motorrad",
-   "preis": 783,
-   "rabatt": 0.25,
-   "rang": 22,
-   "referenz": 1044,
-   "titel": "OSRAM Cool Blue Intense H7, Auto/LKW"
+  "B0D9WDQ5SC": {
+   "geprueft": "2026-12-08T20:24:00+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Kosmetik",
+   "preis": 68,
+   "rabatt": 0.1392405063291139,
+   "rang": 14,
+   "referenz": 79,
+   "titel": "Yeauty Energy Elixir Eye Pad Mask - Anti-Aging Augenpads mit Vitamin C"
   },
   "B0DFCQ682Y": {
    "geprueft": "2026-12-08T19:01:32+00:00",
@@ -153,6 +153,6 @@
    "titel": "RUF Glitzerglasur Rot – gebrauchsfertig zum Verzieren, 150 g"
   }
  },
- "produkte": 5060,
- "tokens": 6421
+ "produkte": 5454,
+ "tokens": 6820
 }
