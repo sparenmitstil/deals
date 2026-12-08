@@ -1,41 +1,67 @@
 {
   "partner_id": "sparmitstil-21",
   "kanal_link": "https://whatsapp.com/channel/0029VbEZ6oFA2pLCSnPoPB0Q",
-
   "kategorien": "alle",
-    "kategorien_ausschliessen": [
-    "Bücher", "Kindle", "eBook", "Hörbücher", "Audible", "Zeitschriften", "Magazine",
-    "Apps", "Musik-Downloads", "Digitale Musik", "Musik-CDs", "Prime Video",
-    "Gutscheine", "Alexa Skills", "Software-Downloads", "Sonstiges", "Kredit"
+  "kategorien_ausschliessen": [
+    "Bücher",
+    "Kindle",
+    "eBook",
+    "Hörbücher",
+    "Audible",
+    "Zeitschriften",
+    "Magazine",
+    "Apps",
+    "Musik-Downloads",
+    "Digitale Musik",
+    "Musik-CDs",
+    "Prime Video",
+    "Gutscheine",
+    "Alexa Skills",
+    "Software-Downloads",
+    "Sonstiges",
+    "Kredit"
   ],
   "max_kategorien": 30,
   "top_n_pro_kategorie": 100,
-
   "max_tokens_pro_tag": 20000,
   "pruefen_von_uhr": 5,
   "pruefen_bis_uhr": 21,
   "listen_aktualisieren_pro_lauf": 3,
-
   "rabatt_stufen": [
-    { "angebotspreis_ueber_euro": 100, "min_rabatt_prozent": 20 },
-    { "angebotspreis_ueber_euro": 0, "min_rabatt_prozent": 10 }
+    {
+      "angebotspreis_ueber_euro": 100,
+      "min_rabatt_prozent": 20
+    },
+    {
+      "angebotspreis_ueber_euro": 0,
+      "min_rabatt_prozent": 10
+    }
   ],
   "max_rabatt_prozent": 85,
-
   "max_posts_pro_tag": 15,
   "posten_von": "10:00",
   "posten_bis": "22:00",
   "max_posts_pro_kategorie": 4,
   "nicht_erneut_posten_tage": 7,
-
   "preistyp": "AMAZON",
   "neu_seit_stunden": 26,
   "bulletpoints": 3,
   "bulletpoint_max_zeichen": 120,
-
   "reaktionen": [
-    { "emoji": "❤️", "text": "gekauft" },
-    { "emoji": "👍", "text": "mehr davon" },
-    { "emoji": "😢", "text": "zu teuer" }
-  ]
+    {
+      "emoji": "❤️",
+      "text": "gekauft"
+    },
+    {
+      "emoji": "👍",
+      "text": "mehr davon"
+    },
+    {
+      "emoji": "😢",
+      "text": "zu teuer"
+    }
+  ],
+  "telegram_kanal": "@sparenmitstil",
+  "telegram_kanal_link": "https://t.me/sparenmitstil",
+  "telegram_freigabe": true
 }
