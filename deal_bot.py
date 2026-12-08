@@ -803,7 +803,7 @@ def deal_card(d: dict, slot_iso: str, expired: bool) -> str:
   </div>
   <p class="meta">{html.escape(d['kategorie'])} · Preis geprüft {stand:%H:%M} Uhr</p>
   <div class="btns">
-    <button class="primary" data-act="share">In WhatsApp teilen</button>
+    <button class="primary" data-act="share">Bild sichern + Text kopieren</button>
     <button data-act="copy">Text kopieren</button>
     {f'<a class="btn" href="{img}" download="{d["asin"]}.jpg">Bild speichern</a>' if img else ''}
   </div>
@@ -959,8 +959,10 @@ footer {{ padding:0 16px 40px; color:var(--mut); font-size:.8rem }}
   {warn}
   <details><summary>So postest du</summary>
     <p>Zu jeder Uhrzeit kommt eine Push-Nachricht. Antippen öffnet genau diesen Deal.</p>
-    <p><b>Am Handy:</b> „In WhatsApp teilen“ antippen, WhatsApp wählen, deinen Kanal auswählen, senden. Der Text liegt zusätzlich in der Zwischenablage: fehlt er unter dem Bild, einfach einfügen.</p>
-    <p><b>Taucht dein Kanal beim Teilen nicht auf:</b> „Bild speichern“ und „Text kopieren“, dann im Kanal auf 📎 › Foto, Bild wählen, Text einfügen, senden.</p>
+    <p><b>1.</b> „Bild sichern + Text kopieren“ antippen und im Menü „Bild sichern“ wählen.</p>
+    <p><b>2.</b> WhatsApp Business öffnen › Aktuelles › deinen Kanal.</p>
+    <p><b>3.</b> Unten auf „+“ › Fotos &amp; Videos › das Bild wählen.</p>
+    <p><b>4.</b> Ins Textfeld lange tippen › „Einsetzen“ › senden.</p>
     <p>Spätere Uhrzeiten werden erst kurz vorher belegt, damit immer der beste und aktuell geprüfte Deal kommt. Mit „gepostet“ hakst du Erledigtes ab.</p>
   </details>
 </header>
@@ -999,13 +1001,14 @@ function copyText(asin, quiet) {{
 }}
 function shareDeal(asin) {{
   const d = DEALS[asin], f = files[asin];
+  copyText(asin, true);  // zuerst kopieren, solange der Tipp noch „frisch“ ist
   if (f && navigator.canShare && navigator.canShare({{ files: [f] }})) {{
-    navigator.share({{ files: [f], text: d.text }}).catch(e => {{ if (e.name !== 'AbortError') toast('Teilen abgebrochen'); }});
-    copyText(asin, true);
+    toast('Text kopiert. Jetzt „Bild sichern“ antippen');
+    navigator.share({{ files: [f] }}).catch(e => {{ if (e.name !== 'AbortError') toast('Abgebrochen. Nutze „Bild speichern“'); }});
     return;
   }}
-  copyText(asin, true);
-  toast('Teilen geht hier nicht: Text ist kopiert, Bild bitte speichern');
+  toast('Text kopiert. Bild über „Bild speichern“ sichern');
+  if (d.img) window.open(d.img, '_blank');
 }}
 document.addEventListener('click', e => {{
   const b = e.target.closest('button[data-act]'); if (!b) return;
