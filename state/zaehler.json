@@ -1,10 +1,20 @@
 {
- "cursor": 2026,
+ "cursor": 310,
  "datum": "2026-12-08",
  "knapp": {
+  "B000RW2DUQ": {
+   "geprueft": "2026-12-08T20:03:44+00:00",
+   "grund": "Senkung schon 341 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 2200,
+   "rabatt": 0.2086330935251799,
+   "rang": 93,
+   "referenz": 2780,
+   "titel": "Behringer ULTRA METAL UM300 Heavy Metal Distortion Effektpedal"
+  },
   "B0068O3JZK": {
-   "geprueft": "2026-12-08T18:37:36+00:00",
-   "grund": "Senkung schon 942 h alt",
+   "geprueft": "2026-12-08T20:03:44+00:00",
+   "grund": "unter 5 €",
    "kategorie": "Auto & Motorrad",
    "preis": 139,
    "rabatt": 0.3015075376884422,
@@ -12,25 +22,15 @@
    "referenz": 199,
    "titel": "WUNDER-BAUM Auto-Lufterfrischer I Anhänger für langanhaltenden Duft…"
   },
-  "B00KZHMZ1K": {
-   "geprueft": "2026-12-08T18:37:36+00:00",
-   "grund": "Senkung schon 42 h alt",
-   "kategorie": "Musikinstrumente & DJ-Equipment",
-   "preis": 1168,
-   "rabatt": 0.15971223021582737,
-   "rang": 40,
-   "referenz": 1390,
-   "titel": "Fender Blues Deluxe Mundharmonika, diatonisch, 10-Loch, Tonart C"
-  },
-  "B01KLXFBVI": {
-   "geprueft": "2026-12-08T18:37:36+00:00",
-   "grund": "Senkung schon 272 h alt",
-   "kategorie": "Kosmetik",
-   "preis": 1999,
-   "rabatt": 0.14206008583690988,
-   "rang": 27,
-   "referenz": 2330,
-   "titel": "Remington Haartrockner Profi Ionen PROluxe (2400W"
+  "B00FFW6UV6": {
+   "geprueft": "2026-12-08T20:03:44+00:00",
+   "grund": "Senkung schon 184 h alt",
+   "kategorie": "Fashion",
+   "preis": 839,
+   "rabatt": 0.47463994990607394,
+   "rang": 16585,
+   "referenz": 1597,
+   "titel": "CMP - Lange Damenhose, Grau Mel., M"
   },
   "B081NPMBZN": {
    "geprueft": "2026-12-08T19:01:32+00:00",
@@ -53,8 +53,8 @@
    "titel": "DURACELL Optimum AA Alkaline-Batterien (12 Stück) 1.5V, LR06"
   },
   "B09J17W5YC": {
-   "geprueft": "2026-12-08T18:37:36+00:00",
-   "grund": "Senkung schon 184 h alt",
+   "geprueft": "2026-12-08T20:03:44+00:00",
+   "grund": "Senkung schon 185 h alt",
    "kategorie": "Lebensmittel & Getränke",
    "preis": 529,
    "rabatt": 0.32953105196451205,
@@ -82,19 +82,19 @@
    "referenz": 934,
    "titel": "Osram LED Base Classic B 60 Filament Warmweiß 2700 K 5,5 W"
   },
-  "B0CQ8CR1PX": {
-   "geprueft": "2026-12-08T18:37:36+00:00",
-   "grund": "Senkung schon 106 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 699,
-   "rabatt": 0.18053927315357565,
-   "rang": 97,
-   "referenz": 853,
-   "titel": "Ravensburger Puzzle Challenge: Pokémon"
+  "B0C6XHGBW7": {
+   "geprueft": "2026-12-08T20:03:44+00:00",
+   "grund": "Senkung schon 269 h alt",
+   "kategorie": "Games",
+   "preis": 2999,
+   "rabatt": 0.31980040825584033,
+   "rang": 3831,
+   "referenz": 4409,
+   "titel": "Cableguys Shadow Controller Halter & Handy Ständer"
   },
   "B0CTCFWBQC": {
-   "geprueft": "2026-12-08T18:37:36+00:00",
-   "grund": "Senkung schon 400 h alt",
+   "geprueft": "2026-12-08T20:03:44+00:00",
+   "grund": "Senkung schon 402 h alt",
    "kategorie": "Haustier",
    "preis": 823,
    "rabatt": 0.3135946622185154,
@@ -122,16 +122,6 @@
    "referenz": 1044,
    "titel": "OSRAM Cool Blue Intense H7, Auto/LKW"
   },
-  "B0DCGGCRHQ": {
-   "geprueft": "2026-12-08T18:37:36+00:00",
-   "grund": "Senkung schon 86 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 5929,
-   "rabatt": 0.1407246376811594,
-   "rang": 30,
-   "referenz": 6900,
-   "titel": "Philips Sonicare 5500 elektrische Zahnbürste"
-  },
   "B0DFCQ682Y": {
    "geprueft": "2026-12-08T19:01:32+00:00",
    "grund": "Senkung schon 105 h alt",
@@ -141,6 +131,16 @@
    "rang": 46,
    "referenz": 899,
    "titel": "Vitakraft Adventskalender 2026, Hundeleckerli"
+  },
+  "B0FDN7SY3Q": {
+   "geprueft": "2026-12-08T20:03:44+00:00",
+   "grund": "Senkung schon 252 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 536,
+   "rabatt": 0.6182336182336182,
+   "rang": 7827,
+   "referenz": 1404,
+   "titel": "Rosario"
   },
   "B0HD6R7XTB": {
    "geprueft": "2026-12-08T19:15:44+00:00",
@@ -153,6 +153,6 @@
    "titel": "RUF Glitzerglasur Rot – gebrauchsfertig zum Verzieren, 150 g"
   }
  },
- "produkte": 4326,
- "tokens": 5680
+ "produkte": 5060,
+ "tokens": 6421
 }

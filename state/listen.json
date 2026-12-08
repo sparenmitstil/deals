@@ -38,6 +38,19 @@
   "Spielzeug",
   "Sport & Freizeit"
  ],
+ "ausgeschlossen_ids": [
+  255882,
+  77195031,
+  1661648031,
+  10068460031,
+  72921031,
+  530484031,
+  13716138031,
+  1161658,
+  186606,
+  1571256031,
+  3010075031
+ ],
  "fehlend": [],
  "kategorien": [
   [
@@ -145,8 +158,8 @@
    "Premium Beauty"
   ]
  ],
- "kategorien_signatur": "[\"alle\", [\"Bücher\", \"Kindle\", \"eBook\", \"Hörbücher\", \"Audible\", \"Zeitschriften\", \"Magazine\", \"Apps\", \"Musik-Downloads\", \"Digitale Musik\", \"Musik-CDs\", \"Prime Video\", \"Gutscheine\", \"Alexa Skills\", \"Software-Downloads\", \"Sonstiges\", \"Kredit\"], 30]",
- "kategorien_stand": "2026-12-08T16:06:45+00:00",
+ "kategorien_signatur": "[\"v2\", \"alle\", [\"Bücher\", \"Kindle\", \"eBook\", \"Hörbücher\", \"Audible\", \"Zeitschriften\", \"Magazine\", \"Apps\", \"Musik-Downloads\", \"Digitale Musik\", \"Musik-CDs\", \"Prime Video\", \"Gutscheine\", \"Alexa Skills\", \"Software-Downloads\", \"Sonstiges\", \"Kredit\"], 30]",
+ "kategorien_stand": "2026-12-08T20:03:44+00:00",
  "listen": {
   "10925031": {
    "asins": [
@@ -2601,5 +2614,44 @@
    "name": "Handmade-Produkte",
    "stand": "2026-12-08T16:06:45+00:00"
   }
+ },
+ "namen_nach_id": {
+  "10068460031": "Alexa Skills",
+  "10925031": "Garten",
+  "1161658": "Magazine",
+  "11961464031": "Fashion",
+  "12598632031": "Amazon-Geräte & Zubehör",
+  "12950651": "Spielzeug",
+  "13716138031": "Kredit- & Zahlungskarten",
+  "1571256031": "Geschenkgutscheine",
+  "16435051": "Sport & Freizeit",
+  "1661648031": "Apps & Spiele",
+  "186606": "Bücher",
+  "192416031": "Bürobedarf & Schreibwaren",
+  "213083031": "Beleuchtung",
+  "22942321031": "Amazon Luxury",
+  "255882": "Musik-CDs & Vinyl",
+  "284266": "DVD & Blu-ray",
+  "300992": "Games",
+  "3010075031": "Prime Video",
+  "301927": "Software",
+  "3167641": "Küche, Haushalt & Wohnen",
+  "340843031": "Computer & Zubehör",
+  "340846031": "Lebensmittel & Getränke",
+  "340849031": "Musikinstrumente & DJ-Equipment",
+  "340852031": "Haustier",
+  "355007011": "Baby",
+  "3765352031": "Premium Beauty",
+  "530484031": "Kindle-Shop",
+  "562066": "Elektronik & Foto",
+  "5866098031": "Gewerbe, Industrie & Wissenschaft",
+  "64187031": "Drogerie & Körperpflege",
+  "72921031": "Sonstiges",
+  "77195031": "Musik-Downloads",
+  "78191031": "Auto & Motorrad",
+  "80084031": "Baumarkt",
+  "84230031": "Kosmetik",
+  "908823031": "Elektro-Großgeräte",
+  "9699311031": "Handmade-Produkte"
  }
 }
