@@ -130,6 +130,7 @@ def load_config() -> dict:
         "posten_von": "10:00", "posten_bis": "22:00", "max_posts_pro_tag": 15, "max_posts_pro_kategorie": 4,
         "nicht_erneut_posten_tage": 7, "neu_seit_stunden": 26, "max_rabatt_prozent": 85,
         "bulletpoints": 3, "bulletpoint_max_zeichen": 120,
+        "telegram_kanal": "", "telegram_kanal_link": "", "telegram_freigabe": True,
     }
     for k, v in defaults.items():
         cfg.setdefault(k, v)
@@ -700,23 +701,151 @@ def telegram_api(token: str, method: str, payload: dict):
     return data.get("result")
 
 
-def telegram_chat(state: dict, token: str) -> tuple[int | None, bool]:
-    """Chat-ID des Nutzers; beim ersten Mal aus der ersten Nachricht an den Bot ermittelt."""
+def reminder_buttons(d: dict, cfg: dict, site_url: str, status: str = "") -> dict:
+    rows = []
+    if cfg.get("telegram_kanal") and cfg.get("telegram_freigabe", True):
+        if status:
+            rows.append([{"text": status, "callback_data": "noop"}])
+        else:
+            rows.append([
+                {"text": "✅ In Telegram posten", "callback_data": f"post:{d['asin']}"},
+                {"text": "❌ Nicht posten", "callback_data": f"skip:{d['asin']}"},
+            ])
+    rows.append([{"text": "📢 WhatsApp-Kanal öffnen", "url": cfg["kanal_link"]}])
+    if site_url:
+        rows.append([{"text": "🔗 Deal-Seite", "url": f"{site_url.rstrip('/')}/#d-{d['asin']}"}])
+    return {"inline_keyboard": rows}
+
+
+def telegram_updates(state: dict, token: str, cfg: dict, site_url: str) -> bool:
+    """Liest neue Nachrichten an den Bot: erste Nachricht = Verbindung, Knöpfe = Freigaben."""
     tg = state["telegram"]
-    if tg.get("chat_id"):
-        return tg["chat_id"], False
-    updates = telegram_api(token, "getUpdates", {"limit": 50, "allowed_updates": ["message"]}) or []
-    for upd in reversed(updates):
-        chat = (upd.get("message") or {}).get("chat") or {}
-        if chat.get("type") == "private" and chat.get("id"):
+    payload = {"timeout": 0, "limit": 100, "allowed_updates": ["message", "callback_query"]}
+    if tg.get("offset"):
+        payload["offset"] = tg["offset"]
+    updates = telegram_api(token, "getUpdates", payload) or []
+    changed = False
+    for upd in updates:
+        if isinstance(upd.get("update_id"), int):
+            tg["offset"] = upd["update_id"] + 1
+        changed = True
+        chat = ((upd.get("message") or {}).get("chat")) or {}
+        if not tg.get("chat_id") and chat.get("type") == "private" and chat.get("id"):
             tg["chat_id"] = chat["id"]
             telegram_api(token, "sendMessage", {
                 "chat_id": chat["id"],
                 "text": "✅ Verbunden. Ab jetzt bekommst du hier jeden Deal kurz vor seiner Uhrzeit.",
             })
             log("Telegram verbunden")
-            return chat["id"], True
-    return None, False
+        cq = upd.get("callback_query")
+        if not cq or not tg.get("chat_id") or (cq.get("from") or {}).get("id") != tg["chat_id"]:
+            continue
+        action, _, asin = (cq.get("data") or "").partition(":")
+        d = state["plan"].get("deals", {}).get(asin)
+        note, status = "Dieser Deal ist nicht mehr aktuell", ""
+        if d and action == "post" and d["status"] == "offen":
+            d["tg_kanal"] = "freigegeben"
+            note, status = "Freigegeben, wird in wenigen Minuten gepostet", "✅ Freigegeben"
+        elif d and action == "skip":
+            d["tg_kanal"] = "abgelehnt"
+            note, status = "Wird nicht gepostet", "❌ Nicht gepostet"
+        elif action == "noop":
+            note = ""
+        try:
+            telegram_api(token, "answerCallbackQuery", {"callback_query_id": cq["id"], "text": note})
+        except Exception:
+            pass  # Knopf ist zu alt: egal, die Freigabe zählt trotzdem
+        if d and status and cq.get("message"):
+            try:
+                telegram_api(token, "editMessageReplyMarkup", {
+                    "chat_id": tg["chat_id"],
+                    "message_id": cq["message"]["message_id"],
+                    "reply_markup": reminder_buttons(d, cfg, site_url, status),
+                })
+            except Exception:
+                pass
+    return changed
+
+
+def tg_caption(d: dict, cfg: dict) -> str:
+    """Post für den Telegram-Kanal (HTML, höchstens 1.024 Zeichen als Bildunterschrift)."""
+    esc = lambda t: html.escape(str(t), quote=False)
+    pct = int(d["rabatt"] * 100)
+    stand = parse(d["geprueft"]).astimezone(BERLIN)
+    reaktionen = " · ".join(f"{r['emoji']} {r['text']}" for r in cfg["reaktionen"])
+    bullets = list(d.get("bullets") or [])
+    title = d["titel"]
+    while True:
+        lines = [
+            "#Anzeige · Amazon-Deal",
+            "",
+            f"<b>{esc(title)}</b>",
+            f"🏆 Bestseller Nr. {d['rang']} in {esc(d['kategorie'])}",
+            "",
+            f"Vorher: <s>{euro(d['referenz'])}</s> (Tiefstpreis der letzten 30 Tage)",
+            f"Jetzt: <b>{euro(d['preis'])}</b> (−{pct} %)",
+        ]
+        if bullets:
+            lines += [""] + [f"• {esc(b)}" for b in bullets]
+        lines += [
+            "",
+            f'👉 <a href="{esc(affiliate_link(d["asin"], cfg))}">Zum Angebot bei Amazon</a>',
+            "",
+            reaktionen,
+            f"<i>Preis vom {stand:%d.%m.%Y, %H:%M} Uhr, kann sich inzwischen geändert haben.</i>",
+        ]
+        text = "\n".join(lines)
+        if len(text) <= 1024 or (not bullets and len(title) <= 40):
+            return text[:1024]
+        if bullets:
+            bullets.pop()
+        else:
+            title = shorten(title, max(40, len(title) - 20))
+
+
+def post_telegram_channel(state: dict, now: dt.datetime, cfg: dict, token: str) -> bool:
+    """Postet freigegebene (oder bei telegram_freigabe=false fällige) Deals in den Telegram-Kanal."""
+    kanal = (cfg.get("telegram_kanal") or "").strip()
+    if not kanal:
+        return False
+    tg = state["telegram"]
+    changed = False
+    for d in state["plan"].get("deals", {}).values():
+        if d.get("tg_kanal_gepostet") or d.get("tg_kanal") == "abgelehnt":
+            continue
+        if cfg.get("telegram_freigabe", True):
+            due = d.get("tg_kanal") == "freigegeben"
+        else:
+            slot = parse(d["slot"])
+            due = d["status"] == "offen" and now - dt.timedelta(minutes=TG_LATE_MIN) <= slot <= now + dt.timedelta(minutes=5)
+        if not due:
+            continue
+        if d["status"] != "offen":
+            d["tg_kanal_gepostet"] = "abgelaufen"
+            changed = True
+            continue
+        caption = tg_caption(d, cfg)
+        try:
+            if d.get("bild_url", "").startswith("http"):
+                try:
+                    telegram_api(token, "sendPhoto", {"chat_id": kanal, "photo": d["bild_url"], "caption": caption, "parse_mode": "HTML"})
+                except Exception:
+                    telegram_api(token, "sendMessage", {"chat_id": kanal, "text": caption, "parse_mode": "HTML"})
+            else:
+                telegram_api(token, "sendMessage", {"chat_id": kanal, "text": caption, "parse_mode": "HTML"})
+            d["tg_kanal_gepostet"] = iso(now)
+            changed = True
+            log(f"  Telegram-Kanal: {d['titel'][:50]} gepostet")
+            if tg.get("chat_id"):
+                try:
+                    telegram_api(token, "sendMessage", {"chat_id": tg["chat_id"], "text": f"📣 Im Telegram-Kanal gepostet: {d['titel']}"})
+                except Exception:
+                    pass
+        except Exception as exc:
+            log(f"  Telegram-Kanal fehlgeschlagen ({d['asin']}): {exc}")
+            if "chat not found" in str(exc).lower() or "not enough rights" in str(exc).lower():
+                log("  → Ist der Bot Administrator im Kanal und stimmt telegram_kanal in config.json?")
+    return changed
 
 
 def send_telegram(state: dict, now: dt.datetime, cfg: dict, token: str, site_url: str) -> bool:
@@ -724,13 +853,14 @@ def send_telegram(state: dict, now: dt.datetime, cfg: dict, token: str, site_url
     if not token:
         return False
     try:
-        chat, changed = telegram_chat(state, token)
+        changed = telegram_updates(state, token, cfg, site_url)
     except Exception as exc:
         log(f"Telegram: {exc}")
         return False
+    chat = state["telegram"].get("chat_id")
     if not chat:
         log("Telegram: Bitte deinem Bot einmal eine Nachricht schreiben, dann verbinde ich mich.")
-        return False
+        return changed
     esc = lambda t: html.escape(str(t), quote=False)
     plan = state["plan"]
 
@@ -769,21 +899,19 @@ def send_telegram(state: dict, now: dt.datetime, cfg: dict, token: str, site_url
                     telegram_api(token, "sendMessage", {"chat_id": chat, "text": caption, "parse_mode": "HTML"})
             else:
                 telegram_api(token, "sendMessage", {"chat_id": chat, "text": caption, "parse_mode": "HTML"})
-            buttons = [[{"text": "📢 WhatsApp-Kanal öffnen", "url": cfg["kanal_link"]}]]
-            if site_url:
-                buttons.append([{"text": "🔗 Deal-Seite", "url": f"{site_url.rstrip('/')}/#d-{d['asin']}"}])
             telegram_api(token, "sendMessage", {
                 "chat_id": chat,
                 "text": "Tippe auf den Kasten, dann ist der Post kopiert:\n<pre>" + esc(d["text"]) + "</pre>",
                 "parse_mode": "HTML",
                 "link_preview_options": {"is_disabled": True},
-                "reply_markup": {"inline_keyboard": buttons},
+                "reply_markup": reminder_buttons(d, cfg, site_url),
             })
             d["tg"] = True
             changed = True
             log(f"  Telegram: Deal für {local:%H:%M} verschickt")
         except Exception as exc:
             log(f"  Telegram für {d['asin']} fehlgeschlagen: {exc}")
+    changed = post_telegram_channel(state, now, cfg, token) or changed
     return changed
 
 
