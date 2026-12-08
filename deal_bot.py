@@ -386,7 +386,7 @@ def make_deal(product: dict, result: dict, rank: int, category: str, now: dt.dat
 
 # =========================================================================== Zustand
 
-STATE_FILES = ("listen", "warteschlange", "plan", "gepostet", "zaehler")
+STATE_FILES = ("listen", "warteschlange", "plan", "gepostet", "zaehler", "telegram")
 
 
 def load_json(path: Path, default):
@@ -681,9 +681,116 @@ def send_pushes(state: dict, now: dt.datetime, site_url: str, topic: str) -> boo
     return changed
 
 
+# =========================================================================== Telegram
+
+TG_LEAD_MIN = 20   # so viele Minuten vor der Uhrzeit kommt die Erinnerung
+TG_LATE_MIN = 90   # verpasste Uhrzeiten werden bis so lange danach noch gemeldet
+
+
+def telegram_api(token: str, method: str, payload: dict):
+    import requests
+
+    resp = requests.post(f"https://api.telegram.org/bot{token}/{method}", json=payload, timeout=30)
+    try:
+        data = resp.json()
+    except ValueError:
+        data = {}
+    if not data.get("ok"):
+        raise RuntimeError(f"Telegram {method}: {data.get('description') or resp.status_code}")
+    return data.get("result")
+
+
+def telegram_chat(state: dict, token: str) -> tuple[int | None, bool]:
+    """Chat-ID des Nutzers; beim ersten Mal aus der ersten Nachricht an den Bot ermittelt."""
+    tg = state["telegram"]
+    if tg.get("chat_id"):
+        return tg["chat_id"], False
+    updates = telegram_api(token, "getUpdates", {"limit": 50, "allowed_updates": ["message"]}) or []
+    for upd in reversed(updates):
+        chat = (upd.get("message") or {}).get("chat") or {}
+        if chat.get("type") == "private" and chat.get("id"):
+            tg["chat_id"] = chat["id"]
+            telegram_api(token, "sendMessage", {
+                "chat_id": chat["id"],
+                "text": "✅ Verbunden. Ab jetzt bekommst du hier jeden Deal kurz vor seiner Uhrzeit.",
+            })
+            log("Telegram verbunden")
+            return chat["id"], True
+    return None, False
+
+
+def send_telegram(state: dict, now: dt.datetime, cfg: dict, token: str, site_url: str) -> bool:
+    """Schickt fällige Deals an dich: Bild mit Preis, darunter der Post zum Kopieren."""
+    if not token:
+        return False
+    try:
+        chat, changed = telegram_chat(state, token)
+    except Exception as exc:
+        log(f"Telegram: {exc}")
+        return False
+    if not chat:
+        log("Telegram: Bitte deinem Bot einmal eine Nachricht schreiben, dann verbinde ich mich.")
+        return False
+    esc = lambda t: html.escape(str(t), quote=False)
+    plan = state["plan"]
+
+    # Warnung, falls ein schon geschickter Deal vor seiner Uhrzeit abgelaufen ist
+    for d in plan.get("deals", {}).values():
+        if d["status"] == "abgelaufen" and d.get("tg") and not d.get("tg_warn"):
+            try:
+                telegram_api(token, "sendMessage", {
+                    "chat_id": chat,
+                    "text": f"⚠️ Preis wieder gestiegen, bitte <b>nicht</b> posten:\n{esc(d['titel'])}",
+                    "parse_mode": "HTML",
+                })
+                d["tg_warn"] = True
+                changed = True
+            except Exception as exc:
+                log(f"Telegram-Warnung fehlgeschlagen: {exc}")
+
+    for s in plan.get("slots", []):
+        d = plan["deals"].get(s["asin"]) if s["asin"] else None
+        if not d or d["status"] != "offen" or d.get("tg"):
+            continue
+        slot = parse(s["zeit"])
+        if slot - dt.timedelta(minutes=TG_LEAD_MIN) > now or slot < now - dt.timedelta(minutes=TG_LATE_MIN):
+            continue
+        local = slot.astimezone(BERLIN)
+        pct = int(d["rabatt"] * 100)
+        caption = (
+            f"<b>Deal für {local:%H:%M} Uhr</b>\n{esc(d['titel'])}\n"
+            f"<b>{euro(d['preis'])}</b> statt {euro(d['referenz'])} (−{pct} %)"
+        )
+        try:
+            if d.get("bild_url", "").startswith("http"):
+                try:
+                    telegram_api(token, "sendPhoto", {"chat_id": chat, "photo": d["bild_url"], "caption": caption, "parse_mode": "HTML"})
+                except Exception:
+                    telegram_api(token, "sendMessage", {"chat_id": chat, "text": caption, "parse_mode": "HTML"})
+            else:
+                telegram_api(token, "sendMessage", {"chat_id": chat, "text": caption, "parse_mode": "HTML"})
+            buttons = [[{"text": "📢 WhatsApp-Kanal öffnen", "url": cfg["kanal_link"]}]]
+            if site_url:
+                buttons.append([{"text": "🔗 Deal-Seite", "url": f"{site_url.rstrip('/')}/#d-{d['asin']}"}])
+            telegram_api(token, "sendMessage", {
+                "chat_id": chat,
+                "text": "Tippe auf den Kasten, dann ist der Post kopiert:\n<pre>" + esc(d["text"]) + "</pre>",
+                "parse_mode": "HTML",
+                "link_preview_options": {"is_disabled": True},
+                "reply_markup": {"inline_keyboard": buttons},
+            })
+            d["tg"] = True
+            changed = True
+            log(f"  Telegram: Deal für {local:%H:%M} verschickt")
+        except Exception as exc:
+            log(f"  Telegram für {d['asin']} fehlgeschlagen: {exc}")
+    return changed
+
+
 # =========================================================================== Ablauf
 
-def run(cfg: dict, client, now: dt.datetime, site_url: str = "", topic: str = "", download: bool = True) -> bool:
+def run(cfg: dict, client, now: dt.datetime, site_url: str = "", topic: str = "", download: bool = True,
+        tg_token: str = "") -> bool:
     """Ein stündlicher Lauf. Gibt True zurück, wenn sich etwas geändert hat."""
     state = load_state()
     local = now.astimezone(BERLIN)
@@ -729,6 +836,7 @@ def run(cfg: dict, client, now: dt.datetime, site_url: str = "", topic: str = ""
         changed = schedule(state, cfg, client, now, Budget(0)) or changed
 
     changed = send_pushes(state, now, site_url, topic) or changed
+    changed = send_telegram(state, now, cfg, tg_token, site_url) or changed
     if changed:
         save_state(state)
         render_site(state, cfg, now, download=download)
@@ -1084,7 +1192,12 @@ def main() -> None:
     if "DEINE" in cfg["partner_id"].upper():
         raise SystemExit('Bitte trag deine Partner-ID in config.json bei "partner_id" ein.')
     cfg["_site_url"] = os.environ.get("SITE_URL", "").strip()
-    changed = run(cfg, KeepaClient(key), now, site_url=cfg["_site_url"], topic=os.environ.get("NTFY_TOPIC", "").strip())
+    changed = run(
+        cfg, KeepaClient(key), now,
+        site_url=cfg["_site_url"],
+        topic=os.environ.get("NTFY_TOPIC", "").strip(),
+        tg_token=os.environ.get("TELEGRAM_BOT_TOKEN", "").strip(),
+    )
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
         with open(out, "a", encoding="utf-8") as fh:
