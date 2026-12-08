@@ -1,17 +1,7 @@
 {
- "cursor": 1528,
+ "cursor": 1808,
  "datum": "2026-12-08",
  "knapp": {
-  "B000KJOC1O": {
-   "geprueft": "2026-12-08T18:37:36+00:00",
-   "grund": "Senkung schon 253 h alt",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 329,
-   "rabatt": 0.13192612137203164,
-   "rang": 1,
-   "referenz": 379,
-   "titel": "tesafilm Transparent Klebeband - 10 m x 19 mm - 8 Rollen"
-  },
   "B0068O3JZK": {
    "geprueft": "2026-12-08T18:37:36+00:00",
    "grund": "Senkung schon 942 h alt",
@@ -62,16 +52,6 @@
    "referenz": 1199,
    "titel": "DURACELL Optimum AA Alkaline-Batterien (12 Stück) 1.5V, LR06"
   },
-  "B09F3PDWKG": {
-   "geprueft": "2026-12-08T18:37:36+00:00",
-   "grund": "Senkung schon 61 h alt",
-   "kategorie": "Elektro-Großgeräte",
-   "preis": 2799,
-   "rabatt": 0.1331681635181171,
-   "rang": 19,
-   "referenz": 3229,
-   "titel": "ICQN Backblech & Gitter Set 422 x 375 x 30 mm"
-  },
   "B09J17W5YC": {
    "geprueft": "2026-12-08T18:37:36+00:00",
    "grund": "Senkung schon 184 h alt",
@@ -81,6 +61,16 @@
    "rang": 95,
    "referenz": 789,
    "titel": "Best Body Nutrition Zerop Getränkekonzentrat Eistee Pfirsich, 500 ml"
+  },
+  "B09ZL9W2MD": {
+   "geprueft": "2026-12-08T19:15:44+00:00",
+   "grund": "Senkung schon 175 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 921,
+   "rabatt": 0.1657608695652174,
+   "rang": 70,
+   "referenz": 1104,
+   "titel": "eneloop, AAA/Micro Ni-MH Akku, 4er-Pack"
   },
   "B0BG8SB2L5": {
    "geprueft": "2026-12-08T19:01:32+00:00",
@@ -151,8 +141,18 @@
    "rang": 46,
    "referenz": 899,
    "titel": "Vitakraft Adventskalender 2026, Hundeleckerli"
+  },
+  "B0HD6R7XTB": {
+   "geprueft": "2026-12-08T19:15:44+00:00",
+   "grund": "Senkung schon 248 h alt",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 149,
+   "rabatt": 0.3493449781659389,
+   "rang": 67,
+   "referenz": 229,
+   "titel": "RUF Glitzerglasur Rot – gebrauchsfertig zum Verzieren, 150 g"
   }
  },
- "produkte": 3828,
- "tokens": 5180
+ "produkte": 4108,
+ "tokens": 5462
 }
