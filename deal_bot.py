@@ -742,6 +742,7 @@ def write_share_pages(history: dict) -> None:
             '<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">'
             f'<meta http-equiv="refresh" content="0;url={safe}"><title>An Freunde schicken</title></head>'
             f'<body style="font-family:sans-serif;padding:24px"><p><a href="{safe}">In WhatsApp öffnen</a></p>'
+            '<p style="font-size:.8rem"><a href="../../impressum/">Impressum &amp; Datenschutz</a></p>'
             f"<script>location.replace({json.dumps(url)})</script></body></html>"
         )
         folder = SITE_DIR / "s" / asin
@@ -781,8 +782,17 @@ def deal_card(d: dict, slot_iso: str, expired: bool) -> str:
 </article>"""
 
 
+def copy_legal_page() -> None:
+    """impressum.html aus dem Repository wird unter /impressum/ veröffentlicht."""
+    src = ROOT / "impressum.html"
+    if src.exists():
+        (SITE_DIR / "impressum").mkdir(parents=True, exist_ok=True)
+        (SITE_DIR / "impressum" / "index.html").write_text(src.read_text(encoding="utf-8"), encoding="utf-8")
+
+
 def render_site(state: dict, cfg: dict, now: dt.datetime, download: bool = True) -> None:
     SITE_DIR.mkdir(parents=True, exist_ok=True)
+    copy_legal_page()
     plan, lists, counter = state["plan"], state["listen"], state["zaehler"]
     deals = plan.get("deals", {})
     write_share_pages(state["gepostet"])
@@ -912,6 +922,7 @@ footer {{ padding:0 16px 40px; color:var(--mut); font-size:.8rem }}
 {blocks}
 </main>
 <footer>
+  <p><a href="impressum/">Impressum &amp; Datenschutz</a></p>
   <p>In die Kanalbeschreibung gehört: „Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.“</p>
   {cats}
 </footer>
