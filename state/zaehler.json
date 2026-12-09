@@ -1,5 +1,5 @@
 {
- "cursor": 1267,
+ "cursor": 2143,
  "datum": "2026-12-09",
  "knapp": {
   "B000NDB55S": {
@@ -43,8 +43,8 @@
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
   },
   "B09FJPGPXB": {
-   "geprueft": "2026-12-09T13:08:29+00:00",
-   "grund": "Senkung schon 247 h alt",
+   "geprueft": "2026-12-09T19:40:29+00:00",
+   "grund": "Senkung schon 253 h alt",
    "kategorie": "Beleuchtung",
    "preis": 1731,
    "rabatt": 0.4711274060494959,
@@ -113,12 +113,12 @@
    "titel": "Rosario"
   },
   "B0FJQR1KTS": {
-   "geprueft": "2026-12-09T13:08:29+00:00",
-   "grund": "Senkung schon 264 h alt",
+   "geprueft": "2026-12-09T19:40:29+00:00",
+   "grund": "Senkung schon 271 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 673,
    "rabatt": 0.5189421015010722,
-   "rang": 17147,
+   "rang": 9658,
    "referenz": 1399,
    "titel": "Scurry - They Come From Below"
   },
@@ -133,8 +133,8 @@
    "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
   },
   "B0FVF1YWPY": {
-   "geprueft": "2026-12-09T13:08:29+00:00",
-   "grund": "Senkung schon 281 h alt",
+   "geprueft": "2026-12-09T19:40:29+00:00",
+   "grund": "Senkung schon 288 h alt",
    "kategorie": "Fashion",
    "preis": 2250,
    "rabatt": 0.55,
@@ -153,6 +153,6 @@
    "titel": "Sloggi Zero Feel 2.0 Bralette Berry"
   }
  },
- "produkte": 8760,
- "tokens": 9439
+ "produkte": 9780,
+ "tokens": 10620
 }
