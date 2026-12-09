@@ -1,5 +1,5 @@
 {
- "cursor": 51,
+ "cursor": 926,
  "datum": "2026-12-09",
  "knapp": {
   "B000NDB55S": {
@@ -53,12 +53,12 @@
    "titel": "animonda Milkies Katzensnack mit Milch"
   },
   "B09FJPGPXB": {
-   "geprueft": "2026-12-09T05:38:10+00:00",
-   "grund": "Senkung schon 239 h alt",
+   "geprueft": "2026-12-09T13:08:29+00:00",
+   "grund": "Senkung schon 247 h alt",
    "kategorie": "Beleuchtung",
    "preis": 1731,
    "rabatt": 0.4711274060494959,
-   "rang": 690,
+   "rang": 825,
    "referenz": 3273,
    "titel": "FISURA - Lavalampe \"Friseurladen\".Friseurladen gestempelter Sockel"
   },
@@ -112,19 +112,9 @@
    "referenz": 1404,
    "titel": "Rosario"
   },
-  "B0FJQGQSXV": {
-   "geprueft": "2026-12-09T07:21:28+00:00",
-   "grund": "Senkung schon 275 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 671,
-   "rabatt": 0.4495488105004102,
-   "rang": 17703,
-   "referenz": 1219,
-   "titel": "The Jurassic Games: Extinction Blu-ray:"
-  },
   "B0FJQR1KTS": {
-   "geprueft": "2026-12-09T05:38:10+00:00",
-   "grund": "Senkung schon 257 h alt",
+   "geprueft": "2026-12-09T13:08:29+00:00",
+   "grund": "Senkung schon 264 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 673,
    "rabatt": 0.5189421015010722,
@@ -142,6 +132,16 @@
    "referenz": 5000,
    "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
   },
+  "B0FVF1YWPY": {
+   "geprueft": "2026-12-09T13:08:29+00:00",
+   "grund": "Senkung schon 281 h alt",
+   "kategorie": "Fashion",
+   "preis": 2250,
+   "rabatt": 0.55,
+   "rang": 12600,
+   "referenz": 5000,
+   "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
+  },
   "B0G662LKQW": {
    "geprueft": "2026-12-09T07:21:28+00:00",
    "grund": "Senkung schon 186 h alt",
@@ -153,6 +153,6 @@
    "titel": "Sloggi Zero Feel 2.0 Bralette Berry"
   }
  },
- "produkte": 4680,
- "tokens": 4711
+ "produkte": 5700,
+ "tokens": 5898
 }
