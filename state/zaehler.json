@@ -1,7 +1,158 @@
 {
- "cursor": 555,
+ "cursor": 1575,
  "datum": "2026-12-09",
- "knapp": {},
- "produkte": 0,
- "tokens": 0
+ "knapp": {
+  "B01KLXFBVI": {
+   "geprueft": "2026-12-09T05:38:10+00:00",
+   "grund": "Senkung schon 283 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 1999,
+   "rabatt": 0.14206008583690988,
+   "rang": 27,
+   "referenz": 2330,
+   "titel": "Remington Haartrockner Profi Ionen PROluxe (2400W"
+  },
+  "B07F5932HM": {
+   "geprueft": "2026-12-09T05:38:10+00:00",
+   "grund": "Senkung schon 197 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 600,
+   "rabatt": 0.29660023446658856,
+   "rang": 8395,
+   "referenz": 853,
+   "titel": "BLANCO Strahlregler in chrome | M22x1 | Hochdruck"
+  },
+  "B081NPMBZN": {
+   "geprueft": "2026-12-09T05:38:10+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 169,
+   "rabatt": 0.2928870292887029,
+   "rang": 65,
+   "referenz": 239,
+   "titel": "Knoppers, gefüllte Waffelschnitten mit Haselnüssen - 8 x 25 g"
+  },
+  "B093CBBKG8": {
+   "geprueft": "2026-12-09T05:38:10+00:00",
+   "grund": "Senkung schon 197 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 999,
+   "rabatt": 0.16680567139282731,
+   "rang": 31,
+   "referenz": 1199,
+   "titel": "DURACELL Optimum AA Alkaline-Batterien (12 Stück) 1.5V, LR06"
+  },
+  "B09FJPGPXB": {
+   "geprueft": "2026-12-09T05:38:10+00:00",
+   "grund": "Senkung schon 239 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 1731,
+   "rabatt": 0.4711274060494959,
+   "rang": 690,
+   "referenz": 3273,
+   "titel": "FISURA - Lavalampe \"Friseurladen\".Friseurladen gestempelter Sockel"
+  },
+  "B09X75C5YT": {
+   "geprueft": "2026-12-09T05:38:10+00:00",
+   "grund": "Senkung schon 186 h alt",
+   "kategorie": "Fashion",
+   "preis": 999,
+   "rabatt": 0.4017964071856287,
+   "rang": 5976,
+   "referenz": 1670,
+   "titel": "Nike Mens Hosen M Nk Df Park Iii Short Nb K"
+  },
+  "B0B8T8KLWY": {
+   "geprueft": "2026-12-09T05:38:10+00:00",
+   "grund": "Senkung schon 184 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 1632,
+   "rabatt": 0.29289428076256496,
+   "rang": 17247,
+   "referenz": 2308,
+   "titel": "Valeo Everguard 1x Scheibenwischer VSF53 - Vorne - 530 mm"
+  },
+  "B0CZ7K5VMR": {
+   "geprueft": "2026-12-09T05:38:10+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 1163,
+   "rabatt": 0.09984520123839014,
+   "rang": 19705,
+   "referenz": 1292,
+   "titel": "adidas Herren Squadra 25 Training Performance Sweatshirt"
+  },
+  "B0CZPGHQ7V": {
+   "geprueft": "2026-12-09T05:38:10+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 1071,
+   "rabatt": 0.09999999999999998,
+   "rang": 16477,
+   "referenz": 1190,
+   "titel": "adidas Damen Essentials 3-Stripes Cotton Shorts"
+  },
+  "B0DFCQ682Y": {
+   "geprueft": "2026-12-09T05:38:10+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Haustier",
+   "preis": 499,
+   "rabatt": 0.44493882091212456,
+   "rang": 46,
+   "referenz": 899,
+   "titel": "Vitakraft Adventskalender 2026, Hundeleckerli"
+  },
+  "B0FCG18VXB": {
+   "geprueft": "2026-12-09T05:38:10+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 2943,
+   "rabatt": 0.09999999999999998,
+   "rang": 136,
+   "referenz": 3270,
+   "titel": "Levi's Herren 511 Slim Jeans, Where The Wind Blows, 30W / 34L"
+  },
+  "B0FJQR1KTS": {
+   "geprueft": "2026-12-09T05:38:10+00:00",
+   "grund": "Senkung schon 257 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 673,
+   "rabatt": 0.5189421015010722,
+   "rang": 17147,
+   "referenz": 1399,
+   "titel": "Scurry - They Come From Below"
+  },
+  "B0FTWZW79D": {
+   "geprueft": "2026-12-09T05:38:10+00:00",
+   "grund": "Senkung schon 277 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3999,
+   "rabatt": 0.1111358079573238,
+   "rang": 46,
+   "referenz": 4499,
+   "titel": "LEGO Star Wars 40806 Lebkuchen AT-AT"
+  },
+  "B0FVDXKNSL": {
+   "geprueft": "2026-12-09T05:38:10+00:00",
+   "grund": "Senkung schon 274 h alt",
+   "kategorie": "Fashion",
+   "preis": 2250,
+   "rabatt": 0.55,
+   "rang": 9287,
+   "referenz": 5000,
+   "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
+  },
+  "B0HD6R7XTB": {
+   "geprueft": "2026-12-09T05:38:10+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 149,
+   "rabatt": 0.3493449781659389,
+   "rang": 67,
+   "referenz": 229,
+   "titel": "RUF Glitzerglasur Rot – gebrauchsfertig zum Verzieren, 150 g"
+  }
+ },
+ "produkte": 1170,
+ "tokens": 1175
 }
