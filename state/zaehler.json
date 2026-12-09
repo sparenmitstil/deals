@@ -1,7 +1,17 @@
 {
- "cursor": 303,
+ "cursor": 1325,
  "datum": "2026-12-09",
  "knapp": {
+  "B00FFW6UV6": {
+   "geprueft": "2026-12-09T09:32:55+00:00",
+   "grund": "Senkung schon 197 h alt",
+   "kategorie": "Fashion",
+   "preis": 839,
+   "rabatt": 0.47463994990607394,
+   "rang": 16844,
+   "referenz": 1597,
+   "titel": "CMP - Lange Damenhose, Grau Mel., M"
+  },
   "B07JJGKCKY": {
    "geprueft": "2026-12-09T07:21:28+00:00",
    "grund": "Senkung schon 276 h alt",
@@ -11,6 +21,16 @@
    "rang": 10352,
    "referenz": 1699,
    "titel": "Masada – Die komplette Serie"
+  },
+  "B07LDHKSKN": {
+   "geprueft": "2026-12-09T09:32:55+00:00",
+   "grund": "Senkung schon 186 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 1315,
+   "rabatt": 0.5862177470106986,
+   "rang": 55,
+   "referenz": 3178,
+   "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
   },
   "B07PRCMR6W": {
    "geprueft": "2026-12-09T07:21:28+00:00",
@@ -22,15 +42,15 @@
    "referenz": 1417,
    "titel": "animonda Milkies Katzensnack mit Milch"
   },
-  "B0851MXXR2": {
-   "geprueft": "2026-12-09T07:21:28+00:00",
-   "grund": "Senkung schon 302 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 999,
-   "rabatt": 0.42881646655231564,
-   "rang": 12117,
-   "referenz": 1749,
-   "titel": "FRANZIS 67171 - GEOlino Adventskalender Technik & Elektronik (Akustik"
+  "B0942KC3Q4": {
+   "geprueft": "2026-12-09T09:32:55+00:00",
+   "grund": "Senkung schon 170 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1290,
+   "rabatt": 0.44180008654262226,
+   "rang": 633,
+   "referenz": 2311,
+   "titel": "Attack on Titan Final Season - Staffel 4"
   },
   "B09FJPGPXB": {
    "geprueft": "2026-12-09T05:38:10+00:00",
@@ -41,26 +61,6 @@
    "rang": 690,
    "referenz": 3273,
    "titel": "FISURA - Lavalampe \"Friseurladen\".Friseurladen gestempelter Sockel"
-  },
-  "B09X75C5YT": {
-   "geprueft": "2026-12-09T05:38:10+00:00",
-   "grund": "Senkung schon 186 h alt",
-   "kategorie": "Fashion",
-   "preis": 999,
-   "rabatt": 0.4017964071856287,
-   "rang": 5976,
-   "referenz": 1670,
-   "titel": "Nike Mens Hosen M Nk Df Park Iii Short Nb K"
-  },
-  "B0B51ZMSY7": {
-   "geprueft": "2026-12-09T07:21:28+00:00",
-   "grund": "Senkung schon 208 h alt",
-   "kategorie": "Kosmetik",
-   "preis": 850,
-   "rabatt": 0.3745401030169242,
-   "rang": 10249,
-   "referenz": 1359,
-   "titel": "Semilac Überlack UV Hybrid Nagellack Top Coat No Wipe 11 ml"
   },
   "B0C63SQQ5N": {
    "geprueft": "2026-12-09T07:21:28+00:00",
@@ -93,7 +93,7 @@
    "titel": "Oura Ring 4 - Stealth - Größe 8 - Größe vor dem Kauf"
   },
   "B0DFCQ682Y": {
-   "geprueft": "2026-12-09T05:38:10+00:00",
+   "geprueft": "2026-12-09T09:32:55+00:00",
    "grund": "unter 5 €",
    "kategorie": "Haustier",
    "preis": 499,
@@ -153,6 +153,6 @@
    "titel": "Sloggi Zero Feel 2.0 Bralette Berry"
   }
  },
- "produkte": 2340,
- "tokens": 2350
+ "produkte": 3510,
+ "tokens": 3527
 }
