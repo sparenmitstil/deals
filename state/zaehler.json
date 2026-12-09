@@ -1,14 +1,14 @@
 {
- "cursor": 386,
+ "cursor": 1267,
  "datum": "2026-12-09",
  "knapp": {
   "B000NDB55S": {
-   "geprueft": "2026-12-09T11:27:39+00:00",
-   "grund": "Senkung schon 227 h alt",
+   "geprueft": "2026-12-09T18:26:26+00:00",
+   "grund": "Senkung schon 234 h alt",
    "kategorie": "Baumarkt",
    "preis": 508,
    "rabatt": 0.5919678714859438,
-   "rang": 6544,
+   "rang": 6545,
    "referenz": 1245,
    "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
   },
@@ -153,6 +153,6 @@
    "titel": "Sloggi Zero Feel 2.0 Bralette Berry"
   }
  },
- "produkte": 7740,
- "tokens": 8260
+ "produkte": 8760,
+ "tokens": 9439
 }
