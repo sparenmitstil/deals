@@ -1,5 +1,5 @@
 {
- "cursor": 1807,
+ "cursor": 386,
  "datum": "2026-12-09",
  "knapp": {
   "B000NDB55S": {
@@ -33,12 +33,12 @@
    "titel": "Masada – Die komplette Serie"
   },
   "B07LDHKSKN": {
-   "geprueft": "2026-12-09T09:32:55+00:00",
-   "grund": "Senkung schon 186 h alt",
+   "geprueft": "2026-12-09T17:05:20+00:00",
+   "grund": "Senkung schon 194 h alt",
    "kategorie": "Bürobedarf & Schreibwaren",
    "preis": 1315,
    "rabatt": 0.5862177470106986,
-   "rang": 55,
+   "rang": 46,
    "referenz": 3178,
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
   },
@@ -153,6 +153,6 @@
    "titel": "Sloggi Zero Feel 2.0 Bralette Berry"
   }
  },
- "produkte": 6720,
- "tokens": 7082
+ "produkte": 7740,
+ "tokens": 8260
 }
