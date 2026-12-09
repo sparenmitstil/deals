@@ -1,7 +1,17 @@
 {
- "cursor": 1325,
+ "cursor": 51,
  "datum": "2026-12-09",
  "knapp": {
+  "B000NDB55S": {
+   "geprueft": "2026-12-09T11:27:39+00:00",
+   "grund": "Senkung schon 227 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 508,
+   "rabatt": 0.5919678714859438,
+   "rang": 6544,
+   "referenz": 1245,
+   "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
+  },
   "B00FFW6UV6": {
    "geprueft": "2026-12-09T09:32:55+00:00",
    "grund": "Senkung schon 197 h alt",
@@ -41,16 +51,6 @@
    "rang": 23,
    "referenz": 1417,
    "titel": "animonda Milkies Katzensnack mit Milch"
-  },
-  "B0942KC3Q4": {
-   "geprueft": "2026-12-09T09:32:55+00:00",
-   "grund": "Senkung schon 170 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 1290,
-   "rabatt": 0.44180008654262226,
-   "rang": 633,
-   "referenz": 2311,
-   "titel": "Attack on Titan Final Season - Staffel 4"
   },
   "B09FJPGPXB": {
    "geprueft": "2026-12-09T05:38:10+00:00",
@@ -92,16 +92,6 @@
    "referenz": 37900,
    "titel": "Oura Ring 4 - Stealth - Größe 8 - Größe vor dem Kauf"
   },
-  "B0DFCQ682Y": {
-   "geprueft": "2026-12-09T09:32:55+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Haustier",
-   "preis": 499,
-   "rabatt": 0.44493882091212456,
-   "rang": 46,
-   "referenz": 899,
-   "titel": "Vitakraft Adventskalender 2026, Hundeleckerli"
-  },
   "B0F7RQCRM4": {
    "geprueft": "2026-12-09T07:21:28+00:00",
    "grund": "Senkung schon 404 h alt",
@@ -111,6 +101,16 @@
    "rang": 5081,
    "referenz": 1199,
    "titel": "Zorro, der schwarze Rächer (in HD neu abgetastet) Blu-ray:"
+  },
+  "B0FDN7SY3Q": {
+   "geprueft": "2026-12-09T11:27:39+00:00",
+   "grund": "Senkung schon 267 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 536,
+   "rabatt": 0.6182336182336182,
+   "rang": 4890,
+   "referenz": 1404,
+   "titel": "Rosario"
   },
   "B0FJQGQSXV": {
    "geprueft": "2026-12-09T07:21:28+00:00",
@@ -153,6 +153,6 @@
    "titel": "Sloggi Zero Feel 2.0 Bralette Berry"
   }
  },
- "produkte": 3510,
- "tokens": 3527
+ "produkte": 4680,
+ "tokens": 4711
 }
