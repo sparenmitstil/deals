@@ -1,5 +1,5 @@
 {
- "cursor": 926,
+ "cursor": 1807,
  "datum": "2026-12-09",
  "knapp": {
   "B000NDB55S": {
@@ -23,12 +23,12 @@
    "titel": "CMP - Lange Damenhose, Grau Mel., M"
   },
   "B07JJGKCKY": {
-   "geprueft": "2026-12-09T07:21:28+00:00",
-   "grund": "Senkung schon 276 h alt",
+   "geprueft": "2026-12-09T15:14:36+00:00",
+   "grund": "Senkung schon 284 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 797,
    "rabatt": 0.5309005297233667,
-   "rang": 10352,
+   "rang": 16183,
    "referenz": 1699,
    "titel": "Masada – Die komplette Serie"
   },
@@ -41,16 +41,6 @@
    "rang": 55,
    "referenz": 3178,
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
-  },
-  "B07PRCMR6W": {
-   "geprueft": "2026-12-09T07:21:28+00:00",
-   "grund": "Senkung schon 190 h alt",
-   "kategorie": "Haustier",
-   "preis": 779,
-   "rabatt": 0.4502470007057163,
-   "rang": 23,
-   "referenz": 1417,
-   "titel": "animonda Milkies Katzensnack mit Milch"
   },
   "B09FJPGPXB": {
    "geprueft": "2026-12-09T13:08:29+00:00",
@@ -73,24 +63,34 @@
    "titel": "Gletschergrab"
   },
   "B0C9Y5RDBJ": {
-   "geprueft": "2026-12-09T07:21:28+00:00",
-   "grund": "Senkung schon 280 h alt",
+   "geprueft": "2026-12-09T15:14:36+00:00",
+   "grund": "Senkung schon 288 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 12361,
    "rabatt": 0.5036540314808866,
-   "rang": 6342,
+   "rang": 5793,
    "referenz": 24904,
    "titel": "SIRUI AM-223L+VA-5 Carbon Mini-Stativ, Fluidkopf, Nivellier, 31cm/3kg"
   },
   "B0D9WTRWSS": {
-   "geprueft": "2026-12-09T07:21:28+00:00",
-   "grund": "Senkung schon 185 h alt",
+   "geprueft": "2026-12-09T15:14:36+00:00",
+   "grund": "Senkung schon 193 h alt",
    "kategorie": "Sport & Freizeit",
    "preis": 19900,
    "rabatt": 0.474934036939314,
-   "rang": 615,
+   "rang": 651,
    "referenz": 37900,
    "titel": "Oura Ring 4 - Stealth - Größe 8 - Größe vor dem Kauf"
+  },
+  "B0DQYLQG9X": {
+   "geprueft": "2026-12-09T15:14:36+00:00",
+   "grund": "Senkung schon 175 h alt",
+   "kategorie": "Fashion",
+   "preis": 1298,
+   "rabatt": 0.4734279918864097,
+   "rang": 19708,
+   "referenz": 2465,
+   "titel": "Superfit Mädchen Spotty 1-009246 Hausschuhe"
   },
   "B0F7RQCRM4": {
    "geprueft": "2026-12-09T07:21:28+00:00",
@@ -143,16 +143,16 @@
    "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
   },
   "B0G662LKQW": {
-   "geprueft": "2026-12-09T07:21:28+00:00",
-   "grund": "Senkung schon 186 h alt",
+   "geprueft": "2026-12-09T15:14:36+00:00",
+   "grund": "Senkung schon 194 h alt",
    "kategorie": "Fashion",
    "preis": 1995,
    "rabatt": 0.47430830039525695,
-   "rang": 3310,
+   "rang": 4977,
    "referenz": 3795,
    "titel": "Sloggi Zero Feel 2.0 Bralette Berry"
   }
  },
- "produkte": 5700,
- "tokens": 5898
+ "produkte": 6720,
+ "tokens": 7082
 }
