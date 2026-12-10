@@ -1,5 +1,5 @@
 {
- "cursor": 1203,
+ "cursor": 2231,
  "datum": "2026-12-10",
  "knapp": {
   "B000NDB55S": {
@@ -12,6 +12,26 @@
    "referenz": 1245,
    "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
   },
+  "B003RTAR5O": {
+   "geprueft": "2026-12-10T11:05:36+00:00",
+   "grund": "Senkung schon 177 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 641,
+   "rabatt": 0.44645941278065626,
+   "rang": 15703,
+   "referenz": 1158,
+   "titel": "Trodat Ersatzkissen 6/4928 für Printy 4928 rot 2 Stück, wischfest"
+  },
+  "B007D026Q6": {
+   "geprueft": "2026-12-10T11:05:36+00:00",
+   "grund": "Senkung schon 170 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 514,
+   "rabatt": 0.45837723919915696,
+   "rang": 14243,
+   "referenz": 949,
+   "titel": "Himalaya Apricot Gesichtswaschgel mit sanftem Peeling für glatte…"
+  },
   "B00FFW6UV6": {
    "geprueft": "2026-12-10T04:52:53+00:00",
    "grund": "Senkung schon 217 h alt",
@@ -22,35 +42,15 @@
    "referenz": 1597,
    "titel": "CMP - Lange Damenhose, Grau Mel., M"
   },
-  "B00V7XP662": {
-   "geprueft": "2026-12-10T06:51:36+00:00",
-   "grund": "Senkung schon 199 h alt",
-   "kategorie": "Haustier",
-   "preis": 1779,
-   "rabatt": 0.37557037557037554,
-   "rang": 95,
-   "referenz": 2849,
-   "titel": "Ever Clean Katzenstreu Multiple Cat, 10 l, Einheitsgröße, EEVC017"
-  },
-  "B078T8D2C7": {
-   "geprueft": "2026-12-10T06:51:36+00:00",
-   "grund": "Senkung schon 188 h alt",
-   "kategorie": "Fashion",
-   "preis": 599,
-   "rabatt": 0.3979899497487437,
-   "rang": 17052,
-   "referenz": 995,
-   "titel": "PUMA Herren LIGA Socks Core Stutzen Liga Socks Core"
-  },
-  "B079VXF35F": {
-   "geprueft": "2026-12-10T09:16:25+00:00",
-   "grund": "Senkung schon 237 h alt",
-   "kategorie": "Haustier",
-   "preis": 1169,
-   "rabatt": 0.401740020470829,
-   "rang": 24,
-   "referenz": 1954,
-   "titel": "animonda Milkies Katzensnack mit Milch"
+  "B00KQJYDDU": {
+   "geprueft": "2026-12-10T11:05:36+00:00",
+   "grund": "Senkung schon 173 h alt",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 1199,
+   "rabatt": 0.4786956521739131,
+   "rang": 10790,
+   "referenz": 2300,
+   "titel": "Q RICE – Jasmin Reis 100% Langkorn aus Thailand"
   },
   "B07LDHKSKN": {
    "geprueft": "2026-12-10T04:52:53+00:00",
@@ -82,48 +82,28 @@
    "referenz": 2311,
    "titel": "Attack on Titan Final Season - Staffel 4"
   },
-  "B09JCKKXBL": {
-   "geprueft": "2026-12-10T06:51:36+00:00",
-   "grund": "Senkung schon 301 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 722,
-   "rabatt": 0.3314814814814815,
-   "rang": 4515,
-   "referenz": 1080,
-   "titel": "Kopp ATHENIS 1-fach Glas-Abdeckrahmen in Schwarz"
+  "B09FJPGPXB": {
+   "geprueft": "2026-12-10T11:05:36+00:00",
+   "grund": "Senkung schon 269 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 1731,
+   "rabatt": 0.4711274060494959,
+   "rang": 810,
+   "referenz": 3273,
+   "titel": "FISURA - Lavalampe \"Friseurladen\".Friseurladen gestempelter Sockel"
   },
-  "B0C6XHGBW7": {
-   "geprueft": "2026-12-10T04:52:53+00:00",
-   "grund": "Senkung schon 302 h alt",
-   "kategorie": "Games",
-   "preis": 2999,
-   "rabatt": 0.31980040825584033,
-   "rang": 3099,
-   "referenz": 4409,
-   "titel": "Cableguys Shadow Controller Halter & Handy Ständer"
-  },
-  "B0CTCFWBQC": {
-   "geprueft": "2026-12-10T06:51:36+00:00",
-   "grund": "Senkung schon 436 h alt",
-   "kategorie": "Haustier",
-   "preis": 823,
-   "rabatt": 0.3135946622185154,
-   "rang": 8,
-   "referenz": 1199,
-   "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
-  },
-  "B0CYWFH5Y9": {
-   "geprueft": "2026-12-10T06:51:36+00:00",
-   "grund": "Senkung schon 494 h alt",
-   "kategorie": "Games",
-   "preis": 5999,
-   "rabatt": 0.3548768684804817,
-   "rang": 96,
-   "referenz": 9299,
-   "titel": "Turtle Beach Stealth 600 Schwarz Xbox Kabelloses Gaming Headset w/…"
+  "B0C9Y5RDBJ": {
+   "geprueft": "2026-12-10T11:05:36+00:00",
+   "grund": "Senkung schon 307 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 12361,
+   "rabatt": 0.5036540314808866,
+   "rang": 2443,
+   "referenz": 24904,
+   "titel": "SIRUI AM-223L+VA-5 Carbon Mini-Stativ, Fluidkopf, Nivellier, 31cm/3kg"
   },
   "B0DFCQ682Y": {
-   "geprueft": "2026-12-10T04:52:53+00:00",
+   "geprueft": "2026-12-10T11:05:36+00:00",
    "grund": "unter 5 €",
    "kategorie": "Haustier",
    "preis": 499,
@@ -142,17 +122,37 @@
    "referenz": 1399,
    "titel": "Scurry - They Come From Below"
   },
-  "B0HD6R7XTB": {
-   "geprueft": "2026-12-10T04:52:53+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 149,
-   "rabatt": 0.3493449781659389,
-   "rang": 65,
-   "referenz": 229,
-   "titel": "RUF Glitzerglasur Rot – gebrauchsfertig zum Verzieren, 150 g"
+  "B0FVDXKNSL": {
+   "geprueft": "2026-12-10T11:05:36+00:00",
+   "grund": "Senkung schon 303 h alt",
+   "kategorie": "Fashion",
+   "preis": 2250,
+   "rabatt": 0.55,
+   "rang": 12802,
+   "referenz": 5000,
+   "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
+  },
+  "B0G5TG5R16": {
+   "geprueft": "2026-12-10T11:05:36+00:00",
+   "grund": "Senkung schon 228 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 645,
+   "rabatt": 0.4625,
+   "rang": 9380,
+   "referenz": 1200,
+   "titel": "Make-Up Sponge Set – Luvia Flawless Touch Candy"
+  },
+  "B0G662LKQW": {
+   "geprueft": "2026-12-10T11:05:36+00:00",
+   "grund": "Senkung schon 214 h alt",
+   "kategorie": "Fashion",
+   "preis": 1995,
+   "rabatt": 0.47430830039525695,
+   "rang": 5730,
+   "referenz": 3795,
+   "titel": "Sloggi Zero Feel 2.0 Bralette Berry"
   }
  },
- "produkte": 3110,
- "tokens": 3536
+ "produkte": 4280,
+ "tokens": 4723
 }
