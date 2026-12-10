@@ -1,26 +1,16 @@
 {
- "cursor": 1699,
+ "cursor": 273,
  "datum": "2026-12-10",
  "knapp": {
-  "B000TK0OZC": {
-   "geprueft": "2026-12-10T04:52:53+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 329,
-   "rabatt": 0.13192612137203164,
-   "rang": 38,
-   "referenz": 379,
-   "titel": "tesafilm Standard Klebeband - transparent - 10 m x 15 mm - 10 Stück"
-  },
-  "B002RWK1QW": {
-   "geprueft": "2026-12-10T04:52:53+00:00",
-   "grund": "Senkung schon 982 h alt",
-   "kategorie": "Garten",
-   "preis": 1399,
-   "rabatt": 0.1765744555620954,
-   "rang": 48,
-   "referenz": 1699,
-   "titel": "Seramis Pflanz-Granulat für alle Zimmerpflanzen, 15 l"
+  "B000NDB55S": {
+   "geprueft": "2026-12-10T06:51:36+00:00",
+   "grund": "Senkung schon 246 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 508,
+   "rabatt": 0.5919678714859438,
+   "rang": 6547,
+   "referenz": 1245,
+   "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
   },
   "B00FFW6UV6": {
    "geprueft": "2026-12-10T04:52:53+00:00",
@@ -32,15 +22,25 @@
    "referenz": 1597,
    "titel": "CMP - Lange Damenhose, Grau Mel., M"
   },
-  "B06ZY3PHHC": {
-   "geprueft": "2026-12-10T04:52:53+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 419,
-   "rabatt": 0.16032064128256518,
-   "rang": 61,
-   "referenz": 499,
-   "titel": "IronMaxx Flavour Drops - Vanilla 50ml"
+  "B00V7XP662": {
+   "geprueft": "2026-12-10T06:51:36+00:00",
+   "grund": "Senkung schon 199 h alt",
+   "kategorie": "Haustier",
+   "preis": 1779,
+   "rabatt": 0.37557037557037554,
+   "rang": 95,
+   "referenz": 2849,
+   "titel": "Ever Clean Katzenstreu Multiple Cat, 10 l, Einheitsgröße, EEVC017"
+  },
+  "B078T8D2C7": {
+   "geprueft": "2026-12-10T06:51:36+00:00",
+   "grund": "Senkung schon 188 h alt",
+   "kategorie": "Fashion",
+   "preis": 599,
+   "rabatt": 0.3979899497487437,
+   "rang": 17052,
+   "referenz": 995,
+   "titel": "PUMA Herren LIGA Socks Core Stutzen Liga Socks Core"
   },
   "B07LDHKSKN": {
    "geprueft": "2026-12-10T04:52:53+00:00",
@@ -62,15 +62,35 @@
    "referenz": 239,
    "titel": "Knoppers, gefüllte Waffelschnitten mit Haselnüssen - 8 x 25 g"
   },
-  "B09ZL9SSD5": {
-   "geprueft": "2026-12-10T04:52:53+00:00",
-   "grund": "Senkung schon 221 h alt",
-   "kategorie": "Elektronik & Foto",
-   "preis": 1104,
-   "rabatt": 0.2301255230125523,
-   "rang": 61,
-   "referenz": 1434,
-   "titel": "eneloop, AA/Mignon Ni-MH Akku, 4er-Pack"
+  "B084DSL8GN": {
+   "geprueft": "2026-12-10T06:51:36+00:00",
+   "grund": "Senkung schon 187 h alt",
+   "kategorie": "Sport & Freizeit",
+   "preis": 650,
+   "rabatt": 0.5666666666666667,
+   "rang": 8271,
+   "referenz": 1500,
+   "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
+  },
+  "B0942KC3Q4": {
+   "geprueft": "2026-12-10T06:51:36+00:00",
+   "grund": "Senkung schon 191 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1290,
+   "rabatt": 0.44180008654262226,
+   "rang": 245,
+   "referenz": 2311,
+   "titel": "Attack on Titan Final Season - Staffel 4"
+  },
+  "B09JCKKXBL": {
+   "geprueft": "2026-12-10T06:51:36+00:00",
+   "grund": "Senkung schon 301 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 722,
+   "rabatt": 0.3314814814814815,
+   "rang": 4515,
+   "referenz": 1080,
+   "titel": "Kopp ATHENIS 1-fach Glas-Abdeckrahmen in Schwarz"
   },
   "B0C6XHGBW7": {
    "geprueft": "2026-12-10T04:52:53+00:00",
@@ -82,15 +102,25 @@
    "referenz": 4409,
    "titel": "Cableguys Shadow Controller Halter & Handy Ständer"
   },
-  "B0CKX9T2XF": {
-   "geprueft": "2026-12-10T04:52:53+00:00",
-   "grund": "Senkung schon 173 h alt",
-   "kategorie": "Kosmetik",
-   "preis": 518,
-   "rabatt": 0.14380165289256197,
-   "rang": 6394,
-   "referenz": 605,
-   "titel": "Himalaya Kurkuma-Gesichtsserum, reduziert sichtbar dunkle Flecken in…"
+  "B0CTCFWBQC": {
+   "geprueft": "2026-12-10T06:51:36+00:00",
+   "grund": "Senkung schon 436 h alt",
+   "kategorie": "Haustier",
+   "preis": 823,
+   "rabatt": 0.3135946622185154,
+   "rang": 8,
+   "referenz": 1199,
+   "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
+  },
+  "B0CYWFH5Y9": {
+   "geprueft": "2026-12-10T06:51:36+00:00",
+   "grund": "Senkung schon 494 h alt",
+   "kategorie": "Games",
+   "preis": 5999,
+   "rabatt": 0.3548768684804817,
+   "rang": 96,
+   "referenz": 9299,
+   "titel": "Turtle Beach Stealth 600 Schwarz Xbox Kabelloses Gaming Headset w/…"
   },
   "B0DFCQ682Y": {
    "geprueft": "2026-12-10T04:52:53+00:00",
@@ -102,45 +132,15 @@
    "referenz": 899,
    "titel": "Vitakraft Adventskalender 2026, Hundeleckerli"
   },
-  "B0FL9W2X9Z": {
-   "geprueft": "2026-12-10T04:52:53+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 20 %)",
-   "kategorie": "Computer & Zubehör",
-   "preis": 12999,
-   "rabatt": 0.1333422228148543,
-   "rang": 64,
-   "referenz": 14999,
-   "titel": "Amazon Kids Tablet 8 (neueste Gen), ab 3 Jahren"
-  },
-  "B0FTWZW79D": {
-   "geprueft": "2026-12-10T04:52:53+00:00",
-   "grund": "Senkung schon 300 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 3999,
-   "rabatt": 0.1111358079573238,
-   "rang": 57,
-   "referenz": 4499,
-   "titel": "LEGO Star Wars 40806 Lebkuchen AT-AT"
-  },
-  "B0G64JXL9F": {
-   "geprueft": "2026-12-10T04:52:53+00:00",
-   "grund": "Senkung schon 458 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 1999,
-   "rabatt": 0.10679177837354781,
-   "rang": 74,
-   "referenz": 2238,
-   "titel": "Brennenstuhl Connect WiFi Rauchwarnmelder RM A 3020"
-  },
-  "B0GV64TW98": {
-   "geprueft": "2026-12-10T04:52:53+00:00",
-   "grund": "Senkung schon 169 h alt",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 594,
-   "rabatt": 0.15021459227467815,
-   "rang": 66,
-   "referenz": 699,
-   "titel": "Familienplaner Tierzauber 2027: Familienkalender 22x45 cm mit 5…"
+  "B0FSHKZ2XT": {
+   "geprueft": "2026-12-10T06:51:36+00:00",
+   "grund": "Senkung schon 338 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 2999,
+   "rabatt": 0.26835813613076365,
+   "rang": 93,
+   "referenz": 4099,
+   "titel": "JBL Tune 530BT, Kabelloser On-Ear-Kopfhörer mit Bluetooth, Blau"
   },
   "B0HD6R7XTB": {
    "geprueft": "2026-12-10T04:52:53+00:00",
@@ -153,6 +153,6 @@
    "titel": "RUF Glitzerglasur Rot – gebrauchsfertig zum Verzieren, 150 g"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 2040,
+ "tokens": 2350
 }
