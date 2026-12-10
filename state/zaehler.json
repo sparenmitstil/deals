@@ -1,26 +1,16 @@
 {
- "cursor": 806,
+ "cursor": 1683,
  "datum": "2026-12-10",
  "knapp": {
   "B000NDB55S": {
-   "geprueft": "2026-12-10T06:51:36+00:00",
-   "grund": "Senkung schon 246 h alt",
+   "geprueft": "2026-12-10T14:44:25+00:00",
+   "grund": "Senkung schon 254 h alt",
    "kategorie": "Baumarkt",
    "preis": 508,
    "rabatt": 0.5919678714859438,
-   "rang": 6547,
+   "rang": 4855,
    "referenz": 1245,
    "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
-  },
-  "B003RTAR5O": {
-   "geprueft": "2026-12-10T11:05:36+00:00",
-   "grund": "Senkung schon 177 h alt",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 641,
-   "rabatt": 0.44645941278065626,
-   "rang": 15703,
-   "referenz": 1158,
-   "titel": "Trodat Ersatzkissen 6/4928 für Printy 4928 rot 2 Stück, wischfest"
   },
   "B007D026Q6": {
    "geprueft": "2026-12-10T11:05:36+00:00",
@@ -33,12 +23,12 @@
    "titel": "Himalaya Apricot Gesichtswaschgel mit sanftem Peeling für glatte…"
   },
   "B00FFW6UV6": {
-   "geprueft": "2026-12-10T04:52:53+00:00",
-   "grund": "Senkung schon 217 h alt",
+   "geprueft": "2026-12-10T14:44:25+00:00",
+   "grund": "Senkung schon 226 h alt",
    "kategorie": "Fashion",
    "preis": 839,
    "rabatt": 0.47463994990607394,
-   "rang": 18115,
+   "rang": 20733,
    "referenz": 1597,
    "titel": "CMP - Lange Damenhose, Grau Mel., M"
   },
@@ -52,19 +42,29 @@
    "referenz": 2300,
    "titel": "Q RICE – Jasmin Reis 100% Langkorn aus Thailand"
   },
+  "B073XP1LCL": {
+   "geprueft": "2026-12-10T14:44:25+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Fashion",
+   "preis": 346,
+   "rabatt": 0.5535483870967741,
+   "rang": 1064,
+   "referenz": 775,
+   "titel": "Amazon Essentials Herren Langarm-Baumwoll-Flanellhemd"
+  },
   "B07LDHKSKN": {
-   "geprueft": "2026-12-10T04:52:53+00:00",
-   "grund": "Senkung schon 206 h alt",
+   "geprueft": "2026-12-10T14:44:25+00:00",
+   "grund": "Senkung schon 215 h alt",
    "kategorie": "Bürobedarf & Schreibwaren",
    "preis": 1315,
    "rabatt": 0.5862177470106986,
-   "rang": 49,
+   "rang": 44,
    "referenz": 3178,
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
   },
   "B084DSL8GN": {
-   "geprueft": "2026-12-10T06:51:36+00:00",
-   "grund": "Senkung schon 187 h alt",
+   "geprueft": "2026-12-10T14:44:25+00:00",
+   "grund": "Senkung schon 195 h alt",
    "kategorie": "Sport & Freizeit",
    "preis": 650,
    "rabatt": 0.5666666666666667,
@@ -72,15 +72,15 @@
    "referenz": 1500,
    "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
-  "B0942KC3Q4": {
-   "geprueft": "2026-12-10T06:51:36+00:00",
-   "grund": "Senkung schon 191 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 1290,
-   "rabatt": 0.44180008654262226,
-   "rang": 245,
-   "referenz": 2311,
-   "titel": "Attack on Titan Final Season - Staffel 4"
+  "B0941799WF": {
+   "geprueft": "2026-12-10T14:44:25+00:00",
+   "grund": "Senkung schon 223 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 699,
+   "rabatt": 0.5003573981415297,
+   "rang": 13565,
+   "referenz": 1399,
+   "titel": "Bosch EXPERT M480 Schleifnetz, 80x133mm, K320, 10-tlg."
   },
   "B09FJPGPXB": {
    "geprueft": "2026-12-10T11:05:36+00:00",
@@ -102,15 +102,15 @@
    "referenz": 24904,
    "titel": "SIRUI AM-223L+VA-5 Carbon Mini-Stativ, Fluidkopf, Nivellier, 31cm/3kg"
   },
-  "B0DFCQ682Y": {
-   "geprueft": "2026-12-10T11:05:36+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Haustier",
-   "preis": 499,
-   "rabatt": 0.44493882091212456,
-   "rang": 57,
-   "referenz": 899,
-   "titel": "Vitakraft Adventskalender 2026, Hundeleckerli"
+  "B0CRRXD5Q2": {
+   "geprueft": "2026-12-10T14:44:25+00:00",
+   "grund": "Senkung schon 223 h alt",
+   "kategorie": "Fashion",
+   "preis": 799,
+   "rabatt": 0.5400115141047783,
+   "rang": 17548,
+   "referenz": 1737,
+   "titel": "Sterntaler Strickmütze Umschlag - Unisex Kindermütze aus Strick"
   },
   "B0FJQR1KTS": {
    "geprueft": "2026-12-10T09:16:25+00:00",
@@ -153,6 +153,6 @@
    "titel": "Sloggi Zero Feel 2.0 Bralette Berry"
   }
  },
- "produkte": 5300,
- "tokens": 5898
+ "produkte": 6320,
+ "tokens": 7078
 }
