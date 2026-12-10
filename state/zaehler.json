@@ -1,5 +1,5 @@
 {
- "cursor": 1683,
+ "cursor": 266,
  "datum": "2026-12-10",
  "knapp": {
   "B000NDB55S": {
@@ -113,12 +113,12 @@
    "titel": "Sterntaler Strickmütze Umschlag - Unisex Kindermütze aus Strick"
   },
   "B0FJQR1KTS": {
-   "geprueft": "2026-12-10T09:16:25+00:00",
-   "grund": "Senkung schon 284 h alt",
+   "geprueft": "2026-12-10T16:24:00+00:00",
+   "grund": "Senkung schon 292 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 673,
    "rabatt": 0.5189421015010722,
-   "rang": 10132,
+   "rang": 16033,
    "referenz": 1399,
    "titel": "Scurry - They Come From Below"
   },
@@ -153,6 +153,6 @@
    "titel": "Sloggi Zero Feel 2.0 Bralette Berry"
   }
  },
- "produkte": 6320,
- "tokens": 7078
+ "produkte": 7340,
+ "tokens": 8261
 }
