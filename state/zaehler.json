@@ -1,5 +1,5 @@
 {
- "cursor": 273,
+ "cursor": 1203,
  "datum": "2026-12-10",
  "knapp": {
   "B000NDB55S": {
@@ -42,6 +42,16 @@
    "referenz": 995,
    "titel": "PUMA Herren LIGA Socks Core Stutzen Liga Socks Core"
   },
+  "B079VXF35F": {
+   "geprueft": "2026-12-10T09:16:25+00:00",
+   "grund": "Senkung schon 237 h alt",
+   "kategorie": "Haustier",
+   "preis": 1169,
+   "rabatt": 0.401740020470829,
+   "rang": 24,
+   "referenz": 1954,
+   "titel": "animonda Milkies Katzensnack mit Milch"
+  },
   "B07LDHKSKN": {
    "geprueft": "2026-12-10T04:52:53+00:00",
    "grund": "Senkung schon 206 h alt",
@@ -51,16 +61,6 @@
    "rang": 49,
    "referenz": 3178,
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
-  },
-  "B081NPMBZN": {
-   "geprueft": "2026-12-10T04:52:53+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 169,
-   "rabatt": 0.2928870292887029,
-   "rang": 54,
-   "referenz": 239,
-   "titel": "Knoppers, gefüllte Waffelschnitten mit Haselnüssen - 8 x 25 g"
   },
   "B084DSL8GN": {
    "geprueft": "2026-12-10T06:51:36+00:00",
@@ -132,15 +132,15 @@
    "referenz": 899,
    "titel": "Vitakraft Adventskalender 2026, Hundeleckerli"
   },
-  "B0FSHKZ2XT": {
-   "geprueft": "2026-12-10T06:51:36+00:00",
-   "grund": "Senkung schon 338 h alt",
-   "kategorie": "Elektronik & Foto",
-   "preis": 2999,
-   "rabatt": 0.26835813613076365,
-   "rang": 93,
-   "referenz": 4099,
-   "titel": "JBL Tune 530BT, Kabelloser On-Ear-Kopfhörer mit Bluetooth, Blau"
+  "B0FJQR1KTS": {
+   "geprueft": "2026-12-10T09:16:25+00:00",
+   "grund": "Senkung schon 284 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 673,
+   "rabatt": 0.5189421015010722,
+   "rang": 10132,
+   "referenz": 1399,
+   "titel": "Scurry - They Come From Below"
   },
   "B0HD6R7XTB": {
    "geprueft": "2026-12-10T04:52:53+00:00",
@@ -153,6 +153,6 @@
    "titel": "RUF Glitzerglasur Rot – gebrauchsfertig zum Verzieren, 150 g"
   }
  },
- "produkte": 2040,
- "tokens": 2350
+ "produkte": 3110,
+ "tokens": 3536
 }
