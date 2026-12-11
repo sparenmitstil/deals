@@ -1,5 +1,5 @@
 {
- "cursor": 41,
+ "cursor": 915,
  "datum": "2026-12-11",
  "knapp": {
   "B000NDB55S": {
@@ -23,12 +23,12 @@
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
   },
   "B07LDHKSKN": {
-   "geprueft": "2026-12-11T10:25:44+00:00",
-   "grund": "Senkung schon 235 h alt",
+   "geprueft": "2026-12-11T16:58:51+00:00",
+   "grund": "Senkung schon 242 h alt",
    "kategorie": "Bürobedarf & Schreibwaren",
    "preis": 1315,
    "rabatt": 0.5862177470106986,
-   "rang": 50,
+   "rang": 38,
    "referenz": 3178,
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
   },
@@ -133,12 +133,12 @@
    "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
   },
   "B0G6MLF3DM": {
-   "geprueft": "2026-12-11T10:25:44+00:00",
-   "grund": "Senkung schon 179 h alt",
+   "geprueft": "2026-12-11T16:58:51+00:00",
+   "grund": "Senkung schon 185 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 2416,
    "rabatt": 0.4629917759502111,
-   "rang": 17767,
+   "rang": 17460,
    "referenz": 4499,
    "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
   },
@@ -153,6 +153,6 @@
    "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
   }
  },
- "produkte": 7340,
- "tokens": 8262
+ "produkte": 8360,
+ "tokens": 9440
 }
