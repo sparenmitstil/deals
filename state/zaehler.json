@@ -1,24 +1,24 @@
 {
- "cursor": 915,
+ "cursor": 1794,
  "datum": "2026-12-11",
  "knapp": {
   "B000NDB55S": {
-   "geprueft": "2026-12-11T11:57:33+00:00",
-   "grund": "Senkung schon 275 h alt",
+   "geprueft": "2026-12-11T18:28:00+00:00",
+   "grund": "Senkung schon 282 h alt",
    "kategorie": "Baumarkt",
    "preis": 508,
    "rabatt": 0.5919678714859438,
-   "rang": 4623,
+   "rang": 4952,
    "referenz": 1245,
    "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
   },
   "B07LDFZRRT": {
-   "geprueft": "2026-12-11T13:42:00+00:00",
-   "grund": "Senkung schon 238 h alt",
+   "geprueft": "2026-12-11T18:28:00+00:00",
+   "grund": "Senkung schon 243 h alt",
    "kategorie": "Bürobedarf & Schreibwaren",
    "preis": 1315,
    "rabatt": 0.5644253063928453,
-   "rang": 43,
+   "rang": 41,
    "referenz": 3019,
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
   },
@@ -31,6 +31,16 @@
    "rang": 38,
    "referenz": 3178,
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
+  },
+  "B084DSFDTP": {
+   "geprueft": "2026-12-11T18:28:00+00:00",
+   "grund": "Senkung schon 222 h alt",
+   "kategorie": "Sport & Freizeit",
+   "preis": 650,
+   "rabatt": 0.5340501792114696,
+   "rang": 8863,
+   "referenz": 1395,
+   "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
   "B084DSL8GN": {
    "geprueft": "2026-12-11T10:25:44+00:00",
@@ -53,22 +63,22 @@
    "titel": "Clarks Shacre Herren-Stiefel, dark sand, 9 Wide"
   },
   "B08TSG6RS8": {
-   "geprueft": "2026-12-11T11:57:33+00:00",
-   "grund": "Senkung schon 186 h alt",
+   "geprueft": "2026-12-11T18:28:00+00:00",
+   "grund": "Senkung schon 193 h alt",
    "kategorie": "Games",
    "preis": 1213,
    "rabatt": 0.5220646178092987,
-   "rang": 16952,
+   "rang": 18050,
    "referenz": 2538,
    "titel": "Nacon Ladekabel für Xbox Series Controller"
   },
   "B0941799WF": {
-   "geprueft": "2026-12-11T11:57:33+00:00",
-   "grund": "Senkung schon 244 h alt",
+   "geprueft": "2026-12-11T18:28:00+00:00",
+   "grund": "Senkung schon 250 h alt",
    "kategorie": "Baumarkt",
    "preis": 699,
    "rabatt": 0.5003573981415297,
-   "rang": 14630,
+   "rang": 14624,
    "referenz": 1399,
    "titel": "Bosch EXPERT M480 Schleifnetz, 80x133mm, K320, 10-tlg."
   },
@@ -122,16 +132,6 @@
    "referenz": 2499,
    "titel": "Blast ... wo die Büffel röhren (Limited Mediabook) Blu-ray:"
   },
-  "B0FVDVCQB2": {
-   "geprueft": "2026-12-11T06:24:12+00:00",
-   "grund": "Senkung schon 323 h alt",
-   "kategorie": "Fashion",
-   "preis": 2250,
-   "rabatt": 0.45335276967930027,
-   "rang": 12815,
-   "referenz": 4116,
-   "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
-  },
   "B0G6MLF3DM": {
    "geprueft": "2026-12-11T16:58:51+00:00",
    "grund": "Senkung schon 185 h alt",
@@ -143,8 +143,8 @@
    "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
   },
   "B0GKPGJZ3J": {
-   "geprueft": "2026-12-11T11:57:33+00:00",
-   "grund": "Senkung schon 170 h alt",
+   "geprueft": "2026-12-11T18:28:00+00:00",
+   "grund": "Senkung schon 176 h alt",
    "kategorie": "Fashion",
    "preis": 650,
    "rabatt": 0.5357142857142857,
@@ -153,6 +153,6 @@
    "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
   }
  },
- "produkte": 8360,
- "tokens": 9440
+ "produkte": 9380,
+ "tokens": 10621
 }
