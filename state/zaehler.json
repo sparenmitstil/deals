@@ -1,5 +1,5 @@
 {
- "cursor": 1464,
+ "cursor": 41,
  "datum": "2026-12-11",
  "knapp": {
   "B000NDB55S": {
@@ -11,16 +11,6 @@
    "rang": 4623,
    "referenz": 1245,
    "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
-  },
-  "B003RTAR5O": {
-   "geprueft": "2026-12-11T06:24:12+00:00",
-   "grund": "Senkung schon 196 h alt",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 641,
-   "rabatt": 0.44645941278065626,
-   "rang": 15782,
-   "referenz": 1158,
-   "titel": "Trodat Ersatzkissen 6/4928 für Printy 4928 rot 2 Stück, wischfest"
   },
   "B07LDFZRRT": {
    "geprueft": "2026-12-11T13:42:00+00:00",
@@ -103,12 +93,12 @@
    "titel": "Purina Adventuros Training, Trainingssnacks zum Lernen"
   },
   "B0DDM25KYZ": {
-   "geprueft": "2026-12-11T08:27:43+00:00",
-   "grund": "Senkung schon 177 h alt",
+   "geprueft": "2026-12-11T15:19:04+00:00",
+   "grund": "Senkung schon 184 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 1819,
    "rabatt": 0.5589233753637246,
-   "rang": 5163,
+   "rang": 5733,
    "referenz": 4124,
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
@@ -121,6 +111,16 @@
    "rang": 16351,
    "referenz": 1399,
    "titel": "Scurry - They Come From Below"
+  },
+  "B0FPMNZ5M6": {
+   "geprueft": "2026-12-11T15:19:04+00:00",
+   "grund": "Senkung schon 176 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 999,
+   "rabatt": 0.6002400960384153,
+   "rang": 10822,
+   "referenz": 2499,
+   "titel": "Blast ... wo die Büffel röhren (Limited Mediabook) Blu-ray:"
   },
   "B0FVDVCQB2": {
    "geprueft": "2026-12-11T06:24:12+00:00",
@@ -153,6 +153,6 @@
    "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
   }
  },
- "produkte": 6320,
- "tokens": 7081
+ "produkte": 7340,
+ "tokens": 8262
 }
