@@ -1,5 +1,5 @@
 {
- "cursor": 60,
+ "cursor": 980,
  "datum": "2026-12-11",
  "knapp": {
   "B003RTAR5O": {
@@ -23,8 +23,8 @@
    "titel": "PUMA Herren LIGA Socks Core Stutzen Liga Socks Core"
   },
   "B07LDFZRRT": {
-   "geprueft": "2026-12-11T04:43:51+00:00",
-   "grund": "Senkung schon 229 h alt",
+   "geprueft": "2026-12-11T08:27:43+00:00",
+   "grund": "Senkung schon 233 h alt",
    "kategorie": "Bürobedarf & Schreibwaren",
    "preis": 1315,
    "rabatt": 0.5644253063928453,
@@ -72,16 +72,6 @@
    "referenz": 3273,
    "titel": "FISURA - Lavalampe \"Friseurladen\".Friseurladen gestempelter Sockel"
   },
-  "B09JCKKXBL": {
-   "geprueft": "2026-12-11T04:43:51+00:00",
-   "grund": "Senkung schon 323 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 722,
-   "rabatt": 0.3314814814814815,
-   "rang": 4616,
-   "referenz": 1080,
-   "titel": "Kopp ATHENIS 1-fach Glas-Abdeckrahmen in Schwarz"
-  },
   "B0BG8SB2L5": {
    "geprueft": "2026-12-11T04:43:51+00:00",
    "grund": "Senkung schon 204 h alt",
@@ -101,6 +91,16 @@
    "rang": 18549,
    "referenz": 2328,
    "titel": "Purina Adventuros Training, Trainingssnacks zum Lernen"
+  },
+  "B0DDM25KYZ": {
+   "geprueft": "2026-12-11T08:27:43+00:00",
+   "grund": "Senkung schon 177 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 1819,
+   "rabatt": 0.5589233753637246,
+   "rang": 5163,
+   "referenz": 4124,
+   "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
   "B0DFCQ682Y": {
    "geprueft": "2026-12-11T06:24:12+00:00",
@@ -153,6 +153,6 @@
    "titel": "RUF Glitzerglasur Rot – gebrauchsfertig zum Verzieren, 150 g"
   }
  },
- "produkte": 2040,
- "tokens": 2350
+ "produkte": 3110,
+ "tokens": 3526
 }
