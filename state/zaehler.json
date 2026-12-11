@@ -1,7 +1,158 @@
 {
- "cursor": 612,
+ "cursor": 1482,
  "datum": "2026-12-11",
- "knapp": {},
- "produkte": 0,
- "tokens": 0
+ "knapp": {
+  "B01KLXFBVI": {
+   "geprueft": "2026-12-11T04:43:51+00:00",
+   "grund": "Senkung schon 330 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 1999,
+   "rabatt": 0.14206008583690988,
+   "rang": 43,
+   "referenz": 2330,
+   "titel": "Remington Haartrockner Profi Ionen PROluxe (2400W"
+  },
+  "B06ZY3PHHC": {
+   "geprueft": "2026-12-11T04:43:51+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 419,
+   "rabatt": 0.16032064128256518,
+   "rang": 54,
+   "referenz": 499,
+   "titel": "IronMaxx Flavour Drops - Vanilla 50ml"
+  },
+  "B078T8D2C7": {
+   "geprueft": "2026-12-11T04:43:51+00:00",
+   "grund": "Senkung schon 210 h alt",
+   "kategorie": "Fashion",
+   "preis": 599,
+   "rabatt": 0.3979899497487437,
+   "rang": 14361,
+   "referenz": 995,
+   "titel": "PUMA Herren LIGA Socks Core Stutzen Liga Socks Core"
+  },
+  "B07LDFZRRT": {
+   "geprueft": "2026-12-11T04:43:51+00:00",
+   "grund": "Senkung schon 229 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 1315,
+   "rabatt": 0.5644253063928453,
+   "rang": 43,
+   "referenz": 3019,
+   "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
+  },
+  "B081NPMBZN": {
+   "geprueft": "2026-12-11T04:43:51+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 169,
+   "rabatt": 0.2928870292887029,
+   "rang": 44,
+   "referenz": 239,
+   "titel": "Knoppers, gefüllte Waffelschnitten mit Haselnüssen - 8 x 25 g"
+  },
+  "B082T5M5PR": {
+   "geprueft": "2026-12-11T04:43:51+00:00",
+   "grund": "Senkung schon 262 h alt",
+   "kategorie": "Garten",
+   "preis": 1166,
+   "rabatt": 0.14828341855368887,
+   "rang": 52,
+   "referenz": 1369,
+   "titel": "PROTECT GARDEN Lizetan Plus Combistäbchen"
+  },
+  "B08TSG6RS8": {
+   "geprueft": "2026-12-11T04:43:51+00:00",
+   "grund": "Senkung schon 179 h alt",
+   "kategorie": "Games",
+   "preis": 1213,
+   "rabatt": 0.5220646178092987,
+   "rang": 16952,
+   "referenz": 2538,
+   "titel": "Nacon Ladekabel für Xbox Series Controller"
+  },
+  "B0941799WF": {
+   "geprueft": "2026-12-11T04:43:51+00:00",
+   "grund": "Senkung schon 237 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 699,
+   "rabatt": 0.5003573981415297,
+   "rang": 13582,
+   "referenz": 1399,
+   "titel": "Bosch EXPERT M480 Schleifnetz, 80x133mm, K320, 10-tlg."
+  },
+  "B09JCKKXBL": {
+   "geprueft": "2026-12-11T04:43:51+00:00",
+   "grund": "Senkung schon 323 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 722,
+   "rabatt": 0.3314814814814815,
+   "rang": 4616,
+   "referenz": 1080,
+   "titel": "Kopp ATHENIS 1-fach Glas-Abdeckrahmen in Schwarz"
+  },
+  "B09XF5FJJX": {
+   "geprueft": "2026-12-11T04:43:51+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Auto & Motorrad",
+   "preis": 5553,
+   "rabatt": 0.09999999999999998,
+   "rang": 10184,
+   "referenz": 6170,
+   "titel": "SHIMA RENEGADE LADY 2 Motorrad Hemd Damen"
+  },
+  "B09ZL9SSD5": {
+   "geprueft": "2026-12-11T04:43:51+00:00",
+   "grund": "Senkung schon 245 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 1104,
+   "rabatt": 0.2301255230125523,
+   "rang": 61,
+   "referenz": 1434,
+   "titel": "eneloop, AA/Mignon Ni-MH Akku, 4er-Pack"
+  },
+  "B0BG8SB2L5": {
+   "geprueft": "2026-12-11T04:43:51+00:00",
+   "grund": "Senkung schon 204 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 560,
+   "rabatt": 0.4004282655246253,
+   "rang": 48,
+   "referenz": 934,
+   "titel": "Osram LED Base Classic B 60 Filament Warmweiß 2700 K 5,5 W"
+  },
+  "B0FMYN434M": {
+   "geprueft": "2026-12-11T04:43:51+00:00",
+   "grund": "Senkung schon 171 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 995,
+   "rabatt": 0.4177881802223522,
+   "rang": 2334,
+   "referenz": 1709,
+   "titel": "Holly & Jolly - Weihnachtskugeln Dusty Rose, 20 Stück"
+  },
+  "B0FTWZW79D": {
+   "geprueft": "2026-12-11T04:43:51+00:00",
+   "grund": "Senkung schon 324 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3999,
+   "rabatt": 0.1111358079573238,
+   "rang": 60,
+   "referenz": 4499,
+   "titel": "LEGO Star Wars 40806 Lebkuchen AT-AT"
+  },
+  "B0G3581FLB": {
+   "geprueft": "2026-12-11T04:43:51+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 4681,
+   "rabatt": 0.099980772928283,
+   "rang": 272,
+   "referenz": 5201,
+   "titel": "502 Taper As Night Falls"
+  }
+ },
+ "produkte": 1020,
+ "tokens": 1175
 }
