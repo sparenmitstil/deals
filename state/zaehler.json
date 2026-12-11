@@ -1,7 +1,17 @@
 {
- "cursor": 2008,
+ "cursor": 586,
  "datum": "2026-12-11",
  "knapp": {
+  "B000NDB55S": {
+   "geprueft": "2026-12-11T11:57:33+00:00",
+   "grund": "Senkung schon 275 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 508,
+   "rabatt": 0.5919678714859438,
+   "rang": 4623,
+   "referenz": 1245,
+   "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
+  },
   "B003RTAR5O": {
    "geprueft": "2026-12-11T06:24:12+00:00",
    "grund": "Senkung schon 196 h alt",
@@ -53,8 +63,8 @@
    "titel": "Clarks Shacre Herren-Stiefel, dark sand, 9 Wide"
   },
   "B08TSG6RS8": {
-   "geprueft": "2026-12-11T04:43:51+00:00",
-   "grund": "Senkung schon 179 h alt",
+   "geprueft": "2026-12-11T11:57:33+00:00",
+   "grund": "Senkung schon 186 h alt",
    "kategorie": "Games",
    "preis": 1213,
    "rabatt": 0.5220646178092987,
@@ -63,12 +73,12 @@
    "titel": "Nacon Ladekabel für Xbox Series Controller"
   },
   "B0941799WF": {
-   "geprueft": "2026-12-11T04:43:51+00:00",
-   "grund": "Senkung schon 237 h alt",
+   "geprueft": "2026-12-11T11:57:33+00:00",
+   "grund": "Senkung schon 244 h alt",
    "kategorie": "Baumarkt",
    "preis": 699,
    "rabatt": 0.5003573981415297,
-   "rang": 13582,
+   "rang": 14630,
    "referenz": 1399,
    "titel": "Bosch EXPERT M480 Schleifnetz, 80x133mm, K320, 10-tlg."
   },
@@ -102,16 +112,6 @@
    "referenz": 4124,
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
-  "B0DFCQ682Y": {
-   "geprueft": "2026-12-11T10:25:44+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Haustier",
-   "preis": 499,
-   "rabatt": 0.44493882091212456,
-   "rang": 77,
-   "referenz": 899,
-   "titel": "Vitakraft Adventskalender 2026, Hundeleckerli"
-  },
   "B0FJQR1KTS": {
    "geprueft": "2026-12-11T06:24:12+00:00",
    "grund": "Senkung schon 306 h alt",
@@ -121,16 +121,6 @@
    "rang": 16351,
    "referenz": 1399,
    "titel": "Scurry - They Come From Below"
-  },
-  "B0FMYN434M": {
-   "geprueft": "2026-12-11T04:43:51+00:00",
-   "grund": "Senkung schon 171 h alt",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 995,
-   "rabatt": 0.4177881802223522,
-   "rang": 2334,
-   "referenz": 1709,
-   "titel": "Holly & Jolly - Weihnachtskugeln Dusty Rose, 20 Stück"
   },
   "B0FVDVCQB2": {
    "geprueft": "2026-12-11T06:24:12+00:00",
@@ -151,8 +141,18 @@
    "rang": 17767,
    "referenz": 4499,
    "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
+  },
+  "B0GKPGJZ3J": {
+   "geprueft": "2026-12-11T11:57:33+00:00",
+   "grund": "Senkung schon 170 h alt",
+   "kategorie": "Fashion",
+   "preis": 650,
+   "rabatt": 0.5357142857142857,
+   "rang": 17600,
+   "referenz": 1400,
+   "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
   }
  },
- "produkte": 4280,
- "tokens": 4710
+ "produkte": 5300,
+ "tokens": 5897
 }
