@@ -1,5 +1,5 @@
 {
- "cursor": 980,
+ "cursor": 2008,
  "datum": "2026-12-11",
  "knapp": {
   "B003RTAR5O": {
@@ -12,16 +12,6 @@
    "referenz": 1158,
    "titel": "Trodat Ersatzkissen 6/4928 für Printy 4928 rot 2 Stück, wischfest"
   },
-  "B078T8D2C7": {
-   "geprueft": "2026-12-11T04:43:51+00:00",
-   "grund": "Senkung schon 210 h alt",
-   "kategorie": "Fashion",
-   "preis": 599,
-   "rabatt": 0.3979899497487437,
-   "rang": 14361,
-   "referenz": 995,
-   "titel": "PUMA Herren LIGA Socks Core Stutzen Liga Socks Core"
-  },
   "B07LDFZRRT": {
    "geprueft": "2026-12-11T08:27:43+00:00",
    "grund": "Senkung schon 233 h alt",
@@ -31,6 +21,26 @@
    "rang": 43,
    "referenz": 3019,
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
+  },
+  "B07LDHKSKN": {
+   "geprueft": "2026-12-11T10:25:44+00:00",
+   "grund": "Senkung schon 235 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 1315,
+   "rabatt": 0.5862177470106986,
+   "rang": 50,
+   "referenz": 3178,
+   "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
+  },
+  "B084DSL8GN": {
+   "geprueft": "2026-12-11T10:25:44+00:00",
+   "grund": "Senkung schon 214 h alt",
+   "kategorie": "Sport & Freizeit",
+   "preis": 650,
+   "rabatt": 0.5666666666666667,
+   "rang": 8866,
+   "referenz": 1500,
+   "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
   "B08FVDT2MX": {
    "geprueft": "2026-12-11T06:24:12+00:00",
@@ -72,16 +82,6 @@
    "referenz": 3273,
    "titel": "FISURA - Lavalampe \"Friseurladen\".Friseurladen gestempelter Sockel"
   },
-  "B0BG8SB2L5": {
-   "geprueft": "2026-12-11T04:43:51+00:00",
-   "grund": "Senkung schon 204 h alt",
-   "kategorie": "Beleuchtung",
-   "preis": 560,
-   "rabatt": 0.4004282655246253,
-   "rang": 48,
-   "referenz": 934,
-   "titel": "Osram LED Base Classic B 60 Filament Warmweiß 2700 K 5,5 W"
-  },
   "B0CT92QHG3": {
    "geprueft": "2026-12-11T06:24:12+00:00",
    "grund": "Senkung schon 173 h alt",
@@ -103,7 +103,7 @@
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
   "B0DFCQ682Y": {
-   "geprueft": "2026-12-11T06:24:12+00:00",
+   "geprueft": "2026-12-11T10:25:44+00:00",
    "grund": "unter 5 €",
    "kategorie": "Haustier",
    "preis": 499,
@@ -142,17 +142,17 @@
    "referenz": 4116,
    "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
   },
-  "B0HD6R7XTB": {
-   "geprueft": "2026-12-11T06:24:12+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 149,
-   "rabatt": 0.3493449781659389,
-   "rang": 74,
-   "referenz": 229,
-   "titel": "RUF Glitzerglasur Rot – gebrauchsfertig zum Verzieren, 150 g"
+  "B0G6MLF3DM": {
+   "geprueft": "2026-12-11T10:25:44+00:00",
+   "grund": "Senkung schon 179 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 2416,
+   "rabatt": 0.4629917759502111,
+   "rang": 17767,
+   "referenz": 4499,
+   "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
   }
  },
- "produkte": 3110,
- "tokens": 3526
+ "produkte": 4280,
+ "tokens": 4710
 }
