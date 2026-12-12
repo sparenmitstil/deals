@@ -1,16 +1,26 @@
 {
- "cursor": 764,
+ "cursor": 1664,
  "datum": "2026-12-12",
  "knapp": {
   "B000NDB55S": {
-   "geprueft": "2026-12-12T08:51:47+00:00",
-   "grund": "Senkung schon 296 h alt",
+   "geprueft": "2026-12-12T19:14:22+00:00",
+   "grund": "Senkung schon 306 h alt",
    "kategorie": "Baumarkt",
    "preis": 508,
    "rabatt": 0.5919678714859438,
-   "rang": 4951,
+   "rang": 5250,
    "referenz": 1245,
    "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
+  },
+  "B00AZTTTJO": {
+   "geprueft": "2026-12-12T19:14:22+00:00",
+   "grund": "Senkung schon 172 h alt",
+   "kategorie": "Computer & Zubehör",
+   "preis": 4971,
+   "rabatt": 0.4966075949367088,
+   "rang": 7227,
+   "referenz": 9875,
+   "titel": "HP 971XL Magenta Original Druckerpatrone, hohe Reichweite"
   },
   "B00DZFY7OC": {
    "geprueft": "2026-12-12T17:49:12+00:00",
@@ -53,12 +63,12 @@
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
   },
   "B084DSL8GN": {
-   "geprueft": "2026-12-12T08:51:47+00:00",
-   "grund": "Senkung schon 237 h alt",
+   "geprueft": "2026-12-12T19:14:22+00:00",
+   "grund": "Senkung schon 247 h alt",
    "kategorie": "Sport & Freizeit",
    "preis": 650,
    "rabatt": 0.5666666666666667,
-   "rang": 8857,
+   "rang": 6253,
    "referenz": 1500,
    "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
@@ -82,16 +92,6 @@
    "referenz": 1399,
    "titel": "Bosch EXPERT M480 Schleifnetz, 80x133mm, K320, 10-tlg."
   },
-  "B0BL1DTVNM": {
-   "geprueft": "2026-12-12T08:51:47+00:00",
-   "grund": "Senkung schon 178 h alt",
-   "kategorie": "Computer & Zubehör",
-   "preis": 699,
-   "rabatt": 0.48791208791208796,
-   "rang": 6929,
-   "referenz": 1365,
-   "titel": "Konix Magic The Gathering Gaming-Mauspad 32 x 27 cm"
-  },
   "B0DDM25KYZ": {
    "geprueft": "2026-12-12T11:37:26+00:00",
    "grund": "Senkung schon 204 h alt",
@@ -103,12 +103,12 @@
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
   "B0FDN7SY3Q": {
-   "geprueft": "2026-12-12T08:51:47+00:00",
-   "grund": "Senkung schon 337 h alt",
+   "geprueft": "2026-12-12T19:14:22+00:00",
+   "grund": "Senkung schon 347 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 536,
    "rabatt": 0.6182336182336182,
-   "rang": 7411,
+   "rang": 4955,
    "referenz": 1404,
    "titel": "Rosario"
   },
@@ -143,16 +143,16 @@
    "titel": "Garnier Good Spicy Blond 7.33"
   },
   "B0GKPGJZ3J": {
-   "geprueft": "2026-12-12T08:51:47+00:00",
-   "grund": "Senkung schon 191 h alt",
+   "geprueft": "2026-12-12T19:14:22+00:00",
+   "grund": "Senkung schon 201 h alt",
    "kategorie": "Fashion",
    "preis": 650,
    "rabatt": 0.5357142857142857,
-   "rang": 15480,
+   "rang": 16090,
    "referenz": 1400,
    "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
   }
  },
- "produkte": 10550,
- "tokens": 11804
+ "produkte": 11570,
+ "tokens": 12983
 }
