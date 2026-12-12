@@ -1,5 +1,5 @@
 {
- "cursor": 1664,
+ "cursor": 419,
  "datum": "2026-12-12",
  "knapp": {
   "B000NDB55S": {
@@ -73,12 +73,12 @@
    "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
   "B08TSG6RS8": {
-   "geprueft": "2026-12-12T08:51:47+00:00",
-   "grund": "Senkung schon 207 h alt",
+   "geprueft": "2026-12-12T20:39:55+00:00",
+   "grund": "Senkung schon 219 h alt",
    "kategorie": "Games",
    "preis": 1213,
    "rabatt": 0.5220646178092987,
-   "rang": 19904,
+   "rang": 19955,
    "referenz": 2538,
    "titel": "Nacon Ladekabel für Xbox Series Controller"
   },
@@ -153,6 +153,6 @@
    "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
   }
  },
- "produkte": 11570,
- "tokens": 12983
+ "produkte": 12740,
+ "tokens": 14158
 }
