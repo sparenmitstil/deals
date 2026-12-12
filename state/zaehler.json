@@ -1,5 +1,5 @@
 {
- "cursor": 1242,
+ "cursor": 2115,
  "datum": "2026-12-12",
  "knapp": {
   "B002RWK1QW": {
@@ -12,6 +12,16 @@
    "referenz": 1699,
    "titel": "Seramis Pflanz-Granulat für alle Zimmerpflanzen, 15 l"
   },
+  "B00DZFY7OC": {
+   "geprueft": "2026-12-12T07:02:22+00:00",
+   "grund": "Senkung schon 179 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 659,
+   "rabatt": 0.5417246175243393,
+   "rang": 3671,
+   "referenz": 1438,
+   "titel": "Wilckens Vollton- und Abtönfarbe matt, 750 ml, Braun"
+  },
   "B01N6Z6T7H": {
    "geprueft": "2026-12-12T05:32:14+00:00",
    "grund": "Senkung schon 178 h alt",
@@ -22,16 +32,6 @@
    "referenz": 4500,
    "titel": "FALKE Damen Socken No. 3 W SO Wolle Seide einfarbig 1 Paar"
   },
-  "B06ZY3PHHC": {
-   "geprueft": "2026-12-12T05:32:14+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 419,
-   "rabatt": 0.16032064128256518,
-   "rang": 38,
-   "referenz": 499,
-   "titel": "IronMaxx Flavour Drops - Vanilla 50ml"
-  },
   "B07LDFZRRT": {
    "geprueft": "2026-12-12T05:32:14+00:00",
    "grund": "Senkung schon 254 h alt",
@@ -40,6 +40,16 @@
    "rabatt": 0.5644253063928453,
    "rang": 41,
    "referenz": 3019,
+   "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
+  },
+  "B07LDHKSKN": {
+   "geprueft": "2026-12-12T07:02:22+00:00",
+   "grund": "Senkung schon 256 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 1315,
+   "rabatt": 0.5862177470106986,
+   "rang": 42,
+   "referenz": 3178,
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
   },
   "B081NPMBZN": {
@@ -62,6 +72,16 @@
    "referenz": 1199,
    "titel": "DURACELL Optimum AAA Alkaline-Batterien (12 Stück) 1.5V, LR03"
   },
+  "B09ZL9W2MD": {
+   "geprueft": "2026-12-12T07:02:22+00:00",
+   "grund": "Senkung schon 259 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 921,
+   "rabatt": 0.1657608695652174,
+   "rang": 70,
+   "referenz": 1104,
+   "titel": "eneloop, AAA/Micro Ni-MH Akku, 4er-Pack"
+  },
   "B0BG8SB2L5": {
    "geprueft": "2026-12-12T05:32:14+00:00",
    "grund": "Senkung schon 228 h alt",
@@ -81,26 +101,6 @@
    "rang": 3748,
    "referenz": 4409,
    "titel": "Cableguys Shadow Controller Halter & Handy Ständer"
-  },
-  "B0CVS1X3R5": {
-   "geprueft": "2026-12-12T05:32:14+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 1505,
-   "rabatt": 0.09988038277511957,
-   "rang": 6316,
-   "referenz": 1672,
-   "titel": "Tommy Jeans Nora Md Skn Dh4288 Enganliegend"
-  },
-  "B0CVS84G6P": {
-   "geprueft": "2026-12-12T05:32:14+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 2370,
-   "rabatt": 0.0998860615267756,
-   "rang": 7003,
-   "referenz": 2633,
-   "titel": "Tommy Jeans Herren Jeans Hose Ryan Slim Stretch"
   },
   "B0DDM25KYZ": {
    "geprueft": "2026-12-12T05:32:14+00:00",
@@ -122,25 +122,15 @@
    "referenz": 3014,
    "titel": "OtterBox Clear Case mit MagSafe für iPhone 16 Pro, Grackle"
   },
-  "B0FPXFLNR7": {
-   "geprueft": "2026-12-12T05:32:14+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Spielzeug",
-   "preis": 1199,
-   "rabatt": 0.09781790820165537,
-   "rang": 19,
-   "referenz": 1329,
-   "titel": "LEGO Botanicals Schaukelnde Pflanzen 11506"
-  },
-  "B0G35HSSS4": {
-   "geprueft": "2026-12-12T05:32:14+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 2212,
-   "rabatt": 0.09344262295081962,
-   "rang": 2090,
-   "referenz": 2440,
-   "titel": "312 Shaping Slim Breathing Room"
+  "B0G6MLF3DM": {
+   "geprueft": "2026-12-12T07:02:22+00:00",
+   "grund": "Senkung schon 199 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 2416,
+   "rabatt": 0.4629917759502111,
+   "rang": 17626,
+   "referenz": 4499,
+   "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
   },
   "B0GV1RMTT9": {
    "geprueft": "2026-12-12T05:32:14+00:00",
@@ -151,8 +141,18 @@
    "rang": 1761,
    "referenz": 1199,
    "titel": "KPop Demon Hunters Saja Boys Leuchtstab"
+  },
+  "B0HD6R7XTB": {
+   "geprueft": "2026-12-12T07:02:22+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 149,
+   "rabatt": 0.3493449781659389,
+   "rang": 70,
+   "referenz": 229,
+   "titel": "RUF Glitzerglasur Rot – gebrauchsfertig zum Verzieren, 150 g"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 2040,
+ "tokens": 2350
 }
