@@ -1,5 +1,5 @@
 {
- "cursor": 2026,
+ "cursor": 764,
  "datum": "2026-12-12",
  "knapp": {
   "B000NDB55S": {
@@ -13,12 +13,12 @@
    "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
   },
   "B00DZFY7OC": {
-   "geprueft": "2026-12-12T07:02:22+00:00",
-   "grund": "Senkung schon 179 h alt",
+   "geprueft": "2026-12-12T17:49:12+00:00",
+   "grund": "Senkung schon 190 h alt",
    "kategorie": "Baumarkt",
    "preis": 659,
    "rabatt": 0.5417246175243393,
-   "rang": 3671,
+   "rang": 4297,
    "referenz": 1438,
    "titel": "Wilckens Vollton- und Abtönfarbe matt, 750 ml, Braun"
   },
@@ -153,6 +153,6 @@
    "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
   }
  },
- "produkte": 9380,
- "tokens": 10625
+ "produkte": 10550,
+ "tokens": 11804
 }
