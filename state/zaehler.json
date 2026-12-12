@@ -1,5 +1,5 @@
 {
- "cursor": 744,
+ "cursor": 1623,
  "datum": "2026-12-12",
  "knapp": {
   "B000NDB55S": {
@@ -33,8 +33,8 @@
    "titel": "FALKE Damen Socken No. 3 W SO Wolle Seide einfarbig 1 Paar"
   },
   "B07LDFZRRT": {
-   "geprueft": "2026-12-12T05:32:14+00:00",
-   "grund": "Senkung schon 254 h alt",
+   "geprueft": "2026-12-12T10:25:26+00:00",
+   "grund": "Senkung schon 259 h alt",
    "kategorie": "Bürobedarf & Schreibwaren",
    "preis": 1315,
    "rabatt": 0.5644253063928453,
@@ -153,6 +153,6 @@
    "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
   }
  },
- "produkte": 3110,
- "tokens": 3534
+ "produkte": 4130,
+ "tokens": 4718
 }
