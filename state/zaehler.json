@@ -1,7 +1,158 @@
 {
- "cursor": 372,
+ "cursor": 1242,
  "datum": "2026-12-12",
- "knapp": {},
- "produkte": 0,
- "tokens": 0
+ "knapp": {
+  "B002RWK1QW": {
+   "geprueft": "2026-12-12T05:32:14+00:00",
+   "grund": "Senkung schon 1031 h alt",
+   "kategorie": "Garten",
+   "preis": 1399,
+   "rabatt": 0.1765744555620954,
+   "rang": 50,
+   "referenz": 1699,
+   "titel": "Seramis Pflanz-Granulat für alle Zimmerpflanzen, 15 l"
+  },
+  "B01N6Z6T7H": {
+   "geprueft": "2026-12-12T05:32:14+00:00",
+   "grund": "Senkung schon 178 h alt",
+   "kategorie": "Fashion",
+   "preis": 1400,
+   "rabatt": 0.6888888888888889,
+   "rang": 4262,
+   "referenz": 4500,
+   "titel": "FALKE Damen Socken No. 3 W SO Wolle Seide einfarbig 1 Paar"
+  },
+  "B06ZY3PHHC": {
+   "geprueft": "2026-12-12T05:32:14+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 419,
+   "rabatt": 0.16032064128256518,
+   "rang": 38,
+   "referenz": 499,
+   "titel": "IronMaxx Flavour Drops - Vanilla 50ml"
+  },
+  "B07LDFZRRT": {
+   "geprueft": "2026-12-12T05:32:14+00:00",
+   "grund": "Senkung schon 254 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 1315,
+   "rabatt": 0.5644253063928453,
+   "rang": 41,
+   "referenz": 3019,
+   "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
+  },
+  "B081NPMBZN": {
+   "geprueft": "2026-12-12T05:32:14+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 169,
+   "rabatt": 0.2928870292887029,
+   "rang": 48,
+   "referenz": 239,
+   "titel": "Knoppers, gefüllte Waffelschnitten mit Haselnüssen - 8 x 25 g"
+  },
+  "B093C88F2R": {
+   "geprueft": "2026-12-12T05:32:14+00:00",
+   "grund": "Senkung schon 269 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 999,
+   "rabatt": 0.16680567139282731,
+   "rang": 42,
+   "referenz": 1199,
+   "titel": "DURACELL Optimum AAA Alkaline-Batterien (12 Stück) 1.5V, LR03"
+  },
+  "B0BG8SB2L5": {
+   "geprueft": "2026-12-12T05:32:14+00:00",
+   "grund": "Senkung schon 228 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 560,
+   "rabatt": 0.4004282655246253,
+   "rang": 46,
+   "referenz": 934,
+   "titel": "Osram LED Base Classic B 60 Filament Warmweiß 2700 K 5,5 W"
+  },
+  "B0C6XHGBW7": {
+   "geprueft": "2026-12-12T05:32:14+00:00",
+   "grund": "Senkung schon 351 h alt",
+   "kategorie": "Games",
+   "preis": 2999,
+   "rabatt": 0.31980040825584033,
+   "rang": 3748,
+   "referenz": 4409,
+   "titel": "Cableguys Shadow Controller Halter & Handy Ständer"
+  },
+  "B0CVS1X3R5": {
+   "geprueft": "2026-12-12T05:32:14+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 1505,
+   "rabatt": 0.09988038277511957,
+   "rang": 6316,
+   "referenz": 1672,
+   "titel": "Tommy Jeans Nora Md Skn Dh4288 Enganliegend"
+  },
+  "B0CVS84G6P": {
+   "geprueft": "2026-12-12T05:32:14+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 2370,
+   "rabatt": 0.0998860615267756,
+   "rang": 7003,
+   "referenz": 2633,
+   "titel": "Tommy Jeans Herren Jeans Hose Ryan Slim Stretch"
+  },
+  "B0DDM25KYZ": {
+   "geprueft": "2026-12-12T05:32:14+00:00",
+   "grund": "Senkung schon 198 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 1819,
+   "rabatt": 0.5589233753637246,
+   "rang": 5722,
+   "referenz": 4124,
+   "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
+  },
+  "B0FH5XK158": {
+   "geprueft": "2026-12-12T05:32:14+00:00",
+   "grund": "Senkung schon 197 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 1359,
+   "rabatt": 0.5491041804910418,
+   "rang": 15682,
+   "referenz": 3014,
+   "titel": "OtterBox Clear Case mit MagSafe für iPhone 16 Pro, Grackle"
+  },
+  "B0FPXFLNR7": {
+   "geprueft": "2026-12-12T05:32:14+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Spielzeug",
+   "preis": 1199,
+   "rabatt": 0.09781790820165537,
+   "rang": 19,
+   "referenz": 1329,
+   "titel": "LEGO Botanicals Schaukelnde Pflanzen 11506"
+  },
+  "B0G35HSSS4": {
+   "geprueft": "2026-12-12T05:32:14+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 2212,
+   "rabatt": 0.09344262295081962,
+   "rang": 2090,
+   "referenz": 2440,
+   "titel": "312 Shaping Slim Breathing Room"
+  },
+  "B0GV1RMTT9": {
+   "geprueft": "2026-12-12T05:32:14+00:00",
+   "grund": "Senkung schon 187 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 799,
+   "rabatt": 0.33361134278565474,
+   "rang": 1761,
+   "referenz": 1199,
+   "titel": "KPop Demon Hunters Saja Boys Leuchtstab"
+  }
+ },
+ "produkte": 1020,
+ "tokens": 1175
 }
