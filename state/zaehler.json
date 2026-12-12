@@ -1,5 +1,5 @@
 {
- "cursor": 1623,
+ "cursor": 352,
  "datum": "2026-12-12",
  "knapp": {
   "B000NDB55S": {
@@ -23,8 +23,8 @@
    "titel": "Wilckens Vollton- und Abtönfarbe matt, 750 ml, Braun"
   },
   "B01N6Z6T7H": {
-   "geprueft": "2026-12-12T05:32:14+00:00",
-   "grund": "Senkung schon 178 h alt",
+   "geprueft": "2026-12-12T11:37:26+00:00",
+   "grund": "Senkung schon 184 h alt",
    "kategorie": "Fashion",
    "preis": 1400,
    "rabatt": 0.6888888888888889,
@@ -93,12 +93,12 @@
    "titel": "Konix Magic The Gathering Gaming-Mauspad 32 x 27 cm"
   },
   "B0DDM25KYZ": {
-   "geprueft": "2026-12-12T05:32:14+00:00",
-   "grund": "Senkung schon 198 h alt",
+   "geprueft": "2026-12-12T11:37:26+00:00",
+   "grund": "Senkung schon 204 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 1819,
    "rabatt": 0.5589233753637246,
-   "rang": 5722,
+   "rang": 5645,
    "referenz": 4124,
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
@@ -122,6 +122,16 @@
    "referenz": 3014,
    "titel": "OtterBox Clear Case mit MagSafe für iPhone 16 Pro, Grackle"
   },
+  "B0FPMNZ5M6": {
+   "geprueft": "2026-12-12T11:37:26+00:00",
+   "grund": "Senkung schon 196 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 999,
+   "rabatt": 0.6002400960384153,
+   "rang": 5689,
+   "referenz": 2499,
+   "titel": "Blast ... wo die Büffel röhren (Limited Mediabook) Blu-ray:"
+  },
   "B0FXGGG132": {
    "geprueft": "2026-12-12T08:51:47+00:00",
    "grund": "Senkung schon 183 h alt",
@@ -131,16 +141,6 @@
    "rang": 267,
    "referenz": 1940,
    "titel": "Garnier Good Spicy Blond 7.33"
-  },
-  "B0G6MLF3DM": {
-   "geprueft": "2026-12-12T07:02:22+00:00",
-   "grund": "Senkung schon 199 h alt",
-   "kategorie": "Elektronik & Foto",
-   "preis": 2416,
-   "rabatt": 0.4629917759502111,
-   "rang": 17626,
-   "referenz": 4499,
-   "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
   },
   "B0GKPGJZ3J": {
    "geprueft": "2026-12-12T08:51:47+00:00",
@@ -153,6 +153,6 @@
    "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
   }
  },
- "produkte": 4130,
- "tokens": 4718
+ "produkte": 5300,
+ "tokens": 5894
 }
