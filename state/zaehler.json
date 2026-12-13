@@ -1,5 +1,5 @@
 {
- "cursor": 1676,
+ "cursor": 252,
  "datum": "2026-12-13",
  "knapp": {
   "B000NDB55S": {
@@ -11,6 +11,16 @@
    "rang": 5483,
    "referenz": 1245,
    "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
+  },
+  "B00162ZR2W": {
+   "geprueft": "2026-12-13T11:54:48+00:00",
+   "grund": "Senkung schon 175 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 765,
+   "rabatt": 0.6522727272727273,
+   "rang": 15758,
+   "referenz": 2200,
+   "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
   "B00AZTTTJO": {
    "geprueft": "2026-12-13T10:33:02+00:00",
@@ -83,17 +93,17 @@
    "titel": "Konix Magic The Gathering Gaming-Mauspad 32 x 27 cm"
   },
   "B0DDM25KYZ": {
-   "geprueft": "2026-12-13T04:10:58+00:00",
-   "grund": "Senkung schon 221 h alt",
+   "geprueft": "2026-12-13T11:54:48+00:00",
+   "grund": "Senkung schon 228 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 1819,
    "rabatt": 0.5589233753637246,
-   "rang": 5427,
+   "rang": 5399,
    "referenz": 4124,
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
   "B0DFCQ682Y": {
-   "geprueft": "2026-12-13T06:37:11+00:00",
+   "geprueft": "2026-12-13T11:54:48+00:00",
    "grund": "unter 5 €",
    "kategorie": "Haustier",
    "preis": 499,
@@ -141,18 +151,8 @@
    "rang": 12159,
    "referenz": 1400,
    "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
-  },
-  "B0HD6R7XTB": {
-   "geprueft": "2026-12-13T08:47:21+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 149,
-   "rabatt": 0.3493449781659389,
-   "rang": 100,
-   "referenz": 229,
-   "titel": "RUF Glitzerglasur Rot – gebrauchsfertig zum Verzieren, 150 g"
   }
  },
- "produkte": 4130,
- "tokens": 4721
+ "produkte": 5150,
+ "tokens": 5904
 }
