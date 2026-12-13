@@ -1,707 +1,106 @@
 {
- "datum": "2026-12-13",
- "deals": {
-  "B00005AVBH": {
-   "asin": "B00005AVBH",
-   "bild_url": "https://m.media-amazon.com/images/I/81nmC5Jaq4L.jpg",
-   "bullets": [
-    "Einfach zu bedienen",
-    "Langlebiges Produkt",
-    "Vielfältige Funktionen"
-   ],
-   "gefunden": "2026-12-12T20:39:55+00:00",
-   "geprueft": "2026-12-13T11:54:48+00:00",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 972,
-   "preis_eingeplant": 972,
-   "push": true,
-   "rabatt": 0.45485137408861465,
-   "rang": 1800,
-   "referenz": 1783,
-   "slot": "2026-12-13T12:50:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Dinosaure%20FR%20IMPORT%3A%2C%20gerade%20%E2%88%9245%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Dinosaure FR IMPORT:*\n📦 DVD & Blu-ray\n\nVorher: ~17,83 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *9,72 €* (−45 %)\n\n• Einfach zu bedienen\n• Langlebiges Produkt\n• Vielfältige Funktionen\n\n👉 Zum Angebot: https://www.amazon.de/dp/B00005AVBH?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B00005AVBH\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 12:54 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Dinosaure FR IMPORT:"
-  },
-  "B0013EG7BI": {
-   "asin": "B0013EG7BI",
-   "bild_url": "https://m.media-amazon.com/images/I/91zMUgRCq6L.jpg",
-   "bullets": [
-    "PATENTIERTE ORIGINALREZEPTUR: Verspüre Freude und tu deinem Körper etwas Gutes! Die wohlschmeckende Teemischung, ein…",
-    "WOHLSCHMECKENDER TEE: Erlebe einen besonders wohlschmeckenden Tee: Birkenblätter, Schafgarbenkraut, Melissenblätter…",
-    "BIO-QUALITÄT: Alle Zutaten stammen aus kontrolliert biologischem Anbau und sind von Zusatz- & Hilfsstoffen."
-   ],
-   "gefunden": "2026-12-13T08:47:21+00:00",
-   "geprueft": "2026-12-13T18:20:33+00:00",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 576,
-   "preis_eingeplant": 576,
-   "push": true,
-   "rabatt": 0.4402332361516035,
-   "rang": 13303,
-   "referenz": 1029,
-   "slot": "2026-12-13T18:35:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Herbaria%206er%20Tee%20nach%20Eva%20Aschenbrenner%20bio%2040%20Filterbeutel%2C%20gerade%20%E2%88%9244%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Herbaria 6er Tee nach Eva Aschenbrenner bio 40 Filterbeutel*\n📦 Lebensmittel & Getränke\n\nVorher: ~10,29 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *5,76 €* (−44 %)\n\n• PATENTIERTE ORIGINALREZEPTUR: Verspüre Freude und tu deinem Körper etwas Gutes! Die wohlschmeckende Teemischung, ein…\n• WOHLSCHMECKENDER TEE: Erlebe einen besonders wohlschmeckenden Tee: Birkenblätter, Schafgarbenkraut, Melissenblätter…\n• BIO-QUALITÄT: Alle Zutaten stammen aus kontrolliert biologischem Anbau und sind von Zusatz- & Hilfsstoffen.\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0013EG7BI?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0013EG7BI\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 19:20 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Herbaria 6er Tee nach Eva Aschenbrenner bio 40 Filterbeutel"
-  },
-  "B008BFYD0O": {
-   "asin": "B008BFYD0O",
-   "bild_url": "https://m.media-amazon.com/images/I/81rwPIfHJiL.jpg",
-   "bullets": [
-    "Packung Weight: 2.204 lb",
-    "Packung die Größe: 15.4 L x 9.8 H x 10.6 W (cm)",
-    "Farbstoff: Paprikaextrakt"
-   ],
-   "gefunden": "2026-12-12T20:39:55+00:00",
-   "geprueft": "2026-12-13T15:50:22+00:00",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 599,
-   "preis_eingeplant": 599,
-   "push": true,
-   "rabatt": 0.44485634847080635,
-   "rang": 7999,
-   "referenz": 1079,
-   "slot": "2026-12-13T16:40:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20COCK%20-%20Instant%20Tom%20Yum%20Garnele%20Paste%2C%20%281%20X%20900%20GR%29%2C%20gerade%20%E2%88%9244%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*COCK - Instant Tom Yum Garnele Paste, (1 X 900 GR)*\n📦 Lebensmittel & Getränke\n\nVorher: ~10,79 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *5,99 €* (−44 %)\n\n• Packung Weight: 2.204 lb\n• Packung die Größe: 15.4 L x 9.8 H x 10.6 W (cm)\n• Farbstoff: Paprikaextrakt\n\n👉 Zum Angebot: https://www.amazon.de/dp/B008BFYD0O?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B008BFYD0O\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 16:50 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "COCK - Instant Tom Yum Garnele Paste, (1 X 900 GR)"
-  },
-  "B00U8QXOTU": {
-   "asin": "B00U8QXOTU",
-   "bild_url": "https://m.media-amazon.com/images/I/61+arUpkQqL.jpg",
-   "bullets": [
-    "Schräge Spitze – Edelstahl: Ideal zum mühelosen Entfernen selbst kürzester und feinster Haare direkt an der Wurzel.…",
-    "Integriertes LED-Licht: Die integrierte LED-Beleuchtung sorgt für punktgenaue Ausleuchtung der zu enthaarenden Stelle.…",
-    "Rechteckiger Spiegel: Praktisches Format zur exakten Formung der Augenbrauen oder zum schnellen Nachschminken. In…"
-   ],
-   "gefunden": "2026-12-13T11:54:48+00:00",
-   "geprueft": "2026-12-13T11:54:48+00:00",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 1042,
-   "preis_eingeplant": 1042,
-   "push": true,
-   "rabatt": 0.5548910721913711,
-   "rang": 18996,
-   "referenz": 2341,
-   "slot": "2026-12-13T11:50:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Beter%20%E2%80%93%20Pinzette%20f%C3%BCr%20Augenbrauen%20mit%20LED-Licht%2C%20gerade%20%E2%88%9255%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Beter – Pinzette für Augenbrauen mit LED-Licht*\n📦 Drogerie & Körperpflege\n\nVorher: ~23,41 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *10,42 €* (−55 %)\n\n• Schräge Spitze – Edelstahl: Ideal zum mühelosen Entfernen selbst kürzester und feinster Haare direkt an der Wurzel.…\n• Integriertes LED-Licht: Die integrierte LED-Beleuchtung sorgt für punktgenaue Ausleuchtung der zu enthaarenden Stelle.…\n• Rechteckiger Spiegel: Praktisches Format zur exakten Formung der Augenbrauen oder zum schnellen Nachschminken. In…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B00U8QXOTU?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B00U8QXOTU\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 12:54 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Beter – Pinzette für Augenbrauen mit LED-Licht"
-  },
-  "B07B53D3R2": {
-   "asin": "B07B53D3R2",
-   "bild_url": "https://m.media-amazon.com/images/I/61qhWyhE+rL.jpg",
-   "bullets": [
-    "Reinigt das Haar.",
-    "Hilft die Feuchtigkeit für ein gesund aussehendes Haar wiederherzustellen.",
-    "Entwirrt & macht es weich."
-   ],
-   "gefunden": "2026-12-13T19:43:58+00:00",
-   "geprueft": "2026-12-13T19:43:58+00:00",
-   "kategorie": "Kosmetik",
-   "preis": 722,
-   "preis_eingeplant": 722,
-   "push": true,
-   "rabatt": 0.44204018547140644,
-   "rang": 8272,
-   "referenz": 1294,
-   "slot": "2026-12-13T20:00:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Creme%20Of%20Nature%20Pure%20Honey%20Feuchtigkeitsspendendes%20Shampoo%20f%C3%BCr%20trockene%20Haare%2C%20350%20ml%2C%20gerade%20%E2%88%9244%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Creme Of Nature Pure Honey Feuchtigkeitsspendendes Shampoo für trockene Haare, 350 ml*\n📦 Kosmetik\n\nVorher: ~12,94 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *7,22 €* (−44 %)\n\n• Reinigt das Haar.\n• Hilft die Feuchtigkeit für ein gesund aussehendes Haar wiederherzustellen.\n• Entwirrt & macht es weich.\n\n👉 Zum Angebot: https://www.amazon.de/dp/B07B53D3R2?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B07B53D3R2\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 20:43 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Creme Of Nature Pure Honey Feuchtigkeitsspendendes Shampoo für trockene Haare, 350 ml"
-  },
-  "B07F2D1Q29": {
-   "asin": "B07F2D1Q29",
-   "bild_url": "https://m.media-amazon.com/images/I/71gN1j6wwUL.jpg",
-   "bullets": [
-    "SCHMALE PASSFORM: An der Hüfte sowie am Oberschenkel figurbetont, mit spitz zulaufendem Bein. Niedrige Taille.",
-    "BAUMWOLL-TWILL MIT STRETCHANTEIL: Dieser atmungsaktive Twill ist weich gewaschen und hat einen zusätzlichen…",
-    "CARGOHOSE: Diese klassische Cargohose ist eine stilvolle Alternative zu Chinos mit flachem Bund und hat genug Stretch…"
-   ],
-   "gefunden": "2026-12-12T11:37:26+00:00",
-   "geprueft": "2026-12-13T10:33:02+00:00",
-   "kategorie": "Fashion",
-   "preis": 501,
-   "preis_eingeplant": 501,
-   "push": true,
-   "rabatt": 0.5995203836930456,
-   "rang": 11151,
-   "referenz": 1251,
-   "slot": "2026-12-13T11:20:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Amazon%20Essentials%20Herren%20Slim%20Fit%20Stretch%20Cargohose%20Baumwollmischung%2C%20gerade%20%E2%88%9259%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Amazon Essentials Herren Slim Fit Stretch Cargohose Baumwollmischung*\n📦 Fashion\n\nVorher: ~12,51 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *5,01 €* (−59 %)\n\n• SCHMALE PASSFORM: An der Hüfte sowie am Oberschenkel figurbetont, mit spitz zulaufendem Bein. Niedrige Taille.\n• BAUMWOLL-TWILL MIT STRETCHANTEIL: Dieser atmungsaktive Twill ist weich gewaschen und hat einen zusätzlichen…\n• CARGOHOSE: Diese klassische Cargohose ist eine stilvolle Alternative zu Chinos mit flachem Bund und hat genug Stretch…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B07F2D1Q29?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B07F2D1Q29\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 11:33 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Amazon Essentials Herren Slim Fit Stretch Cargohose Baumwollmischung"
-  },
-  "B07JLV8DSL": {
-   "asin": "B07JLV8DSL",
-   "bild_url": "https://m.media-amazon.com/images/I/71cqhEjY-YL.jpg",
-   "bullets": [
-    "SPORTLICHE PASSFORM: Extra viel Platz in der Hüfte und am Oberschenkel für einen athletischen Körperbau. Normale Taille.",
-    "STRETCH TWILL: Es besteht aus Stretch-Baumwolltwill mit einer leichten Waschung für ein leichtes Lebensgefühl.",
-    "KHAKI CHINO STYLING: Diese klassische, khakifarbene Chino-Hose ist ein Muss für jeden Kleiderschrank. Vielseitig genug…"
-   ],
-   "gefunden": "2026-12-12T16:46:51+00:00",
-   "geprueft": "2026-12-13T08:47:21+00:00",
-   "kategorie": "Fashion",
-   "preis": 500,
-   "preis_eingeplant": 500,
-   "push": true,
-   "rabatt": 0.7057092407298411,
-   "rang": 1209,
-   "referenz": 1699,
-   "slot": "2026-12-13T09:00:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Amazon%20Essentials%20Herren%20Chinohose%2C%20Komfortabler%2C%20gerade%20%E2%88%9270%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Amazon Essentials Herren Chinohose, Komfortabler*\n📦 Fashion\n\nVorher: ~16,99 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *5,00 €* (−70 %)\n\n• SPORTLICHE PASSFORM: Extra viel Platz in der Hüfte und am Oberschenkel für einen athletischen Körperbau. Normale Taille.\n• STRETCH TWILL: Es besteht aus Stretch-Baumwolltwill mit einer leichten Waschung für ein leichtes Lebensgefühl.\n• KHAKI CHINO STYLING: Diese klassische, khakifarbene Chino-Hose ist ein Muss für jeden Kleiderschrank. Vielseitig genug…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B07JLV8DSL?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B07JLV8DSL\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 09:47 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Amazon Essentials Herren Chinohose, Komfortabler"
-  },
-  "B07NY5NWPW": {
-   "asin": "B07NY5NWPW",
-   "bild_url": "https://m.media-amazon.com/images/I/71k0Z+VGHnL.jpg",
-   "bullets": [
-    "SPORTLICHE PASSFORM: Extra viel Platz in der Hüfte und am Oberschenkel für einen athletischen Körperbau. Normale Taille.",
-    "STRETCH TWILL: Diese Hose aus leicht gewaschenem Stretch-Baumwolltwill ist ein bequemes Basic für die Alltagsgarderobe.",
-    "EVERYDAY CASUAL: Das klassische, von Jeans inspirierte 5-Pocket-Styling macht sie zu einem vielseitigen Allrounder in…"
-   ],
-   "gefunden": "2026-12-12T16:46:51+00:00",
-   "geprueft": "2026-12-13T08:47:21+00:00",
-   "kategorie": "Fashion",
-   "preis": 579,
-   "preis_eingeplant": 579,
-   "push": true,
-   "rabatt": 0.6469512195121951,
-   "rang": 3617,
-   "referenz": 1640,
-   "slot": "2026-12-13T09:55:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Amazon%20Essentials%20Herren%20Hose%20aus%20Stretch-Twill%20mit%205%20Taschen%20%28erh%C3%A4ltlich%20in%20Big%20%26%20Tall%29%2C%20gerade%20%E2%88%9264%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Amazon Essentials Herren Hose aus Stretch-Twill mit 5 Taschen (erhältlich in Big & Tall)*\n📦 Fashion\n\nVorher: ~16,40 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *5,79 €* (−64 %)\n\n• SPORTLICHE PASSFORM: Extra viel Platz in der Hüfte und am Oberschenkel für einen athletischen Körperbau. Normale Taille.\n• STRETCH TWILL: Diese Hose aus leicht gewaschenem Stretch-Baumwolltwill ist ein bequemes Basic für die Alltagsgarderobe.\n• EVERYDAY CASUAL: Das klassische, von Jeans inspirierte 5-Pocket-Styling macht sie zu einem vielseitigen Allrounder in…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B07NY5NWPW?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B07NY5NWPW\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 09:47 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Amazon Essentials Herren Hose aus Stretch-Twill mit 5 Taschen (erhältlich in Big & Tall)"
-  },
-  "B0847MCLH1": {
-   "asin": "B0847MCLH1",
-   "bild_url": "https://m.media-amazon.com/images/I/41qoswcZpnL.jpg",
-   "bullets": [
-    "INOX: Besteck aus Edelstahl für den Gebrauch im 2. Lebensjahr ab 12 Monaten",
-    "ERGONOMISCH: Abgerundete Form: für den Mund und das Zahnfleisch des Kindes geeignet",
-    "PRAKTISCH: Ausgeklügelte Griffform: Kein Kontakt zwischen Tisch und Essen, wenn das Besteck auf dem Tisch liegt"
-   ],
-   "gefunden": "2026-12-12T19:14:22+00:00",
-   "geprueft": "2026-12-13T13:25:44+00:00",
-   "kategorie": "Baby",
-   "preis": 1800,
-   "preis_eingeplant": 1800,
-   "push": true,
-   "rabatt": 0.4466646172763603,
-   "rang": 14325,
-   "referenz": 3253,
-   "slot": "2026-12-13T14:45:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20B%C3%89ABA%2C%203%20Lernbesteck%20Edelstahl%20F%C3%BCr%20Kinder%2C%20gerade%20%E2%88%9244%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*BÉABA, 3 Lernbesteck Edelstahl Für Kinder*\n📦 Baby\n\nVorher: ~32,53 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *18,00 €* (−44 %)\n\n• INOX: Besteck aus Edelstahl für den Gebrauch im 2. Lebensjahr ab 12 Monaten\n• ERGONOMISCH: Abgerundete Form: für den Mund und das Zahnfleisch des Kindes geeignet\n• PRAKTISCH: Ausgeklügelte Griffform: Kein Kontakt zwischen Tisch und Essen, wenn das Besteck auf dem Tisch liegt\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0847MCLH1?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0847MCLH1\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 14:25 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "BÉABA, 3 Lernbesteck Edelstahl Für Kinder"
-  },
-  "B084W8Y687": {
-   "asin": "B084W8Y687",
-   "bild_url": "https://m.media-amazon.com/images/I/71MVPx2GZ+L.jpg",
-   "bullets": [
-    "ZUVERLÄSSIG FÜR ERSATZTEILE - Internes PC-Netzteil, geeignet zum Austausch defekter oder veralteter Einheiten…",
-    "EINFACHE INSTALLATION - 40 cm lange Kabel, ausgelegt für PCs mit Netzteil in der oberen Gehäuseposition; Schnelle und…",
-    "WICHTIGE ANSCHLÜSSE - Ausgestattet mit 2 SATA-Anschlüssen, 1 x 24-poligem Anschluss, 1 x 12V 4+4-poligem Anschluss und…"
-   ],
-   "gefunden": "2026-12-12T20:39:55+00:00",
-   "geprueft": "2026-12-13T13:25:44+00:00",
-   "kategorie": "Computer & Zubehör",
-   "preis": 1614,
-   "preis_eingeplant": 1614,
-   "push": true,
-   "rabatt": 0.451393609789259,
-   "rang": 8638,
-   "referenz": 2942,
-   "slot": "2026-12-13T14:15:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Tecnoware%20Free%20Silent%20500%20W%20ATX-Netzteil%20mit%20120-mm-L%C3%BCfter%20und%202%20SATA%2C%20gerade%20%E2%88%9245%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Tecnoware Free Silent 500 W ATX-Netzteil mit 120-mm-Lüfter und 2 SATA*\n📦 Computer & Zubehör\n\nVorher: ~29,42 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *16,14 €* (−45 %)\n\n• ZUVERLÄSSIG FÜR ERSATZTEILE - Internes PC-Netzteil, geeignet zum Austausch defekter oder veralteter Einheiten…\n• EINFACHE INSTALLATION - 40 cm lange Kabel, ausgelegt für PCs mit Netzteil in der oberen Gehäuseposition; Schnelle und…\n• WICHTIGE ANSCHLÜSSE - Ausgestattet mit 2 SATA-Anschlüssen, 1 x 24-poligem Anschluss, 1 x 12V 4+4-poligem Anschluss und…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B084W8Y687?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B084W8Y687\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 14:25 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Tecnoware Free Silent 500 W ATX-Netzteil mit 120-mm-Lüfter und 2 SATA"
-  },
-  "B08KGGYVD2": {
-   "asin": "B08KGGYVD2",
-   "bild_url": "https://m.media-amazon.com/images/I/41NhfkXwrPL.jpg",
-   "bullets": [
-    "1 wiederverwendbare Maschinenmatte 30,5 cm x 30,5 cm (12\" x 12\")",
-    "Mit Standardpapier, leichtem Karton, Transparentpapier und mehr verwenden",
-    "Für bestmögliche Haftung und längste Lebensdauer formuliert"
-   ],
-   "gefunden": "2026-12-13T15:50:22+00:00",
-   "geprueft": "2026-12-13T18:20:33+00:00",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 1275,
-   "preis_eingeplant": 1275,
-   "push": true,
-   "rabatt": 0.43931398416886547,
-   "rang": 19551,
-   "referenz": 2274,
-   "slot": "2026-12-13T19:30:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Cricut%20doppeltes%20Falzrad%2C%20Ersatzspitze%2C%20gerade%20%E2%88%9243%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Cricut doppeltes Falzrad, Ersatzspitze*\n📦 Küche, Haushalt & Wohnen\n\nVorher: ~22,74 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *12,75 €* (−43 %)\n\n• 1 wiederverwendbare Maschinenmatte 30,5 cm x 30,5 cm (12\" x 12\")\n• Mit Standardpapier, leichtem Karton, Transparentpapier und mehr verwenden\n• Für bestmögliche Haftung und längste Lebensdauer formuliert\n\n👉 Zum Angebot: https://www.amazon.de/dp/B08KGGYVD2?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B08KGGYVD2\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 19:20 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Cricut doppeltes Falzrad, Ersatzspitze"
-  },
-  "B08MJ4LN9N": {
-   "asin": "B08MJ4LN9N",
-   "bild_url": "https://m.media-amazon.com/images/I/51ryb+TSIrL.jpg",
-   "bullets": [
-    "Die hochpigmentierte Multitasking-CC Creme mit LSF 50+ deckt Unreinheiten und dunkle Schatten zuverlässig ab, ohne…",
-    "Die dermatologisch getestete CC Creme wirkt porenverfeinernd und feuchtigkeitsspendend. Das deckende Make Up lässt die…",
-    "Trage 1-2 Pumpstöße auf die gereinigte Haut auf. Beginne in der Gesichtsmitte bei Nase, Mund und Stirn. Verblende die…"
-   ],
-   "gefunden": "2026-12-13T08:47:21+00:00",
-   "geprueft": "2026-12-13T18:20:33+00:00",
-   "kategorie": "Kosmetik",
-   "preis": 1475,
-   "preis_eingeplant": 1475,
-   "push": true,
-   "rabatt": 0.43980250664641096,
-   "rang": 631,
-   "referenz": 2633,
-   "slot": "2026-12-13T19:00:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20IT%20Cosmetics%20Your%20Skin%20But%20Better%20CC%20Cream%20LSF%2050%2B%2C%2032ml%2C%20Fair%20Beige%2C%20gerade%20%E2%88%9243%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*IT Cosmetics Your Skin But Better CC Cream LSF 50+, 32ml, Fair Beige*\n🏆 Bestseller Nr. 631 in Kosmetik\n\nVorher: ~26,33 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *14,75 €* (−43 %)\n\n• Die hochpigmentierte Multitasking-CC Creme mit LSF 50+ deckt Unreinheiten und dunkle Schatten zuverlässig ab, ohne…\n• Die dermatologisch getestete CC Creme wirkt porenverfeinernd und feuchtigkeitsspendend. Das deckende Make Up lässt die…\n• Trage 1-2 Pumpstöße auf die gereinigte Haut auf. Beginne in der Gesichtsmitte bei Nase, Mund und Stirn. Verblende die…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B08MJ4LN9N?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B08MJ4LN9N\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 19:20 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "IT Cosmetics Your Skin But Better CC Cream LSF 50+, 32ml, Fair Beige"
-  },
-  "B08T7P2KPT": {
-   "asin": "B08T7P2KPT",
-   "bild_url": "https://m.media-amazon.com/images/I/91bRfPfi2VL.jpg",
-   "bullets": [
-    "REGULAR FIT: Enge, aber bequeme Passform mit guter Bewegungsfreiheit",
-    "KUSCHELIGER PULLOVER: Superweiches, kuscheliges Pullovergarn sorgt für ultimative Wärme und Komfort",
-    "UNVERZICHTBARER PULLOVER MIT RUNDHALSAUSSCHNITT: Ein modernes, klassisches Kleidungsstück für den Lagenlook, das sich…"
-   ],
-   "gefunden": "2026-12-13T04:10:58+00:00",
-   "geprueft": "2026-12-13T10:33:02+00:00",
-   "kategorie": "Fashion",
-   "preis": 950,
-   "preis_eingeplant": 950,
-   "push": true,
-   "rabatt": 0.602510460251046,
-   "rang": 17508,
-   "referenz": 2390,
-   "slot": "2026-12-13T10:55:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Amazon%20Essentials%20Damen-Pullover%2C%20Klassische%20Passform%2C%20gerade%20%E2%88%9260%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Amazon Essentials Damen-Pullover, Klassische Passform*\n📦 Fashion\n\nVorher: ~23,90 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *9,50 €* (−60 %)\n\n• REGULAR FIT: Enge, aber bequeme Passform mit guter Bewegungsfreiheit\n• KUSCHELIGER PULLOVER: Superweiches, kuscheliges Pullovergarn sorgt für ultimative Wärme und Komfort\n• UNVERZICHTBARER PULLOVER MIT RUNDHALSAUSSCHNITT: Ein modernes, klassisches Kleidungsstück für den Lagenlook, das sich…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B08T7P2KPT?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B08T7P2KPT\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 11:33 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Amazon Essentials Damen-Pullover, Klassische Passform"
-  },
-  "B09CQ583Y1": {
-   "asin": "B09CQ583Y1",
-   "bild_url": "https://m.media-amazon.com/images/I/71TbjNnxCOL.jpg",
-   "bullets": [
-    "Die weltweit erste wiederwendbare Schwimmwindel mit Silberfutter Die Windel mit Doppelschichtsystem ist in…",
-    "Die Happy Nappy DUO bietet den ultimativen Auslaufschutz. Sie sorgt zuverlässig dafür, dass die Flüssigkeit in der…",
-    "Die Happy Nappy Duo aus superweichem Neopren und reinstem Lycra ist sanft zur Haut Ihres Babys und trägt dazu bei…"
-   ],
-   "gefunden": "2026-12-12T20:39:55+00:00",
-   "geprueft": "2026-12-13T17:13:58+00:00",
-   "kategorie": "Baby",
-   "preis": 1450,
-   "preis_eingeplant": 1450,
-   "push": true,
-   "rabatt": 0.4423076923076923,
-   "rang": 6949,
-   "referenz": 2600,
-   "slot": "2026-12-13T18:05:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Splash%20About%20Happy%20Nappy%20Duo%20Schwimmwindel%20%280-3%20monate%2C%20Up%20In%20The%20Air%29%2C%20gerade%20%E2%88%9244%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Splash About Happy Nappy Duo Schwimmwindel (0-3 monate, Up In The Air)*\n📦 Baby\n\nVorher: ~26,00 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *14,50 €* (−44 %)\n\n• Die weltweit erste wiederwendbare Schwimmwindel mit Silberfutter Die Windel mit Doppelschichtsystem ist in…\n• Die Happy Nappy DUO bietet den ultimativen Auslaufschutz. Sie sorgt zuverlässig dafür, dass die Flüssigkeit in der…\n• Die Happy Nappy Duo aus superweichem Neopren und reinstem Lycra ist sanft zur Haut Ihres Babys und trägt dazu bei…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B09CQ583Y1?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B09CQ583Y1\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 18:13 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Splash About Happy Nappy Duo Schwimmwindel (0-3 monate, Up In The Air)"
-  },
-  "B09TPMZDBT": {
-   "asin": "B09TPMZDBT",
-   "bild_url": "https://m.media-amazon.com/images/I/81TY9g7KsNL.jpg",
-   "bullets": [
-    "SCHMALE PASSFORM: Schmale Passform an Schultern, Brust und Taille.",
-    "KLASSISCHES T-SHIRT: Das klassische T-Shirt mit Rundhalsausschnitt und kurzen Ärmeln ist ein unverzichtbares Basic in…",
-    "DETAILS: Gerippte Halsabschlüsse, ein gedrucktes Etikett für mehr Komfort, langlebige Doppelnähte und ein weiches…"
-   ],
-   "gefunden": "2026-12-12T11:37:26+00:00",
-   "geprueft": "2026-12-13T10:33:02+00:00",
-   "kategorie": "Fashion",
-   "preis": 531,
-   "preis_eingeplant": 531,
-   "push": true,
-   "rabatt": 0.6143790849673203,
-   "rang": 2010,
-   "referenz": 1377,
-   "slot": "2026-12-13T10:25:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Amazon%20Essentials%20Herren%20Kurzarm-T-Shirt%20aus%20Baumwolle%20mit%20Rundhalsausschnitt%2C%20gerade%20%E2%88%9261%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Amazon Essentials Herren Kurzarm-T-Shirt aus Baumwolle mit Rundhalsausschnitt*\n📦 Fashion\n\nVorher: ~13,77 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *5,31 €* (−61 %)\n\n• SCHMALE PASSFORM: Schmale Passform an Schultern, Brust und Taille.\n• KLASSISCHES T-SHIRT: Das klassische T-Shirt mit Rundhalsausschnitt und kurzen Ärmeln ist ein unverzichtbares Basic in…\n• DETAILS: Gerippte Halsabschlüsse, ein gedrucktes Etikett für mehr Komfort, langlebige Doppelnähte und ein weiches…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B09TPMZDBT?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B09TPMZDBT\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 11:33 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Amazon Essentials Herren Kurzarm-T-Shirt aus Baumwolle mit Rundhalsausschnitt"
-  },
-  "B0B8HY63WY": {
-   "asin": "B0B8HY63WY",
-   "bild_url": "https://m.media-amazon.com/images/I/71v5rCNBoSL.jpg",
-   "bullets": [
-    "PLA PRO mit ausgezeichneter Kombination aus Schlagfestigkeit und Steifigkeit – Polymaker PolyLite PLA PRO ist ein…",
-    "Kartonspule: Polymaker PolyLite 1,75 mm PLA PRO 3D-Druckfilament, Goldspule und Box werden in vollständig recyceltem…",
-    "Internationale Produkte haben separate Bedingungen, werden aus dem Ausland verkauft und können von lokalen Produkten…"
-   ],
-   "gefunden": "2026-12-13T08:47:21+00:00",
-   "geprueft": "2026-12-13T13:25:44+00:00",
-   "kategorie": "Gewerbe, Industrie & Wissenschaft",
-   "preis": 2704,
-   "preis_eingeplant": 2704,
-   "push": true,
-   "rabatt": 0.45461879790238,
-   "rang": 17528,
-   "referenz": 4958,
-   "slot": "2026-12-13T13:45:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Polymaker%20PLA%20PRO%20Filament%201%2C75%20mm%20Gold%2C%20gerade%20%E2%88%9245%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Polymaker PLA PRO Filament 1,75 mm Gold*\n📦 Gewerbe, Industrie & Wissenschaft\n\nVorher: ~49,58 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *27,04 €* (−45 %)\n\n• PLA PRO mit ausgezeichneter Kombination aus Schlagfestigkeit und Steifigkeit – Polymaker PolyLite PLA PRO ist ein…\n• Kartonspule: Polymaker PolyLite 1,75 mm PLA PRO 3D-Druckfilament, Goldspule und Box werden in vollständig recyceltem…\n• Internationale Produkte haben separate Bedingungen, werden aus dem Ausland verkauft und können von lokalen Produkten…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0B8HY63WY?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0B8HY63WY\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 14:25 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Polymaker PLA PRO Filament 1,75 mm Gold"
-  },
-  "B0D425D9F5": {
-   "asin": "B0D425D9F5",
-   "bild_url": "https://m.media-amazon.com/images/I/61MKSkpqt9L.jpg",
-   "bullets": [
-    "Technisches und leichtes Eisgerät mit ausgewogenem Schlagverhalten für große Alpinrouten im Hochgebirge Serienmäßig…",
-    "Abnehmbare X-Weight-Gewichte, serienmäßig an der Haue angebracht, für beste Leistung im Eis",
-    "X-Protector Evo Hauen-Cover zum Schutz der Haue und zum Schutz vor Beschädigungen beim Transport"
-   ],
-   "gefunden": "2026-12-13T13:25:44+00:00",
-   "geprueft": "2026-12-13T17:13:58+00:00",
-   "kategorie": "Sport & Freizeit",
-   "preis": 5599,
-   "preis_eingeplant": 5599,
-   "push": true,
-   "rabatt": 0.44305182532577336,
-   "rang": 18965,
-   "referenz": 10053,
-   "slot": "2026-12-13T17:35:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20C.A.M.P.%20-%20Eispickel%20-%20Zenith%20-%2050%20cm%2C%20hellblau%2C%20gerade%20%E2%88%9244%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*C.A.M.P. - Eispickel - Zenith - 50 cm, hellblau*\n📦 Sport & Freizeit\n\nVorher: ~100,53 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *55,99 €* (−44 %)\n\n• Technisches und leichtes Eisgerät mit ausgewogenem Schlagverhalten für große Alpinrouten im Hochgebirge Serienmäßig…\n• Abnehmbare X-Weight-Gewichte, serienmäßig an der Haue angebracht, für beste Leistung im Eis\n• X-Protector Evo Hauen-Cover zum Schutz der Haue und zum Schutz vor Beschädigungen beim Transport\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0D425D9F5?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0D425D9F5\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 18:13 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "C.A.M.P. - Eispickel - Zenith - 50 cm, hellblau"
-  },
-  "B0DFHGDMPY": {
-   "asin": "B0DFHGDMPY",
-   "bild_url": "https://m.media-amazon.com/images/I/81ke3wsPYNL.jpg",
-   "bullets": [
-    "Snack: Jeder Snackle hat seinen lizenzierten Lieblingssnack dabei. Was ist dein Lieblingssnack?",
-    "Superweicher Plüsch: Unsere 13 cm großen Snackles haben die perfekte Größe und bestehen aus weichem Plüsch, der sich…",
-    "Schnapp sie dir alle: Entdecke deinen Lieblings-Snackle!"
-   ],
-   "gefunden": "2026-12-13T15:50:22+00:00",
-   "geprueft": "2026-12-13T15:50:22+00:00",
-   "kategorie": "Spielzeug",
-   "preis": 799,
-   "preis_eingeplant": 799,
-   "push": true,
-   "rabatt": 0.47606557377049186,
-   "rang": 19964,
-   "referenz": 1525,
-   "slot": "2026-12-13T16:10:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Snackles%20Serie%202%2013%20cm%20ZURU%20Kuschelig-weiches%2C%20gerade%20%E2%88%9247%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Snackles Serie 2 13 cm ZURU Kuschelig-weiches*\n📦 Spielzeug\n\nVorher: ~15,25 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *7,99 €* (−47 %)\n\n• Snack: Jeder Snackle hat seinen lizenzierten Lieblingssnack dabei. Was ist dein Lieblingssnack?\n• Superweicher Plüsch: Unsere 13 cm großen Snackles haben die perfekte Größe und bestehen aus weichem Plüsch, der sich…\n• Schnapp sie dir alle: Entdecke deinen Lieblings-Snackle!\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0DFHGDMPY?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0DFHGDMPY\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 16:50 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Snackles Serie 2 13 cm ZURU Kuschelig-weiches"
-  },
-  "B0DSWC8VBZ": {
-   "asin": "B0DSWC8VBZ",
-   "bild_url": "https://m.media-amazon.com/images/I/71nM-E-2-UL.jpg",
-   "bullets": [
-    "VERSATILE & UNIQUE: “Hi, I'm Kono and I love sharing!“Kono delights as a cute panda cuddly toy in a fluffy popcorn…",
-    "PERFECT FOR EVERY DAY: Thanks to the practical loop, Kono is a stylish accessory for keys, bags and more — your lucky…",
-    "MYMOCHI: A piece of Kawaii culture! The mymochi Yummy! Edition enchants with Pibu, Moona, Dozz, Tiggy, Tschieps and…"
-   ],
-   "gefunden": "2026-12-13T06:37:11+00:00",
-   "geprueft": "2026-12-13T11:54:48+00:00",
-   "kategorie": "Spielzeug",
-   "preis": 889,
-   "preis_eingeplant": 889,
-   "push": true,
-   "rabatt": 0.4720902612826603,
-   "rang": 4399,
-   "referenz": 1684,
-   "slot": "2026-12-13T12:20:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20NICI%20Kuscheltier%20Panda%20Kono%208cm%20mit%20Schokolade%20%26%20Popcornkost%C3%BCm%20in%20Geschenkbox%2C%20gerade%20%E2%88%9247%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*NICI Kuscheltier Panda Kono 8cm mit Schokolade & Popcornkostüm in Geschenkbox*\n📦 Spielzeug\n\nVorher: ~16,84 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *8,89 €* (−47 %)\n\n• VERSATILE & UNIQUE: “Hi, I'm Kono and I love sharing!“Kono delights as a cute panda cuddly toy in a fluffy popcorn…\n• PERFECT FOR EVERY DAY: Thanks to the practical loop, Kono is a stylish accessory for keys, bags and more — your lucky…\n• MYMOCHI: A piece of Kawaii culture! The mymochi Yummy! Edition enchants with Pibu, Moona, Dozz, Tiggy, Tschieps and…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0DSWC8VBZ?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0DSWC8VBZ\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 12:54 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "NICI Kuscheltier Panda Kono 8cm mit Schokolade & Popcornkostüm in Geschenkbox"
-  },
-  "B0FF5DV4FV": {
-   "asin": "B0FF5DV4FV",
-   "bild_url": "https://m.media-amazon.com/images/I/71IZ6TYEz0L.jpg",
-   "bullets": [
-    "RELAXED FIT: Bequeme lockere Passform an Schultern, Brust und Taille",
-    "GEBÜRSTETE WOLLMISCHUNG: Weiches, gebürstetes Melton, das sich luxuriös und edel anfühlt",
-    "LANGER ÜBERZIEHER: Der moderne Mantel aus Wollmischung verleiht jedem Look Wärme und Eleganz"
-   ],
-   "gefunden": "2026-12-13T04:10:58+00:00",
-   "geprueft": "2026-12-13T08:47:21+00:00",
-   "kategorie": "Fashion",
-   "preis": 1418,
-   "preis_eingeplant": 1418,
-   "push": true,
-   "rabatt": 0.6722145168747111,
-   "rang": 15470,
-   "referenz": 4326,
-   "slot": "2026-12-13T09:25:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Amazon%20Essentials%20Herren%20Relaxed-Fit%20Zweireihiger%20Langer%20Mantel%20Aus%20Wollmischung%2C%20gerade%20%E2%88%9267%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Amazon Essentials Herren Relaxed-Fit Zweireihiger Langer Mantel Aus Wollmischung*\n📦 Fashion\n\nVorher: ~43,26 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *14,18 €* (−67 %)\n\n• RELAXED FIT: Bequeme lockere Passform an Schultern, Brust und Taille\n• GEBÜRSTETE WOLLMISCHUNG: Weiches, gebürstetes Melton, das sich luxuriös und edel anfühlt\n• LANGER ÜBERZIEHER: Der moderne Mantel aus Wollmischung verleiht jedem Look Wärme und Eleganz\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0FF5DV4FV?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0FF5DV4FV\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 09:47 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Amazon Essentials Herren Relaxed-Fit Zweireihiger Langer Mantel Aus Wollmischung"
-  },
-  "B0FYGJPGHY": {
-   "asin": "B0FYGJPGHY",
-   "bild_url": "https://m.media-amazon.com/images/I/81VGpSLlJ9L.jpg",
-   "bullets": [
-    "Perfekte Organisation – Das Scooli Tripledecker-Mäppchen bietet drei großzügige Fächer, die ideal für Schule und…",
-    "Ergonomisch geformt - Das Tripledecker Design passt sich optimal an die Ergonomie kleiner Hände an. Einfaches Öffnen…",
-    "Komplettes Zubehör – Enthält 21 Buntstifte, 2 Bleistifte, Lineal (17 cm), Geodreieck, Radierer, Spitzer, 2…"
-   ],
-   "gefunden": "2026-12-13T13:25:44+00:00",
-   "geprueft": "2026-12-13T13:25:44+00:00",
-   "kategorie": "Spielzeug",
-   "preis": 1399,
-   "preis_eingeplant": 1399,
-   "push": true,
-   "rabatt": 0.5110101363159734,
-   "rang": 10744,
-   "referenz": 2861,
-   "slot": "2026-12-13T13:15:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Tripledecker%20Federm%C3%A4ppchen%20Soccer%20Champ%2C%20gerade%20%E2%88%9251%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Tripledecker Federmäppchen Soccer Champ*\n📦 Spielzeug\n\nVorher: ~28,61 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *13,99 €* (−51 %)\n\n• Perfekte Organisation – Das Scooli Tripledecker-Mäppchen bietet drei großzügige Fächer, die ideal für Schule und…\n• Ergonomisch geformt - Das Tripledecker Design passt sich optimal an die Ergonomie kleiner Hände an. Einfaches Öffnen…\n• Komplettes Zubehör – Enthält 21 Buntstifte, 2 Bleistifte, Lineal (17 cm), Geodreieck, Radierer, Spitzer, 2…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0FYGJPGHY?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0FYGJPGHY\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 14:25 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Tripledecker Federmäppchen Soccer Champ"
-  },
-  "B0G1HLN13Y": {
-   "asin": "B0G1HLN13Y",
-   "bild_url": "https://m.media-amazon.com/images/I/81zQJVXcDBL.jpg",
-   "bullets": [
-    "Schützt Ihr Sofa – Lenkt das Kratzverhalten gezielt um: Kratzen ist Instinkt – zerstörte Möbel nicht. Unsere Sisal…",
-    "Dicht Gewebter Natursisal – Für intensive Nutzung gemacht: Gefertigt aus hochwertigem, dicht gewebtem Sisal mit…",
-    "Rutschfest & Selbstklebend – Stabil statt ständig verrutscht: Dank rutschfester Unterseite und starkem Klettsystem…"
-   ],
-   "gefunden": "2026-12-12T20:39:55+00:00",
-   "geprueft": "2026-12-13T19:43:58+00:00",
-   "kategorie": "Haustier",
-   "preis": 1372,
-   "preis_eingeplant": 1372,
-   "push": true,
-   "rabatt": 0.4381654381654382,
-   "rang": 10456,
-   "referenz": 2442,
-   "slot": "2026-12-13T20:30:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Gimars%202er%20Set%20Sisal%20Kratzmatte%20Katze%2060x40cm%2C%20gerade%20%E2%88%9243%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Gimars 2er Set Sisal Kratzmatte Katze 60x40cm*\n📦 Haustier\n\nVorher: ~24,42 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *13,72 €* (−43 %)\n\n• Schützt Ihr Sofa – Lenkt das Kratzverhalten gezielt um: Kratzen ist Instinkt – zerstörte Möbel nicht. Unsere Sisal…\n• Dicht Gewebter Natursisal – Für intensive Nutzung gemacht: Gefertigt aus hochwertigem, dicht gewebtem Sisal mit…\n• Rutschfest & Selbstklebend – Stabil statt ständig verrutscht: Dank rutschfester Unterseite und starkem Klettsystem…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0G1HLN13Y?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0G1HLN13Y\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 20:43 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Gimars 2er Set Sisal Kratzmatte Katze 60x40cm"
-  },
-  "B0GDRRJGLB": {
-   "asin": "B0GDRRJGLB",
-   "bild_url": "https://m.media-amazon.com/images/I/51m3mGyqM7L.jpg",
-   "bullets": [
-    "Moderner Typ-C-Anschluss – Wendbares Design für einfaches Einstecken und nahtlose Kompatibilität mit neuesten Laptops…",
-    "10× schneller als USB 2.0 – Blitzschnelle Übertragungen für Fotos, 4K-Videos, Musik und mehr.",
-    "Hochgeschwindigkeitsleistung – Lesegeschwindigkeiten von bis zu 150 MB/s für sofortigen Zugriff und schnelle Freigabe."
-   ],
-   "gefunden": "2026-12-12T19:14:22+00:00",
-   "geprueft": "2026-12-13T14:45:19+00:00",
-   "kategorie": "Computer & Zubehör",
-   "preis": 1095,
-   "preis_eingeplant": 1095,
-   "push": true,
-   "rabatt": 0.4486404833836858,
-   "rang": 11154,
-   "referenz": 1986,
-   "slot": "2026-12-13T15:40:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Integral%20128GB%20Neon%20Pink%20USB%202.0%20Flash-Laufwerk%2C%20gerade%20%E2%88%9244%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Integral 128GB Neon Pink USB 2.0 Flash-Laufwerk*\n📦 Computer & Zubehör\n\nVorher: ~19,86 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *10,95 €* (−44 %)\n\n• Moderner Typ-C-Anschluss – Wendbares Design für einfaches Einstecken und nahtlose Kompatibilität mit neuesten Laptops…\n• 10× schneller als USB 2.0 – Blitzschnelle Übertragungen für Fotos, 4K-Videos, Musik und mehr.\n• Hochgeschwindigkeitsleistung – Lesegeschwindigkeiten von bis zu 150 MB/s für sofortigen Zugriff und schnelle Freigabe.\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0GDRRJGLB?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0GDRRJGLB\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 15:45 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Integral 128GB Neon Pink USB 2.0 Flash-Laufwerk"
-  },
-  "B0GYS2T8RM": {
-   "asin": "B0GYS2T8RM",
-   "bild_url": "https://m.media-amazon.com/images/I/61QMHClz9YL.jpg",
-   "bullets": [
-    "Streifenfrei in einem Zug: die weiche Gummilippe nimmt Wassertropfen von Glas, Fliesen und Spiegeln auf, ohne…",
-    "Sicherer Griff auch mit nassen Händen: der gummierte Softgriff liegt rutschfest in der Hand und macht das Abziehen…",
-    "Hängt griffbereit und trocknet ab: die Schlaufe am Griffende passt an Haken, Duschstange oder Duschkorb, der Abzieher…"
-   ],
-   "gefunden": "2026-12-13T14:45:19+00:00",
-   "geprueft": "2026-12-13T14:45:19+00:00",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 699,
-   "preis_eingeplant": 699,
-   "push": true,
-   "rabatt": 0.4513343799058085,
-   "rang": 3742,
-   "referenz": 1274,
-   "slot": "2026-12-13T15:10:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Vileda%20Duschabzieher%2025%2C5%20cm%20mit%20Aufh%C3%A4ngung%2C%20streifenfrei%2C%20gerade%20%E2%88%9245%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Vileda Duschabzieher 25,5 cm mit Aufhängung, streifenfrei*\n📦 Küche, Haushalt & Wohnen\n\nVorher: ~12,74 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *6,99 €* (−45 %)\n\n• Streifenfrei in einem Zug: die weiche Gummilippe nimmt Wassertropfen von Glas, Fliesen und Spiegeln auf, ohne…\n• Sicherer Griff auch mit nassen Händen: der gummierte Softgriff liegt rutschfest in der Hand und macht das Abziehen…\n• Hängt griffbereit und trocknet ab: die Schlaufe am Griffende passt an Haken, Duschstange oder Duschkorb, der Abzieher…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0GYS2T8RM?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0GYS2T8RM\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 15:45 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Vileda Duschabzieher 25,5 cm mit Aufhängung, streifenfrei"
-  },
-  "B0HC6DPSCB": {
-   "asin": "B0HC6DPSCB",
-   "bild_url": "https://m.media-amazon.com/images/I/71OG8AGK1NL.jpg",
-   "bullets": [
-    "Einfaches & präzises Trimmen: Der Braun Barttrimmer Series 3 bietet 100 % Kontrolle beim Styling auf Knopfdruck",
-    "Überzeugende Ergebnisse bei jedem Zug: Die ultrascharfe Klinge erfasst mühelos selbst die anspruchsvollsten Haare und…",
-    "Mühelose Stylingkontrolle: Dank des Präzisionsrads mit 40 Längeneinstellungen in präzisen 0,5-mm-Schritten bei jedem…"
-   ],
-   "gefunden": "2026-12-13T10:33:02+00:00",
-   "geprueft": "2026-12-13T15:50:22+00:00",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 2499,
-   "preis_eingeplant": 2499,
-   "push": true,
-   "rabatt": 0.44454323182929545,
-   "rang": 1319,
-   "referenz": 4499,
-   "slot": "2026-12-13T17:05:00+00:00",
-   "status": "offen",
-   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Braun%20Barttrimmer%20Series%203%2C%20Bartschneider%20Herren%2C%20BT3535%2C%20Grau%2C%20gerade%20%E2%88%9244%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Braun Barttrimmer Series 3, Bartschneider Herren, BT3535, Grau*\n📦 Drogerie & Körperpflege\n\nVorher: ~44,99 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *24,99 €* (−44 %)\n\n• Einfaches & präzises Trimmen: Der Braun Barttrimmer Series 3 bietet 100 % Kontrolle beim Styling auf Knopfdruck\n• Überzeugende Ergebnisse bei jedem Zug: Die ultrascharfe Klinge erfasst mühelos selbst die anspruchsvollsten Haare und…\n• Mühelose Stylingkontrolle: Dank des Präzisionsrads mit 40 Längeneinstellungen in präzisen 0,5-mm-Schritten bei jedem…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0HC6DPSCB?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0HC6DPSCB\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 13.12.2026, 16:50 Uhr, kann sich inzwischen geändert haben._",
-   "tg": true,
-   "titel": "Braun Barttrimmer Series 3, Bartschneider Herren, BT3535, Grau"
-  }
- },
+ "datum": "2026-12-14",
+ "deals": {},
  "slots": [
   {
-   "asin": "B07JLV8DSL",
-   "zeit": "2026-12-13T09:00:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T09:00:00+00:00"
   },
   {
-   "asin": "B0FF5DV4FV",
-   "zeit": "2026-12-13T09:25:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T09:25:00+00:00"
   },
   {
-   "asin": "B07NY5NWPW",
-   "zeit": "2026-12-13T09:55:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T09:55:00+00:00"
   },
   {
-   "asin": "B09TPMZDBT",
-   "zeit": "2026-12-13T10:25:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T10:25:00+00:00"
   },
   {
-   "asin": "B08T7P2KPT",
-   "zeit": "2026-12-13T10:55:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T10:55:00+00:00"
   },
   {
-   "asin": "B07F2D1Q29",
-   "zeit": "2026-12-13T11:20:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T11:20:00+00:00"
   },
   {
-   "asin": "B00U8QXOTU",
-   "zeit": "2026-12-13T11:50:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T11:50:00+00:00"
   },
   {
-   "asin": "B0DSWC8VBZ",
-   "zeit": "2026-12-13T12:20:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T12:20:00+00:00"
   },
   {
-   "asin": "B00005AVBH",
-   "zeit": "2026-12-13T12:50:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T12:50:00+00:00"
   },
   {
-   "asin": "B0FYGJPGHY",
-   "zeit": "2026-12-13T13:15:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T13:15:00+00:00"
   },
   {
-   "asin": "B0B8HY63WY",
-   "zeit": "2026-12-13T13:45:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T13:45:00+00:00"
   },
   {
-   "asin": "B084W8Y687",
-   "zeit": "2026-12-13T14:15:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T14:15:00+00:00"
   },
   {
-   "asin": "B0847MCLH1",
-   "zeit": "2026-12-13T14:45:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T14:45:00+00:00"
   },
   {
-   "asin": "B0GYS2T8RM",
-   "zeit": "2026-12-13T15:10:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T15:10:00+00:00"
   },
   {
-   "asin": "B0GDRRJGLB",
-   "zeit": "2026-12-13T15:40:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T15:40:00+00:00"
   },
   {
-   "asin": "B0DFHGDMPY",
-   "zeit": "2026-12-13T16:10:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T16:10:00+00:00"
   },
   {
-   "asin": "B008BFYD0O",
-   "zeit": "2026-12-13T16:40:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T16:40:00+00:00"
   },
   {
-   "asin": "B0HC6DPSCB",
-   "zeit": "2026-12-13T17:05:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T17:05:00+00:00"
   },
   {
-   "asin": "B0D425D9F5",
-   "zeit": "2026-12-13T17:35:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T17:35:00+00:00"
   },
   {
-   "asin": "B09CQ583Y1",
-   "zeit": "2026-12-13T18:05:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T18:05:00+00:00"
   },
   {
-   "asin": "B0013EG7BI",
-   "zeit": "2026-12-13T18:35:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T18:35:00+00:00"
   },
   {
-   "asin": "B08MJ4LN9N",
-   "zeit": "2026-12-13T19:00:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T19:00:00+00:00"
   },
   {
-   "asin": "B08KGGYVD2",
-   "zeit": "2026-12-13T19:30:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T19:30:00+00:00"
   },
   {
-   "asin": "B07B53D3R2",
-   "zeit": "2026-12-13T20:00:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T20:00:00+00:00"
   },
   {
-   "asin": "B0G1HLN13Y",
-   "zeit": "2026-12-13T20:30:00+00:00"
+   "asin": null,
+   "zeit": "2026-12-14T20:30:00+00:00"
   }
  ]
 }
