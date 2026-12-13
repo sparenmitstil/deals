@@ -1,5 +1,5 @@
 {
- "cursor": 1126,
+ "cursor": 2103,
  "datum": "2026-12-13",
  "knapp": {
   "B000NDB55S": {
@@ -42,15 +42,15 @@
    "referenz": 1438,
    "titel": "Wilckens Vollton- und Abtönfarbe matt, 750 ml, Braun"
   },
-  "B07J58WZCW": {
-   "geprueft": "2026-12-13T08:47:21+00:00",
-   "grund": "Senkung schon 225 h alt",
-   "kategorie": "Kosmetik",
-   "preis": 1530,
-   "rabatt": 0.35443037974683544,
-   "rang": 6932,
-   "referenz": 2370,
-   "titel": "NIVEA MEN Black & White Invisible Original Spray 6 x 150 ml…"
+  "B07LDGCJDX": {
+   "geprueft": "2026-12-13T14:45:19+00:00",
+   "grund": "Senkung schon 287 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 1315,
+   "rabatt": 0.4658813972380179,
+   "rang": 57,
+   "referenz": 2462,
+   "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10 Stück/Navy…"
   },
   "B07LDHKSKN": {
    "geprueft": "2026-12-13T06:37:11+00:00",
@@ -112,23 +112,23 @@
    "referenz": 899,
    "titel": "Vitakraft Adventskalender 2026, Hundeleckerli"
   },
-  "B0FCSMNWSW": {
-   "geprueft": "2026-12-13T10:33:02+00:00",
-   "grund": "Senkung schon 172 h alt",
-   "kategorie": "Games",
-   "preis": 1518,
-   "rabatt": 0.3856738162687171,
-   "rang": 15313,
-   "referenz": 2471,
-   "titel": "Class of Heroes 3 Remaster - PS5"
+  "B0FDN7SY3Q": {
+   "geprueft": "2026-12-13T14:45:19+00:00",
+   "grund": "Senkung schon 367 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 536,
+   "rabatt": 0.6182336182336182,
+   "rang": 8442,
+   "referenz": 1404,
+   "titel": "Rosario"
   },
   "B0FXGGG132": {
-   "geprueft": "2026-12-13T06:37:11+00:00",
-   "grund": "Senkung schon 204 h alt",
+   "geprueft": "2026-12-13T14:45:19+00:00",
+   "grund": "Senkung schon 213 h alt",
    "kategorie": "Kosmetik",
    "preis": 895,
    "rabatt": 0.538659793814433,
-   "rang": 278,
+   "rang": 287,
    "referenz": 1940,
    "titel": "Garnier Good Spicy Blond 7.33"
   },
@@ -153,6 +153,6 @@
    "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
   }
  },
- "produkte": 6170,
- "tokens": 7089
+ "produkte": 7190,
+ "tokens": 8269
 }
