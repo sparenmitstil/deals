@@ -1,5 +1,5 @@
 {
- "cursor": 744,
+ "cursor": 1676,
  "datum": "2026-12-13",
  "knapp": {
   "B000NDB55S": {
@@ -11,6 +11,16 @@
    "rang": 5483,
    "referenz": 1245,
    "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
+  },
+  "B00AZTTTJO": {
+   "geprueft": "2026-12-13T10:33:02+00:00",
+   "grund": "Senkung schon 188 h alt",
+   "kategorie": "Computer & Zubehör",
+   "preis": 4971,
+   "rabatt": 0.4966075949367088,
+   "rang": 10774,
+   "referenz": 9875,
+   "titel": "HP 971XL Magenta Original Druckerpatrone, hohe Reichweite"
   },
   "B00DZFY7OC": {
    "geprueft": "2026-12-13T06:37:11+00:00",
@@ -52,15 +62,15 @@
    "referenz": 1500,
    "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
-  "B09QZFLWXD": {
-   "geprueft": "2026-12-13T04:10:58+00:00",
-   "grund": "Senkung schon 177 h alt",
-   "kategorie": "Fashion",
-   "preis": 699,
-   "rabatt": 0.3003003003003003,
-   "rang": 3013,
-   "referenz": 999,
-   "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
+  "B09YDKSGYH": {
+   "geprueft": "2026-12-13T10:33:02+00:00",
+   "grund": "Senkung schon 186 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 7498,
+   "rabatt": 0.4219412535656465,
+   "rang": 17282,
+   "referenz": 12971,
+   "titel": "O'NEAL Element Motocross Hose Herren, MX Enduro Motorradhose Crosshose"
   },
   "B0BL1DTVNM": {
    "geprueft": "2026-12-13T08:47:21+00:00",
@@ -71,16 +81,6 @@
    "rang": 6958,
    "referenz": 1365,
    "titel": "Konix Magic The Gathering Gaming-Mauspad 32 x 27 cm"
-  },
-  "B0CTCFWBQC": {
-   "geprueft": "2026-12-13T08:47:21+00:00",
-   "grund": "Senkung schon 510 h alt",
-   "kategorie": "Haustier",
-   "preis": 823,
-   "rabatt": 0.3135946622185154,
-   "rang": 10,
-   "referenz": 1199,
-   "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
   },
   "B0DDM25KYZ": {
    "geprueft": "2026-12-13T04:10:58+00:00",
@@ -101,6 +101,16 @@
    "rang": 77,
    "referenz": 899,
    "titel": "Vitakraft Adventskalender 2026, Hundeleckerli"
+  },
+  "B0FCSMNWSW": {
+   "geprueft": "2026-12-13T10:33:02+00:00",
+   "grund": "Senkung schon 172 h alt",
+   "kategorie": "Games",
+   "preis": 1518,
+   "rabatt": 0.3856738162687171,
+   "rang": 15313,
+   "referenz": 2471,
+   "titel": "Class of Heroes 3 Remaster - PS5"
   },
   "B0FXGGG132": {
    "geprueft": "2026-12-13T06:37:11+00:00",
@@ -132,16 +142,6 @@
    "referenz": 1400,
    "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
   },
-  "B0GV1RMTT9": {
-   "geprueft": "2026-12-13T04:10:58+00:00",
-   "grund": "Senkung schon 209 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 799,
-   "rabatt": 0.33361134278565474,
-   "rang": 2544,
-   "referenz": 1199,
-   "titel": "KPop Demon Hunters Saja Boys Leuchtstab"
-  },
   "B0HD6R7XTB": {
    "geprueft": "2026-12-13T08:47:21+00:00",
    "grund": "unter 5 €",
@@ -153,6 +153,6 @@
    "titel": "RUF Glitzerglasur Rot – gebrauchsfertig zum Verzieren, 150 g"
   }
  },
- "produkte": 3060,
- "tokens": 3534
+ "produkte": 4130,
+ "tokens": 4721
 }
