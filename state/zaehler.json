@@ -1,5 +1,5 @@
 {
- "cursor": 1931,
+ "cursor": 628,
  "datum": "2026-12-13",
  "knapp": {
   "B000NDB55S": {
@@ -53,12 +53,12 @@
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10 Stück/Navy…"
   },
   "B07LDHKSKN": {
-   "geprueft": "2026-12-13T06:37:11+00:00",
-   "grund": "Senkung schon 279 h alt",
+   "geprueft": "2026-12-13T18:20:33+00:00",
+   "grund": "Senkung schon 291 h alt",
    "kategorie": "Bürobedarf & Schreibwaren",
    "preis": 1315,
    "rabatt": 0.5862177470106986,
-   "rang": 51,
+   "rang": 63,
    "referenz": 3178,
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
   },
@@ -71,16 +71,6 @@
    "rang": 6448,
    "referenz": 1500,
    "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
-  },
-  "B09YDKSGYH": {
-   "geprueft": "2026-12-13T10:33:02+00:00",
-   "grund": "Senkung schon 186 h alt",
-   "kategorie": "Auto & Motorrad",
-   "preis": 7498,
-   "rabatt": 0.4219412535656465,
-   "rang": 17282,
-   "referenz": 12971,
-   "titel": "O'NEAL Element Motocross Hose Herren, MX Enduro Motorradhose Crosshose"
   },
   "B0BL1DTVNM": {
    "geprueft": "2026-12-13T08:47:21+00:00",
@@ -122,6 +112,16 @@
    "referenz": 1404,
    "titel": "Rosario"
   },
+  "B0FPMNZ5M6": {
+   "geprueft": "2026-12-13T18:20:33+00:00",
+   "grund": "Senkung schon 227 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 999,
+   "rabatt": 0.6002400960384153,
+   "rang": 6296,
+   "referenz": 2499,
+   "titel": "Blast ... wo die Büffel röhren (Limited Mediabook) Blu-ray:"
+  },
   "B0FXGGG132": {
    "geprueft": "2026-12-13T14:45:19+00:00",
    "grund": "Senkung schon 213 h alt",
@@ -153,6 +153,6 @@
    "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
   }
  },
- "produkte": 9380,
- "tokens": 10632
+ "produkte": 10400,
+ "tokens": 11816
 }
