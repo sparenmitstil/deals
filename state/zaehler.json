@@ -1,5 +1,5 @@
 {
- "cursor": 252,
+ "cursor": 1126,
  "datum": "2026-12-13",
  "knapp": {
   "B000NDB55S": {
@@ -33,12 +33,12 @@
    "titel": "HP 971XL Magenta Original Druckerpatrone, hohe Reichweite"
   },
   "B00DZFY7OC": {
-   "geprueft": "2026-12-13T06:37:11+00:00",
-   "grund": "Senkung schon 203 h alt",
+   "geprueft": "2026-12-13T13:25:44+00:00",
+   "grund": "Senkung schon 209 h alt",
    "kategorie": "Baumarkt",
    "preis": 659,
    "rabatt": 0.5417246175243393,
-   "rang": 4291,
+   "rang": 5593,
    "referenz": 1438,
    "titel": "Wilckens Vollton- und Abtönfarbe matt, 750 ml, Braun"
   },
@@ -133,12 +133,12 @@
    "titel": "Garnier Good Spicy Blond 7.33"
   },
   "B0G6MLF3DM": {
-   "geprueft": "2026-12-13T06:37:11+00:00",
-   "grund": "Senkung schon 223 h alt",
+   "geprueft": "2026-12-13T13:25:44+00:00",
+   "grund": "Senkung schon 230 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 2416,
    "rabatt": 0.4629917759502111,
-   "rang": 16472,
+   "rang": 13034,
    "referenz": 4499,
    "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
   },
@@ -153,6 +153,6 @@
    "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
   }
  },
- "produkte": 5150,
- "tokens": 5904
+ "produkte": 6170,
+ "tokens": 7089
 }
