@@ -21,7 +21,7 @@
   "bild_url": "https://m.media-amazon.com/images/I/81Eo8DCMgTL.jpg",
   "bullets": [],
   "gefunden": "2026-12-12T15:34:26+00:00",
-  "geprueft": "2026-12-12T19:14:22+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Software",
   "preis": 1359,
   "rabatt": 0.150093808630394,
@@ -280,6 +280,23 @@
   "referenz": 1528,
   "titel": "Dr. Oetker Schoko Tröpfchen, 75 g"
  },
+ "B00A128S24": {
+  "asin": "B00A128S24",
+  "bild_url": "https://m.media-amazon.com/images/I/618gGyTBKoL.jpg",
+  "bullets": [
+   "Erweitern Sie Ihr Netzwerk: 5 Gigabit Port (10/100/1000 MBit/s) RJ45 LAN Ethernet LAN Switch",
+   "Unterstützt 802.1p/DSCP QoS und IGMP Snooping-Funktionen, ideal für Familienfernsehen",
+   "Mehrere Montagemöglichkeiten: unterstützt die Desktop- und Wandmontage"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Computer & Zubehör",
+  "preis": 1199,
+  "rabatt": 0.1429592566118656,
+  "rang": 27,
+  "referenz": 1399,
+  "titel": "TP-Link TL-SG105 5-Ports Gigabit Netzwerk Switch (bis 2000 MBit/s im Vollduplexmodus"
+ },
  "B00F3ZCSKC": {
   "asin": "B00F3ZCSKC",
   "bild_url": "https://m.media-amazon.com/images/I/818qC+ntjtL.jpg",
@@ -357,7 +374,7 @@
    "Verchromte Metallabdeckungen für komfortable Spielbarkeit und feuchtigkeitsbeständige ABS-Kunststoffkämme für einen…"
   ],
   "gefunden": "2026-12-12T15:34:26+00:00",
-  "geprueft": "2026-12-12T19:14:22+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Musikinstrumente & DJ-Equipment",
   "preis": 1168,
   "rabatt": 0.15971223021582737,
@@ -372,11 +389,11 @@
    "Sterntaler"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 500,
   "rabatt": 0.2603550295857988,
-  "rang": 19392,
+  "rang": 19403,
   "referenz": 676,
   "titel": "Sterntaler Unisex Kinder Aus Microfleece Mütze, Marine, 35 EU"
  },
@@ -538,11 +555,11 @@
    "KLASSISCHER STIL: Chino-Hose mit Falten, vielseitigem und doch maßgeschneidertem Look und ganztägigem Tragekomfort"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 750,
   "rabatt": 0.5332918481642812,
-  "rang": 6369,
+  "rang": 6377,
   "referenz": 1607,
   "titel": "Amazon Essentials Herren Knitterfreie Chinohose mit klassischer Passform und Bügelfalte…"
  },
@@ -597,6 +614,22 @@
   "referenz": 1649,
   "titel": "LTB Jeans Damen Molly Jeans, Heal Wash, 32W / 34L"
  },
+ "B072BBQHWT": {
+  "asin": "B072BBQHWT",
+  "bild_url": "https://m.media-amazon.com/images/I/71kZclHqMNL.jpg",
+  "bullets": [
+   "FASSBINDER BERLIN ALEX MOVIE BLU RAY: 1980:",
+   "Produkttyp: Physikalischer Film"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 3499,
+  "rabatt": 0.4167361226871146,
+  "rang": 11505,
+  "referenz": 5999,
+  "titel": "Fassbinder Berlin Alexanderplatz (4 Blu-rays)"
+ },
  "B075S3RRBY": {
   "asin": "B075S3RRBY",
   "bild_url": "https://m.media-amazon.com/images/I/51LmlPNCdBL.jpg",
@@ -623,13 +656,30 @@
    "UNVERZICHTBARES T-SHIRT: Dieses vielseitige T-Shirt ist ein klassisches Must-have für jede Garderobe. Es lässt sich…"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 513,
   "rabatt": 0.3363518758085382,
-  "rang": 235,
+  "rang": 248,
   "referenz": 773,
   "titel": "Amazon Essentials Damen T-Shirt mit kurzen Ärmeln und Rundhalsausschnitt in normaler…"
+ },
+ "B0775PN51D": {
+  "asin": "B0775PN51D",
+  "bild_url": "https://m.media-amazon.com/images/I/71ZmuLXTpBL.jpg",
+  "bullets": [
+   "REGULAR FIT: Bequemer, lockerer Schnitt an Schultern, Brust und Taille",
+   "LEICHTES T-SHIRT AUS JERSEY: Weicher und bequemer Strickstoff für ein unverzichtbares, leichtes T-Shirt",
+   "KLASSISCHES T-SHIRT: Dieses unverzichtbare Basic verfügt über ein klassisches T-Shirt-Design, einen Rundhalsausschnitt…"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 676,
+  "rabatt": 0.5101449275362319,
+  "rang": 4434,
+  "referenz": 1380,
+  "titel": "Amazon Essentials Herren Langärmeliges T-Shirt, Normale Passform, Marineblau, XXL"
  },
  "B0775ZLVTD": {
   "asin": "B0775ZLVTD",
@@ -716,6 +766,23 @@
   "referenz": 1462,
   "titel": "Amazon Essentials Herren Fleece-Jogginghose mit offenem Saum (erhältlich in Übergrößen)"
  },
+ "B079P38GDD": {
+  "asin": "B079P38GDD",
+  "bild_url": "https://m.media-amazon.com/images/I/81JgeezvQYL.jpg",
+  "bullets": [
+   "NORMALE PASSFORM: Bequeme, lässige Passform an Schultern, Brust und Taille.",
+   "GEBÜRSTETES FLEECE: Das 235 g gebürstete Baumwoll-Polyester-Fleecegemisch hält dich warm. Kapuze und Hauptteil sind…",
+   "KAPUZENSWEATSHIRT: Dieser klassische Kapuzenpullover mit Reißverschluss ist der ideale Begleiter bei kaltem Wetter.…"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 820,
+  "rabatt": 0.3801965230536659,
+  "rang": 1269,
+  "referenz": 1323,
+  "titel": "Amazon Essentials Herren Teddy Jacke Sherpa-Futter mit Hoodie, Dunkelgrau Meliert, S"
+ },
  "B079RGZRMM": {
   "asin": "B079RGZRMM",
   "bild_url": "https://m.media-amazon.com/images/I/81H01wMsQaL.jpg",
@@ -759,13 +826,30 @@
    "SKINNY JEAN: Mit ihrem klassischen Five-Pocket-Denim-Styling ist unsere schmalste Jeans ideal für den Alltag."
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 807,
   "rabatt": 0.5450958286358512,
-  "rang": 2019,
+  "rang": 1894,
   "referenz": 1774,
   "titel": "Amazon Essentials Herren Stretchjeans"
+ },
+ "B07BJL7FFF": {
+  "asin": "B07BJL7FFF",
+  "bild_url": "https://m.media-amazon.com/images/I/71BfSScOvZL.jpg",
+  "bullets": [
+   "SLIM FIT: An der Hüfte sowie am Oberschenkel figurbetont, mit spitz zulaufendem Bein. Sitzt unterhalb der Taille.",
+   "CHINO AUS BAUMWOLLE: Dieser vorgewaschene, atmungsaktive Baumwolltwill bietet mit seinem Stretch-Anteil Komfort und…",
+   "KHAKI CHINO STYLING: Die klassische khakifarbene Chino-Hose aus leichtem, gewaschenem Stoff ist ein unverzichtbares…"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 835,
+  "rabatt": 0.5437158469945356,
+  "rang": 15097,
+  "referenz": 1830,
+  "titel": "Amazon Essentials Herren Legere Stretch-Chinohose mit schmaler Passform"
  },
  "B07BMP1FVZ": {
   "asin": "B07BMP1FVZ",
@@ -776,11 +860,11 @@
    "DAUNENJACKE MIT KAPUZE: Diese ultraleichte Daunenjacke ist ein vielseitiges Accessoire für kaltes Wetter. Tragen Sie…"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 1738,
   "rabatt": 0.43424479166666663,
-  "rang": 19546,
+  "rang": 19574,
   "referenz": 3072,
   "titel": "Amazon Essentials Damen Leichter, wasserabweisender"
  },
@@ -810,13 +894,30 @@
    "VERSTAUBARER PUFFER: Diese leichte und kuschelige Jacke passt zu allem, was Sie tun. Ideal zum Überziehen über…"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 907,
   "rabatt": 0.6009678838539375,
-  "rang": 7984,
+  "rang": 7769,
   "referenz": 2273,
   "titel": "Amazon Essentials Damen Leichte Steppjacke Wasserabweisend Packbar Übergangsjacke, Rosé, S"
+ },
+ "B07CJWMX3C": {
+  "asin": "B07CJWMX3C",
+  "bild_url": "https://m.media-amazon.com/images/I/618s0-VH8IL.jpg",
+  "bullets": [
+   "PASSFORM: Bikini-Slip sitzt tief auf der Hüfte und bietet volle Bedeckung am Rücken",
+   "BIKINIHOSE: Ultimativer Tragekomfort für den Alltag, ein vielseitiges Must-have, das zu all Ihren Lieblingsoutfits passt",
+   "DETAILS: Entworfen mit weichem Gummiband an Bund und Beinausschnitt für Halt und Komfort. Mit gedrucktem Label am Bund"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 765,
+  "rabatt": 0.5631067961165048,
+  "rang": 663,
+  "referenz": 1751,
+  "titel": "Amazon Essentials Damen Bikini-Slip aus Baumwolle und Spandex (in Übergröße Erhältlich)"
  },
  "B07D4T8JQM": {
   "asin": "B07D4T8JQM",
@@ -895,11 +996,11 @@
    "CARGOHOSE: Diese klassische Cargohose ist eine stilvolle Alternative zu Chinos mit flachem Bund und hat genug Stretch…"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 501,
   "rabatt": 0.5995203836930456,
-  "rang": 11148,
+  "rang": 11151,
   "referenz": 1251,
   "titel": "Amazon Essentials Herren Slim Fit Stretch Cargohose Baumwollmischung"
  },
@@ -912,11 +1013,11 @@
    "STRICKJACKEN-PULLOVER: Ein modernes, klassisches Kleidungsstück, das sich leicht kombinieren, und sowohl für einen…"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 670,
   "rabatt": 0.19179734620024125,
-  "rang": 5344,
+  "rang": 4535,
   "referenz": 829,
   "titel": "Amazon Essentials Damen Leichter, Länger Geschnittener"
  },
@@ -1014,11 +1115,11 @@
    "DIE ESSENTIAL SKINNY JEAN: Diese Mid-Rise Skinny Jeans ist ein Muss für deinen Kleiderschrank. Die körpernahe und…"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 876,
   "rabatt": 0.12048192771084343,
-  "rang": 2557,
+  "rang": 2818,
   "referenz": 996,
   "titel": "Amazon Essentials Damen Elastische Skinny-Jeans Mittelhoher Bund"
  },
@@ -1048,11 +1149,11 @@
    "KHAKI CHINO STYLING: Diese klassische, khakifarbene Chino-Hose ist ein Muss für jeden Kleiderschrank. Vielseitig genug…"
   ],
   "gefunden": "2026-12-12T16:46:51+00:00",
-  "geprueft": "2026-12-12T16:46:51+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 500,
   "rabatt": 0.7057092407298411,
-  "rang": 1208,
+  "rang": 1209,
   "referenz": 1699,
   "titel": "Amazon Essentials Herren Chinohose, Komfortabler"
  },
@@ -1082,11 +1183,11 @@
    "UNVERZICHTBARES RIPP-TOP: Dieses figurschmeichelnde Ripp-T-Shirt ist ein unverzichtbares Basic mit unzähligen…"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 512,
   "rabatt": 0.4367436743674368,
-  "rang": 1392,
+  "rang": 1256,
   "referenz": 909,
   "titel": "Amazon Essentials Damen Slim Fit T-Shirt aus Baumwoll-Modal-Mischung mit 3/4-Ärmeln und…"
  },
@@ -1201,11 +1302,11 @@
    "EVERYDAY CASUAL: Das klassische, von Jeans inspirierte 5-Pocket-Styling macht sie zu einem vielseitigen Allrounder in…"
   ],
   "gefunden": "2026-12-12T16:46:51+00:00",
-  "geprueft": "2026-12-12T16:46:51+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 579,
   "rabatt": 0.6469512195121951,
-  "rang": 3616,
+  "rang": 3617,
   "referenz": 1640,
   "titel": "Amazon Essentials Herren Hose aus Stretch-Twill mit 5 Taschen (erhältlich in Big & Tall)"
  },
@@ -1286,11 +1387,11 @@
    "ROLLKRAGENPULLOVER: Ein modernes, klassisches Kleidungsstück, das sich leicht kombinieren, und sowohl für einen…"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 550,
   "rabatt": 0.16286149162861496,
-  "rang": 372,
+  "rang": 304,
   "referenz": 657,
   "titel": "Amazon Essentials Damen Slim Fit Leichter Classic Fit Langarmpullover mit…"
  },
@@ -1428,6 +1529,23 @@
   "referenz": 3310,
   "titel": "JACK & JONES Male Chino Marco Connor AKM 769 3030Black,Black,30W / 30L"
  },
+ "B07X8XKG4N": {
+  "asin": "B07X8XKG4N",
+  "bild_url": "https://m.media-amazon.com/images/I/81zzuiCTWPL.jpg",
+  "bullets": [
+   "SCHMALE PASSFORM: Körpernahe Passform an Hüfte und Oberschenkel, mit konisch zulaufendem Bein. Normale Taille.",
+   "DENIM MIT LEICHTEM STRETCHANTEIL: Mittelschwerer Baumwolldenim mit etwas Stretch für ganztägigen Komfort. Erhältlich…",
+   "SLIM BOOTCUT JEAN: Diese klassische Five-Pocket-Jeans ist mit einem ausgestellten Bootcut geschnitten. Diese Jeans ist…"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 1229,
+  "rabatt": 0.44034608378870677,
+  "rang": 12398,
+  "referenz": 2196,
+  "titel": "Amazon Essentials Herren Jeans, Slim-Fit-Stretch"
+ },
  "B07XC1Z4MD": {
   "asin": "B07XC1Z4MD",
   "bild_url": "https://m.media-amazon.com/images/I/81Rn81T5IrL.jpg",
@@ -1437,11 +1555,11 @@
    "SLIM JEAN: Diese klassische Five-Pocket-Jeans ist ein echtes Multitalent im Kleiderschrank, perfekt für die Freizeit…"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 941,
   "rabatt": 0.4144368388301183,
-  "rang": 409,
+  "rang": 410,
   "referenz": 1607,
   "titel": "Amazon Essentials Herren Slim-Fit-Jeans - Auslauffarben, Hellblau Vintage, 42W / 28L"
  },
@@ -1488,11 +1606,11 @@
    "VIELSEITIGES POLOSHIRT: Ideal für Freizeitausflüge, im Büro oder auf dem Golfplatz"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 574,
   "rabatt": 0.1717171717171717,
-  "rang": 2586,
+  "rang": 2245,
   "referenz": 693,
   "titel": "Amazon Essentials Herren Poloshirt Slim Fit Baumwolle Piqué Kurzarm"
  },
@@ -1505,11 +1623,11 @@
    "STRAIGHT BOOTCUT JEAN: Diese klassische Five-Pocket-Jeans ist mit einem ausgestellten Bootcut geschnitten. Diese Jeans…"
   ],
   "gefunden": "2026-12-12T16:46:51+00:00",
-  "geprueft": "2026-12-12T16:46:51+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 1272,
   "rabatt": 0.48292682926829267,
-  "rang": 2763,
+  "rang": 2824,
   "referenz": 2460,
   "titel": "Amazon Essentials Herren Bootcut-Jeans mit gerader Passform"
  },
@@ -1546,6 +1664,23 @@
   "rang": 11650,
   "referenz": 1027,
   "titel": "Amazon Essentials Damen Kurzärmeliges Long-T-Shirt mit Rundhalsausschnitt"
+ },
+ "B07XQK21N4": {
+  "asin": "B07XQK21N4",
+  "bild_url": "https://m.media-amazon.com/images/I/81laKACP9FL.jpg",
+  "bullets": [
+   "SLIM FIT: Körpernahe Passform, die sich an den Körper schmiegt.",
+   "BAUMWOLLE-MODAL-MICRORIB: Der superweiche Baumwoll-Modal-Microrib-Jersey mit zusätzlichem Stretch bietet den ganzen…",
+   "ESSENTIAL T-SHIRT: Dieses vielseitige T-Shirt ist ein klassisches Kleidungsstück, das du perfekt unter deiner…"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 665,
+  "rabatt": 0.41150442477876104,
+  "rang": 3536,
+  "referenz": 1130,
+  "titel": "Amazon Essentials Damen Körpernahes Modal-T-Shirt Longshirt Basic Kurzarm mit…"
  },
  "B07YCZD11J": {
   "asin": "B07YCZD11J",
@@ -1658,11 +1793,11 @@
    "VIELSEITIGE SCHICHT FÜR KÜHLES WETTER: Dieser Herrenpullover eignet sich hervorragend als Alltagsbekleidung und kann…"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 588,
   "rabatt": 0.5689149560117301,
-  "rang": 6063,
+  "rang": 5833,
   "referenz": 1364,
   "titel": "Amazon Essentials Herren Troyer Pullover mit Viertelreißverschluss aus Rippstrick"
  },
@@ -1682,6 +1817,23 @@
   "rang": 514,
   "referenz": 1627,
   "titel": "Amazon Essentials Herren Fleece Hoodie Sweatjacke mit Reißverschluss (Erhältlich in Big…"
+ },
+ "B08617BGVD": {
+  "asin": "B08617BGVD",
+  "bild_url": "https://m.media-amazon.com/images/I/81oZDJmIFZL.jpg",
+  "bullets": [
+   "NORMALE PASSFORM: Bequeme, lässige Passform an Schultern, Brust und Taille.",
+   "BAUMWOLLMISCHGARN: Aus Baumwollmischgarn mit einem superweichen Griff und einer raffinierten Stricktextur.",
+   "PULLOVER MIT V-AUSSCHNITT: Dieser vielseitige und bequeme V-Ausschnitt ist das perfekte Lagenkleidungsstück. Lässt…"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 624,
+  "rabatt": 0.4795663052543786,
+  "rang": 16293,
+  "referenz": 1199,
+  "titel": "Amazon Essentials Herren Soft-Touch-Pullover mit Langen Ärmeln und V-Ausschnitt"
  },
  "B08617BGZS": {
   "asin": "B08617BGZS",
@@ -1862,11 +2014,11 @@
    "ROLLKRAGENPULLOVER: Ein modernes, klassisches Kleidungsstück, das sich leicht kombinieren, und sowohl für einen…"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 859,
   "rabatt": 0.16601941747572813,
-  "rang": 338,
+  "rang": 389,
   "referenz": 1030,
   "titel": "Amazon Essentials Damen Leichter Langarmpullover Mit Zopfmuster, Dunkelgrau Meliert, XL"
  },
@@ -2015,11 +2167,11 @@
    "EVERYDAY SHORTS: Klassische khakifarbene Chino-Shorts aus nicht dehnbarem, gewaschenem Material – ein vielseitiges…"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 743,
   "rabatt": 0.3761544920235097,
-  "rang": 9225,
+  "rang": 8687,
   "referenz": 1191,
   "titel": "Amazon Essentials Herren Kurze Hosen Chino Shorts 100% Baumwolle"
  },
@@ -2040,6 +2192,23 @@
   "referenz": 3999,
   "titel": "RÖSLE Abdeckhaube BBQ-Station VIDERO G2/G2-S, wetterfest"
  },
+ "B08T7JBK7Z": {
+  "asin": "B08T7JBK7Z",
+  "bild_url": "https://m.media-amazon.com/images/I/91jdFxE-h3L.jpg",
+  "bullets": [
+   "NORMALE PASSFORM: Eng anliegende, aber bequeme Passform an Brust, Taille und Hüfte.",
+   "LEICHTES PULLOVERGARN AUS BAUMWOLLMISCHUNG: Weiches, leichtes Pullovergarn mit wunderschöner Drapierung.",
+   "ESSENTIAL CARDIGAN: Ein modernes, klassisches Lagenkleidungsstück, das sich sowohl für einen eleganten als auch für…"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 773,
+  "rabatt": 0.3898973954222573,
+  "rang": 1789,
+  "referenz": 1267,
+  "titel": "Amazon Essentials Damen Sommer Strickjacke Leicht Ohne Knöpfe (in Übergröße erhältlich)"
+ },
  "B08T7NYBYG": {
   "asin": "B08T7NYBYG",
   "bild_url": "https://m.media-amazon.com/images/I/71K5CnPqk2L.jpg",
@@ -2056,6 +2225,40 @@
   "rang": 591,
   "referenz": 1448,
   "titel": "Amazon Essentials Damen Pullover Langarm Leicht mit Rundhalsausschnitt (Erhältlich in…"
+ },
+ "B08T7P2KPT": {
+  "asin": "B08T7P2KPT",
+  "bild_url": "https://m.media-amazon.com/images/I/91bRfPfi2VL.jpg",
+  "bullets": [
+   "REGULAR FIT: Enge, aber bequeme Passform mit guter Bewegungsfreiheit",
+   "KUSCHELIGER PULLOVER: Superweiches, kuscheliges Pullovergarn sorgt für ultimative Wärme und Komfort",
+   "UNVERZICHTBARER PULLOVER MIT RUNDHALSAUSSCHNITT: Ein modernes, klassisches Kleidungsstück für den Lagenlook, das sich…"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 950,
+  "rabatt": 0.602510460251046,
+  "rang": 17508,
+  "referenz": 2390,
+  "titel": "Amazon Essentials Damen-Pullover, Klassische Passform"
+ },
+ "B08TVLP5F9": {
+  "asin": "B08TVLP5F9",
+  "bild_url": "https://m.media-amazon.com/images/I/81WCPJ4dzsL.jpg",
+  "bullets": [
+   "NORMALE PASSFORM: Bequeme, lässige Passform an Schultern, Brust und Taille.",
+   "BAUMWOLLGARN: Gestrickt aus einem 100%igen Baumwollgarn mit weichem Griff und natürlichem Stretch.",
+   "MITTELSCHWERER PULLOVER MIT REISSVERSCHLUSS : Das perfekte Kleidungsstück für kühles Wetter. Lässt sich für einen…"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 646,
+  "rabatt": 0.21886336154776298,
+  "rang": 1366,
+  "referenz": 827,
+  "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100% Baumwolle"
  },
  "B08VRHJN66": {
   "asin": "B08VRHJN66",
@@ -2081,11 +2284,11 @@
    "BEREIT FÜRS RELAXEN ODER ABENTEUER: Dieser klassische Kapuzenpullover ist ein Muss für jeden Kleiderschrank. Ideal für…"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 543,
   "rabatt": 0.5767731878409976,
-  "rang": 2882,
+  "rang": 2642,
   "referenz": 1283,
   "titel": "Amazon Essentials Jungen Fleecepullover"
  },
@@ -2115,11 +2318,11 @@
    "HEMDEN FÜR DEN ALLTAG: Dieses unglaublich weiche Flanellhemd wird zum bequemsten und vielseitigsten Hemd in Ihrem…"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 595,
   "rabatt": 0.3314606741573034,
-  "rang": 1694,
+  "rang": 2248,
   "referenz": 890,
   "titel": "Amazon Essentials Damen Regular Fit Langarmhemd aus leichtem"
  },
@@ -2200,11 +2403,11 @@
    "STIL: Diese Ballerinas haben eine elegante spitz zulaufende Zehenpartie, keine sichtbaren Nähte und ein modernes…"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 867,
   "rabatt": 0.5991678224687933,
-  "rang": 5554,
+  "rang": 6918,
   "referenz": 2163,
   "titel": "Amazon Essentials Damen Ballerinas mit spitzem Zehenbereich"
  },
@@ -2217,11 +2420,11 @@
    "BEQUEMES STYLING FÜR KALTES WETTER: Diese langärmelige Pulloverjacke mit viertel Reißverschluss ist ein…"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 563,
   "rabatt": 0.6246666666666667,
-  "rang": 5622,
+  "rang": 5030,
   "referenz": 1500,
   "titel": "Amazon Essentials Jungen Fleecepullover mit Viertel-Reißverschluss, Schwarz, 4 Jahre"
  },
@@ -2251,11 +2454,11 @@
    "BUSINESS CASUAL: Diese plissierte Vorderhose kann mit einem Hemd oder einem Blazer getragen werden. Tragen Sie sie mit…"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 1072,
   "rabatt": 0.49624060150375937,
-  "rang": 16577,
+  "rang": 15670,
   "referenz": 2128,
   "titel": "Amazon Essentials Herren Classic Fit Bundfaltenhose, Kohlegrau, 35W / 32L"
  },
@@ -2268,11 +2471,11 @@
    "BUSINESS CASUAL: Diese Anzughose mit flacher Vorderseite kann zu einem Hemd oder in Kombination mit einem Blazer…"
   ],
   "gefunden": "2026-12-12T16:46:51+00:00",
-  "geprueft": "2026-12-12T16:46:51+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 872,
   "rabatt": 0.5211422295442065,
-  "rang": 9373,
+  "rang": 9375,
   "referenz": 1821,
   "titel": "Amazon Essentials Herren Classic-Fit-Businesshose mit Erweiterbarem Bund und ohne…"
  },
@@ -2285,11 +2488,11 @@
    "VIELSEITIGER STIL: Dieses kurzärmlige Herren-Poloshirt ist ideal geeignet zum Golf oder Tennis spielen, Wandern oder…"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 535,
   "rabatt": 0.4035674470457079,
-  "rang": 11137,
+  "rang": 11271,
   "referenz": 897,
   "titel": "Amazon Essentials Herren Kurzarm Schnelltrocknend Golf Poloshirt"
  },
@@ -2336,7 +2539,7 @@
    "GRÖẞENEINSTELLUNG: Der mit dem Verstellrad verbundene Vollring im Innenbereich des Helmes sorgt für optimale Passform"
   ],
   "gefunden": "2026-12-12T16:46:51+00:00",
-  "geprueft": "2026-12-12T16:46:51+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Sport & Freizeit",
   "preis": 4395,
   "rabatt": 0.37169406719085063,
@@ -2387,7 +2590,7 @@
    "SO MESSEN SIE RICHTIG: Breite und Tiefe Ihres vorhandenen Blechs bzw. den Abstand der Einschubleisten messen – schon…"
   ],
   "gefunden": "2026-12-12T08:51:47+00:00",
-  "geprueft": "2026-12-12T17:49:12+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Elektro-Großgeräte",
   "preis": 2799,
   "rabatt": 0.1331681635181171,
@@ -2438,11 +2641,11 @@
    "DENIM-ROCK: Dieser Denim-Rock ist ein Muss für das warme Wetter. Dank der schmeichelhaften Silhouette gibt es…"
   ],
   "gefunden": "2026-12-12T16:46:51+00:00",
-  "geprueft": "2026-12-12T16:46:51+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 642,
   "rabatt": 0.2034739454094293,
-  "rang": 13552,
+  "rang": 13869,
   "referenz": 806,
   "titel": "Amazon Essentials Damen Klassischer 5-Taschen-Jeansrock mit Stretchanteil"
  },
@@ -2455,11 +2658,11 @@
    "ESSENTIAL T-SHIRT: Dieses vielseitige T-Shirt ist ein klassisches Kleidungsstück, das du perfekt unter deiner…"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 512,
   "rabatt": 0.48282828282828283,
-  "rang": 10132,
+  "rang": 8166,
   "referenz": 990,
   "titel": "Amazon Essentials Damen Große Größen Klassische Passform V-Ausschnitt T-Shirt mit Kurzen…"
  },
@@ -2579,23 +2782,6 @@
   "referenz": 1890,
   "titel": "Amazon Essentials Damen Loose-Fit Soft-Touch Zopfmuster-Pullover mit Rundhalsausschnitt…"
  },
- "B09QZFLWXD": {
-  "asin": "B09QZFLWXD",
-  "bild_url": "https://m.media-amazon.com/images/I/71sAuVI8OJL.jpg",
-  "bullets": [
-   "LÄSSIGER LOOK: Locker geschnittenes Damen T-Shirt mit überschnittenen Schultern – perfekt für Alltag, Büro-Casual oder…",
-   "ANGENEHMES MATERIAL: 100% Baumwolle sorgt für ein weiches Tragegefühl, atmungsaktiv im Sommer und angenehm als…",
-   "VIELSEITIG KOMBINIERBAR: Macht sich easy zu Jeans, Shorts, Leggings oder Rock – ein Basic, das für Streetwear ebenso…"
-  ],
-  "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
-  "kategorie": "Fashion",
-  "preis": 699,
-  "rabatt": 0.3003003003003003,
-  "rang": 3140,
-  "referenz": 999,
-  "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
- },
  "B09SYNNY38": {
   "asin": "B09SYNNY38",
   "bild_url": "https://m.media-amazon.com/images/I/71CrjD6c2vL.jpg",
@@ -2613,6 +2799,40 @@
   "referenz": 1019,
   "titel": "WORKPRO 2-IN-1 Taschenmesser Klappbares Universalmesser, Aluminium"
  },
+ "B09TPJRCL6": {
+  "asin": "B09TPJRCL6",
+  "bild_url": "https://m.media-amazon.com/images/I/91CCF9JVuiL.jpg",
+  "bullets": [
+   "Dieses lässige T-Shirt verfügt über eine leichte Passform für bequemen Alltag",
+   "Verfügt über ein geripptes Nackenband für zusätzlichen Komfort",
+   "Für einen schöneren Alltag: Wir optimieren jedes Detail, um Qualität, Passform und Komfort zu gewährleisten"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 565,
+  "rabatt": 0.521186440677966,
+  "rang": 1232,
+  "referenz": 1180,
+  "titel": "Amazon Essentials Herren Kurzärmeliges T-Shirt mit Rundhalsausschnitt und Tasche"
+ },
+ "B09TPM1Q1F": {
+  "asin": "B09TPM1Q1F",
+  "bild_url": "https://m.media-amazon.com/images/I/91KYtGiBH9L.jpg",
+  "bullets": [
+   "SCHMALE PASSFORM: Schmale Passform an Schultern, Brust und Taille.",
+   "KLASSISCHES T-SHIRT: Das klassische T-Shirt mit Rundhalsausschnitt und kurzen Ärmeln ist ein unverzichtbares Basic in…",
+   "DETAILS: Gerippte Halsabschlüsse, ein gedrucktes Etikett für mehr Komfort und ein weiches Jersey-Strickband an der…"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 571,
+  "rabatt": 0.5503937007874016,
+  "rang": 2341,
+  "referenz": 1270,
+  "titel": "Amazon Essentials Herren V-neck Kurzarmhemd T-Shirt"
+ },
  "B09TPMZDBT": {
   "asin": "B09TPMZDBT",
   "bild_url": "https://m.media-amazon.com/images/I/81TY9g7KsNL.jpg",
@@ -2622,11 +2842,11 @@
    "DETAILS: Gerippte Halsabschlüsse, ein gedrucktes Etikett für mehr Komfort, langlebige Doppelnähte und ein weiches…"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 531,
   "rabatt": 0.6143790849673203,
-  "rang": 3294,
+  "rang": 2010,
   "referenz": 1377,
   "titel": "Amazon Essentials Herren Kurzarm-T-Shirt aus Baumwolle mit Rundhalsausschnitt"
  },
@@ -2673,11 +2893,11 @@
    "Einfach zu installieren, leicht zu reinigen: Schnellverschluss- und Schnellmontage-Design, bequem und schnell zu…"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Baumarkt",
   "preis": 3699,
   "rabatt": 0.11676217765042984,
-  "rang": 10682,
+  "rang": 11124,
   "referenz": 4188,
   "titel": "IDEALHOUSE Toilettendeckel Mit Kindersitz"
  },
@@ -2807,7 +3027,7 @@
    "HeelHeight:3,00 cm"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 9471,
   "rabatt": 0.3957894736842106,
@@ -2888,11 +3108,11 @@
    "STYLE: Diese trendigen Boots laufen vorne spitz zu, haben einen modernen verdeckten Absatz und machen einen schlanken…"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 1446,
   "rabatt": 0.6070652173913044,
-  "rang": 8517,
+  "rang": 8511,
   "referenz": 3680,
   "titel": "Amazon Essentials Damen Zugeschnittene Stretchstiefelette mit Absatz"
  },
@@ -2939,11 +3159,11 @@
    "Ergonomisch & effektiv: Mit 19 konischen Silikon-Noppen für eine angenehme Kopfhautmassage. Liegt gut in der Hand…"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Drogerie & Körperpflege",
   "preis": 500,
   "rabatt": 0.3887530562347188,
-  "rang": 17803,
+  "rang": 18626,
   "referenz": 818,
   "titel": "Beter - Kopfhaut-Massagebürste, Shampoo-Bürste"
  },
@@ -2956,7 +3176,7 @@
    "100 % Polyester (recycelt)"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 900,
   "rabatt": 0.4972067039106145,
@@ -3007,11 +3227,11 @@
    "Zustand: Neu"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 2932,
   "rabatt": 0.4226073257187869,
-  "rang": 15126,
+  "rang": 17155,
   "referenz": 5078,
   "titel": "LTB Jeans Herren Tinman Bootcut, 2 Years Wash (305), 42W / 30L EU"
  },
@@ -3253,6 +3473,23 @@
   "referenz": 1399,
   "titel": "Best Body Nutrition Vital Drink Zerop (1000ml) Green Apple"
  },
+ "B0CSDYB6J6": {
+  "asin": "B0CSDYB6J6",
+  "bild_url": "https://m.media-amazon.com/images/I/611DLTb6fIL.jpg",
+  "bullets": [
+   "Klassische Jeans Hose im Five-Pocket-Style aus Stretch Denim mit seitlichen Eingriffstaschen vorne und aufgesetzten…",
+   "Passform: TTMARVIN Straight Fit - mittlere Bundhöhe, gerades Bein, normale Beinöffnung | Unser Model ist 190 cm groß…",
+   "Moderne Tom Tailor Jeans mit zeitlosem Design & bequemen Schnitt - ideal für den Alltag oder ins Büro."
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 2084,
+  "rabatt": 0.5095316545069428,
+  "rang": 9286,
+  "referenz": 4249,
+  "titel": "TOM TAILOR Herren Marvin Straight Jeans,10157 - Blue Rinse Denim, 32/36"
+ },
  "B0CSF2184Y": {
   "asin": "B0CSF2184Y",
   "bild_url": "https://m.media-amazon.com/images/I/71qKs9KTKHL.jpg",
@@ -3313,7 +3550,7 @@
    "STIL: Diese hochhackigen Chelsea-Stiefel haben eine Zuglasche auf der Rückseite, elastische Seitenzwickel für mehr…"
   ],
   "gefunden": "2026-12-12T16:46:51+00:00",
-  "geprueft": "2026-12-12T16:46:51+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 1116,
   "rabatt": 0.4995515695067264,
@@ -3398,7 +3635,7 @@
    "Eng anliegend vom Oberschenkel bis zum Saum"
   ],
   "gefunden": "2026-12-12T16:46:51+00:00",
-  "geprueft": "2026-12-12T16:46:51+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 2749,
   "rabatt": 0.438865074505001,
@@ -3422,23 +3659,6 @@
   "rang": 14853,
   "referenz": 2941,
   "titel": "Tommy Jeans Scanton Slim Dh4288 Schmal, Herren, Denim (Denim Black), 29W / 36L"
- },
- "B0CVS34C7H": {
-  "asin": "B0CVS34C7H",
-  "bild_url": "https://m.media-amazon.com/images/I/61T5KYIv4xL.jpg",
-  "bullets": [
-   "IKONISCH & ZEITLOS: Die original Tommy Jeans Denim-Hose ist in lässigem Design gehalten. Der Klassiker im…",
-   "OPTIMALE PASSFORM: Die Slim Tapered Fit Denim Hose mit schmal geschnittenem Bein formt eine schöne Silhouette und…",
-   "PERFEKTER ALLROUNDER: Die minimalistische Jeanshose zeichnet sich durch den besonders hohen Tragekomfort aus und ist…"
-  ],
-  "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
-  "kategorie": "Fashion",
-  "preis": 1930,
-  "rabatt": 0.15127528583992966,
-  "rang": 7285,
-  "referenz": 2274,
-  "titel": "Tommy Jeans Herren Jeans Hose Austin Tapered Slim Fit, Schwarz (Denim Black), 36W/28L"
  },
  "B0CYCMGDQM": {
   "asin": "B0CYCMGDQM",
@@ -3642,6 +3862,23 @@
   "referenz": 5938,
   "titel": "New Era NFL Philadelphia Eagles Hoodie Herren & Damen Schwarz Gr. S"
  },
+ "B0D9H5YV21": {
+  "asin": "B0D9H5YV21",
+  "bild_url": "https://m.media-amazon.com/images/I/61QLnNMzfML.jpg",
+  "bullets": [
+   "Innensohle aus Leder",
+   "Leichter Einstieg und Halt dank 3 Klettverschlüssen",
+   "Perfekt für alle Böden: Sohle färbt nicht ab"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 1611,
+  "rabatt": 0.5531206657420249,
+  "rang": 13419,
+  "referenz": 3605,
+  "titel": "Superfit Weiblich FUSSBETTPANTOFFEL Weiß/Rosa 1090"
+ },
  "B0D9KFC2HJ": {
   "asin": "B0D9KFC2HJ",
   "bild_url": "https://m.media-amazon.com/images/I/51BSPuhuTrL.jpg",
@@ -3778,6 +4015,23 @@
   "referenz": 7139,
   "titel": "MSI Roamii BE Lite - 1 Pack Mesh-Router"
  },
+ "B0DHSGF8FD": {
+  "asin": "B0DHSGF8FD",
+  "bild_url": "https://m.media-amazon.com/images/I/714tSL0mBhL.jpg",
+  "bullets": [
+   "3 Bauoptionen in 1 Bauspielzeug: LEGO Creator Wilde Tiere Rosa Flamingo ist ein LEGO Creator 3in1 Set mit dem Kinder…",
+   "Unzählige Spieloptionen: Drei unterschiedliche Modelle ein rosa Flamingo ein rosa Kakadu und ein rosa LEGO Axolotl…",
+   "Bewegliche LEGO Tierfiguren: Kopf und Beine lassen sich bei allen Modellen bewegen der Kakadu kann seinen Kopf sogar…"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Spielzeug",
+  "preis": 1499,
+  "rabatt": 0.11771630370806352,
+  "rang": 32,
+  "referenz": 1699,
+  "titel": "LEGO Creator 3in1 Wilde Tiere: Rosa Flamingo 31170"
+ },
  "B0DJRJJ9SM": {
   "asin": "B0DJRJJ9SM",
   "bild_url": "https://m.media-amazon.com/images/I/715++g-RAGL.jpg",
@@ -3870,11 +4124,11 @@
    "JERSEY AUS MODAL-MISCHUNG: Die Modal-Elastan-Mischung bietet ein seidig-weiches Tragegefühl und Stretch für maximalen…"
   ],
   "gefunden": "2026-12-12T16:46:51+00:00",
-  "geprueft": "2026-12-12T16:46:51+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 644,
   "rabatt": 0.32776617954070986,
-  "rang": 19708,
+  "rang": 19732,
   "referenz": 958,
   "titel": "Amazon Essentials x Sofia Grainge Mommy-and-Me-Sommer-Pyjama-Set mit Kurzen Ärmeln für…"
  },
@@ -3938,11 +4192,11 @@
    "langärmlig & mit Rundhalsausschnitt"
   ],
   "gefunden": "2026-12-12T14:08:38+00:00",
-  "geprueft": "2026-12-12T14:08:38+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 1438,
   "rabatt": 0.10012515644555697,
-  "rang": 1156,
+  "rang": 870,
   "referenz": 1598,
   "titel": "TOM TAILOR Herren Pullover"
  },
@@ -3980,6 +4234,23 @@
   "referenz": 6216,
   "titel": "G-Star Damen Bowey 3D Boyfriend Jeans"
  },
+ "B0DSWC9X9N": {
+  "asin": "B0DSWC9X9N",
+  "bild_url": "https://m.media-amazon.com/images/I/81ycvjEOPvL.jpg",
+  "bullets": [
+   "Hosenschlitz mit Knopfverschluss",
+   "Mit Nieten verstärkte eingesetzte Taschen, Münztasche",
+   "Gesäßtaschen"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 4473,
+  "rabatt": 0.23249828414550444,
+  "rang": 19314,
+  "referenz": 5828,
+  "titel": "G-Star Damen Bowey 3D Boyfriend Jeans"
+ },
  "B0DT25RSRB": {
   "asin": "B0DT25RSRB",
   "bild_url": "https://m.media-amazon.com/images/I/61jdYsorc3L.jpg",
@@ -3989,11 +4260,11 @@
    "PULLOVER AUS VISKOSEMISCHUNG: Weiche, atmungsaktive Viskosemischung für ein leichtes und geschmeidiges Tragegefühl…"
   ],
   "gefunden": "2026-12-12T16:46:51+00:00",
-  "geprueft": "2026-12-12T16:46:51+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 822,
   "rabatt": 0.5006075334143378,
-  "rang": 15489,
+  "rang": 15492,
   "referenz": 1646,
   "titel": "Amazon Essentials Damen Leichter Langer Cardigan in Staubmantellänge, Eierschalenweiß, S"
  },
@@ -4216,6 +4487,23 @@
   "referenz": 3128,
   "titel": "adidas Damen Vl Court Fc Shoes, FTWR White/Core Black/Orbit Grey, 39 1/3 EU"
  },
+ "B0F3565B68": {
+  "asin": "B0F3565B68",
+  "bild_url": "https://m.media-amazon.com/images/I/81lNwhAFXZL.jpg",
+  "bullets": [
+   "REGULAR FIT: Enge, aber bequeme Passform im Brust-, Taillen- und Hüftbereich",
+   "WIDERSTANDSFÄHIGER TAFT: Einfach gewebter Oberstoff aus 100% Nylon für Unifarben und 100% Polyester für Drucke und…",
+   "DETAILS ZUR INNENVERKLEIDUNG: Mit kontrastfarbenem Futter in ausgewählten Farben: Grünes Camouflagemuster mit…"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 1243,
+  "rabatt": 0.4880560131795717,
+  "rang": 3279,
+  "referenz": 2428,
+  "titel": "Amazon Essentials Damen Leichte wasserabweisende und packbare Steppweste, Hellbraun, S"
+ },
  "B0F3DNF7C3": {
   "asin": "B0F3DNF7C3",
   "bild_url": "https://m.media-amazon.com/images/I/71u24dOvdCL.jpg",
@@ -4284,6 +4572,23 @@
   "referenz": 4801,
   "titel": "G-STAR Damen Contor 3D Loose Jeans, Blau (Vintage Gold Digger D27745-D788-H117), 23W / 30L"
  },
+ "B0F4XFC6HV": {
+  "asin": "B0F4XFC6HV",
+  "bild_url": "https://m.media-amazon.com/images/I/61LLymXHpXL.jpg",
+  "bullets": [
+   "Kate Boyfriend ist G-Star RAW's legendärer Boyfriend Fit. Perfekt ausbalanciert in den Proportionen passt der Fit zu…",
+   "Die Kate Jeans ist Low Waist geschnitten und kommt in einem Relaxed Fit and der Hüfter und den Oberschenkeln, ohne…",
+   "5-Pocket-Design"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 3000,
+  "rabatt": 0.47322212467076386,
+  "rang": 1677,
+  "referenz": 5695,
+  "titel": "G-STAR Damen Kate Boyfriend Jeans, Blau (Vintage Gold Digger D15264-D788-H117), 25W / 32L"
+ },
  "B0F5Q7MRNS": {
   "asin": "B0F5Q7MRNS",
   "bild_url": "https://m.media-amazon.com/images/I/81W2cVrGjHL.jpg",
@@ -4293,11 +4598,11 @@
    "BIKINIHOSE: Die ultimative Bequemlichkeit für den Alltag: eine vielseitige Unterhose, die zu all Ihren…"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 659,
   "rabatt": 0.4778129952456418,
-  "rang": 13227,
+  "rang": 11787,
   "referenz": 1262,
   "titel": "Amazon Essentials Damen Unterhosen Bikinihose aus Mikrofaser mit Spitzenbesatz"
  },
@@ -4357,11 +4662,11 @@
    "TANKUNTERHEMD: Ein hochwertiges Unterhemd-Design, das sowohl Komfort als auch Funktionalität für den täglichen…"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 1100,
   "rabatt": 0.41768131286394916,
-  "rang": 208,
+  "rang": 210,
   "referenz": 1889,
   "titel": "Amazon Essentials Unterhemden Herren"
  },
@@ -4391,11 +4696,11 @@
    "MITTELSCHWERER WEICHER PERFORMANCE-STRETCH: 4-Wege-Stretchstrick mit feuchtigkeitsableitender Technologie, die Sie…"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Sport & Freizeit",
   "preis": 710,
   "rabatt": 0.4093178036605657,
-  "rang": 9892,
+  "rang": 8929,
   "referenz": 1202,
   "titel": "Amazon Essentials Damen Reisekleidung"
  },
@@ -4442,13 +4747,39 @@
    "SUPERWEICHES MODAL: Weiche Modalmischung Dieser atmungsaktive, leichte Stoff fühlt sich luxuriös auf der Haut an…"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 1018,
   "rabatt": 0.39223880597014926,
-  "rang": 9972,
+  "rang": 10376,
   "referenz": 1675,
   "titel": "Amazon Essentials Herren Superweiches"
+ },
+ "B0F8Z9XBRF": {
+  "asin": "B0F8Z9XBRF",
+  "bild_url": "https://m.media-amazon.com/images/I/81jgu5h9hJL.jpg",
+  "bullets": [],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 1097,
+  "rabatt": 0.15550423402617397,
+  "rang": 36,
+  "referenz": 1299,
+  "titel": "Mission: Impossible - The Final Reckoning Blu-ray + Bonus Blu-ray:"
+ },
+ "B0F8ZCTJKQ": {
+  "asin": "B0F8ZCTJKQ",
+  "bild_url": "https://m.media-amazon.com/images/I/91B39r1LhDL.jpg",
+  "bullets": [],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 797,
+  "rabatt": 0.2022022022022022,
+  "rang": 37,
+  "referenz": 999,
+  "titel": "Mission: Impossible - The Final Reckoning DVD:"
  },
  "B0F93VMDRW": {
   "asin": "B0F93VMDRW",
@@ -4508,11 +4839,11 @@
    "Machine Wash"
   ],
   "gefunden": "2026-12-12T17:49:12+00:00",
-  "geprueft": "2026-12-12T17:49:12+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 2618,
   "rabatt": 0.10003437607425236,
-  "rang": 3894,
+  "rang": 3829,
   "referenz": 2909,
   "titel": "Levi's 725 High Rise Bootcut Ducked Out"
  },
@@ -4610,11 +4941,11 @@
    "CARDIGAN- UND CAMI-SET: Vielseitige Kombination für unzählige Outfit-Möglichkeiten"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 743,
   "rabatt": 0.33601429848078646,
-  "rang": 15494,
+  "rang": 15515,
   "referenz": 1119,
   "titel": "Amazon Essentials Damen Slim-Fit Cardigan mit Rippstruktur und Cami-Top Set mit…"
  },
@@ -4686,6 +5017,40 @@
   "referenz": 1169,
   "titel": "Amazon Essentials Herren Langarm-Henleyshirt aus 100% Baumwolle, Dunkelgrau Meliert, XXL"
  },
+ "B0FF5DT227": {
+  "asin": "B0FF5DT227",
+  "bild_url": "https://m.media-amazon.com/images/I/81kng2A3hwL.jpg",
+  "bullets": [
+   "FIT AND FLARE: An der Brust tailliert, unterhalb der Taillennaht bis zum Saum ausgestellt",
+   "STRETCH-JERSEY: Mittelschwerer Stoff mit geschmeidigem Fall und leichtem Stretchanteil",
+   "DRAPIERTES LANGARMKLEID: Schmeichelhaftes Maxikleid, das sich vom Tag bis zum Abend tragen lässt"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 922,
+  "rabatt": 0.41682479443390263,
+  "rang": 19478,
+  "referenz": 1581,
+  "titel": "Amazon Essentials Damen Fit-And-Flare-Maxikleid Aus Stretchjersey Mit Langen Ärmeln"
+ },
+ "B0FF5DV4FV": {
+  "asin": "B0FF5DV4FV",
+  "bild_url": "https://m.media-amazon.com/images/I/71IZ6TYEz0L.jpg",
+  "bullets": [
+   "RELAXED FIT: Bequeme lockere Passform an Schultern, Brust und Taille",
+   "GEBÜRSTETE WOLLMISCHUNG: Weiches, gebürstetes Melton, das sich luxuriös und edel anfühlt",
+   "LANGER ÜBERZIEHER: Der moderne Mantel aus Wollmischung verleiht jedem Look Wärme und Eleganz"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 1418,
+  "rabatt": 0.6722145168747111,
+  "rang": 15470,
+  "referenz": 4326,
+  "titel": "Amazon Essentials Herren Relaxed-Fit Zweireihiger Langer Mantel Aus Wollmischung"
+ },
  "B0FF5J3ND1": {
   "asin": "B0FF5J3ND1",
   "bild_url": "https://m.media-amazon.com/images/I/71a4fyWUhhL.jpg",
@@ -4702,21 +5067,6 @@
   "rang": 9031,
   "referenz": 3382,
   "titel": "Amazon Essentials Herren Moderner Oversized Fit Parka Jacke mit Kapuze"
- },
- "B0FFHGKK7M": {
-  "asin": "B0FFHGKK7M",
-  "bild_url": "https://m.media-amazon.com/images/I/61BMWIlOkML.jpg",
-  "bullets": [
-   "flexible Laufsohle"
-  ],
-  "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T12:41:28+00:00",
-  "kategorie": "Fashion",
-  "preis": 1099,
-  "rabatt": 0.1539645881447267,
-  "rang": 7004,
-  "referenz": 1299,
-  "titel": "Superfit Mädchen BUBBLE Schwarz 0050"
  },
  "B0FFJJ61X3": {
   "asin": "B0FFJJ61X3",
@@ -4744,11 +5094,11 @@
    "MODAL-JERSEY: Leichtes, superweiches Modal-Jersey mit sanftem Stretch, bietet Komfort und Atmungsaktivität für eine…"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 808,
   "rabatt": 0.45257452574525747,
-  "rang": 8452,
+  "rang": 7835,
   "referenz": 1476,
   "titel": "Amazon Essentials x Sofia Grainge Damen Regular-Fit Langärmeliges Henley-Pyjama-Set aus…"
  },
@@ -4786,6 +5136,40 @@
   "referenz": 4298,
   "titel": "Thomas Sabo Charm-Anhänger Pfote vergoldet, Zirkonia, Sterling Silber 925"
  },
+ "B0FG8WCWHG": {
+  "asin": "B0FG8WCWHG",
+  "bild_url": "https://m.media-amazon.com/images/I/81Ic9TQDjiL.jpg",
+  "bullets": [
+   "REGULAR FIT: Eng anliegend, jedoch bequem an Brust, Taille und Saum",
+   "MITTELSCHWERER PULLOVERSTRICK AUS BAUMWOLLMISCHUNG: Baumwoll-Nylon-Mischgewebe mit natürlicher Dehnbarkeit und…",
+   "STRICKJACKE MIT GLOCKENÄRMELN UND TAILLIERTEM SCHNITT: Weibliche Silhouette mit betonter Taille und leicht…"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 849,
+  "rabatt": 0.45084087968952136,
+  "rang": 8939,
+  "referenz": 1546,
+  "titel": "Amazon Essentials Damen Langärmelige Regular-Fit-Strickjacke mit Glockenärmeln und…"
+ },
+ "B0FG919Y7K": {
+  "asin": "B0FG919Y7K",
+  "bild_url": "https://m.media-amazon.com/images/I/712BV1EVsqL.jpg",
+  "bullets": [
+   "REGULAR FIT: Eng anliegend, jedoch bequem an Brust, Taille und Saum",
+   "MITTELSCHWERER PULLOVERSTRICK AUS BAUMWOLLMISCHUNG: Baumwoll-Nylon-Mischgewebe mit natürlicher Dehnbarkeit und…",
+   "FESTLICHE STRICKJACKE: Schleifenbänder und eine feminine Silhouette werten sowohl festliche als auch alltagstaugliche…"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 920,
+  "rabatt": 0.23841059602649006,
+  "rang": 18405,
+  "referenz": 1208,
+  "titel": "Amazon Essentials Damen Regular-Fit Cardigan mit Schleifen aus Baumwollmischung"
+ },
  "B0FG99VFDQ": {
   "asin": "B0FG99VFDQ",
   "bild_url": "https://m.media-amazon.com/images/I/81eY0QvcBtL.jpg",
@@ -4812,13 +5196,30 @@
    "PULLOVER MIT RUNDHALSAUSSCHNITT: Ein zeitloser Klassiker, modern interpretiert mit hohem Rundhalsausschnitt und…"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 633,
   "rabatt": 0.5604166666666667,
-  "rang": 1594,
+  "rang": 1865,
   "referenz": 1440,
   "titel": "Amazon Essentials Herren Relaxed-Fit Pullover mit Rundhalsausschnitt aus Mohairimitat"
+ },
+ "B0FG9N1K5H": {
+  "asin": "B0FG9N1K5H",
+  "bild_url": "https://m.media-amazon.com/images/I/81Uhu9Z6fpL.jpg",
+  "bullets": [
+   "OVERSIZED FIT: Bequeme, großzügige Passform an Schultern, Brust und Taille",
+   "GEBÜRSTETER PULLOVERSTRICK: Mohairähnliche Wollmischung mit weicher, dimensionaler Gewebestruktur",
+   "PULLOVER MIT RUNDHALSAUSSCHNITT: Ein zeitloser Klassiker, modern interpretiert mit hohem Rundhalsausschnitt und…"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 663,
+  "rabatt": 0.13896103896103895,
+  "rang": 8261,
+  "referenz": 770,
+  "titel": "Amazon Essentials Damen Übergroßer Rundhalspullover aus Mohair-Imitat"
  },
  "B0FHBRLQHJ": {
   "asin": "B0FHBRLQHJ",
@@ -4922,6 +5323,23 @@
   "referenz": 995,
   "titel": "Amazon Essentials Herren Badeshorts Lang Badehose 23cm mit Netzfutter Taschen und…"
  },
+ "B0FKBPJZM3": {
+  "asin": "B0FKBPJZM3",
+  "bild_url": "https://m.media-amazon.com/images/I/61tGHFuh42L.jpg",
+  "bullets": [
+   "Stretch-Denim-Material für zusätzlichen Komfort",
+   "Vielseitig kombinierbar mit Sneakers und Shirts",
+   "Optimale Balance zwischen Komfort und Stil"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 2183,
+  "rabatt": 0.5837940896091516,
+  "rang": 7759,
+  "referenz": 5245,
+  "titel": "LTB Jeans Roden Herren Jeans hergestellt aus Baumwollmischung - Größe 29-34"
+ },
  "B0FKTLJSW5": {
   "asin": "B0FKTLJSW5",
   "bild_url": "https://m.media-amazon.com/images/I/71iO6ij742L.jpg",
@@ -4978,11 +5396,11 @@
    "Film"
   ],
   "gefunden": "2026-12-12T07:02:22+00:00",
-  "geprueft": "2026-12-12T20:39:55+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 807,
   "rabatt": 0.1921921921921922,
-  "rang": 82,
+  "rang": 49,
   "referenz": 999,
   "titel": "Das Kanu des Manitu"
  },
@@ -4993,11 +5411,11 @@
    "Film"
   ],
   "gefunden": "2026-12-12T07:02:22+00:00",
-  "geprueft": "2026-12-12T20:39:55+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 1122,
   "rabatt": 0.1362586605080831,
-  "rang": 77,
+  "rang": 50,
   "referenz": 1299,
   "titel": "Das Kanu des Manitu Blu-ray:"
  },
@@ -5044,7 +5462,7 @@
    "BAUEN, SPIELEN, AUSSTELLEN: Kinder können das Automodell zusammenbauen, anschließend mit ihrem LEGO Technic BMW…"
   ],
   "gefunden": "2026-12-12T19:14:22+00:00",
-  "geprueft": "2026-12-12T19:14:22+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Spielzeug",
   "preis": 3999,
   "rabatt": 0.10416666666666663,
@@ -5083,6 +5501,23 @@
   "rang": 14568,
   "referenz": 11486,
   "titel": "Altra Men's Lone Peak 9 Sy/Oyy/Dkgulgy 49 13"
+ },
+ "B0FT2HQDBG": {
+  "asin": "B0FT2HQDBG",
+  "bild_url": "https://m.media-amazon.com/images/I/61rgJ9L47xL.jpg",
+  "bullets": [
+   "RELAXED FIT: Lockere Passform an Hüfte, Oberschenkel und Beinabschluss. Bequemer Bund, der unterhalb der Taille sitzt",
+   "BAUMWOLL-MODAL-JERSEY: Die Baumwoll-Modal-Mischung ist atmungsaktiv und dehnbar für angenehmen Tragekomfort",
+   "SCHLAFHOSE: Bequeme Schlafhose zum Ausruhen und Entspannen, perfekt zum Relaxen und für die Nachtruhe"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 716,
+  "rabatt": 0.24392819429778245,
+  "rang": 13472,
+  "referenz": 947,
+  "titel": "Amazon Essentials Herren Pyjamahose aus Baumwoll-Modal, Schwarz, S"
  },
  "B0FT2KNJ7V": {
   "asin": "B0FT2KNJ7V",
@@ -5144,11 +5579,11 @@
    "Entwickelt für eine Standardpassform – weder zu eng noch zu locker."
   ],
   "gefunden": "2026-12-12T16:46:51+00:00",
-  "geprueft": "2026-12-12T16:46:51+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 2250,
   "rabatt": 0.5311523234007085,
-  "rang": 9668,
+  "rang": 9016,
   "referenz": 4799,
   "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes, Core White/Ice Blue/Gum 3, 36 EU"
  },
@@ -5186,6 +5621,23 @@
   "referenz": 1108,
   "titel": "Amazon Essentials Damen Bikini-Slip aus Baumwolle und Spandex (in Übergröße Erhältlich)"
  },
+ "B0FVLDBH15": {
+  "asin": "B0FVLDBH15",
+  "bild_url": "https://m.media-amazon.com/images/I/71iFS9-sFrL.jpg",
+  "bullets": [
+   "PASSFORM: Hoch geschnittenes Höschen sitzt unterhalb der natürlichen Taille und bedeckt den mittleren Rückenbereich",
+   "BAUMWOLL-SPANDEX-MIX: Weiches, glattes Baumwollmischgewebe. Dieses atmungsaktive, leichte Material fühlt sich angenehm…",
+   "HÖSCHEN MIT HOHEM BEINAUSSCHNITT: Ultimativer Tragekomfort für den Alltag, ein vielseitiges Must-have, das zu all…"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 628,
+  "rabatt": 0.4013346043851287,
+  "rang": 572,
+  "referenz": 1049,
+  "titel": "Amazon Essentials Damen Atmungsaktive High-Leg-Slips Aus Baumwolle Und Elasthan"
+ },
  "B0FW4NLCG5": {
   "asin": "B0FW4NLCG5",
   "bild_url": "https://m.media-amazon.com/images/I/71RsJKUY9vL.jpg",
@@ -5195,11 +5647,11 @@
    "KLASSISCHES POLOSHIRT: Vielseitiges Design, geeignet für Freizeit und Business-Casual-Anlässe"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 569,
   "rabatt": 0.25620915032679736,
-  "rang": 2541,
+  "rang": 2490,
   "referenz": 765,
   "titel": "Amazon Essentials Herren Regular Fit Baumwolle Poloshirt, Blau, M"
  },
@@ -5212,7 +5664,7 @@
    "Obermaterial: Leder / Textil"
   ],
   "gefunden": "2026-12-12T05:32:14+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 2790,
   "rabatt": 0.4520816967792616,
@@ -5227,11 +5679,11 @@
    "Legendary Insulated Pant"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 7500,
   "rabatt": 0.3049119555143651,
-  "rang": 12121,
+  "rang": 12087,
   "referenz": 10790,
   "titel": "Helly Hansen Men's Legendary Insulated Pant, Green, L"
  },
@@ -5384,6 +5836,21 @@
   "referenz": 7600,
   "titel": "Rovic 3D Relaxed"
  },
+ "B0GFDCPFGR": {
+  "asin": "B0GFDCPFGR",
+  "bild_url": "https://m.media-amazon.com/images/I/811vnbyAL-L.jpg",
+  "bullets": [
+   "Film"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 1123,
+  "rabatt": 0.13548883756735952,
+  "rang": 45,
+  "referenz": 1299,
+  "titel": "Predator: Badlands Blu-ray"
+ },
  "B0GGJJVW8N": {
   "asin": "B0GGJJVW8N",
   "bild_url": "https://m.media-amazon.com/images/I/91lBLnv6WQL.jpg",
@@ -5393,11 +5860,11 @@
    "Lautsprechertyp: Smart Speaker"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Elektronik & Foto",
   "preis": 4999,
   "rabatt": 0.23492500765228042,
-  "rang": 4636,
+  "rang": 5019,
   "referenz": 6534,
   "titel": "Motorola Moto Sound Flow Bluetooth Lautsprecher bis 11,5 Std Akku Taupe"
  },
@@ -5518,6 +5985,23 @@
   "referenz": 8999,
   "titel": "Playshoes Unisex Kinder Gefütterter Matschanzug 3-in-1 Oliv Grau 140"
  },
+ "B0GWML4FBR": {
+  "asin": "B0GWML4FBR",
+  "bild_url": "https://m.media-amazon.com/images/I/61kzuEGN93L.jpg",
+  "bullets": [
+   "Reißverschluss und Knopfverschluss",
+   "5-Pocket-Design",
+   "G-Star Originals Label hinten"
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Fashion",
+  "preis": 5400,
+  "rabatt": 0.55,
+  "rang": 19226,
+  "referenz": 12000,
+  "titel": "G-Star Women's Deck 2.0 High Loose Jeans Grau (Faded Rock Bottom D23591-E206-G918) 28W /…"
+ },
  "B0GXZY82NM": {
   "asin": "B0GXZY82NM",
   "bild_url": "https://m.media-amazon.com/images/I/61ADcLE4vWL.jpg",
@@ -5569,6 +6053,23 @@
   "referenz": 1167,
   "titel": "Samsung Misty Band (M/L) ET-SXL35 für die Galaxy Watch9, Black"
  },
+ "B0H3PSTZXX": {
+  "asin": "B0H3PSTZXX",
+  "bild_url": "https://m.media-amazon.com/images/I/81LX2Drb30L.jpg",
+  "bullets": [
+   "Marvel's Wolverine ist ein actiongeladenes Abenteuer von Insomniac Games, dem gefeierten Studio hinter der \"Marvel's…",
+   "Es wurde in Zusammenarbeit mit Marvel Games entwickelt und bietet eine brandneue Originalstory, die auf der legendären…",
+   "Atemberaubende Grafik. Erlebe die unbändige Kraft von Wolverines Zorn auf PlayStation5-Konsolen."
+  ],
+  "gefunden": "2026-12-13T04:10:58+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
+  "kategorie": "Games",
+  "preis": 2999,
+  "rabatt": 0.14191702432045783,
+  "rang": 30,
+  "referenz": 3495,
+  "titel": "Marvel's Wolverine"
+ },
  "B0H7SY86TP": {
   "asin": "B0H7SY86TP",
   "bild_url": "https://m.media-amazon.com/images/I/81Rn3RL8hwL.jpg",
@@ -5576,11 +6077,11 @@
    "Jack&Jones Plus, Sweatshirt, Jungendliche, Locker geschnitten, Kapuze, Eingesetzte Ärmel, Kurzarm"
   ],
   "gefunden": "2026-12-12T11:37:26+00:00",
-  "geprueft": "2026-12-12T11:37:26+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Fashion",
   "preis": 1793,
   "rabatt": 0.24979079497907952,
-  "rang": 4586,
+  "rang": 4413,
   "referenz": 2390,
   "titel": "JACK & JONES Jjestar Jj Sweat Hood Noos Pls - Plus Size"
  },
@@ -5610,11 +6111,11 @@
    "ACE-Variante: mit vollumlaufendem Unterkantenschutz für hochwertige Ästhetik und zum Schutz des stoßabsorbierenden…"
   ],
   "gefunden": "2026-12-12T07:02:22+00:00",
-  "geprueft": "2026-12-12T17:49:12+00:00",
+  "geprueft": "2026-12-13T04:10:58+00:00",
   "kategorie": "Sport & Freizeit",
   "preis": 9399,
   "rabatt": 0.16117804551539494,
-  "rang": 6977,
+  "rang": 6924,
   "referenz": 11205,
   "titel": "STORMCHASER ACE lunar silver M"
  },
