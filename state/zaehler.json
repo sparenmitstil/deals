@@ -1,16 +1,16 @@
 {
- "cursor": 2165,
+ "cursor": 744,
  "datum": "2026-12-13",
  "knapp": {
-  "B002RWK1QW": {
-   "geprueft": "2026-12-13T04:10:58+00:00",
-   "grund": "Senkung schon 1053 h alt",
-   "kategorie": "Garten",
-   "preis": 1399,
-   "rabatt": 0.1765744555620954,
-   "rang": 53,
-   "referenz": 1699,
-   "titel": "Seramis Pflanz-Granulat für alle Zimmerpflanzen, 15 l"
+  "B000NDB55S": {
+   "geprueft": "2026-12-13T08:47:21+00:00",
+   "grund": "Senkung schon 320 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 508,
+   "rabatt": 0.5919678714859438,
+   "rang": 5483,
+   "referenz": 1245,
+   "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
   },
   "B00DZFY7OC": {
    "geprueft": "2026-12-13T06:37:11+00:00",
@@ -22,15 +22,15 @@
    "referenz": 1438,
    "titel": "Wilckens Vollton- und Abtönfarbe matt, 750 ml, Braun"
   },
-  "B01GGKZ2SC": {
-   "geprueft": "2026-12-13T06:37:11+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Computer & Zubehör",
-   "preis": 496,
-   "rabatt": 0.2188976377952756,
-   "rang": 77,
-   "referenz": 635,
-   "titel": "Amazon Basics USB-C Ladekabel, USB-C auf USB-C, 1,8m, Weiß"
+  "B07J58WZCW": {
+   "geprueft": "2026-12-13T08:47:21+00:00",
+   "grund": "Senkung schon 225 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 1530,
+   "rabatt": 0.35443037974683544,
+   "rang": 6932,
+   "referenz": 2370,
+   "titel": "NIVEA MEN Black & White Invisible Original Spray 6 x 150 ml…"
   },
   "B07LDHKSKN": {
    "geprueft": "2026-12-13T06:37:11+00:00",
@@ -42,6 +42,16 @@
    "referenz": 3178,
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
   },
+  "B084DSL8GN": {
+   "geprueft": "2026-12-13T08:47:21+00:00",
+   "grund": "Senkung schon 261 h alt",
+   "kategorie": "Sport & Freizeit",
+   "preis": 650,
+   "rabatt": 0.5666666666666667,
+   "rang": 6448,
+   "referenz": 1500,
+   "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
+  },
   "B09QZFLWXD": {
    "geprueft": "2026-12-13T04:10:58+00:00",
    "grund": "Senkung schon 177 h alt",
@@ -52,35 +62,25 @@
    "referenz": 999,
    "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
   },
-  "B09ZL9SSD5": {
-   "geprueft": "2026-12-13T06:37:11+00:00",
-   "grund": "Senkung schon 295 h alt",
-   "kategorie": "Elektronik & Foto",
-   "preis": 1104,
-   "rabatt": 0.2301255230125523,
-   "rang": 71,
-   "referenz": 1434,
-   "titel": "eneloop, AA/Mignon Ni-MH Akku, 4er-Pack"
+  "B0BL1DTVNM": {
+   "geprueft": "2026-12-13T08:47:21+00:00",
+   "grund": "Senkung schon 202 h alt",
+   "kategorie": "Computer & Zubehör",
+   "preis": 699,
+   "rabatt": 0.48791208791208796,
+   "rang": 6958,
+   "referenz": 1365,
+   "titel": "Konix Magic The Gathering Gaming-Mauspad 32 x 27 cm"
   },
-  "B0BTJ78QZQ": {
-   "geprueft": "2026-12-13T04:10:58+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Fashion",
-   "preis": 499,
-   "rabatt": 0.1669449081803005,
-   "rang": 16277,
-   "referenz": 599,
-   "titel": "Sterntaler Unisex Baby Fäustlinge Ohne Daumen aus Teddyflausch"
-  },
-  "B0CRRWSNWY": {
-   "geprueft": "2026-12-13T06:37:11+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Fashion",
-   "preis": 499,
-   "rabatt": 0.1669449081803005,
-   "rang": 16364,
-   "referenz": 599,
-   "titel": "Sterntaler Fäustling ohne Daumen, gefüttert mit Microfleece"
+  "B0CTCFWBQC": {
+   "geprueft": "2026-12-13T08:47:21+00:00",
+   "grund": "Senkung schon 510 h alt",
+   "kategorie": "Haustier",
+   "preis": 823,
+   "rabatt": 0.3135946622185154,
+   "rang": 10,
+   "referenz": 1199,
+   "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
   },
   "B0DDM25KYZ": {
    "geprueft": "2026-12-13T04:10:58+00:00",
@@ -122,15 +122,15 @@
    "referenz": 4499,
    "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
   },
-  "B0GFDJBRBK": {
-   "geprueft": "2026-12-13T04:10:58+00:00",
-   "grund": "Senkung schon 302 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 999,
-   "rabatt": 0.16680567139282731,
-   "rang": 46,
-   "referenz": 1199,
-   "titel": "Predator: Badlands"
+  "B0GKPGJZ3J": {
+   "geprueft": "2026-12-13T08:47:21+00:00",
+   "grund": "Senkung schon 215 h alt",
+   "kategorie": "Fashion",
+   "preis": 650,
+   "rabatt": 0.5357142857142857,
+   "rang": 12159,
+   "referenz": 1400,
+   "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
   },
   "B0GV1RMTT9": {
    "geprueft": "2026-12-13T04:10:58+00:00",
@@ -142,17 +142,17 @@
    "referenz": 1199,
    "titel": "KPop Demon Hunters Saja Boys Leuchtstab"
   },
-  "B0HD6XNYR6": {
-   "geprueft": "2026-12-13T06:37:11+00:00",
+  "B0HD6R7XTB": {
+   "geprueft": "2026-12-13T08:47:21+00:00",
    "grund": "unter 5 €",
    "kategorie": "Lebensmittel & Getränke",
-   "preis": 334,
-   "rabatt": 0.28784648187633266,
-   "rang": 77,
-   "referenz": 469,
-   "titel": "RUF Tannenbäume Schokoaufleger für Weihnachtsgebäck, 12 Stück, 26 g"
+   "preis": 149,
+   "rabatt": 0.3493449781659389,
+   "rang": 100,
+   "referenz": 229,
+   "titel": "RUF Glitzerglasur Rot – gebrauchsfertig zum Verzieren, 150 g"
   }
  },
- "produkte": 2040,
- "tokens": 2350
+ "produkte": 3060,
+ "tokens": 3534
 }
