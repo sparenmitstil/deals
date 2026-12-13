@@ -1,5 +1,5 @@
 {
- "cursor": 776,
+ "cursor": 1931,
  "datum": "2026-12-13",
  "knapp": {
   "B000NDB55S": {
@@ -43,8 +43,8 @@
    "titel": "Wilckens Vollton- und Abtönfarbe matt, 750 ml, Braun"
   },
   "B07LDGCJDX": {
-   "geprueft": "2026-12-13T14:45:19+00:00",
-   "grund": "Senkung schon 287 h alt",
+   "geprueft": "2026-12-13T17:13:58+00:00",
+   "grund": "Senkung schon 290 h alt",
    "kategorie": "Bürobedarf & Schreibwaren",
    "preis": 1315,
    "rabatt": 0.4658813972380179,
@@ -153,6 +153,6 @@
    "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
   }
  },
- "produkte": 8210,
- "tokens": 9451
+ "produkte": 9380,
+ "tokens": 10632
 }
