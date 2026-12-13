@@ -1,5 +1,5 @@
 {
- "cursor": 1696,
+ "cursor": 419,
  "datum": "2026-12-13",
  "knapp": {
   "B000NDB55S": {
@@ -82,6 +82,16 @@
    "referenz": 1365,
    "titel": "Konix Magic The Gathering Gaming-Mauspad 32 x 27 cm"
   },
+  "B0CYHF68H2": {
+   "geprueft": "2026-12-13T20:40:20+00:00",
+   "grund": "Senkung schon 177 h alt",
+   "kategorie": "Computer & Zubehör",
+   "preis": 848,
+   "rabatt": 0.4863718958207147,
+   "rang": 3967,
+   "referenz": 1651,
+   "titel": "ACT CAT6A LAN Kabel Dünn U/UTP, 90° gewinkelt rechts, 1M - DC2901"
+  },
   "B0DDM25KYZ": {
    "geprueft": "2026-12-13T11:54:48+00:00",
    "grund": "Senkung schon 228 h alt",
@@ -91,16 +101,6 @@
    "rang": 5399,
    "referenz": 4124,
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
-  },
-  "B0DFCQ682Y": {
-   "geprueft": "2026-12-13T11:54:48+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Haustier",
-   "preis": 499,
-   "rabatt": 0.44493882091212456,
-   "rang": 77,
-   "referenz": 899,
-   "titel": "Vitakraft Adventskalender 2026, Hundeleckerli"
   },
   "B0FDN7SY3Q": {
    "geprueft": "2026-12-13T14:45:19+00:00",
@@ -153,6 +153,6 @@
    "titel": "FALKE Unisex Cool Kick Sneaker Sneakersocken leichte Polsterung"
   }
  },
- "produkte": 11570,
- "tokens": 12996
+ "produkte": 12700,
+ "tokens": 14131
 }
