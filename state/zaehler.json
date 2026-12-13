@@ -1,5 +1,5 @@
 {
- "cursor": 1289,
+ "cursor": 2165,
  "datum": "2026-12-13",
  "knapp": {
   "B002RWK1QW": {
@@ -12,45 +12,35 @@
    "referenz": 1699,
    "titel": "Seramis Pflanz-Granulat für alle Zimmerpflanzen, 15 l"
   },
-  "B06ZY3PHHC": {
-   "geprueft": "2026-12-13T04:10:58+00:00",
+  "B00DZFY7OC": {
+   "geprueft": "2026-12-13T06:37:11+00:00",
+   "grund": "Senkung schon 203 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 659,
+   "rabatt": 0.5417246175243393,
+   "rang": 4291,
+   "referenz": 1438,
+   "titel": "Wilckens Vollton- und Abtönfarbe matt, 750 ml, Braun"
+  },
+  "B01GGKZ2SC": {
+   "geprueft": "2026-12-13T06:37:11+00:00",
    "grund": "unter 5 €",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 419,
-   "rabatt": 0.16032064128256518,
-   "rang": 35,
-   "referenz": 499,
-   "titel": "IronMaxx Flavour Drops - Vanilla 50ml"
+   "kategorie": "Computer & Zubehör",
+   "preis": 496,
+   "rabatt": 0.2188976377952756,
+   "rang": 77,
+   "referenz": 635,
+   "titel": "Amazon Basics USB-C Ladekabel, USB-C auf USB-C, 1,8m, Weiß"
   },
-  "B07X31B75C": {
-   "geprueft": "2026-12-13T04:10:58+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 698,
-   "rabatt": 0.09935483870967743,
-   "rang": 4940,
-   "referenz": 775,
-   "titel": "OPULIZE Pop Lesebrille 5er Pack Keck Rund Matt Rahmen…"
-  },
-  "B0868K9FF7": {
-   "geprueft": "2026-12-13T04:10:58+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 581,
-   "rabatt": 0.08934169278996862,
-   "rang": 4064,
-   "referenz": 638,
-   "titel": "Amazon Essentials Damen Leichter Tunika-Pullover Mit Langen Ärmeln…"
-  },
-  "B08WSQMK7D": {
-   "geprueft": "2026-12-13T04:10:58+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 1149,
-   "rabatt": 0.09098101265822789,
-   "rang": 40,
-   "referenz": 1264,
-   "titel": "by Amazon House Blend Kaffeebohnen, Mittelgeröstet"
+  "B07LDHKSKN": {
+   "geprueft": "2026-12-13T06:37:11+00:00",
+   "grund": "Senkung schon 279 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 1315,
+   "rabatt": 0.5862177470106986,
+   "rang": 51,
+   "referenz": 3178,
+   "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
   },
   "B09QZFLWXD": {
    "geprueft": "2026-12-13T04:10:58+00:00",
@@ -62,6 +52,16 @@
    "referenz": 999,
    "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
   },
+  "B09ZL9SSD5": {
+   "geprueft": "2026-12-13T06:37:11+00:00",
+   "grund": "Senkung schon 295 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 1104,
+   "rabatt": 0.2301255230125523,
+   "rang": 71,
+   "referenz": 1434,
+   "titel": "eneloop, AA/Mignon Ni-MH Akku, 4er-Pack"
+  },
   "B0BTJ78QZQ": {
    "geprueft": "2026-12-13T04:10:58+00:00",
    "grund": "unter 5 €",
@@ -72,35 +72,15 @@
    "referenz": 599,
    "titel": "Sterntaler Unisex Baby Fäustlinge Ohne Daumen aus Teddyflausch"
   },
-  "B0CVS1X3R5": {
-   "geprueft": "2026-12-13T04:10:58+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 1505,
-   "rabatt": 0.09988038277511957,
-   "rang": 6922,
-   "referenz": 1672,
-   "titel": "Tommy Jeans Nora Md Skn Dh4288 Enganliegend"
-  },
-  "B0CVS84G6P": {
-   "geprueft": "2026-12-13T04:10:58+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 2133,
-   "rabatt": 0.09999999999999998,
-   "rang": 7595,
-   "referenz": 2370,
-   "titel": "Tommy Jeans Herren Jeans Hose Ryan Slim Stretch"
-  },
-  "B0D847D8WQ": {
-   "geprueft": "2026-12-13T04:10:58+00:00",
+  "B0CRRWSNWY": {
+   "geprueft": "2026-12-13T06:37:11+00:00",
    "grund": "unter 5 €",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 180,
-   "rabatt": 0.09547738693467334,
-   "rang": 22,
-   "referenz": 199,
-   "titel": "funny-frisch Chipsfrisch ungarisch Multipack, 4 x 40 g"
+   "kategorie": "Fashion",
+   "preis": 499,
+   "rabatt": 0.1669449081803005,
+   "rang": 16364,
+   "referenz": 599,
+   "titel": "Sterntaler Fäustling ohne Daumen, gefüttert mit Microfleece"
   },
   "B0DDM25KYZ": {
    "geprueft": "2026-12-13T04:10:58+00:00",
@@ -112,25 +92,35 @@
    "referenz": 4124,
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
-  "B0DK25YRY9": {
-   "geprueft": "2026-12-13T04:10:58+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 1692,
-   "rabatt": 0.08787061994609169,
-   "rang": 4543,
-   "referenz": 1855,
-   "titel": "Tommy Hilfiger Herren Chino Hose Core Denton Essential Twill…"
+  "B0DFCQ682Y": {
+   "geprueft": "2026-12-13T06:37:11+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Haustier",
+   "preis": 499,
+   "rabatt": 0.44493882091212456,
+   "rang": 77,
+   "referenz": 899,
+   "titel": "Vitakraft Adventskalender 2026, Hundeleckerli"
   },
-  "B0FL6BTYNL": {
-   "geprueft": "2026-12-13T04:10:58+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 770,
-   "rabatt": 0.09411764705882353,
-   "rang": 19631,
-   "referenz": 850,
-   "titel": "Amazon Essentials Damen Taillierte Sportjacke mit Reißverschluss und…"
+  "B0FXGGG132": {
+   "geprueft": "2026-12-13T06:37:11+00:00",
+   "grund": "Senkung schon 204 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 895,
+   "rabatt": 0.538659793814433,
+   "rang": 278,
+   "referenz": 1940,
+   "titel": "Garnier Good Spicy Blond 7.33"
+  },
+  "B0G6MLF3DM": {
+   "geprueft": "2026-12-13T06:37:11+00:00",
+   "grund": "Senkung schon 223 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 2416,
+   "rabatt": 0.4629917759502111,
+   "rang": 16472,
+   "referenz": 4499,
+   "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
   },
   "B0GFDJBRBK": {
    "geprueft": "2026-12-13T04:10:58+00:00",
@@ -151,8 +141,18 @@
    "rang": 2544,
    "referenz": 1199,
    "titel": "KPop Demon Hunters Saja Boys Leuchtstab"
+  },
+  "B0HD6XNYR6": {
+   "geprueft": "2026-12-13T06:37:11+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 334,
+   "rabatt": 0.28784648187633266,
+   "rang": 77,
+   "referenz": 469,
+   "titel": "RUF Tannenbäume Schokoaufleger für Weihnachtsgebäck, 12 Stück, 26 g"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 2040,
+ "tokens": 2350
 }
