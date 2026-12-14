@@ -1,5 +1,5 @@
 {
- "cursor": 195,
+ "cursor": 1069,
  "datum": "2026-12-14",
  "knapp": {
   "B00162ZR2W": {
@@ -23,12 +23,12 @@
    "titel": "HP 971XL Magenta Original Druckerpatrone, hohe Reichweite"
   },
   "B00DZFY7OC": {
-   "geprueft": "2026-12-14T06:29:19+00:00",
-   "grund": "Senkung schon 227 h alt",
+   "geprueft": "2026-12-14T15:29:56+00:00",
+   "grund": "Senkung schon 236 h alt",
    "kategorie": "Baumarkt",
    "preis": 659,
    "rabatt": 0.5417246175243393,
-   "rang": 5551,
+   "rang": 6645,
    "referenz": 1438,
    "titel": "Wilckens Vollton- und Abtönfarbe matt, 750 ml, Braun"
   },
@@ -133,26 +133,26 @@
    "titel": "Amazon Essentials Herren Relaxed-Fit Pullover mit Rundhalsausschnitt…"
   },
   "B0FPMNZ5M6": {
-   "geprueft": "2026-12-14T06:29:19+00:00",
-   "grund": "Senkung schon 239 h alt",
+   "geprueft": "2026-12-14T15:29:56+00:00",
+   "grund": "Senkung schon 248 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 999,
    "rabatt": 0.6002400960384153,
-   "rang": 6595,
+   "rang": 11094,
    "referenz": 2499,
    "titel": "Blast ... wo die Büffel röhren (Limited Mediabook) Blu-ray:"
   },
   "B0G6MLF3DM": {
-   "geprueft": "2026-12-14T06:29:19+00:00",
-   "grund": "Senkung schon 247 h alt",
+   "geprueft": "2026-12-14T15:29:56+00:00",
+   "grund": "Senkung schon 256 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 2416,
    "rabatt": 0.4629917759502111,
-   "rang": 13037,
+   "rang": 17984,
    "referenz": 4499,
    "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
   }
  },
- "produkte": 5100,
- "tokens": 5902
+ "produkte": 6120,
+ "tokens": 7081
 }
