@@ -1,7 +1,158 @@
 {
- "cursor": 419,
+ "cursor": 1289,
  "datum": "2026-12-14",
- "knapp": {},
- "produkte": 0,
- "tokens": 0
+ "knapp": {
+  "B00162ZR2W": {
+   "geprueft": "2026-12-14T04:09:07+00:00",
+   "grund": "Senkung schon 191 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 765,
+   "rabatt": 0.6522727272727273,
+   "rang": 7598,
+   "referenz": 2200,
+   "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
+  },
+  "B00A33IUG0": {
+   "geprueft": "2026-12-14T04:09:07+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 199,
+   "rabatt": 0.3951367781155015,
+   "rang": 49,
+   "referenz": 329,
+   "titel": "RUF Butter Spritzgebäck – Backmischung für Weihnachtsplätzchen, 500 g"
+  },
+  "B00KZHMZ1K": {
+   "geprueft": "2026-12-14T04:09:07+00:00",
+   "grund": "Senkung schon 172 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 1168,
+   "rabatt": 0.15971223021582737,
+   "rang": 43,
+   "referenz": 1390,
+   "titel": "Fender Blues Deluxe Mundharmonika, diatonisch, 10-Loch, Tonart C"
+  },
+  "B06ZY3PHHC": {
+   "geprueft": "2026-12-14T04:09:07+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 419,
+   "rabatt": 0.16032064128256518,
+   "rang": 35,
+   "referenz": 499,
+   "titel": "IronMaxx Flavour Drops - Vanilla 50ml"
+  },
+  "B07122L4PW": {
+   "geprueft": "2026-12-14T04:09:07+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 1336,
+   "rabatt": 0.09973045822102422,
+   "rang": 1146,
+   "referenz": 1484,
+   "titel": "LTB Jeans Damen Molly Jeans, Heal Wash, 32W / 34L"
+  },
+  "B08DDSDSHJ": {
+   "geprueft": "2026-12-14T04:09:07+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 159,
+   "rabatt": 0.1542553191489362,
+   "rang": 21,
+   "referenz": 188,
+   "titel": "Meßmer 6-Kräuter-Mischung | 25 Teebeutel"
+  },
+  "B09QZFLWXD": {
+   "geprueft": "2026-12-14T04:09:07+00:00",
+   "grund": "Senkung schon 201 h alt",
+   "kategorie": "Fashion",
+   "preis": 699,
+   "rabatt": 0.3003003003003003,
+   "rang": 3376,
+   "referenz": 999,
+   "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
+  },
+  "B0CV3FWMQM": {
+   "geprueft": "2026-12-14T04:09:07+00:00",
+   "grund": "Senkung schon 169 h alt",
+   "kategorie": "Fashion",
+   "preis": 1116,
+   "rabatt": 0.4995515695067264,
+   "rang": 5213,
+   "referenz": 2230,
+   "titel": "Amazon Essentials Damen Halbhohe Chelsea Boots Stiefel mit Absatz"
+  },
+  "B0CVS84G6P": {
+   "geprueft": "2026-12-14T04:09:07+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 2133,
+   "rabatt": 0.09999999999999998,
+   "rang": 7451,
+   "referenz": 2370,
+   "titel": "Tommy Jeans Herren Jeans Hose Ryan Slim Stretch"
+  },
+  "B0CZ7GNGB2": {
+   "geprueft": "2026-12-14T04:09:07+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 1065,
+   "rabatt": 0.0997464074387151,
+   "rang": 14711,
+   "referenz": 1183,
+   "titel": "adidas Herren Squadra 25 Presentation Sweatshirt"
+  },
+  "B0DDM25KYZ": {
+   "geprueft": "2026-12-14T04:09:07+00:00",
+   "grund": "Senkung schon 245 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 1819,
+   "rabatt": 0.5589233753637246,
+   "rang": 5200,
+   "referenz": 4124,
+   "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
+  },
+  "B0DNNXXL6K": {
+   "geprueft": "2026-12-14T04:09:07+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 2219,
+   "rabatt": 0.09979716024340768,
+   "rang": 11019,
+   "referenz": 2465,
+   "titel": "Levi's Damen Classic Skinny, Darkest Sky Lse, 31W / 30L"
+  },
+  "B0DT1F3NTD": {
+   "geprueft": "2026-12-14T04:09:07+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 1755,
+   "rabatt": 0.09999999999999998,
+   "rang": 16069,
+   "referenz": 1950,
+   "titel": "Tommy Hilfiger Damen Jeans Hose Como Skinny Mid Waist"
+  },
+  "B0GFDJBRBK": {
+   "geprueft": "2026-12-14T04:09:07+00:00",
+   "grund": "Senkung schon 326 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 999,
+   "rabatt": 0.16680567139282731,
+   "rang": 36,
+   "referenz": 1199,
+   "titel": "Predator: Badlands"
+  },
+  "B0GV1RMTT9": {
+   "geprueft": "2026-12-14T04:09:07+00:00",
+   "grund": "Senkung schon 233 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 799,
+   "rabatt": 0.33361134278565474,
+   "rang": 3518,
+   "referenz": 1199,
+   "titel": "KPop Demon Hunters Saja Boys Leuchtstab"
+  }
+ },
+ "produkte": 1020,
+ "tokens": 1175
 }
