@@ -1,5 +1,5 @@
 {
- "cursor": 739,
+ "cursor": 1619,
  "datum": "2026-12-14",
  "knapp": {
   "B00162ZR2W": {
@@ -12,15 +12,15 @@
    "referenz": 2200,
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
-  "B00A33IUG0": {
-   "geprueft": "2026-12-14T04:09:07+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 199,
-   "rabatt": 0.3951367781155015,
-   "rang": 49,
-   "referenz": 329,
-   "titel": "RUF Butter Spritzgebäck – Backmischung für Weihnachtsplätzchen, 500 g"
+  "B00AZTTTJO": {
+   "geprueft": "2026-12-14T11:28:22+00:00",
+   "grund": "Senkung schon 212 h alt",
+   "kategorie": "Computer & Zubehör",
+   "preis": 4971,
+   "rabatt": 0.4966075949367088,
+   "rang": 10781,
+   "referenz": 9875,
+   "titel": "HP 971XL Magenta Original Druckerpatrone, hohe Reichweite"
   },
   "B00DZFY7OC": {
    "geprueft": "2026-12-14T06:29:19+00:00",
@@ -32,29 +32,9 @@
    "referenz": 1438,
    "titel": "Wilckens Vollton- und Abtönfarbe matt, 750 ml, Braun"
   },
-  "B00V7XP662": {
-   "geprueft": "2026-12-14T06:29:19+00:00",
-   "grund": "Senkung schon 295 h alt",
-   "kategorie": "Haustier",
-   "preis": 1779,
-   "rabatt": 0.37557037557037554,
-   "rang": 79,
-   "referenz": 2849,
-   "titel": "Ever Clean Katzenstreu Multiple Cat, 10 l, Einheitsgröße, EEVC017"
-  },
-  "B07J58WZCW": {
-   "geprueft": "2026-12-14T09:19:38+00:00",
-   "grund": "Senkung schon 249 h alt",
-   "kategorie": "Kosmetik",
-   "preis": 1530,
-   "rabatt": 0.35443037974683544,
-   "rang": 6127,
-   "referenz": 2370,
-   "titel": "NIVEA MEN Black & White Invisible Original Spray 6 x 150 ml…"
-  },
   "B07LDGCJDX": {
-   "geprueft": "2026-12-14T06:29:19+00:00",
-   "grund": "Senkung schon 303 h alt",
+   "geprueft": "2026-12-14T11:28:22+00:00",
+   "grund": "Senkung schon 308 h alt",
    "kategorie": "Bürobedarf & Schreibwaren",
    "preis": 1315,
    "rabatt": 0.4658813972380179,
@@ -82,15 +62,25 @@
    "referenz": 1500,
    "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
-  "B087RXF13Q": {
-   "geprueft": "2026-12-14T06:29:19+00:00",
-   "grund": "Senkung schon 171 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 550,
-   "rabatt": 0.38820912124582874,
-   "rang": 4516,
-   "referenz": 899,
-   "titel": "NICI Glubschis: Das Original – Glubschis X-Mas Rentier Cocoa-Fee 15…"
+  "B084W8Y687": {
+   "geprueft": "2026-12-14T11:28:22+00:00",
+   "grund": "Senkung schon 179 h alt",
+   "kategorie": "Computer & Zubehör",
+   "preis": 1614,
+   "rabatt": 0.451393609789259,
+   "rang": 9320,
+   "referenz": 2942,
+   "titel": "Tecnoware Free Silent 500 W ATX-Netzteil mit 120-mm-Lüfter und 2 SATA"
+  },
+  "B0941799WF": {
+   "geprueft": "2026-12-14T11:28:22+00:00",
+   "grund": "Senkung schon 315 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 699,
+   "rabatt": 0.5003573981415297,
+   "rang": 14474,
+   "referenz": 1399,
+   "titel": "Bosch EXPERT M480 Schleifnetz, 80x133mm, K320, 10-tlg."
   },
   "B0CV3FWMQM": {
    "geprueft": "2026-12-14T04:09:07+00:00",
@@ -151,8 +141,18 @@
    "rang": 13037,
    "referenz": 4499,
    "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
+  },
+  "B0H6CHRFXH": {
+   "geprueft": "2026-12-14T11:28:22+00:00",
+   "grund": "Senkung schon 232 h alt",
+   "kategorie": "Gewerbe, Industrie & Wissenschaft",
+   "preis": 949,
+   "rabatt": 0.4463243873978997,
+   "rang": 8699,
+   "referenz": 1714,
+   "titel": "PFERD TOOLS CC-GRIND ROBUST SGP STEELOX 2 Stück"
   }
  },
- "produkte": 3060,
- "tokens": 3537
+ "produkte": 4080,
+ "tokens": 4721
 }
