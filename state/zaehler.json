@@ -1,7 +1,17 @@
 {
- "cursor": 1945,
+ "cursor": 522,
  "datum": "2026-12-14",
  "knapp": {
+  "B000NDB55S": {
+   "geprueft": "2026-12-14T18:53:20+00:00",
+   "grund": "Senkung schon 354 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 508,
+   "rabatt": 0.5919678714859438,
+   "rang": 7167,
+   "referenz": 1245,
+   "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
+  },
   "B00162ZR2W": {
    "geprueft": "2026-12-14T13:26:04+00:00",
    "grund": "Senkung schon 201 h alt",
@@ -13,12 +23,12 @@
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
   "B00AZTTTJO": {
-   "geprueft": "2026-12-14T11:28:22+00:00",
-   "grund": "Senkung schon 212 h alt",
+   "geprueft": "2026-12-14T18:53:20+00:00",
+   "grund": "Senkung schon 220 h alt",
    "kategorie": "Computer & Zubehör",
    "preis": 4971,
    "rabatt": 0.4966075949367088,
-   "rang": 10781,
+   "rang": 11491,
    "referenz": 9875,
    "titel": "HP 971XL Magenta Original Druckerpatrone, hohe Reichweite"
   },
@@ -31,16 +41,6 @@
    "rang": 6645,
    "referenz": 1438,
    "titel": "Wilckens Vollton- und Abtönfarbe matt, 750 ml, Braun"
-  },
-  "B07LDGCJDX": {
-   "geprueft": "2026-12-14T11:28:22+00:00",
-   "grund": "Senkung schon 308 h alt",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 1315,
-   "rabatt": 0.4658813972380179,
-   "rang": 57,
-   "referenz": 2462,
-   "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10 Stück/Navy…"
   },
   "B07LDHKSKN": {
    "geprueft": "2026-12-14T09:19:38+00:00",
@@ -62,16 +62,6 @@
    "referenz": 1500,
    "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
-  "B084W8Y687": {
-   "geprueft": "2026-12-14T11:28:22+00:00",
-   "grund": "Senkung schon 179 h alt",
-   "kategorie": "Computer & Zubehör",
-   "preis": 1614,
-   "rabatt": 0.451393609789259,
-   "rang": 9320,
-   "referenz": 2942,
-   "titel": "Tecnoware Free Silent 500 W ATX-Netzteil mit 120-mm-Lüfter und 2 SATA"
-  },
   "B0941799WF": {
    "geprueft": "2026-12-14T11:28:22+00:00",
    "grund": "Senkung schon 315 h alt",
@@ -92,6 +82,16 @@
    "referenz": 2399,
    "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
   },
+  "B0BL1DTVNM": {
+   "geprueft": "2026-12-14T18:53:20+00:00",
+   "grund": "Senkung schon 236 h alt",
+   "kategorie": "Computer & Zubehör",
+   "preis": 699,
+   "rabatt": 0.48791208791208796,
+   "rang": 6837,
+   "referenz": 1365,
+   "titel": "Konix Magic The Gathering Gaming-Mauspad 32 x 27 cm"
+  },
   "B0CV3FWMQM": {
    "geprueft": "2026-12-14T13:26:04+00:00",
    "grund": "Senkung schon 178 h alt",
@@ -101,6 +101,16 @@
    "rang": 8313,
    "referenz": 2230,
    "titel": "Amazon Essentials Damen Halbhohe Chelsea Boots Stiefel mit Absatz"
+  },
+  "B0CYHF68H2": {
+   "geprueft": "2026-12-14T18:53:20+00:00",
+   "grund": "Senkung schon 199 h alt",
+   "kategorie": "Computer & Zubehör",
+   "preis": 848,
+   "rabatt": 0.4863718958207147,
+   "rang": 4899,
+   "referenz": 1651,
+   "titel": "ACT CAT6A LAN Kabel Dünn U/UTP, 90° gewinkelt rechts, 1M - DC2901"
   },
   "B0DDM25KYZ": {
    "geprueft": "2026-12-14T13:26:04+00:00",
@@ -141,18 +151,8 @@
    "rang": 11094,
    "referenz": 2499,
    "titel": "Blast ... wo die Büffel röhren (Limited Mediabook) Blu-ray:"
-  },
-  "B0G6MLF3DM": {
-   "geprueft": "2026-12-14T15:29:56+00:00",
-   "grund": "Senkung schon 256 h alt",
-   "kategorie": "Elektronik & Foto",
-   "preis": 2416,
-   "rabatt": 0.4629917759502111,
-   "rang": 17984,
-   "referenz": 4499,
-   "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
   }
  },
- "produkte": 7140,
- "tokens": 8267
+ "produkte": 8160,
+ "tokens": 9445
 }
