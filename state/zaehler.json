@@ -1,17 +1,7 @@
 {
- "cursor": 2162,
+ "cursor": 739,
  "datum": "2026-12-14",
  "knapp": {
-  "B000JG4S9E": {
-   "geprueft": "2026-12-14T06:29:19+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Gewerbe, Industrie & Wissenschaft",
-   "preis": 279,
-   "rabatt": 0.17699115044247793,
-   "rang": 82,
-   "referenz": 339,
-   "titel": "Best Body Nutrition Dosierpumpe Sirup für 500 und 1000 ml, 5 ml Hub"
-  },
   "B00162ZR2W": {
    "geprueft": "2026-12-14T04:09:07+00:00",
    "grund": "Senkung schon 191 h alt",
@@ -52,6 +42,16 @@
    "referenz": 2849,
    "titel": "Ever Clean Katzenstreu Multiple Cat, 10 l, Einheitsgröße, EEVC017"
   },
+  "B07J58WZCW": {
+   "geprueft": "2026-12-14T09:19:38+00:00",
+   "grund": "Senkung schon 249 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 1530,
+   "rabatt": 0.35443037974683544,
+   "rang": 6127,
+   "referenz": 2370,
+   "titel": "NIVEA MEN Black & White Invisible Original Spray 6 x 150 ml…"
+  },
   "B07LDGCJDX": {
    "geprueft": "2026-12-14T06:29:19+00:00",
    "grund": "Senkung schon 303 h alt",
@@ -62,15 +62,25 @@
    "referenz": 2462,
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10 Stück/Navy…"
   },
-  "B086W46NGG": {
-   "geprueft": "2026-12-14T06:29:19+00:00",
-   "grund": "Senkung schon 169 h alt",
-   "kategorie": "Fashion",
-   "preis": 1309,
-   "rabatt": 0.2591963780418789,
-   "rang": 12844,
-   "referenz": 1767,
-   "titel": "Reebok Yale Herren-Badeshorts | Leichte und atmungsaktive…"
+  "B07LDHKSKN": {
+   "geprueft": "2026-12-14T09:19:38+00:00",
+   "grund": "Senkung schon 306 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 1315,
+   "rabatt": 0.5862177470106986,
+   "rang": 68,
+   "referenz": 3178,
+   "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
+  },
+  "B084DSL8GN": {
+   "geprueft": "2026-12-14T09:19:38+00:00",
+   "grund": "Senkung schon 285 h alt",
+   "kategorie": "Sport & Freizeit",
+   "preis": 650,
+   "rabatt": 0.5666666666666667,
+   "rang": 6554,
+   "referenz": 1500,
+   "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
   "B087RXF13Q": {
    "geprueft": "2026-12-14T06:29:19+00:00",
@@ -82,16 +92,6 @@
    "referenz": 899,
    "titel": "NICI Glubschis: Das Original – Glubschis X-Mas Rentier Cocoa-Fee 15…"
   },
-  "B09QZFLWXD": {
-   "geprueft": "2026-12-14T04:09:07+00:00",
-   "grund": "Senkung schon 201 h alt",
-   "kategorie": "Fashion",
-   "preis": 699,
-   "rabatt": 0.3003003003003003,
-   "rang": 3376,
-   "referenz": 999,
-   "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
-  },
   "B0CV3FWMQM": {
    "geprueft": "2026-12-14T04:09:07+00:00",
    "grund": "Senkung schon 169 h alt",
@@ -102,6 +102,16 @@
    "referenz": 2230,
    "titel": "Amazon Essentials Damen Halbhohe Chelsea Boots Stiefel mit Absatz"
   },
+  "B0DCN3M4G8": {
+   "geprueft": "2026-12-14T09:19:38+00:00",
+   "grund": "Senkung schon 177 h alt",
+   "kategorie": "Fashion",
+   "preis": 10005,
+   "rabatt": 0.43611565124274365,
+   "rang": 5566,
+   "referenz": 17743,
+   "titel": "Lacoste Boston Chronograph für Herren mit Edelstahlarmband oder…"
+  },
   "B0DDM25KYZ": {
    "geprueft": "2026-12-14T04:09:07+00:00",
    "grund": "Senkung schon 245 h alt",
@@ -111,6 +121,16 @@
    "rang": 5200,
    "referenz": 4124,
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
+  },
+  "B0FDN7SY3Q": {
+   "geprueft": "2026-12-14T09:19:38+00:00",
+   "grund": "Senkung schon 385 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 536,
+   "rabatt": 0.6182336182336182,
+   "rang": 8168,
+   "referenz": 1404,
+   "titel": "Rosario"
   },
   "B0FPMNZ5M6": {
    "geprueft": "2026-12-14T06:29:19+00:00",
@@ -131,28 +151,8 @@
    "rang": 13037,
    "referenz": 4499,
    "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
-  },
-  "B0GFDJBRBK": {
-   "geprueft": "2026-12-14T04:09:07+00:00",
-   "grund": "Senkung schon 326 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 999,
-   "rabatt": 0.16680567139282731,
-   "rang": 36,
-   "referenz": 1199,
-   "titel": "Predator: Badlands"
-  },
-  "B0GV1RMTT9": {
-   "geprueft": "2026-12-14T04:09:07+00:00",
-   "grund": "Senkung schon 233 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 799,
-   "rabatt": 0.33361134278565474,
-   "rang": 3518,
-   "referenz": 1199,
-   "titel": "KPop Demon Hunters Saja Boys Leuchtstab"
   }
  },
- "produkte": 2040,
- "tokens": 2350
+ "produkte": 3060,
+ "tokens": 3537
 }
