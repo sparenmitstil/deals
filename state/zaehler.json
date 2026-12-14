@@ -1,7 +1,17 @@
 {
- "cursor": 1289,
+ "cursor": 2162,
  "datum": "2026-12-14",
  "knapp": {
+  "B000JG4S9E": {
+   "geprueft": "2026-12-14T06:29:19+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Gewerbe, Industrie & Wissenschaft",
+   "preis": 279,
+   "rabatt": 0.17699115044247793,
+   "rang": 82,
+   "referenz": 339,
+   "titel": "Best Body Nutrition Dosierpumpe Sirup für 500 und 1000 ml, 5 ml Hub"
+  },
   "B00162ZR2W": {
    "geprueft": "2026-12-14T04:09:07+00:00",
    "grund": "Senkung schon 191 h alt",
@@ -22,45 +32,55 @@
    "referenz": 329,
    "titel": "RUF Butter Spritzgebäck – Backmischung für Weihnachtsplätzchen, 500 g"
   },
-  "B00KZHMZ1K": {
-   "geprueft": "2026-12-14T04:09:07+00:00",
-   "grund": "Senkung schon 172 h alt",
-   "kategorie": "Musikinstrumente & DJ-Equipment",
-   "preis": 1168,
-   "rabatt": 0.15971223021582737,
-   "rang": 43,
-   "referenz": 1390,
-   "titel": "Fender Blues Deluxe Mundharmonika, diatonisch, 10-Loch, Tonart C"
+  "B00DZFY7OC": {
+   "geprueft": "2026-12-14T06:29:19+00:00",
+   "grund": "Senkung schon 227 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 659,
+   "rabatt": 0.5417246175243393,
+   "rang": 5551,
+   "referenz": 1438,
+   "titel": "Wilckens Vollton- und Abtönfarbe matt, 750 ml, Braun"
   },
-  "B06ZY3PHHC": {
-   "geprueft": "2026-12-14T04:09:07+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 419,
-   "rabatt": 0.16032064128256518,
-   "rang": 35,
-   "referenz": 499,
-   "titel": "IronMaxx Flavour Drops - Vanilla 50ml"
+  "B00V7XP662": {
+   "geprueft": "2026-12-14T06:29:19+00:00",
+   "grund": "Senkung schon 295 h alt",
+   "kategorie": "Haustier",
+   "preis": 1779,
+   "rabatt": 0.37557037557037554,
+   "rang": 79,
+   "referenz": 2849,
+   "titel": "Ever Clean Katzenstreu Multiple Cat, 10 l, Einheitsgröße, EEVC017"
   },
-  "B07122L4PW": {
-   "geprueft": "2026-12-14T04:09:07+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+  "B07LDGCJDX": {
+   "geprueft": "2026-12-14T06:29:19+00:00",
+   "grund": "Senkung schon 303 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 1315,
+   "rabatt": 0.4658813972380179,
+   "rang": 57,
+   "referenz": 2462,
+   "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10 Stück/Navy…"
+  },
+  "B086W46NGG": {
+   "geprueft": "2026-12-14T06:29:19+00:00",
+   "grund": "Senkung schon 169 h alt",
    "kategorie": "Fashion",
-   "preis": 1336,
-   "rabatt": 0.09973045822102422,
-   "rang": 1146,
-   "referenz": 1484,
-   "titel": "LTB Jeans Damen Molly Jeans, Heal Wash, 32W / 34L"
+   "preis": 1309,
+   "rabatt": 0.2591963780418789,
+   "rang": 12844,
+   "referenz": 1767,
+   "titel": "Reebok Yale Herren-Badeshorts | Leichte und atmungsaktive…"
   },
-  "B08DDSDSHJ": {
-   "geprueft": "2026-12-14T04:09:07+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 159,
-   "rabatt": 0.1542553191489362,
-   "rang": 21,
-   "referenz": 188,
-   "titel": "Meßmer 6-Kräuter-Mischung | 25 Teebeutel"
+  "B087RXF13Q": {
+   "geprueft": "2026-12-14T06:29:19+00:00",
+   "grund": "Senkung schon 171 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 550,
+   "rabatt": 0.38820912124582874,
+   "rang": 4516,
+   "referenz": 899,
+   "titel": "NICI Glubschis: Das Original – Glubschis X-Mas Rentier Cocoa-Fee 15…"
   },
   "B09QZFLWXD": {
    "geprueft": "2026-12-14T04:09:07+00:00",
@@ -82,26 +102,6 @@
    "referenz": 2230,
    "titel": "Amazon Essentials Damen Halbhohe Chelsea Boots Stiefel mit Absatz"
   },
-  "B0CVS84G6P": {
-   "geprueft": "2026-12-14T04:09:07+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 2133,
-   "rabatt": 0.09999999999999998,
-   "rang": 7451,
-   "referenz": 2370,
-   "titel": "Tommy Jeans Herren Jeans Hose Ryan Slim Stretch"
-  },
-  "B0CZ7GNGB2": {
-   "geprueft": "2026-12-14T04:09:07+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 1065,
-   "rabatt": 0.0997464074387151,
-   "rang": 14711,
-   "referenz": 1183,
-   "titel": "adidas Herren Squadra 25 Presentation Sweatshirt"
-  },
   "B0DDM25KYZ": {
    "geprueft": "2026-12-14T04:09:07+00:00",
    "grund": "Senkung schon 245 h alt",
@@ -112,25 +112,25 @@
    "referenz": 4124,
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
-  "B0DNNXXL6K": {
-   "geprueft": "2026-12-14T04:09:07+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 2219,
-   "rabatt": 0.09979716024340768,
-   "rang": 11019,
-   "referenz": 2465,
-   "titel": "Levi's Damen Classic Skinny, Darkest Sky Lse, 31W / 30L"
+  "B0FPMNZ5M6": {
+   "geprueft": "2026-12-14T06:29:19+00:00",
+   "grund": "Senkung schon 239 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 999,
+   "rabatt": 0.6002400960384153,
+   "rang": 6595,
+   "referenz": 2499,
+   "titel": "Blast ... wo die Büffel röhren (Limited Mediabook) Blu-ray:"
   },
-  "B0DT1F3NTD": {
-   "geprueft": "2026-12-14T04:09:07+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 1755,
-   "rabatt": 0.09999999999999998,
-   "rang": 16069,
-   "referenz": 1950,
-   "titel": "Tommy Hilfiger Damen Jeans Hose Como Skinny Mid Waist"
+  "B0G6MLF3DM": {
+   "geprueft": "2026-12-14T06:29:19+00:00",
+   "grund": "Senkung schon 247 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 2416,
+   "rabatt": 0.4629917759502111,
+   "rang": 13037,
+   "referenz": 4499,
+   "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
   },
   "B0GFDJBRBK": {
    "geprueft": "2026-12-14T04:09:07+00:00",
@@ -153,6 +153,6 @@
    "titel": "KPop Demon Hunters Saja Boys Leuchtstab"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 2040,
+ "tokens": 2350
 }
