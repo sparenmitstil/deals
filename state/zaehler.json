@@ -1,5 +1,5 @@
 {
- "cursor": 1069,
+ "cursor": 1945,
  "datum": "2026-12-14",
  "knapp": {
   "B00162ZR2W": {
@@ -53,12 +53,12 @@
    "titel": "Donau Premium Ordner Breit 10er Pack/DIN A4 / 7,5 cm / 10…"
   },
   "B084DSL8GN": {
-   "geprueft": "2026-12-14T09:19:38+00:00",
-   "grund": "Senkung schon 285 h alt",
+   "geprueft": "2026-12-14T17:19:16+00:00",
+   "grund": "Senkung schon 293 h alt",
    "kategorie": "Sport & Freizeit",
    "preis": 650,
    "rabatt": 0.5666666666666667,
-   "rang": 6554,
+   "rang": 6558,
    "referenz": 1500,
    "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
@@ -113,8 +113,8 @@
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
   "B0FDN7SY3Q": {
-   "geprueft": "2026-12-14T09:19:38+00:00",
-   "grund": "Senkung schon 385 h alt",
+   "geprueft": "2026-12-14T17:19:16+00:00",
+   "grund": "Senkung schon 393 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 536,
    "rabatt": 0.6182336182336182,
@@ -153,6 +153,6 @@
    "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
   }
  },
- "produkte": 6120,
- "tokens": 7081
+ "produkte": 7140,
+ "tokens": 8267
 }
