@@ -1,14 +1,14 @@
 {
- "cursor": 1619,
+ "cursor": 195,
  "datum": "2026-12-14",
  "knapp": {
   "B00162ZR2W": {
-   "geprueft": "2026-12-14T04:09:07+00:00",
-   "grund": "Senkung schon 191 h alt",
+   "geprueft": "2026-12-14T13:26:04+00:00",
+   "grund": "Senkung schon 201 h alt",
    "kategorie": "Musikinstrumente & DJ-Equipment",
    "preis": 765,
    "rabatt": 0.6522727272727273,
-   "rang": 7598,
+   "rang": 11744,
    "referenz": 2200,
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
@@ -82,33 +82,33 @@
    "referenz": 1399,
    "titel": "Bosch EXPERT M480 Schleifnetz, 80x133mm, K320, 10-tlg."
   },
+  "B09Q953273": {
+   "geprueft": "2026-12-14T13:26:04+00:00",
+   "grund": "Senkung schon 174 h alt",
+   "kategorie": "Fashion",
+   "preis": 995,
+   "rabatt": 0.5852438516048353,
+   "rang": 18371,
+   "referenz": 2399,
+   "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
+  },
   "B0CV3FWMQM": {
-   "geprueft": "2026-12-14T04:09:07+00:00",
-   "grund": "Senkung schon 169 h alt",
+   "geprueft": "2026-12-14T13:26:04+00:00",
+   "grund": "Senkung schon 178 h alt",
    "kategorie": "Fashion",
    "preis": 1116,
    "rabatt": 0.4995515695067264,
-   "rang": 5213,
+   "rang": 8313,
    "referenz": 2230,
    "titel": "Amazon Essentials Damen Halbhohe Chelsea Boots Stiefel mit Absatz"
   },
-  "B0DCN3M4G8": {
-   "geprueft": "2026-12-14T09:19:38+00:00",
-   "grund": "Senkung schon 177 h alt",
-   "kategorie": "Fashion",
-   "preis": 10005,
-   "rabatt": 0.43611565124274365,
-   "rang": 5566,
-   "referenz": 17743,
-   "titel": "Lacoste Boston Chronograph für Herren mit Edelstahlarmband oder…"
-  },
   "B0DDM25KYZ": {
-   "geprueft": "2026-12-14T04:09:07+00:00",
-   "grund": "Senkung schon 245 h alt",
+   "geprueft": "2026-12-14T13:26:04+00:00",
+   "grund": "Senkung schon 254 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 1819,
    "rabatt": 0.5589233753637246,
-   "rang": 5200,
+   "rang": 5179,
    "referenz": 4124,
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
@@ -121,6 +121,16 @@
    "rang": 8168,
    "referenz": 1404,
    "titel": "Rosario"
+  },
+  "B0FG9D86NQ": {
+   "geprueft": "2026-12-14T13:26:04+00:00",
+   "grund": "Senkung schon 170 h alt",
+   "kategorie": "Fashion",
+   "preis": 633,
+   "rabatt": 0.5604166666666667,
+   "rang": 2460,
+   "referenz": 1440,
+   "titel": "Amazon Essentials Herren Relaxed-Fit Pullover mit Rundhalsausschnitt…"
   },
   "B0FPMNZ5M6": {
    "geprueft": "2026-12-14T06:29:19+00:00",
@@ -141,18 +151,8 @@
    "rang": 13037,
    "referenz": 4499,
    "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
-  },
-  "B0H6CHRFXH": {
-   "geprueft": "2026-12-14T11:28:22+00:00",
-   "grund": "Senkung schon 232 h alt",
-   "kategorie": "Gewerbe, Industrie & Wissenschaft",
-   "preis": 949,
-   "rabatt": 0.4463243873978997,
-   "rang": 8699,
-   "referenz": 1714,
-   "titel": "PFERD TOOLS CC-GRIND ROBUST SGP STEELOX 2 Stück"
   }
  },
- "produkte": 4080,
- "tokens": 4721
+ "produkte": 5100,
+ "tokens": 5902
 }
