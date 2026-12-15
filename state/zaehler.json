@@ -1,5 +1,5 @@
 {
- "cursor": 357,
+ "cursor": 1381,
  "datum": "2026-12-15",
  "knapp": {
   "B000NDB55S": {
@@ -33,7 +33,7 @@
    "titel": "Wilckens Vollton- und Abtönfarbe matt, 750 ml, Braun"
   },
   "B00GQUZNGE": {
-   "geprueft": "2026-12-15T05:46:51+00:00",
+   "geprueft": "2026-12-15T11:20:49+00:00",
    "grund": "unter 5 €",
    "kategorie": "Computer & Zubehör",
    "preis": 139,
@@ -63,12 +63,12 @@
    "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
   "B085CD6RKK": {
-   "geprueft": "2026-12-15T04:00:38+00:00",
-   "grund": "Senkung schon 174 h alt",
+   "geprueft": "2026-12-15T11:20:49+00:00",
+   "grund": "Senkung schon 181 h alt",
    "kategorie": "Haustier",
    "preis": 950,
    "rabatt": 0.5247623811905953,
-   "rang": 2814,
+   "rang": 2709,
    "referenz": 1999,
    "titel": "HUNTER London Comfort Hundegeschirr"
   },
@@ -83,8 +83,8 @@
    "titel": "Amazon Essentials Herren Straight-Fit-Stretch Knitterarm Golfhose"
   },
   "B09Q953273": {
-   "geprueft": "2026-12-15T04:00:38+00:00",
-   "grund": "Senkung schon 189 h alt",
+   "geprueft": "2026-12-15T11:20:49+00:00",
+   "grund": "Senkung schon 196 h alt",
    "kategorie": "Fashion",
    "preis": 995,
    "rabatt": 0.5852438516048353,
@@ -92,15 +92,15 @@
    "referenz": 2399,
    "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
   },
-  "B0CV3FWMQM": {
-   "geprueft": "2026-12-15T09:36:53+00:00",
-   "grund": "Senkung schon 198 h alt",
-   "kategorie": "Fashion",
-   "preis": 1116,
-   "rabatt": 0.4995515695067264,
-   "rang": 8296,
-   "referenz": 2230,
-   "titel": "Amazon Essentials Damen Halbhohe Chelsea Boots Stiefel mit Absatz"
+  "B0DDM25KYZ": {
+   "geprueft": "2026-12-15T11:20:49+00:00",
+   "grund": "Senkung schon 276 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 1819,
+   "rabatt": 0.5589233753637246,
+   "rang": 5086,
+   "referenz": 4124,
+   "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
   "B0FDN7SY3Q": {
    "geprueft": "2026-12-15T05:46:51+00:00",
@@ -133,12 +133,12 @@
    "titel": "OtterBox Clear Case mit MagSafe für iPhone 16 Pro, Grackle"
   },
   "B0FPMNZ5M6": {
-   "geprueft": "2026-12-15T04:00:38+00:00",
-   "grund": "Senkung schon 260 h alt",
+   "geprueft": "2026-12-15T11:20:49+00:00",
+   "grund": "Senkung schon 268 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 999,
    "rabatt": 0.6002400960384153,
-   "rang": 11099,
+   "rang": 17248,
    "referenz": 2499,
    "titel": "Blast ... wo die Büffel röhren (Limited Mediabook) Blu-ray:"
   },
@@ -153,6 +153,6 @@
    "titel": "Garnier Good Spicy Blond 7.33"
   }
  },
- "produkte": 4080,
- "tokens": 4700
+ "produkte": 5250,
+ "tokens": 5884
 }
