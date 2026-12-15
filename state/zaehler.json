@@ -1,14 +1,14 @@
 {
- "cursor": 1221,
+ "cursor": 31,
  "datum": "2026-12-15",
  "knapp": {
   "B000NDB55S": {
-   "geprueft": "2026-12-15T07:25:45+00:00",
-   "grund": "Senkung schon 366 h alt",
+   "geprueft": "2026-12-15T20:54:47+00:00",
+   "grund": "Senkung schon 380 h alt",
    "kategorie": "Baumarkt",
    "preis": 508,
    "rabatt": 0.5919678714859438,
-   "rang": 7149,
+   "rang": 7007,
    "referenz": 1245,
    "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
   },
@@ -153,6 +153,6 @@
    "titel": "Garnier Good Spicy Blond 7.33"
   }
  },
- "produkte": 10400,
- "tokens": 11793
+ "produkte": 11569,
+ "tokens": 12968
 }

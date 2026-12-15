@@ -24,7 +24,6 @@
   "Haustier",
   "Kindle-Shop",
   "Kosmetik",
-  "Kredit- & Zahlungskarten",
   "Küche, Haushalt & Wohnen",
   "Lebensmittel & Getränke",
   "Magazine",
@@ -45,7 +44,6 @@
   10068460031,
   72921031,
   530484031,
-  13716138031,
   1161658,
   186606,
   1571256031,
@@ -74,12 +72,12 @@
    "Garten"
   ],
   [
-   5866098031,
-   "Gewerbe, Industrie & Wissenschaft"
-  ],
-  [
    562066,
    "Elektronik & Foto"
+  ],
+  [
+   5866098031,
+   "Gewerbe, Industrie & Wissenschaft"
   ],
   [
    16435051,
@@ -98,12 +96,12 @@
    "Haustier"
   ],
   [
-   192416031,
-   "Bürobedarf & Schreibwaren"
-  ],
-  [
    340843031,
    "Computer & Zubehör"
+  ],
+  [
+   192416031,
+   "Bürobedarf & Schreibwaren"
   ],
   [
    84230031,
@@ -159,7 +157,7 @@
   ]
  ],
  "kategorien_signatur": "[\"v2\", \"alle\", [\"Bücher\", \"Kindle\", \"eBook\", \"Hörbücher\", \"Audible\", \"Zeitschriften\", \"Magazine\", \"Apps\", \"Musik-Downloads\", \"Digitale Musik\", \"Musik-CDs\", \"Prime Video\", \"Gutscheine\", \"Alexa Skills\", \"Software-Downloads\", \"Sonstiges\", \"Kredit\"], 30]",
- "kategorien_stand": "2026-12-08T20:03:44+00:00",
+ "kategorien_stand": "2026-12-15T20:54:47+00:00",
  "listen": {
   "10925031": {
    "asins": [
@@ -2622,7 +2620,6 @@
   "11961464031": "Fashion",
   "12598632031": "Amazon-Geräte & Zubehör",
   "12950651": "Spielzeug",
-  "13716138031": "Kredit- & Zahlungskarten",
   "1571256031": "Geschenkgutscheine",
   "16435051": "Sport & Freizeit",
   "1661648031": "Apps & Spiele",
