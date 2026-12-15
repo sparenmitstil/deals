@@ -1,36 +1,26 @@
 {
- "cursor": 26,
+ "cursor": 899,
  "datum": "2026-12-15",
  "knapp": {
-  "B000J63KLG": {
-   "geprueft": "2026-12-15T04:00:38+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 416,
-   "rabatt": 0.13152400835073064,
-   "rang": 89,
-   "referenz": 479,
-   "titel": "tesa GLUE ROLLER Permanent - Kleberoller - 14 m x 8,4 mm"
+  "B00DZFY7OC": {
+   "geprueft": "2026-12-15T05:46:51+00:00",
+   "grund": "Senkung schon 250 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 659,
+   "rabatt": 0.5417246175243393,
+   "rang": 6464,
+   "referenz": 1438,
+   "titel": "Wilckens Vollton- und Abtönfarbe matt, 750 ml, Braun"
   },
-  "B000JG4S9E": {
-   "geprueft": "2026-12-15T04:00:38+00:00",
+  "B00GQUZNGE": {
+   "geprueft": "2026-12-15T05:46:51+00:00",
    "grund": "unter 5 €",
-   "kategorie": "Gewerbe, Industrie & Wissenschaft",
-   "preis": 279,
-   "rabatt": 0.17699115044247793,
-   "rang": 84,
-   "referenz": 339,
-   "titel": "Best Body Nutrition Dosierpumpe Sirup für 500 und 1000 ml, 5 ml Hub"
-  },
-  "B000KJOC1O": {
-   "geprueft": "2026-12-15T04:00:38+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 329,
-   "rabatt": 0.13192612137203164,
-   "rang": 1,
-   "referenz": 379,
-   "titel": "tesa tesafilm Transparent Klebeband - 10 m x 19 mm - 8 Rollen"
+   "kategorie": "Computer & Zubehör",
+   "preis": 139,
+   "rabatt": 0.5017921146953406,
+   "rang": 39,
+   "referenz": 279,
+   "titel": "DIGITUS LAN Kabel Cat 6A – 0,5 m – S/FTP Geschirmt – Schwarz"
   },
   "B00V7XP662": {
    "geprueft": "2026-12-15T04:00:38+00:00",
@@ -52,15 +42,25 @@
    "referenz": 1999,
    "titel": "HUNTER London Comfort Hundegeschirr"
   },
-  "B091LBLF6P": {
-   "geprueft": "2026-12-15T04:00:38+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 299,
-   "rabatt": 0.1601123595505618,
-   "rang": 74,
-   "referenz": 356,
-   "titel": "Imprint Stempelkissen 9071 schwarz dokumentenecht"
+  "B086W46NGG": {
+   "geprueft": "2026-12-15T05:46:51+00:00",
+   "grund": "Senkung schon 193 h alt",
+   "kategorie": "Fashion",
+   "preis": 1309,
+   "rabatt": 0.2591963780418789,
+   "rang": 14999,
+   "referenz": 1767,
+   "titel": "Reebok Yale Herren-Badeshorts | Leichte und atmungsaktive…"
+  },
+  "B087RXF13Q": {
+   "geprueft": "2026-12-15T05:46:51+00:00",
+   "grund": "Senkung schon 194 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 550,
+   "rabatt": 0.38820912124582874,
+   "rang": 6066,
+   "referenz": 899,
+   "titel": "NICI Glubschis: Das Original – Glubschis X-Mas Rentier Cocoa-Fee 15…"
   },
   "B09Q953273": {
    "geprueft": "2026-12-15T04:00:38+00:00",
@@ -72,35 +72,35 @@
    "referenz": 2399,
    "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
   },
-  "B0CKX9T2XF": {
-   "geprueft": "2026-12-15T04:00:38+00:00",
-   "grund": "Senkung schon 293 h alt",
-   "kategorie": "Kosmetik",
-   "preis": 518,
-   "rabatt": 0.14380165289256197,
-   "rang": 15195,
-   "referenz": 605,
-   "titel": "Himalaya Kurkuma-Gesichtsserum, reduziert sichtbar dunkle Flecken in…"
+  "B0CTCFWBQC": {
+   "geprueft": "2026-12-15T05:46:51+00:00",
+   "grund": "Senkung schon 555 h alt",
+   "kategorie": "Haustier",
+   "preis": 823,
+   "rabatt": 0.3135946622185154,
+   "rang": 12,
+   "referenz": 1199,
+   "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
   },
-  "B0FJFRF6SM": {
-   "geprueft": "2026-12-15T04:00:38+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Garten",
-   "preis": 399,
-   "rabatt": 0.11725663716814161,
-   "rang": 68,
-   "referenz": 452,
-   "titel": "TFA Dostmann Digitales Mini Luftfeuchtigkeitsmesser Innen"
+  "B0D845VTG7": {
+   "geprueft": "2026-12-15T05:46:51+00:00",
+   "grund": "Senkung schon 223 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 783,
+   "rabatt": 0.25,
+   "rang": 21,
+   "referenz": 1044,
+   "titel": "OSRAM Cool Blue Intense H7, Auto/LKW"
   },
-  "B0FL9W2X9Z": {
-   "geprueft": "2026-12-15T04:00:38+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 20 %)",
-   "kategorie": "Computer & Zubehör",
-   "preis": 12999,
-   "rabatt": 0.1333422228148543,
-   "rang": 82,
-   "referenz": 14999,
-   "titel": "Amazon Kids Tablet 8 (neueste Gen), ab 3 Jahren"
+  "B0FDN7SY3Q": {
+   "geprueft": "2026-12-15T05:46:51+00:00",
+   "grund": "Senkung schon 406 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 536,
+   "rabatt": 0.6182336182336182,
+   "rang": 7872,
+   "referenz": 1404,
+   "titel": "Rosario"
   },
   "B0FPMNZ5M6": {
    "geprueft": "2026-12-15T04:00:38+00:00",
@@ -112,15 +112,15 @@
    "referenz": 2499,
    "titel": "Blast ... wo die Büffel röhren (Limited Mediabook) Blu-ray:"
   },
-  "B0G4CS3LNC": {
-   "geprueft": "2026-12-15T04:00:38+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 20 %)",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 39999,
-   "rabatt": 0.11111358030178453,
-   "rang": 1948,
-   "referenz": 44999,
-   "titel": "Braun Smart IPL Geräte Haarentfernung Skin i·expert 7"
+  "B0FXGGG132": {
+   "geprueft": "2026-12-15T05:46:51+00:00",
+   "grund": "Senkung schon 252 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 895,
+   "rabatt": 0.538659793814433,
+   "rang": 271,
+   "referenz": 1940,
+   "titel": "Garnier Good Spicy Blond 7.33"
   },
   "B0G6MLF3DM": {
    "geprueft": "2026-12-15T04:00:38+00:00",
@@ -132,16 +132,6 @@
    "referenz": 4499,
    "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
   },
-  "B0GF9YNNBN": {
-   "geprueft": "2026-12-15T04:00:38+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 3792,
-   "rabatt": 0.09992879183479708,
-   "rang": 1664,
-   "referenz": 4213,
-   "titel": "G-STAR Women's Kate Boyfriend Jeans Schwarz (Neo Black Denim…"
-  },
   "B0GV1RMTT9": {
    "geprueft": "2026-12-15T04:00:38+00:00",
    "grund": "Senkung schon 257 h alt",
@@ -151,8 +141,18 @@
    "rang": 5113,
    "referenz": 1199,
    "titel": "KPop Demon Hunters Saja Boys Leuchtstab"
+  },
+  "B0H2Z86F3X": {
+   "geprueft": "2026-12-15T05:46:51+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Kosmetik",
+   "preis": 476,
+   "rabatt": 0.19999999999999996,
+   "rang": 27,
+   "referenz": 595,
+   "titel": "essence JUICY BOMB mini shiny lipgloss set"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 2040,
+ "tokens": 2350
 }
