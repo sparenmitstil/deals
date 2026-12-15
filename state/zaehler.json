@@ -1,5 +1,5 @@
 {
- "cursor": 1786,
+ "cursor": 357,
  "datum": "2026-12-15",
  "knapp": {
   "B000NDB55S": {
@@ -12,15 +12,15 @@
    "referenz": 1245,
    "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
   },
-  "B00AZTTTJO": {
-   "geprueft": "2026-12-15T07:25:45+00:00",
-   "grund": "Senkung schon 232 h alt",
-   "kategorie": "Computer & Zubehör",
-   "preis": 4971,
-   "rabatt": 0.4966075949367088,
-   "rang": 11398,
-   "referenz": 9875,
-   "titel": "HP 971XL Magenta Original Druckerpatrone, hohe Reichweite"
+  "B00162ZR2W": {
+   "geprueft": "2026-12-15T09:36:53+00:00",
+   "grund": "Senkung schon 221 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 765,
+   "rabatt": 0.6522727272727273,
+   "rang": 15090,
+   "referenz": 2200,
+   "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
   "B00DZFY7OC": {
    "geprueft": "2026-12-15T05:46:51+00:00",
@@ -72,6 +72,16 @@
    "referenz": 1999,
    "titel": "HUNTER London Comfort Hundegeschirr"
   },
+  "B096YL81TL": {
+   "geprueft": "2026-12-15T09:36:53+00:00",
+   "grund": "Senkung schon 178 h alt",
+   "kategorie": "Fashion",
+   "preis": 570,
+   "rabatt": 0.7838452787258248,
+   "rang": 3531,
+   "referenz": 2637,
+   "titel": "Amazon Essentials Herren Straight-Fit-Stretch Knitterarm Golfhose"
+  },
   "B09Q953273": {
    "geprueft": "2026-12-15T04:00:38+00:00",
    "grund": "Senkung schon 189 h alt",
@@ -82,25 +92,15 @@
    "referenz": 2399,
    "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
   },
-  "B0BL1DTVNM": {
-   "geprueft": "2026-12-15T07:25:45+00:00",
-   "grund": "Senkung schon 249 h alt",
-   "kategorie": "Computer & Zubehör",
-   "preis": 699,
-   "rabatt": 0.48791208791208796,
-   "rang": 7069,
-   "referenz": 1365,
-   "titel": "Konix Magic The Gathering Gaming-Mauspad 32 x 27 cm"
-  },
-  "B0CYHF68H2": {
-   "geprueft": "2026-12-15T07:25:45+00:00",
-   "grund": "Senkung schon 212 h alt",
-   "kategorie": "Computer & Zubehör",
-   "preis": 848,
-   "rabatt": 0.4863718958207147,
-   "rang": 4895,
-   "referenz": 1651,
-   "titel": "ACT CAT6A LAN Kabel Dünn U/UTP, 90° gewinkelt rechts, 1M - DC2901"
+  "B0CV3FWMQM": {
+   "geprueft": "2026-12-15T09:36:53+00:00",
+   "grund": "Senkung schon 198 h alt",
+   "kategorie": "Fashion",
+   "preis": 1116,
+   "rabatt": 0.4995515695067264,
+   "rang": 8296,
+   "referenz": 2230,
+   "titel": "Amazon Essentials Damen Halbhohe Chelsea Boots Stiefel mit Absatz"
   },
   "B0FDN7SY3Q": {
    "geprueft": "2026-12-15T05:46:51+00:00",
@@ -111,6 +111,26 @@
    "rang": 7872,
    "referenz": 1404,
    "titel": "Rosario"
+  },
+  "B0FG9D86NQ": {
+   "geprueft": "2026-12-15T09:36:53+00:00",
+   "grund": "Senkung schon 190 h alt",
+   "kategorie": "Fashion",
+   "preis": 633,
+   "rabatt": 0.5604166666666667,
+   "rang": 2512,
+   "referenz": 1440,
+   "titel": "Amazon Essentials Herren Relaxed-Fit Pullover mit Rundhalsausschnitt…"
+  },
+  "B0FH5XK158": {
+   "geprueft": "2026-12-15T09:36:53+00:00",
+   "grund": "Senkung schon 273 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 1359,
+   "rabatt": 0.5491041804910418,
+   "rang": 18760,
+   "referenz": 3014,
+   "titel": "OtterBox Clear Case mit MagSafe für iPhone 16 Pro, Grackle"
   },
   "B0FPMNZ5M6": {
    "geprueft": "2026-12-15T04:00:38+00:00",
@@ -131,28 +151,8 @@
    "rang": 271,
    "referenz": 1940,
    "titel": "Garnier Good Spicy Blond 7.33"
-  },
-  "B0G6MLF3DM": {
-   "geprueft": "2026-12-15T04:00:38+00:00",
-   "grund": "Senkung schon 268 h alt",
-   "kategorie": "Elektronik & Foto",
-   "preis": 2416,
-   "rabatt": 0.4629917759502111,
-   "rang": 17993,
-   "referenz": 4499,
-   "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
-  },
-  "B0H6CHRFXH": {
-   "geprueft": "2026-12-15T07:25:45+00:00",
-   "grund": "Senkung schon 252 h alt",
-   "kategorie": "Gewerbe, Industrie & Wissenschaft",
-   "preis": 949,
-   "rabatt": 0.4463243873978997,
-   "rang": 9232,
-   "referenz": 1714,
-   "titel": "PFERD TOOLS CC-GRIND ROBUST SGP STEELOX 2 Stück"
   }
  },
- "produkte": 3060,
- "tokens": 3525
+ "produkte": 4080,
+ "tokens": 4700
 }
