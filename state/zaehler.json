@@ -1,5 +1,5 @@
 {
- "cursor": 837,
+ "cursor": 1715,
  "datum": "2026-12-15",
  "knapp": {
   "B000NDB55S": {
@@ -13,8 +13,8 @@
    "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
   },
   "B00162ZR2W": {
-   "geprueft": "2026-12-15T09:36:53+00:00",
-   "grund": "Senkung schon 221 h alt",
+   "geprueft": "2026-12-15T16:41:33+00:00",
+   "grund": "Senkung schon 228 h alt",
    "kategorie": "Musikinstrumente & DJ-Equipment",
    "preis": 765,
    "rabatt": 0.6522727272727273,
@@ -42,16 +42,6 @@
    "referenz": 279,
    "titel": "DIGITUS LAN Kabel Cat 6A – 0,5 m – S/FTP Geschirmt – Schwarz"
   },
-  "B07D2JNG7K": {
-   "geprueft": "2026-12-15T14:55:23+00:00",
-   "grund": "Senkung schon 181 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 1198,
-   "rabatt": 0.4997912317327766,
-   "rang": 13441,
-   "referenz": 2395,
-   "titel": "GLAMORY Damen Ouvert 20 DEN Strumpfhose"
-  },
   "B084DSL8GN": {
    "geprueft": "2026-12-15T14:55:23+00:00",
    "grund": "Senkung schon 315 h alt",
@@ -72,9 +62,19 @@
    "referenz": 1999,
    "titel": "HUNTER London Comfort Hundegeschirr"
   },
+  "B08TVMDMGK": {
+   "geprueft": "2026-12-15T16:41:33+00:00",
+   "grund": "Senkung schon 185 h alt",
+   "kategorie": "Fashion",
+   "preis": 1159,
+   "rabatt": 0.5975694444444444,
+   "rang": 1192,
+   "referenz": 2880,
+   "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100%…"
+  },
   "B096YL81TL": {
-   "geprueft": "2026-12-15T09:36:53+00:00",
-   "grund": "Senkung schon 178 h alt",
+   "geprueft": "2026-12-15T16:41:33+00:00",
+   "grund": "Senkung schon 185 h alt",
    "kategorie": "Fashion",
    "preis": 570,
    "rabatt": 0.7838452787258248,
@@ -113,18 +113,18 @@
    "titel": "Rosario"
   },
   "B0FG9D86NQ": {
-   "geprueft": "2026-12-15T09:36:53+00:00",
-   "grund": "Senkung schon 190 h alt",
+   "geprueft": "2026-12-15T16:41:33+00:00",
+   "grund": "Senkung schon 197 h alt",
    "kategorie": "Fashion",
    "preis": 633,
    "rabatt": 0.5604166666666667,
-   "rang": 2512,
+   "rang": 3017,
    "referenz": 1440,
    "titel": "Amazon Essentials Herren Relaxed-Fit Pullover mit Rundhalsausschnitt…"
   },
   "B0FH5XK158": {
-   "geprueft": "2026-12-15T09:36:53+00:00",
-   "grund": "Senkung schon 273 h alt",
+   "geprueft": "2026-12-15T16:41:33+00:00",
+   "grund": "Senkung schon 280 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 1359,
    "rabatt": 0.5491041804910418,
@@ -153,6 +153,6 @@
    "titel": "Garnier Good Spicy Blond 7.33"
   }
  },
- "produkte": 7290,
- "tokens": 8253
+ "produkte": 8310,
+ "tokens": 9429
 }
