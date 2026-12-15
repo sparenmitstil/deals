@@ -1,5 +1,5 @@
 {
- "cursor": 2257,
+ "cursor": 837,
  "datum": "2026-12-15",
  "knapp": {
   "B000NDB55S": {
@@ -43,18 +43,18 @@
    "titel": "DIGITUS LAN Kabel Cat 6A – 0,5 m – S/FTP Geschirmt – Schwarz"
   },
   "B07D2JNG7K": {
-   "geprueft": "2026-12-15T07:25:45+00:00",
-   "grund": "Senkung schon 173 h alt",
+   "geprueft": "2026-12-15T14:55:23+00:00",
+   "grund": "Senkung schon 181 h alt",
    "kategorie": "Drogerie & Körperpflege",
    "preis": 1198,
    "rabatt": 0.4997912317327766,
-   "rang": 12788,
+   "rang": 13441,
    "referenz": 2395,
    "titel": "GLAMORY Damen Ouvert 20 DEN Strumpfhose"
   },
   "B084DSL8GN": {
-   "geprueft": "2026-12-15T07:25:45+00:00",
-   "grund": "Senkung schon 307 h alt",
+   "geprueft": "2026-12-15T14:55:23+00:00",
+   "grund": "Senkung schon 315 h alt",
    "kategorie": "Sport & Freizeit",
    "preis": 650,
    "rabatt": 0.5666666666666667,
@@ -103,12 +103,12 @@
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
   "B0FDN7SY3Q": {
-   "geprueft": "2026-12-15T05:46:51+00:00",
-   "grund": "Senkung schon 406 h alt",
+   "geprueft": "2026-12-15T14:55:23+00:00",
+   "grund": "Senkung schon 415 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 536,
    "rabatt": 0.6182336182336182,
-   "rang": 7872,
+   "rang": 12398,
    "referenz": 1404,
    "titel": "Rosario"
   },
@@ -153,6 +153,6 @@
    "titel": "Garnier Good Spicy Blond 7.33"
   }
  },
- "produkte": 6270,
- "tokens": 7069
+ "produkte": 7290,
+ "tokens": 8253
 }
