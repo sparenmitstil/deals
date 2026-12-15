@@ -1,5 +1,5 @@
 {
- "cursor": 1715,
+ "cursor": 294,
  "datum": "2026-12-15",
  "knapp": {
   "B000NDB55S": {
@@ -83,12 +83,12 @@
    "titel": "Amazon Essentials Herren Straight-Fit-Stretch Knitterarm Golfhose"
   },
   "B09Q953273": {
-   "geprueft": "2026-12-15T11:20:49+00:00",
-   "grund": "Senkung schon 196 h alt",
+   "geprueft": "2026-12-15T18:05:00+00:00",
+   "grund": "Senkung schon 203 h alt",
    "kategorie": "Fashion",
    "preis": 995,
    "rabatt": 0.5852438516048353,
-   "rang": 18586,
+   "rang": 14050,
    "referenz": 2399,
    "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
   },
@@ -133,8 +133,8 @@
    "titel": "OtterBox Clear Case mit MagSafe für iPhone 16 Pro, Grackle"
   },
   "B0FPMNZ5M6": {
-   "geprueft": "2026-12-15T11:20:49+00:00",
-   "grund": "Senkung schon 268 h alt",
+   "geprueft": "2026-12-15T18:05:00+00:00",
+   "grund": "Senkung schon 274 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 999,
    "rabatt": 0.6002400960384153,
@@ -153,6 +153,6 @@
    "titel": "Garnier Good Spicy Blond 7.33"
   }
  },
- "produkte": 8310,
- "tokens": 9429
+ "produkte": 9330,
+ "tokens": 10611
 }
