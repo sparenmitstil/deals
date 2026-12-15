@@ -1,7 +1,27 @@
 {
- "cursor": 899,
+ "cursor": 1786,
  "datum": "2026-12-15",
  "knapp": {
+  "B000NDB55S": {
+   "geprueft": "2026-12-15T07:25:45+00:00",
+   "grund": "Senkung schon 366 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 508,
+   "rabatt": 0.5919678714859438,
+   "rang": 7149,
+   "referenz": 1245,
+   "titel": "Bosch Professional Hammerbohrer SDS-plus-5 (Ã˜ 13 Mm)"
+  },
+  "B00AZTTTJO": {
+   "geprueft": "2026-12-15T07:25:45+00:00",
+   "grund": "Senkung schon 232 h alt",
+   "kategorie": "Computer & Zubehör",
+   "preis": 4971,
+   "rabatt": 0.4966075949367088,
+   "rang": 11398,
+   "referenz": 9875,
+   "titel": "HP 971XL Magenta Original Druckerpatrone, hohe Reichweite"
+  },
   "B00DZFY7OC": {
    "geprueft": "2026-12-15T05:46:51+00:00",
    "grund": "Senkung schon 250 h alt",
@@ -22,15 +42,25 @@
    "referenz": 279,
    "titel": "DIGITUS LAN Kabel Cat 6A – 0,5 m – S/FTP Geschirmt – Schwarz"
   },
-  "B00V7XP662": {
-   "geprueft": "2026-12-15T04:00:38+00:00",
-   "grund": "Senkung schon 316 h alt",
-   "kategorie": "Haustier",
-   "preis": 1779,
-   "rabatt": 0.37557037557037554,
-   "rang": 82,
-   "referenz": 2849,
-   "titel": "Ever Clean Katzenstreu Multiple Cat, 10 l, Einheitsgröße, EEVC017"
+  "B07D2JNG7K": {
+   "geprueft": "2026-12-15T07:25:45+00:00",
+   "grund": "Senkung schon 173 h alt",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 1198,
+   "rabatt": 0.4997912317327766,
+   "rang": 12788,
+   "referenz": 2395,
+   "titel": "GLAMORY Damen Ouvert 20 DEN Strumpfhose"
+  },
+  "B084DSL8GN": {
+   "geprueft": "2026-12-15T07:25:45+00:00",
+   "grund": "Senkung schon 307 h alt",
+   "kategorie": "Sport & Freizeit",
+   "preis": 650,
+   "rabatt": 0.5666666666666667,
+   "rang": 6651,
+   "referenz": 1500,
+   "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
   "B085CD6RKK": {
    "geprueft": "2026-12-15T04:00:38+00:00",
@@ -42,26 +72,6 @@
    "referenz": 1999,
    "titel": "HUNTER London Comfort Hundegeschirr"
   },
-  "B086W46NGG": {
-   "geprueft": "2026-12-15T05:46:51+00:00",
-   "grund": "Senkung schon 193 h alt",
-   "kategorie": "Fashion",
-   "preis": 1309,
-   "rabatt": 0.2591963780418789,
-   "rang": 14999,
-   "referenz": 1767,
-   "titel": "Reebok Yale Herren-Badeshorts | Leichte und atmungsaktive…"
-  },
-  "B087RXF13Q": {
-   "geprueft": "2026-12-15T05:46:51+00:00",
-   "grund": "Senkung schon 194 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 550,
-   "rabatt": 0.38820912124582874,
-   "rang": 6066,
-   "referenz": 899,
-   "titel": "NICI Glubschis: Das Original – Glubschis X-Mas Rentier Cocoa-Fee 15…"
-  },
   "B09Q953273": {
    "geprueft": "2026-12-15T04:00:38+00:00",
    "grund": "Senkung schon 189 h alt",
@@ -72,25 +82,25 @@
    "referenz": 2399,
    "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
   },
-  "B0CTCFWBQC": {
-   "geprueft": "2026-12-15T05:46:51+00:00",
-   "grund": "Senkung schon 555 h alt",
-   "kategorie": "Haustier",
-   "preis": 823,
-   "rabatt": 0.3135946622185154,
-   "rang": 12,
-   "referenz": 1199,
-   "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
+  "B0BL1DTVNM": {
+   "geprueft": "2026-12-15T07:25:45+00:00",
+   "grund": "Senkung schon 249 h alt",
+   "kategorie": "Computer & Zubehör",
+   "preis": 699,
+   "rabatt": 0.48791208791208796,
+   "rang": 7069,
+   "referenz": 1365,
+   "titel": "Konix Magic The Gathering Gaming-Mauspad 32 x 27 cm"
   },
-  "B0D845VTG7": {
-   "geprueft": "2026-12-15T05:46:51+00:00",
-   "grund": "Senkung schon 223 h alt",
-   "kategorie": "Auto & Motorrad",
-   "preis": 783,
-   "rabatt": 0.25,
-   "rang": 21,
-   "referenz": 1044,
-   "titel": "OSRAM Cool Blue Intense H7, Auto/LKW"
+  "B0CYHF68H2": {
+   "geprueft": "2026-12-15T07:25:45+00:00",
+   "grund": "Senkung schon 212 h alt",
+   "kategorie": "Computer & Zubehör",
+   "preis": 848,
+   "rabatt": 0.4863718958207147,
+   "rang": 4895,
+   "referenz": 1651,
+   "titel": "ACT CAT6A LAN Kabel Dünn U/UTP, 90° gewinkelt rechts, 1M - DC2901"
   },
   "B0FDN7SY3Q": {
    "geprueft": "2026-12-15T05:46:51+00:00",
@@ -132,27 +142,17 @@
    "referenz": 4499,
    "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
   },
-  "B0GV1RMTT9": {
-   "geprueft": "2026-12-15T04:00:38+00:00",
-   "grund": "Senkung schon 257 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 799,
-   "rabatt": 0.33361134278565474,
-   "rang": 5113,
-   "referenz": 1199,
-   "titel": "KPop Demon Hunters Saja Boys Leuchtstab"
-  },
-  "B0H2Z86F3X": {
-   "geprueft": "2026-12-15T05:46:51+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Kosmetik",
-   "preis": 476,
-   "rabatt": 0.19999999999999996,
-   "rang": 27,
-   "referenz": 595,
-   "titel": "essence JUICY BOMB mini shiny lipgloss set"
+  "B0H6CHRFXH": {
+   "geprueft": "2026-12-15T07:25:45+00:00",
+   "grund": "Senkung schon 252 h alt",
+   "kategorie": "Gewerbe, Industrie & Wissenschaft",
+   "preis": 949,
+   "rabatt": 0.4463243873978997,
+   "rang": 9232,
+   "referenz": 1714,
+   "titel": "PFERD TOOLS CC-GRIND ROBUST SGP STEELOX 2 Stück"
   }
  },
- "produkte": 2040,
- "tokens": 2350
+ "produkte": 3060,
+ "tokens": 3525
 }
