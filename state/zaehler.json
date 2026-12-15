@@ -1,7 +1,158 @@
 {
- "cursor": 1456,
+ "cursor": 26,
  "datum": "2026-12-15",
- "knapp": {},
- "produkte": 0,
- "tokens": 0
+ "knapp": {
+  "B000J63KLG": {
+   "geprueft": "2026-12-15T04:00:38+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 416,
+   "rabatt": 0.13152400835073064,
+   "rang": 89,
+   "referenz": 479,
+   "titel": "tesa GLUE ROLLER Permanent - Kleberoller - 14 m x 8,4 mm"
+  },
+  "B000JG4S9E": {
+   "geprueft": "2026-12-15T04:00:38+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Gewerbe, Industrie & Wissenschaft",
+   "preis": 279,
+   "rabatt": 0.17699115044247793,
+   "rang": 84,
+   "referenz": 339,
+   "titel": "Best Body Nutrition Dosierpumpe Sirup für 500 und 1000 ml, 5 ml Hub"
+  },
+  "B000KJOC1O": {
+   "geprueft": "2026-12-15T04:00:38+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 329,
+   "rabatt": 0.13192612137203164,
+   "rang": 1,
+   "referenz": 379,
+   "titel": "tesa tesafilm Transparent Klebeband - 10 m x 19 mm - 8 Rollen"
+  },
+  "B00V7XP662": {
+   "geprueft": "2026-12-15T04:00:38+00:00",
+   "grund": "Senkung schon 316 h alt",
+   "kategorie": "Haustier",
+   "preis": 1779,
+   "rabatt": 0.37557037557037554,
+   "rang": 82,
+   "referenz": 2849,
+   "titel": "Ever Clean Katzenstreu Multiple Cat, 10 l, Einheitsgröße, EEVC017"
+  },
+  "B085CD6RKK": {
+   "geprueft": "2026-12-15T04:00:38+00:00",
+   "grund": "Senkung schon 174 h alt",
+   "kategorie": "Haustier",
+   "preis": 950,
+   "rabatt": 0.5247623811905953,
+   "rang": 2814,
+   "referenz": 1999,
+   "titel": "HUNTER London Comfort Hundegeschirr"
+  },
+  "B091LBLF6P": {
+   "geprueft": "2026-12-15T04:00:38+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 299,
+   "rabatt": 0.1601123595505618,
+   "rang": 74,
+   "referenz": 356,
+   "titel": "Imprint Stempelkissen 9071 schwarz dokumentenecht"
+  },
+  "B09Q953273": {
+   "geprueft": "2026-12-15T04:00:38+00:00",
+   "grund": "Senkung schon 189 h alt",
+   "kategorie": "Fashion",
+   "preis": 995,
+   "rabatt": 0.5852438516048353,
+   "rang": 18586,
+   "referenz": 2399,
+   "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
+  },
+  "B0CKX9T2XF": {
+   "geprueft": "2026-12-15T04:00:38+00:00",
+   "grund": "Senkung schon 293 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 518,
+   "rabatt": 0.14380165289256197,
+   "rang": 15195,
+   "referenz": 605,
+   "titel": "Himalaya Kurkuma-Gesichtsserum, reduziert sichtbar dunkle Flecken in…"
+  },
+  "B0FJFRF6SM": {
+   "geprueft": "2026-12-15T04:00:38+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Garten",
+   "preis": 399,
+   "rabatt": 0.11725663716814161,
+   "rang": 68,
+   "referenz": 452,
+   "titel": "TFA Dostmann Digitales Mini Luftfeuchtigkeitsmesser Innen"
+  },
+  "B0FL9W2X9Z": {
+   "geprueft": "2026-12-15T04:00:38+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 20 %)",
+   "kategorie": "Computer & Zubehör",
+   "preis": 12999,
+   "rabatt": 0.1333422228148543,
+   "rang": 82,
+   "referenz": 14999,
+   "titel": "Amazon Kids Tablet 8 (neueste Gen), ab 3 Jahren"
+  },
+  "B0FPMNZ5M6": {
+   "geprueft": "2026-12-15T04:00:38+00:00",
+   "grund": "Senkung schon 260 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 999,
+   "rabatt": 0.6002400960384153,
+   "rang": 11099,
+   "referenz": 2499,
+   "titel": "Blast ... wo die Büffel röhren (Limited Mediabook) Blu-ray:"
+  },
+  "B0G4CS3LNC": {
+   "geprueft": "2026-12-15T04:00:38+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 20 %)",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 39999,
+   "rabatt": 0.11111358030178453,
+   "rang": 1948,
+   "referenz": 44999,
+   "titel": "Braun Smart IPL Geräte Haarentfernung Skin i·expert 7"
+  },
+  "B0G6MLF3DM": {
+   "geprueft": "2026-12-15T04:00:38+00:00",
+   "grund": "Senkung schon 268 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 2416,
+   "rabatt": 0.4629917759502111,
+   "rang": 17993,
+   "referenz": 4499,
+   "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
+  },
+  "B0GF9YNNBN": {
+   "geprueft": "2026-12-15T04:00:38+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 3792,
+   "rabatt": 0.09992879183479708,
+   "rang": 1664,
+   "referenz": 4213,
+   "titel": "G-STAR Women's Kate Boyfriend Jeans Schwarz (Neo Black Denim…"
+  },
+  "B0GV1RMTT9": {
+   "geprueft": "2026-12-15T04:00:38+00:00",
+   "grund": "Senkung schon 257 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 799,
+   "rabatt": 0.33361134278565474,
+   "rang": 5113,
+   "referenz": 1199,
+   "titel": "KPop Demon Hunters Saja Boys Leuchtstab"
+  }
+ },
+ "produkte": 1020,
+ "tokens": 1175
 }
