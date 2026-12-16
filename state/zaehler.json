@@ -1,5 +1,5 @@
 {
- "cursor": 23,
+ "cursor": 1055,
  "datum": "2026-12-16",
  "knapp": {
   "B00162ZR2W": {
@@ -12,15 +12,15 @@
    "referenz": 2200,
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
-  "B01MRZBFMN": {
-   "geprueft": "2026-12-16T06:09:58+00:00",
-   "grund": "Senkung schon 171 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 671,
-   "rabatt": 0.46061093247588425,
-   "rang": 8933,
-   "referenz": 1244,
-   "titel": "Gegen die Wand"
+  "B084DSL8GN": {
+   "geprueft": "2026-12-16T07:31:31+00:00",
+   "grund": "Senkung schon 332 h alt",
+   "kategorie": "Sport & Freizeit",
+   "preis": 650,
+   "rabatt": 0.5666666666666667,
+   "rang": 8212,
+   "referenz": 1500,
+   "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
   "B085CD6RKK": {
    "geprueft": "2026-12-16T06:09:58+00:00",
@@ -52,6 +52,16 @@
    "referenz": 2637,
    "titel": "Amazon Essentials Herren Straight-Fit-Stretch Knitterarm Golfhose"
   },
+  "B09FQ3R4RM": {
+   "geprueft": "2026-12-16T07:31:31+00:00",
+   "grund": "Senkung schon 372 h alt",
+   "kategorie": "Garten",
+   "preis": 540,
+   "rabatt": 0.4920037629350894,
+   "rang": 12713,
+   "referenz": 1063,
+   "titel": "FISURA - Selbstbewässerung für originelle Pflanzen"
+  },
   "B09Q953273": {
    "geprueft": "2026-12-16T05:26:00+00:00",
    "grund": "Senkung schon 214 h alt",
@@ -61,6 +71,16 @@
    "rang": 14470,
    "referenz": 2399,
    "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
+  },
+  "B0BGGJYM3T": {
+   "geprueft": "2026-12-16T07:31:31+00:00",
+   "grund": "Senkung schon 173 h alt",
+   "kategorie": "Garten",
+   "preis": 1445,
+   "rabatt": 0.4904795486600846,
+   "rang": 3872,
+   "referenz": 2836,
+   "titel": "Amazon Basics Rund, Geriffeltes Keramik-Pflanzgefäß, 20.3 cm, Weiß"
   },
   "B0CV3FWMQM": {
    "geprueft": "2026-12-16T04:28:20+00:00",
@@ -82,25 +102,15 @@
    "referenz": 4124,
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
-  "B0F19FLCDW": {
-   "geprueft": "2026-12-16T04:28:20+00:00",
-   "grund": "Senkung schon 173 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 2499,
-   "rabatt": 0.48250155311658727,
-   "rang": 608,
-   "referenz": 4829,
-   "titel": "schleich FARM WORLD | Großer Bauernhof aus Holz 42602"
-  },
-  "B0FDH4DJTQ": {
-   "geprueft": "2026-12-16T06:09:58+00:00",
-   "grund": "Senkung schon 174 h alt",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 809,
-   "rabatt": 0.42296718972895864,
-   "rang": 2350,
-   "referenz": 1402,
-   "titel": "Mepal - Obstbox Campus - 300 ml - Barbie"
+  "B0FDN7SY3Q": {
+   "geprueft": "2026-12-16T07:31:31+00:00",
+   "grund": "Senkung schon 431 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 536,
+   "rabatt": 0.6182336182336182,
+   "rang": 11480,
+   "referenz": 1404,
+   "titel": "Rosario"
   },
   "B0FG9D86NQ": {
    "geprueft": "2026-12-16T04:28:20+00:00",
@@ -141,18 +151,8 @@
    "rang": 261,
    "referenz": 1940,
    "titel": "Garnier Good Spicy Blond 7.33"
-  },
-  "B0G6MLF3DM": {
-   "geprueft": "2026-12-16T05:26:00+00:00",
-   "grund": "Senkung schon 294 h alt",
-   "kategorie": "Elektronik & Foto",
-   "preis": 2416,
-   "rabatt": 0.4629917759502111,
-   "rang": 16329,
-   "referenz": 4499,
-   "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
   }
  },
- "produkte": 2730,
- "tokens": 3195
+ "produkte": 3900,
+ "tokens": 4370
 }
