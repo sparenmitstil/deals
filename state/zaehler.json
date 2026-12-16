@@ -1,17 +1,7 @@
 {
- "cursor": 901,
+ "cursor": 1741,
  "datum": "2026-12-16",
  "knapp": {
-  "B000WL1PYC": {
-   "geprueft": "2026-12-16T04:28:20+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 468,
-   "rabatt": 0.2559618441971383,
-   "rang": 12,
-   "referenz": 629,
-   "titel": "Durable Klarsichthüllen A4, Prospekthüllen"
-  },
   "B00162ZR2W": {
    "geprueft": "2026-12-16T04:28:20+00:00",
    "grund": "Senkung schon 240 h alt",
@@ -21,26 +11,6 @@
    "rang": 15272,
    "referenz": 2200,
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
-  },
-  "B00KZHMZ1K": {
-   "geprueft": "2026-12-16T04:28:20+00:00",
-   "grund": "Senkung schon 220 h alt",
-   "kategorie": "Musikinstrumente & DJ-Equipment",
-   "preis": 1168,
-   "rabatt": 0.15971223021582737,
-   "rang": 28,
-   "referenz": 1390,
-   "titel": "Fender Blues Deluxe Mundharmonika, diatonisch, 10-Loch, Tonart C"
-  },
-  "B078VBX61T": {
-   "geprueft": "2026-12-16T04:28:20+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Kosmetik",
-   "preis": 316,
-   "rabatt": 0.15957446808510634,
-   "rang": 12,
-   "referenz": 376,
-   "titel": "Jean & Len Handseife Rosemary & Ginger, ohne Parabene, 250 ml"
   },
   "B08TVMDMGK": {
    "geprueft": "2026-12-16T04:28:20+00:00",
@@ -61,6 +31,16 @@
    "rang": 3494,
    "referenz": 2637,
    "titel": "Amazon Essentials Herren Straight-Fit-Stretch Knitterarm Golfhose"
+  },
+  "B09Q953273": {
+   "geprueft": "2026-12-16T05:26:00+00:00",
+   "grund": "Senkung schon 214 h alt",
+   "kategorie": "Fashion",
+   "preis": 995,
+   "rabatt": 0.5852438516048353,
+   "rang": 14470,
+   "referenz": 2399,
+   "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
   },
   "B09QZFLWXD": {
    "geprueft": "2026-12-16T04:28:20+00:00",
@@ -102,6 +82,16 @@
    "referenz": 2230,
    "titel": "Amazon Essentials Damen Halbhohe Chelsea Boots Stiefel mit Absatz"
   },
+  "B0DDM25KYZ": {
+   "geprueft": "2026-12-16T05:26:00+00:00",
+   "grund": "Senkung schon 294 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 1819,
+   "rabatt": 0.5589233753637246,
+   "rang": 5599,
+   "referenz": 4124,
+   "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
+  },
   "B0F19FLCDW": {
    "geprueft": "2026-12-16T04:28:20+00:00",
    "grund": "Senkung schon 173 h alt",
@@ -111,16 +101,6 @@
    "rang": 608,
    "referenz": 4829,
    "titel": "schleich FARM WORLD | Großer Bauernhof aus Holz 42602"
-  },
-  "B0FF5G1T65": {
-   "geprueft": "2026-12-16T04:28:20+00:00",
-   "grund": "Senkung schon 220 h alt",
-   "kategorie": "Fashion",
-   "preis": 620,
-   "rabatt": 0.22499999999999998,
-   "rang": 19304,
-   "referenz": 800,
-   "titel": "Amazon Essentials Herren Amazon Essentials Herren Jeanshemd Langarm"
   },
   "B0FG9D86NQ": {
    "geprueft": "2026-12-16T04:28:20+00:00",
@@ -142,17 +122,37 @@
    "referenz": 3014,
    "titel": "OtterBox Clear Case mit MagSafe für iPhone 16 Pro, Grackle"
   },
-  "B0H2Z86F3X": {
-   "geprueft": "2026-12-16T04:28:20+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Kosmetik",
-   "preis": 476,
-   "rabatt": 0.19999999999999996,
-   "rang": 16,
-   "referenz": 595,
-   "titel": "essence JUICY BOMB mini shiny lipgloss set"
+  "B0FPMNZ5M6": {
+   "geprueft": "2026-12-16T05:26:00+00:00",
+   "grund": "Senkung schon 286 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 999,
+   "rabatt": 0.6002400960384153,
+   "rang": 17272,
+   "referenz": 2499,
+   "titel": "Blast ... wo die Büffel röhren (Limited Mediabook) Blu-ray:"
+  },
+  "B0G6MLF3DM": {
+   "geprueft": "2026-12-16T05:26:00+00:00",
+   "grund": "Senkung schon 294 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 2416,
+   "rabatt": 0.4629917759502111,
+   "rang": 16329,
+   "referenz": 4499,
+   "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
+  },
+  "B0GV1RMTT9": {
+   "geprueft": "2026-12-16T05:26:00+00:00",
+   "grund": "Senkung schon 282 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 799,
+   "rabatt": 0.33361134278565474,
+   "rang": 6414,
+   "referenz": 1199,
+   "titel": "KPop Demon Hunters Saja Boys Leuchtstab"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 2005,
+ "tokens": 2315
 }
