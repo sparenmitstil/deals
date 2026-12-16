@@ -1,14 +1,14 @@
 {
- "cursor": 617,
+ "cursor": 1627,
  "datum": "2026-12-16",
  "knapp": {
   "B00162ZR2W": {
-   "geprueft": "2026-12-16T04:28:20+00:00",
-   "grund": "Senkung schon 240 h alt",
+   "geprueft": "2026-12-16T12:28:08+00:00",
+   "grund": "Senkung schon 248 h alt",
    "kategorie": "Musikinstrumente & DJ-Equipment",
    "preis": 765,
    "rabatt": 0.6522727272727273,
-   "rang": 15272,
+   "rang": 16803,
    "referenz": 2200,
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
@@ -33,8 +33,8 @@
    "titel": "HUNTER London Comfort Hundegeschirr"
   },
   "B08TVMDMGK": {
-   "geprueft": "2026-12-16T04:28:20+00:00",
-   "grund": "Senkung schon 197 h alt",
+   "geprueft": "2026-12-16T12:28:08+00:00",
+   "grund": "Senkung schon 205 h alt",
    "kategorie": "Fashion",
    "preis": 1159,
    "rabatt": 0.5975694444444444,
@@ -53,8 +53,8 @@
    "titel": "Amazon Essentials Herren Straight-Fit-Stretch Knitterarm Golfhose"
   },
   "B096YL81TL": {
-   "geprueft": "2026-12-16T04:28:20+00:00",
-   "grund": "Senkung schon 196 h alt",
+   "geprueft": "2026-12-16T12:28:08+00:00",
+   "grund": "Senkung schon 204 h alt",
    "kategorie": "Fashion",
    "preis": 570,
    "rabatt": 0.7838452787258248,
@@ -83,12 +83,12 @@
    "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
   },
   "B0CV3FWMQM": {
-   "geprueft": "2026-12-16T04:28:20+00:00",
-   "grund": "Senkung schon 217 h alt",
+   "geprueft": "2026-12-16T12:28:08+00:00",
+   "grund": "Senkung schon 225 h alt",
    "kategorie": "Fashion",
    "preis": 1116,
    "rabatt": 0.4995515695067264,
-   "rang": 11770,
+   "rang": 12790,
    "referenz": 2230,
    "titel": "Amazon Essentials Damen Halbhohe Chelsea Boots Stiefel mit Absatz"
   },
@@ -113,8 +113,8 @@
    "titel": "Rosario"
   },
   "B0FG9D86NQ": {
-   "geprueft": "2026-12-16T04:28:20+00:00",
-   "grund": "Senkung schon 209 h alt",
+   "geprueft": "2026-12-16T12:28:08+00:00",
+   "grund": "Senkung schon 217 h alt",
    "kategorie": "Fashion",
    "preis": 633,
    "rabatt": 0.5604166666666667,
@@ -153,6 +153,6 @@
    "titel": "Garnier Good Spicy Blond 7.33"
   }
  },
- "produkte": 8134,
- "tokens": 8951
+ "produkte": 9283,
+ "tokens": 10112
 }
