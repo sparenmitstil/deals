@@ -1,5 +1,5 @@
 {
- "cursor": 1627,
+ "cursor": 214,
  "datum": "2026-12-16",
  "knapp": {
   "B00162ZR2W": {
@@ -73,12 +73,12 @@
    "titel": "FISURA - Selbstbewässerung für originelle Pflanzen"
   },
   "B09Q953273": {
-   "geprueft": "2026-12-16T05:26:00+00:00",
-   "grund": "Senkung schon 214 h alt",
+   "geprueft": "2026-12-16T13:40:13+00:00",
+   "grund": "Senkung schon 222 h alt",
    "kategorie": "Fashion",
    "preis": 995,
    "rabatt": 0.5852438516048353,
-   "rang": 14470,
+   "rang": 10995,
    "referenz": 2399,
    "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
   },
@@ -93,12 +93,12 @@
    "titel": "Amazon Essentials Damen Halbhohe Chelsea Boots Stiefel mit Absatz"
   },
   "B0DDM25KYZ": {
-   "geprueft": "2026-12-16T05:26:00+00:00",
-   "grund": "Senkung schon 294 h alt",
+   "geprueft": "2026-12-16T13:40:13+00:00",
+   "grund": "Senkung schon 302 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 1819,
    "rabatt": 0.5589233753637246,
-   "rang": 5599,
+   "rang": 6639,
    "referenz": 4124,
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
@@ -153,6 +153,6 @@
    "titel": "Garnier Good Spicy Blond 7.33"
   }
  },
- "produkte": 9283,
- "tokens": 10112
+ "produkte": 10303,
+ "tokens": 11292
 }
