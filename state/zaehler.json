@@ -1,5 +1,5 @@
 {
- "cursor": 1741,
+ "cursor": 23,
  "datum": "2026-12-16",
  "knapp": {
   "B00162ZR2W": {
@@ -11,6 +11,26 @@
    "rang": 15272,
    "referenz": 2200,
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
+  },
+  "B01MRZBFMN": {
+   "geprueft": "2026-12-16T06:09:58+00:00",
+   "grund": "Senkung schon 171 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 671,
+   "rabatt": 0.46061093247588425,
+   "rang": 8933,
+   "referenz": 1244,
+   "titel": "Gegen die Wand"
+  },
+  "B085CD6RKK": {
+   "geprueft": "2026-12-16T06:09:58+00:00",
+   "grund": "Senkung schon 200 h alt",
+   "kategorie": "Haustier",
+   "preis": 950,
+   "rabatt": 0.5247623811905953,
+   "rang": 2715,
+   "referenz": 1999,
+   "titel": "HUNTER London Comfort Hundegeschirr"
   },
   "B08TVMDMGK": {
    "geprueft": "2026-12-16T04:28:20+00:00",
@@ -42,36 +62,6 @@
    "referenz": 2399,
    "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
   },
-  "B09QZFLWXD": {
-   "geprueft": "2026-12-16T04:28:20+00:00",
-   "grund": "Senkung schon 249 h alt",
-   "kategorie": "Fashion",
-   "preis": 699,
-   "rabatt": 0.3003003003003003,
-   "rang": 3789,
-   "referenz": 999,
-   "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
-  },
-  "B0BTC75ZGW": {
-   "geprueft": "2026-12-16T04:28:20+00:00",
-   "grund": "Senkung schon 176 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 500,
-   "rabatt": 0.3887530562347188,
-   "rang": 15616,
-   "referenz": 818,
-   "titel": "Beter - Kopfhaut-Massagebürste, Shampoo-Bürste"
-  },
-  "B0CTCFWBQC": {
-   "geprueft": "2026-12-16T04:28:20+00:00",
-   "grund": "Senkung schon 578 h alt",
-   "kategorie": "Haustier",
-   "preis": 823,
-   "rabatt": 0.3135946622185154,
-   "rang": 12,
-   "referenz": 1199,
-   "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
-  },
   "B0CV3FWMQM": {
    "geprueft": "2026-12-16T04:28:20+00:00",
    "grund": "Senkung schon 217 h alt",
@@ -101,6 +91,16 @@
    "rang": 608,
    "referenz": 4829,
    "titel": "schleich FARM WORLD | Großer Bauernhof aus Holz 42602"
+  },
+  "B0FDH4DJTQ": {
+   "geprueft": "2026-12-16T06:09:58+00:00",
+   "grund": "Senkung schon 174 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 809,
+   "rabatt": 0.42296718972895864,
+   "rang": 2350,
+   "referenz": 1402,
+   "titel": "Mepal - Obstbox Campus - 300 ml - Barbie"
   },
   "B0FG9D86NQ": {
    "geprueft": "2026-12-16T04:28:20+00:00",
@@ -132,6 +132,16 @@
    "referenz": 2499,
    "titel": "Blast ... wo die Büffel röhren (Limited Mediabook) Blu-ray:"
   },
+  "B0FXGGG132": {
+   "geprueft": "2026-12-16T06:09:58+00:00",
+   "grund": "Senkung schon 276 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 895,
+   "rabatt": 0.538659793814433,
+   "rang": 261,
+   "referenz": 1940,
+   "titel": "Garnier Good Spicy Blond 7.33"
+  },
   "B0G6MLF3DM": {
    "geprueft": "2026-12-16T05:26:00+00:00",
    "grund": "Senkung schon 294 h alt",
@@ -141,18 +151,8 @@
    "rang": 16329,
    "referenz": 4499,
    "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
-  },
-  "B0GV1RMTT9": {
-   "geprueft": "2026-12-16T05:26:00+00:00",
-   "grund": "Senkung schon 282 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 799,
-   "rabatt": 0.33361134278565474,
-   "rang": 6414,
-   "referenz": 1199,
-   "titel": "KPop Demon Hunters Saja Boys Leuchtstab"
   }
  },
- "produkte": 2005,
- "tokens": 2315
+ "produkte": 2730,
+ "tokens": 3195
 }
