@@ -1,5 +1,5 @@
 {
- "cursor": 1904,
+ "cursor": 289,
  "datum": "2026-12-16",
  "knapp": {
   "B00162ZR2W": {
@@ -43,12 +43,12 @@
    "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100%…"
   },
   "B096YG3BZ8": {
-   "geprueft": "2026-12-16T08:39:23+00:00",
-   "grund": "Senkung schon 225 h alt",
+   "geprueft": "2026-12-16T16:10:06+00:00",
+   "grund": "Senkung schon 232 h alt",
    "kategorie": "Fashion",
    "preis": 604,
    "rabatt": 0.8349726775956284,
-   "rang": 3494,
+   "rang": 4503,
    "referenz": 3660,
    "titel": "Amazon Essentials Herren Straight-Fit-Stretch Knitterarm Golfhose"
   },
@@ -153,6 +153,6 @@
    "titel": "Garnier Good Spicy Blond 7.33"
   }
  },
- "produkte": 12253,
- "tokens": 13411
+ "produkte": 12954,
+ "tokens": 14269
 }
