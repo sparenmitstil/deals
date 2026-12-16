@@ -1,5 +1,5 @@
 {
- "cursor": 1152,
+ "cursor": 1904,
  "datum": "2026-12-16",
  "knapp": {
   "B00162ZR2W": {
@@ -13,8 +13,8 @@
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
   "B084DSL8GN": {
-   "geprueft": "2026-12-16T07:31:31+00:00",
-   "grund": "Senkung schon 332 h alt",
+   "geprueft": "2026-12-16T15:26:59+00:00",
+   "grund": "Senkung schon 339 h alt",
    "kategorie": "Sport & Freizeit",
    "preis": 650,
    "rabatt": 0.5666666666666667,
@@ -63,12 +63,12 @@
    "titel": "Amazon Essentials Herren Straight-Fit-Stretch Knitterarm Golfhose"
   },
   "B09FQ3R4RM": {
-   "geprueft": "2026-12-16T07:31:31+00:00",
-   "grund": "Senkung schon 372 h alt",
+   "geprueft": "2026-12-16T15:26:59+00:00",
+   "grund": "Senkung schon 380 h alt",
    "kategorie": "Garten",
    "preis": 540,
    "rabatt": 0.4920037629350894,
-   "rang": 12713,
+   "rang": 19845,
    "referenz": 1063,
    "titel": "FISURA - Selbstbewässerung für originelle Pflanzen"
   },
@@ -103,8 +103,8 @@
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
   "B0FDN7SY3Q": {
-   "geprueft": "2026-12-16T07:31:31+00:00",
-   "grund": "Senkung schon 431 h alt",
+   "geprueft": "2026-12-16T15:26:59+00:00",
+   "grund": "Senkung schon 439 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 536,
    "rabatt": 0.6182336182336182,
@@ -153,6 +153,6 @@
    "titel": "Garnier Good Spicy Blond 7.33"
   }
  },
- "produkte": 11373,
- "tokens": 12372
+ "produkte": 12253,
+ "tokens": 13411
 }
