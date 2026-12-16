@@ -1,5 +1,5 @@
 {
- "cursor": 214,
+ "cursor": 1152,
  "datum": "2026-12-16",
  "knapp": {
   "B00162ZR2W": {
@@ -23,12 +23,12 @@
    "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
   "B085CD6RKK": {
-   "geprueft": "2026-12-16T06:09:58+00:00",
-   "grund": "Senkung schon 200 h alt",
+   "geprueft": "2026-12-16T14:34:12+00:00",
+   "grund": "Senkung schon 209 h alt",
    "kategorie": "Haustier",
    "preis": 950,
    "rabatt": 0.5247623811905953,
-   "rang": 2715,
+   "rang": 2375,
    "referenz": 1999,
    "titel": "HUNTER London Comfort Hundegeschirr"
   },
@@ -143,16 +143,16 @@
    "titel": "Blast ... wo die Büffel röhren (Limited Mediabook) Blu-ray:"
   },
   "B0FXGGG132": {
-   "geprueft": "2026-12-16T06:09:58+00:00",
-   "grund": "Senkung schon 276 h alt",
+   "geprueft": "2026-12-16T14:34:12+00:00",
+   "grund": "Senkung schon 284 h alt",
    "kategorie": "Kosmetik",
    "preis": 895,
    "rabatt": 0.538659793814433,
-   "rang": 261,
+   "rang": 257,
    "referenz": 1940,
    "titel": "Garnier Good Spicy Blond 7.33"
   }
  },
- "produkte": 10303,
- "tokens": 11292
+ "produkte": 11373,
+ "tokens": 12372
 }
