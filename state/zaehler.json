@@ -1,5 +1,5 @@
 {
- "cursor": 1055,
+ "cursor": 2063,
  "datum": "2026-12-16",
  "knapp": {
   "B00162ZR2W": {
@@ -42,6 +42,16 @@
    "referenz": 2880,
    "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100%…"
   },
+  "B096YG3BZ8": {
+   "geprueft": "2026-12-16T08:39:23+00:00",
+   "grund": "Senkung schon 225 h alt",
+   "kategorie": "Fashion",
+   "preis": 604,
+   "rabatt": 0.8349726775956284,
+   "rang": 3494,
+   "referenz": 3660,
+   "titel": "Amazon Essentials Herren Straight-Fit-Stretch Knitterarm Golfhose"
+  },
   "B096YL81TL": {
    "geprueft": "2026-12-16T04:28:20+00:00",
    "grund": "Senkung schon 196 h alt",
@@ -71,16 +81,6 @@
    "rang": 14470,
    "referenz": 2399,
    "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
-  },
-  "B0BGGJYM3T": {
-   "geprueft": "2026-12-16T07:31:31+00:00",
-   "grund": "Senkung schon 173 h alt",
-   "kategorie": "Garten",
-   "preis": 1445,
-   "rabatt": 0.4904795486600846,
-   "rang": 3872,
-   "referenz": 2836,
-   "titel": "Amazon Basics Rund, Geriffeltes Keramik-Pflanzgefäß, 20.3 cm, Weiß"
   },
   "B0CV3FWMQM": {
    "geprueft": "2026-12-16T04:28:20+00:00",
@@ -153,6 +153,6 @@
    "titel": "Garnier Good Spicy Blond 7.33"
   }
  },
- "produkte": 3900,
- "tokens": 4370
+ "produkte": 4920,
+ "tokens": 5552
 }

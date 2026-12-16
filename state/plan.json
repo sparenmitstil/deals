@@ -1,17 +1,85 @@
 {
  "datum": "2026-12-16",
- "deals": {},
+ "deals": {
+  "B07C8V552V": {
+   "asin": "B07C8V552V",
+   "bild_url": "https://m.media-amazon.com/images/I/71VIM2JMeUL.jpg",
+   "bullets": [
+    "REGULAR FIT: Passform im Brust-, Taillen- und Hüftbereich – bequem, ohne zu eng zu sein",
+    "WASSERABWEISENDE AUSSENHÜLLE: Strapazierfähiges Gewebe in Leinwandstoff – 100 % Nylon für Unifarben, 100 % Polyester…",
+    "VERSTAUBARER PUFFER: Diese leichte und kuschelige Jacke passt zu allem, was Sie tun. Ideal zum Überziehen über…"
+   ],
+   "gefunden": "2026-12-15T16:41:33+00:00",
+   "geprueft": "2026-12-16T08:39:23+00:00",
+   "kategorie": "Fashion",
+   "preis": 907,
+   "preis_eingeplant": 907,
+   "push": true,
+   "rabatt": 0.6009678838539375,
+   "rang": 8256,
+   "referenz": 2273,
+   "slot": "2026-12-16T09:55:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Amazon%20Essentials%20Damen%20Leichte%20Steppjacke%20Wasserabweisend%20Packbar%20%C3%9Cbergangsjacke%2C%20Ros%C3%A9%2C%20S%2C%20gerade%20%E2%88%9260%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*Amazon Essentials Damen Leichte Steppjacke Wasserabweisend Packbar Übergangsjacke, Rosé, S*\n📦 Fashion\n\nVorher: ~22,73 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *9,07 €* (−60 %)\n\n• REGULAR FIT: Passform im Brust-, Taillen- und Hüftbereich – bequem, ohne zu eng zu sein\n• WASSERABWEISENDE AUSSENHÜLLE: Strapazierfähiges Gewebe in Leinwandstoff – 100 % Nylon für Unifarben, 100 % Polyester…\n• VERSTAUBARER PUFFER: Diese leichte und kuschelige Jacke passt zu allem, was Sie tun. Ideal zum Überziehen über…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B07C8V552V?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B07C8V552V\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 16.12.2026, 09:39 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "Amazon Essentials Damen Leichte Steppjacke Wasserabweisend Packbar Übergangsjacke, Rosé, S"
+  },
+  "B0DR9FQ18J": {
+   "asin": "B0DR9FQ18J",
+   "bild_url": "https://m.media-amazon.com/images/I/51MdhfwP5mL.jpg",
+   "bullets": [
+    "Sloggi Basic plus Midi C4P Multiple Colours 14"
+   ],
+   "gefunden": "2026-12-16T08:39:23+00:00",
+   "geprueft": "2026-12-16T08:39:23+00:00",
+   "kategorie": "Fashion",
+   "preis": 879,
+   "preis_eingeplant": 879,
+   "push": true,
+   "rabatt": 0.6169934640522876,
+   "rang": 12266,
+   "referenz": 2295,
+   "slot": "2026-12-16T09:25:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20sloggi%20Damen%20Basic%2B%20Midi%20C4p%20Briefs%2C%20Multiple%20Colours%2014%2C%2038%20EU%2C%20gerade%20%E2%88%9261%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*sloggi Damen Basic+ Midi C4p Briefs, Multiple Colours 14, 38 EU*\n📦 Fashion\n\nVorher: ~22,95 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *8,79 €* (−61 %)\n\n• Sloggi Basic plus Midi C4P Multiple Colours 14\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0DR9FQ18J?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0DR9FQ18J\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 16.12.2026, 09:39 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "sloggi Damen Basic+ Midi C4p Briefs, Multiple Colours 14, 38 EU"
+  },
+  "B0F2WKPKVL": {
+   "asin": "B0F2WKPKVL",
+   "bild_url": "https://m.media-amazon.com/images/I/713bXmhennL.jpg",
+   "bullets": [
+    "Klassische Jeanshose im Five-Pocket-Style mit seitlichen Eingriffstaschen vorne und aufgesetzten Taschen hinten. Aus…",
+    "Passform: TT PIERS Slim Fit - mittlere Bundhöhe, schmales Bein, schmale Beinöffnung | Beininnenlänge bei 30L ca. 75…",
+    "Mit Gürtelschlaufen am Hosenbund & Logo-Patch hinten;"
+   ],
+   "gefunden": "2026-12-16T08:39:23+00:00",
+   "geprueft": "2026-12-16T08:39:23+00:00",
+   "kategorie": "Fashion",
+   "preis": 892,
+   "preis_eingeplant": 892,
+   "push": true,
+   "rabatt": 0.637987012987013,
+   "rang": 19347,
+   "referenz": 2464,
+   "slot": "2026-12-16T09:00:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20TOM%20TAILOR%20Denim%20TTPIERS%20Slim%20Jeans%2C%20gerade%20%E2%88%9263%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*TOM TAILOR Denim TTPIERS Slim Jeans*\n📦 Fashion\n\nVorher: ~24,64 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *8,92 €* (−63 %)\n\n• Klassische Jeanshose im Five-Pocket-Style mit seitlichen Eingriffstaschen vorne und aufgesetzten Taschen hinten. Aus…\n• Passform: TT PIERS Slim Fit - mittlere Bundhöhe, schmales Bein, schmale Beinöffnung | Beininnenlänge bei 30L ca. 75…\n• Mit Gürtelschlaufen am Hosenbund & Logo-Patch hinten;\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0F2WKPKVL?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0F2WKPKVL\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 16.12.2026, 09:39 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "TOM TAILOR Denim TTPIERS Slim Jeans"
+  }
+ },
  "slots": [
   {
-   "asin": null,
+   "asin": "B0F2WKPKVL",
    "zeit": "2026-12-16T09:00:00+00:00"
   },
   {
-   "asin": null,
+   "asin": "B0DR9FQ18J",
    "zeit": "2026-12-16T09:25:00+00:00"
   },
   {
-   "asin": null,
+   "asin": "B07C8V552V",
    "zeit": "2026-12-16T09:55:00+00:00"
   },
   {
