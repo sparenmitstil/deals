@@ -1,5 +1,5 @@
 {
- "cursor": 1445,
+ "cursor": 29,
  "datum": "2026-12-17",
  "knapp": {
   "B00162ZR2W": {
@@ -33,8 +33,8 @@
    "titel": "Amazon Essentials Men's Full-Zip Fleece Mock Neck Sweatshirt Sweater"
   },
   "B084DSL8GN": {
-   "geprueft": "2026-12-17T05:12:29+00:00",
-   "grund": "Senkung schon 353 h alt",
+   "geprueft": "2026-12-17T12:54:27+00:00",
+   "grund": "Senkung schon 361 h alt",
    "kategorie": "Sport & Freizeit",
    "preis": 650,
    "rabatt": 0.5666666666666667,
@@ -133,12 +133,12 @@
    "titel": "Amazon Essentials Damen Schlafanzug aus Baumwoll-Stretch-Popeline"
   },
   "B0FXGGG132": {
-   "geprueft": "2026-12-17T04:11:23+00:00",
-   "grund": "Senkung schon 298 h alt",
+   "geprueft": "2026-12-17T12:54:27+00:00",
+   "grund": "Senkung schon 307 h alt",
    "kategorie": "Kosmetik",
    "preis": 895,
    "rabatt": 0.538659793814433,
-   "rang": 249,
+   "rang": 265,
    "referenz": 1940,
    "titel": "Garnier Good Spicy Blond 7.33"
   },
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 9013,
- "tokens": 9986
+ "produkte": 10022,
+ "tokens": 11004
 }
