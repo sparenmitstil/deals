@@ -1,5 +1,5 @@
 {
- "cursor": 752,
+ "cursor": 1445,
  "datum": "2026-12-17",
  "knapp": {
   "B00162ZR2W": {
@@ -12,15 +12,15 @@
    "referenz": 2200,
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
-  "B07D2JNG7K": {
-   "geprueft": "2026-12-17T04:11:23+00:00",
-   "grund": "Senkung schon 218 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 1198,
-   "rabatt": 0.4997912317327766,
-   "rang": 12093,
-   "referenz": 2395,
-   "titel": "GLAMORY Damen Ouvert 20 DEN Strumpfhose"
+  "B003AILOX6": {
+   "geprueft": "2026-12-17T12:02:38+00:00",
+   "grund": "Senkung schon 169 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 595,
+   "rabatt": 0.5,
+   "rang": 17022,
+   "referenz": 1190,
+   "titel": "Latin Percussion Kuhglocke Beater LP207"
   },
   "B07P5PQJLY": {
    "geprueft": "2026-12-17T06:07:54+00:00",
@@ -43,8 +43,8 @@
    "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
   "B085CD6RKK": {
-   "geprueft": "2026-12-17T04:11:23+00:00",
-   "grund": "Senkung schon 222 h alt",
+   "geprueft": "2026-12-17T12:02:38+00:00",
+   "grund": "Senkung schon 230 h alt",
    "kategorie": "Haustier",
    "preis": 950,
    "rabatt": 0.5247623811905953,
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 8194,
- "tokens": 9006
+ "produkte": 9013,
+ "tokens": 9986
 }
