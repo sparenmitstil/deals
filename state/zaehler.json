@@ -1,7 +1,158 @@
 {
- "cursor": 122,
+ "cursor": 992,
  "datum": "2026-12-17",
- "knapp": {},
- "produkte": 0,
- "tokens": 0
+ "knapp": {
+  "B00HZV9YE0": {
+   "geprueft": "2026-12-17T04:11:23+00:00",
+   "grund": "Senkung schon 330 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 519,
+   "rabatt": 0.2986486486486486,
+   "rang": 9,
+   "referenz": 740,
+   "titel": "Amazon Basics 8er-Pack wiederaufladbare AAA-NiMH-Akkus mit hoher…"
+  },
+  "B01MRZBFMN": {
+   "geprueft": "2026-12-17T04:11:23+00:00",
+   "grund": "Senkung schon 194 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 671,
+   "rabatt": 0.46061093247588425,
+   "rang": 7929,
+   "referenz": 1244,
+   "titel": "Gegen die Wand"
+  },
+  "B07B53D3R2": {
+   "geprueft": "2026-12-17T04:11:23+00:00",
+   "grund": "Senkung schon 181 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 722,
+   "rabatt": 0.44204018547140644,
+   "rang": 11793,
+   "referenz": 1294,
+   "titel": "Creme Of Nature Pure Honey Feuchtigkeitsspendendes Shampoo für…"
+  },
+  "B07D2JNG7K": {
+   "geprueft": "2026-12-17T04:11:23+00:00",
+   "grund": "Senkung schon 218 h alt",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 1198,
+   "rabatt": 0.4997912317327766,
+   "rang": 12093,
+   "referenz": 2395,
+   "titel": "GLAMORY Damen Ouvert 20 DEN Strumpfhose"
+  },
+  "B07F221L6P": {
+   "geprueft": "2026-12-17T04:11:23+00:00",
+   "grund": "Senkung schon 186 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 889,
+   "rabatt": 0.4275595621377978,
+   "rang": 1097,
+   "referenz": 1553,
+   "titel": "Sharpie Permanent Marker | Marker Stifte mit feiner Spitze"
+  },
+  "B085CD6RKK": {
+   "geprueft": "2026-12-17T04:11:23+00:00",
+   "grund": "Senkung schon 222 h alt",
+   "kategorie": "Haustier",
+   "preis": 950,
+   "rabatt": 0.5247623811905953,
+   "rang": 2399,
+   "referenz": 1999,
+   "titel": "HUNTER London Comfort Hundegeschirr"
+  },
+  "B086W46NGG": {
+   "geprueft": "2026-12-17T04:11:23+00:00",
+   "grund": "Senkung schon 239 h alt",
+   "kategorie": "Fashion",
+   "preis": 1309,
+   "rabatt": 0.2591963780418789,
+   "rang": 15048,
+   "referenz": 1767,
+   "titel": "Reebok Yale Herren-Badeshorts | Leichte und atmungsaktive…"
+  },
+  "B087RXF13Q": {
+   "geprueft": "2026-12-17T04:11:23+00:00",
+   "grund": "Senkung schon 240 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 550,
+   "rabatt": 0.38820912124582874,
+   "rang": 9410,
+   "referenz": 899,
+   "titel": "NICI Glubschis: Das Original – Glubschis X-Mas Rentier Cocoa-Fee 15…"
+  },
+  "B088KBW8C4": {
+   "geprueft": "2026-12-17T04:11:23+00:00",
+   "grund": "Senkung schon 223 h alt",
+   "kategorie": "Fashion",
+   "preis": 620,
+   "rabatt": 0.3246187363834423,
+   "rang": 2968,
+   "referenz": 918,
+   "titel": "Amazon Essentials Damen Slip-on-Ballerinas, Kamelbraun, 38.5 EU Weit"
+  },
+  "B0CTCFWBQC": {
+   "geprueft": "2026-12-17T04:11:23+00:00",
+   "grund": "Senkung schon 602 h alt",
+   "kategorie": "Haustier",
+   "preis": 823,
+   "rabatt": 0.3135946622185154,
+   "rang": 10,
+   "referenz": 1199,
+   "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
+  },
+  "B0D35QHJT2": {
+   "geprueft": "2026-12-17T04:11:23+00:00",
+   "grund": "Senkung schon 188 h alt",
+   "kategorie": "Baby",
+   "preis": 1400,
+   "rabatt": 0.375,
+   "rang": 10900,
+   "referenz": 2240,
+   "titel": "Splash About Happy Nappy Badanzug"
+  },
+  "B0FDH4DJTQ": {
+   "geprueft": "2026-12-17T04:11:23+00:00",
+   "grund": "Senkung schon 196 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 809,
+   "rabatt": 0.42296718972895864,
+   "rang": 1985,
+   "referenz": 1402,
+   "titel": "Mepal - Obstbox Campus - 300 ml - Barbie"
+  },
+  "B0FXGGG132": {
+   "geprueft": "2026-12-17T04:11:23+00:00",
+   "grund": "Senkung schon 298 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 895,
+   "rabatt": 0.538659793814433,
+   "rang": 249,
+   "referenz": 1940,
+   "titel": "Garnier Good Spicy Blond 7.33"
+  },
+  "B0G6MLF3DM": {
+   "geprueft": "2026-12-17T04:11:23+00:00",
+   "grund": "Senkung schon 317 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 2416,
+   "rabatt": 0.4629917759502111,
+   "rang": 16682,
+   "referenz": 4499,
+   "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
+  },
+  "B0H2Z86F3X": {
+   "geprueft": "2026-12-17T04:11:23+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Kosmetik",
+   "preis": 476,
+   "rabatt": 0.19999999999999996,
+   "rang": 11,
+   "referenz": 595,
+   "titel": "essence JUICY BOMB mini shiny lipgloss set"
+  }
+ },
+ "produkte": 1020,
+ "tokens": 1175
 }
