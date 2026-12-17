@@ -1,5 +1,5 @@
 {
- "cursor": 914,
+ "cursor": 1655,
  "datum": "2026-12-17",
  "knapp": {
   "B00162ZR2W": {
@@ -31,16 +31,6 @@
    "rang": 8834,
    "referenz": 1500,
    "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
-  },
-  "B085CD6RKK": {
-   "geprueft": "2026-12-17T12:02:38+00:00",
-   "grund": "Senkung schon 230 h alt",
-   "kategorie": "Haustier",
-   "preis": 950,
-   "rabatt": 0.5247623811905953,
-   "rang": 2399,
-   "referenz": 1999,
-   "titel": "HUNTER London Comfort Hundegeschirr"
   },
   "B08TVMDMGK": {
    "geprueft": "2026-12-17T13:59:07+00:00",
@@ -83,18 +73,18 @@
    "titel": "Amazon Essentials Herren Straight-Fit-Stretch Knitterarm Golfhose"
   },
   "B09Q953273": {
-   "geprueft": "2026-12-17T07:33:03+00:00",
-   "grund": "Senkung schon 240 h alt",
+   "geprueft": "2026-12-17T14:51:46+00:00",
+   "grund": "Senkung schon 247 h alt",
    "kategorie": "Fashion",
    "preis": 995,
    "rabatt": 0.5852438516048353,
-   "rang": 11413,
+   "rang": 15863,
    "referenz": 2399,
    "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
   },
   "B0DDM25KYZ": {
-   "geprueft": "2026-12-17T07:33:03+00:00",
-   "grund": "Senkung schon 320 h alt",
+   "geprueft": "2026-12-17T14:51:46+00:00",
+   "grund": "Senkung schon 327 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 1819,
    "rabatt": 0.5589233753637246,
@@ -103,12 +93,12 @@
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
   },
   "B0DL43RL1N": {
-   "geprueft": "2026-12-17T07:33:03+00:00",
-   "grund": "Senkung schon 169 h alt",
+   "geprueft": "2026-12-17T14:51:46+00:00",
+   "grund": "Senkung schon 176 h alt",
    "kategorie": "Elektro-Großgeräte",
    "preis": 1326,
    "rabatt": 0.5763578274760384,
-   "rang": 4144,
+   "rang": 6069,
    "referenz": 3130,
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   },
@@ -121,6 +111,16 @@
    "rang": 16622,
    "referenz": 1404,
    "titel": "Rosario"
+  },
+  "B0FPMNZ5M6": {
+   "geprueft": "2026-12-17T14:51:46+00:00",
+   "grund": "Senkung schon 319 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 999,
+   "rabatt": 0.6002400960384153,
+   "rang": 6843,
+   "referenz": 2499,
+   "titel": "Blast ... wo die Büffel röhren (Limited Mediabook) Blu-ray:"
   },
   "B0FT2JSVCV": {
    "geprueft": "2026-12-17T13:59:07+00:00",
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 11042,
- "tokens": 12188
+ "produkte": 11918,
+ "tokens": 13224
 }
