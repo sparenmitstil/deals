@@ -1,5 +1,5 @@
 {
- "cursor": 1063,
+ "cursor": 2140,
  "datum": "2026-12-17",
  "knapp": {
   "B00162ZR2W": {
@@ -62,6 +62,16 @@
    "referenz": 2880,
    "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100%…"
   },
+  "B096YG3BZ8": {
+   "geprueft": "2026-12-17T10:26:31+00:00",
+   "grund": "Senkung schon 250 h alt",
+   "kategorie": "Fashion",
+   "preis": 604,
+   "rabatt": 0.8349726775956284,
+   "rang": 3342,
+   "referenz": 3660,
+   "titel": "Amazon Essentials Herren Straight-Fit-Stretch Knitterarm Golfhose"
+  },
   "B096YL81TL": {
    "geprueft": "2026-12-17T06:07:54+00:00",
    "grund": "Senkung schon 222 h alt",
@@ -71,16 +81,6 @@
    "rang": 4361,
    "referenz": 2637,
    "titel": "Amazon Essentials Herren Straight-Fit-Stretch Knitterarm Golfhose"
-  },
-  "B09FQ3R4RM": {
-   "geprueft": "2026-12-17T05:12:29+00:00",
-   "grund": "Senkung schon 394 h alt",
-   "kategorie": "Garten",
-   "preis": 540,
-   "rabatt": 0.4920037629350894,
-   "rang": 21173,
-   "referenz": 1063,
-   "titel": "FISURA - Selbstbewässerung für originelle Pflanzen"
   },
   "B09Q953273": {
    "geprueft": "2026-12-17T07:33:03+00:00",
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 6174,
- "tokens": 6966
+ "produkte": 7263,
+ "tokens": 8064
 }
