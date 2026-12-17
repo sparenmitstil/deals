@@ -1,7 +1,17 @@
 {
- "cursor": 1867,
+ "cursor": 363,
  "datum": "2026-12-17",
  "knapp": {
+  "B00162ZR2W": {
+   "geprueft": "2026-12-17T06:07:54+00:00",
+   "grund": "Senkung schon 265 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 765,
+   "rabatt": 0.6522727272727273,
+   "rang": 16143,
+   "referenz": 2200,
+   "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
+  },
   "B003G1ODV2": {
    "geprueft": "2026-12-17T05:12:29+00:00",
    "grund": "Senkung schon 196 h alt",
@@ -12,26 +22,6 @@
    "referenz": 1380,
    "titel": "JBL ArtemioPur Eier zum Anmischen von Lebendfutter, 40 ml"
   },
-  "B008BFYD0O": {
-   "geprueft": "2026-12-17T05:12:29+00:00",
-   "grund": "Senkung schon 221 h alt",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 599,
-   "rabatt": 0.44485634847080635,
-   "rang": 9569,
-   "referenz": 1079,
-   "titel": "COCK - Instant Tom Yum Garnele Paste, (1 X 900 GR)"
-  },
-  "B01MRZBFMN": {
-   "geprueft": "2026-12-17T04:11:23+00:00",
-   "grund": "Senkung schon 194 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 671,
-   "rabatt": 0.46061093247588425,
-   "rang": 7929,
-   "referenz": 1244,
-   "titel": "Gegen die Wand"
-  },
   "B07D2JNG7K": {
    "geprueft": "2026-12-17T04:11:23+00:00",
    "grund": "Senkung schon 218 h alt",
@@ -41,6 +31,16 @@
    "rang": 12093,
    "referenz": 2395,
    "titel": "GLAMORY Damen Ouvert 20 DEN Strumpfhose"
+  },
+  "B07P5PQJLY": {
+   "geprueft": "2026-12-17T06:07:54+00:00",
+   "grund": "Senkung schon 174 h alt",
+   "kategorie": "Fashion",
+   "preis": 900,
+   "rabatt": 0.5292887029288703,
+   "rang": 884,
+   "referenz": 1912,
+   "titel": "Amazon Essentials Men's Full-Zip Fleece Mock Neck Sweatshirt Sweater"
   },
   "B084DSL8GN": {
    "geprueft": "2026-12-17T05:12:29+00:00",
@@ -61,6 +61,26 @@
    "rang": 2399,
    "referenz": 1999,
    "titel": "HUNTER London Comfort Hundegeschirr"
+  },
+  "B08TVMDMGK": {
+   "geprueft": "2026-12-17T06:07:54+00:00",
+   "grund": "Senkung schon 223 h alt",
+   "kategorie": "Fashion",
+   "preis": 1159,
+   "rabatt": 0.5975694444444444,
+   "rang": 1201,
+   "referenz": 2880,
+   "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100%…"
+  },
+  "B096YL81TL": {
+   "geprueft": "2026-12-17T06:07:54+00:00",
+   "grund": "Senkung schon 222 h alt",
+   "kategorie": "Fashion",
+   "preis": 570,
+   "rabatt": 0.7838452787258248,
+   "rang": 4361,
+   "referenz": 2637,
+   "titel": "Amazon Essentials Herren Straight-Fit-Stretch Knitterarm Golfhose"
   },
   "B09FQ3R4RM": {
    "geprueft": "2026-12-17T05:12:29+00:00",
@@ -92,16 +112,6 @@
    "referenz": 1365,
    "titel": "Konix Magic The Gathering Gaming-Mauspad 32 x 27 cm"
   },
-  "B0DX2J9DC1": {
-   "geprueft": "2026-12-17T05:12:29+00:00",
-   "grund": "Senkung schon 170 h alt",
-   "kategorie": "Beleuchtung",
-   "preis": 795,
-   "rabatt": 0.46464646464646464,
-   "rang": 2788,
-   "referenz": 1485,
-   "titel": "BRILONER - 3 in 1 RGBW LED Tischlampe kabellos IP44 mit Touch"
-  },
   "B0FDN7SY3Q": {
    "geprueft": "2026-12-17T05:12:29+00:00",
    "grund": "Senkung schon 453 h alt",
@@ -111,6 +121,16 @@
    "rang": 16622,
    "referenz": 1404,
    "titel": "Rosario"
+  },
+  "B0FT2JSVCV": {
+   "geprueft": "2026-12-17T06:07:54+00:00",
+   "grund": "Senkung schon 191 h alt",
+   "kategorie": "Fashion",
+   "preis": 1160,
+   "rabatt": 0.5916930658218937,
+   "rang": 13081,
+   "referenz": 2841,
+   "titel": "Amazon Essentials Damen Schlafanzug aus Baumwoll-Stretch-Popeline"
   },
   "B0FXGGG132": {
    "geprueft": "2026-12-17T04:11:23+00:00",
@@ -122,37 +142,17 @@
    "referenz": 1940,
    "titel": "Garnier Good Spicy Blond 7.33"
   },
-  "B0G6MLF3DM": {
-   "geprueft": "2026-12-17T04:11:23+00:00",
-   "grund": "Senkung schon 317 h alt",
-   "kategorie": "Elektronik & Foto",
-   "preis": 2416,
-   "rabatt": 0.4629917759502111,
-   "rang": 16682,
-   "referenz": 4499,
-   "titel": "OtterBox Sole MagSafe Hülle für iPhone Air, Rosa"
-  },
-  "B0GDRRJGLB": {
-   "geprueft": "2026-12-17T05:12:29+00:00",
-   "grund": "Senkung schon 168 h alt",
-   "kategorie": "Computer & Zubehör",
-   "preis": 1095,
-   "rabatt": 0.4486404833836858,
-   "rang": 17948,
-   "referenz": 1986,
-   "titel": "Integral 128GB Neon Pink USB 2.0 Flash-Laufwerk"
-  },
-  "B0H6CHRFXH": {
-   "geprueft": "2026-12-17T05:12:29+00:00",
-   "grund": "Senkung schon 297 h alt",
-   "kategorie": "Gewerbe, Industrie & Wissenschaft",
-   "preis": 949,
-   "rabatt": 0.4463243873978997,
-   "rang": 2996,
-   "referenz": 1714,
-   "titel": "PFERD TOOLS CC-GRIND ROBUST SGP STEELOX 2 Stück"
+  "B0GWMHDM64": {
+   "geprueft": "2026-12-17T06:07:54+00:00",
+   "grund": "Senkung schon 180 h alt",
+   "kategorie": "Fashion",
+   "preis": 4496,
+   "rabatt": 0.6478145072849757,
+   "rang": 5108,
+   "referenz": 12766,
+   "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 2040,
- "tokens": 2350
+ "produkte": 2985,
+ "tokens": 3450
 }
