@@ -1,5 +1,5 @@
 {
- "cursor": 1384,
+ "cursor": 76,
  "datum": "2026-12-17",
  "knapp": {
   "B00162ZR2W": {
@@ -133,8 +133,8 @@
    "titel": "Amazon Essentials Damen Schlafanzug aus Baumwoll-Stretch-Popeline"
   },
   "B0FXGGG132": {
-   "geprueft": "2026-12-17T12:54:27+00:00",
-   "grund": "Senkung schon 307 h alt",
+   "geprueft": "2026-12-17T19:43:33+00:00",
+   "grund": "Senkung schon 314 h alt",
    "kategorie": "Kosmetik",
    "preis": 895,
    "rabatt": 0.538659793814433,
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 16469,
- "tokens": 17922
+ "produkte": 17581,
+ "tokens": 19041
 }
