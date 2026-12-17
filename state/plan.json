@@ -1,13 +1,60 @@
 {
  "datum": "2026-12-17",
- "deals": {},
+ "deals": {
+  "B00HVX9G54": {
+   "asin": "B00HVX9G54",
+   "bild_url": "https://m.media-amazon.com/images/I/71FVu6cwNVL.jpg",
+   "bullets": [
+    "Universelle Dokumentenablage: Premium-Ablagekorb mit matter Oberfläche, Ideal zur Organisation von A4 Dokumenten…",
+    "Extrem belastbare Ausführung: Stabil bei kompletter Befüllung dank robustem Kunststoff-Material; Vordere Abschrägung…",
+    "Flexibles Ablagesystem: Kombinierbar mit anderen Produkten der Leitz Plus-Serie, den Standard-, Slim- &…"
+   ],
+   "gefunden": "2026-12-17T06:07:54+00:00",
+   "geprueft": "2026-12-17T08:33:29+00:00",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 1191,
+   "preis_eingeplant": 1191,
+   "push": true,
+   "rabatt": 0.7130120481927711,
+   "rang": 18283,
+   "referenz": 4150,
+   "slot": "2026-12-17T09:00:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Leitz%20Briefkorb%20Flach%20A4%2C%2010er%20Pack%2C%20gerade%20%E2%88%9271%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*Leitz Briefkorb Flach A4, 10er Pack*\n📦 Bürobedarf & Schreibwaren\n\nVorher: ~41,50 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *11,91 €* (−71 %)\n\n• Universelle Dokumentenablage: Premium-Ablagekorb mit matter Oberfläche, Ideal zur Organisation von A4 Dokumenten…\n• Extrem belastbare Ausführung: Stabil bei kompletter Befüllung dank robustem Kunststoff-Material; Vordere Abschrägung…\n• Flexibles Ablagesystem: Kombinierbar mit anderen Produkten der Leitz Plus-Serie, den Standard-, Slim- &…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B00HVX9G54?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B00HVX9G54\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 17.12.2026, 09:33 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "Leitz Briefkorb Flach A4, 10er Pack"
+  },
+  "B08SS8MGRY": {
+   "asin": "B08SS8MGRY",
+   "bild_url": "https://m.media-amazon.com/images/I/81cphg52AoL.jpg",
+   "bullets": [
+    "REGULAR FIT: Bequemer, lockerer Schnitt an Schultern, Brust und Taille",
+    "WATER-RESISTANT NYLON TAFFETA: Nylon plain weave shell and polyester lining fabric. Fully lined, quilted and…",
+    "STYLING BEI KALTEM WETTER: Halten Sie sich warm in dieser vielseitigen, wasserabweisenden und leichten Steppjacke mit…"
+   ],
+   "gefunden": "2026-12-16T16:10:06+00:00",
+   "geprueft": "2026-12-17T08:33:29+00:00",
+   "kategorie": "Fashion",
+   "preis": 1468,
+   "preis_eingeplant": 1468,
+   "push": true,
+   "rabatt": 0.6283544303797468,
+   "rang": 16307,
+   "referenz": 3950,
+   "slot": "2026-12-17T09:25:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Amazon%20Essentials%20Herren%20Regular%20Fit%20Leichte%20Wasserabweisende%20Verstaubare%20Steppjacke%E2%80%A6%2C%20gerade%20%E2%88%9262%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*Amazon Essentials Herren Regular Fit Leichte Wasserabweisende Verstaubare Steppjacke…*\n📦 Fashion\n\nVorher: ~39,50 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *14,68 €* (−62 %)\n\n• REGULAR FIT: Bequemer, lockerer Schnitt an Schultern, Brust und Taille\n• WATER-RESISTANT NYLON TAFFETA: Nylon plain weave shell and polyester lining fabric. Fully lined, quilted and…\n• STYLING BEI KALTEM WETTER: Halten Sie sich warm in dieser vielseitigen, wasserabweisenden und leichten Steppjacke mit…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B08SS8MGRY?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B08SS8MGRY\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 17.12.2026, 09:33 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "Amazon Essentials Herren Regular Fit Leichte Wasserabweisende Verstaubare Steppjacke…"
+  }
+ },
  "slots": [
   {
-   "asin": null,
+   "asin": "B00HVX9G54",
    "zeit": "2026-12-17T09:00:00+00:00"
   },
   {
-   "asin": null,
+   "asin": "B08SS8MGRY",
    "zeit": "2026-12-17T09:25:00+00:00"
   },
   {
