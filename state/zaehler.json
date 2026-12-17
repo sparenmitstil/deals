@@ -1,5 +1,5 @@
 {
- "cursor": 363,
+ "cursor": 1240,
  "datum": "2026-12-17",
  "knapp": {
   "B00162ZR2W": {
@@ -11,16 +11,6 @@
    "rang": 16143,
    "referenz": 2200,
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
-  },
-  "B003G1ODV2": {
-   "geprueft": "2026-12-17T05:12:29+00:00",
-   "grund": "Senkung schon 196 h alt",
-   "kategorie": "Haustier",
-   "preis": 711,
-   "rabatt": 0.48478260869565215,
-   "rang": 3903,
-   "referenz": 1380,
-   "titel": "JBL ArtemioPur Eier zum Anmischen von Lebendfutter, 40 ml"
   },
   "B07D2JNG7K": {
    "geprueft": "2026-12-17T04:11:23+00:00",
@@ -92,25 +82,35 @@
    "referenz": 1063,
    "titel": "FISURA - Selbstbewässerung für originelle Pflanzen"
   },
-  "B0BGGJYM3T": {
-   "geprueft": "2026-12-17T05:12:29+00:00",
-   "grund": "Senkung schon 195 h alt",
-   "kategorie": "Garten",
-   "preis": 1445,
-   "rabatt": 0.4904795486600846,
-   "rang": 5289,
-   "referenz": 2836,
-   "titel": "Amazon Basics Rund, Geriffeltes Keramik-Pflanzgefäß, 20.3 cm, Weiß"
+  "B09Q953273": {
+   "geprueft": "2026-12-17T07:33:03+00:00",
+   "grund": "Senkung schon 240 h alt",
+   "kategorie": "Fashion",
+   "preis": 995,
+   "rabatt": 0.5852438516048353,
+   "rang": 11413,
+   "referenz": 2399,
+   "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
   },
-  "B0BL1DTVNM": {
-   "geprueft": "2026-12-17T05:12:29+00:00",
-   "grund": "Senkung schon 295 h alt",
-   "kategorie": "Computer & Zubehör",
-   "preis": 699,
-   "rabatt": 0.48791208791208796,
-   "rang": 7313,
-   "referenz": 1365,
-   "titel": "Konix Magic The Gathering Gaming-Mauspad 32 x 27 cm"
+  "B0DDM25KYZ": {
+   "geprueft": "2026-12-17T07:33:03+00:00",
+   "grund": "Senkung schon 320 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 1819,
+   "rabatt": 0.5589233753637246,
+   "rang": 6456,
+   "referenz": 4124,
+   "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16 Pro"
+  },
+  "B0DL43RL1N": {
+   "geprueft": "2026-12-17T07:33:03+00:00",
+   "grund": "Senkung schon 169 h alt",
+   "kategorie": "Elektro-Großgeräte",
+   "preis": 1326,
+   "rabatt": 0.5763578274760384,
+   "rang": 4144,
+   "referenz": 3130,
+   "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   },
   "B0FDN7SY3Q": {
    "geprueft": "2026-12-17T05:12:29+00:00",
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 2985,
- "tokens": 3450
+ "produkte": 4005,
+ "tokens": 4625
 }
