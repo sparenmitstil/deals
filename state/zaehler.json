@@ -1,24 +1,24 @@
 {
- "cursor": 76,
+ "cursor": 679,
  "datum": "2026-12-17",
  "knapp": {
   "B00162ZR2W": {
-   "geprueft": "2026-12-17T13:59:07+00:00",
-   "grund": "Senkung schon 273 h alt",
+   "geprueft": "2026-12-17T20:20:29+00:00",
+   "grund": "Senkung schon 280 h alt",
    "kategorie": "Musikinstrumente & DJ-Equipment",
    "preis": 765,
    "rabatt": 0.6522727272727273,
-   "rang": 16143,
+   "rang": 8367,
    "referenz": 2200,
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
   "B07P5PQJLY": {
-   "geprueft": "2026-12-17T13:59:07+00:00",
-   "grund": "Senkung schon 182 h alt",
+   "geprueft": "2026-12-17T20:20:29+00:00",
+   "grund": "Senkung schon 188 h alt",
    "kategorie": "Fashion",
    "preis": 900,
    "rabatt": 0.5292887029288703,
-   "rang": 884,
+   "rang": 910,
    "referenz": 1912,
    "titel": "Amazon Essentials Men's Full-Zip Fleece Mock Neck Sweatshirt Sweater"
   },
@@ -33,22 +33,22 @@
    "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
   "B08TVMDMGK": {
-   "geprueft": "2026-12-17T13:59:07+00:00",
-   "grund": "Senkung schon 231 h alt",
+   "geprueft": "2026-12-17T20:20:29+00:00",
+   "grund": "Senkung schon 237 h alt",
    "kategorie": "Fashion",
    "preis": 1159,
    "rabatt": 0.5975694444444444,
-   "rang": 1201,
+   "rang": 1643,
    "referenz": 2880,
    "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100%…"
   },
   "B096NQWRQ5": {
-   "geprueft": "2026-12-17T13:59:07+00:00",
-   "grund": "Senkung schon 168 h alt",
+   "geprueft": "2026-12-17T20:20:29+00:00",
+   "grund": "Senkung schon 174 h alt",
    "kategorie": "Fashion",
    "preis": 867,
    "rabatt": 0.5991678224687933,
-   "rang": 6354,
+   "rang": 6985,
    "referenz": 2163,
    "titel": "Amazon Essentials Damen Ballerinas mit spitzem Zehenbereich"
   },
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 17581,
- "tokens": 19041
+ "produkte": 18314,
+ "tokens": 19780
 }
