@@ -1,5 +1,5 @@
 {
- "cursor": 1537,
+ "cursor": 2066,
  "datum": "2026-12-18",
  "knapp": {
   "B00162ZR2W": {
@@ -13,8 +13,8 @@
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
   "B003AILOX6": {
-   "geprueft": "2026-12-18T05:11:51+00:00",
-   "grund": "Senkung schon 186 h alt",
+   "geprueft": "2026-12-18T12:05:13+00:00",
+   "grund": "Senkung schon 193 h alt",
    "kategorie": "Musikinstrumente & DJ-Equipment",
    "preis": 595,
    "rabatt": 0.5,
@@ -63,8 +63,8 @@
    "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
   "B085CD6RKK": {
-   "geprueft": "2026-12-18T05:11:51+00:00",
-   "grund": "Senkung schon 247 h alt",
+   "geprueft": "2026-12-18T12:05:13+00:00",
+   "grund": "Senkung schon 254 h alt",
    "kategorie": "Haustier",
    "preis": 950,
    "rabatt": 0.5247623811905953,
@@ -153,6 +153,6 @@
    "titel": "Garnier Good Spicy Blond 7.33"
   }
  },
- "produkte": 8561,
- "tokens": 9533
+ "produkte": 9223,
+ "tokens": 10356
 }
