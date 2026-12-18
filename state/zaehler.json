@@ -1,5 +1,5 @@
 {
- "cursor": 1243,
+ "cursor": 0,
  "datum": "2026-12-18",
  "knapp": {
   "B00162ZR2W": {
@@ -51,6 +51,16 @@
    "rang": 910,
    "referenz": 1912,
    "titel": "Amazon Essentials Men's Full-Zip Fleece Mock Neck Sweatshirt Sweater"
+  },
+  "B084DSL8GN": {
+   "geprueft": "2026-12-18T09:50:05+00:00",
+   "grund": "Senkung schon 382 h alt",
+   "kategorie": "Sport & Freizeit",
+   "preis": 650,
+   "rabatt": 0.5666666666666667,
+   "rang": 10068,
+   "referenz": 1500,
+   "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
   "B085CD6RKK": {
    "geprueft": "2026-12-18T05:11:51+00:00",
@@ -141,18 +151,8 @@
    "rang": 265,
    "referenz": 1940,
    "titel": "Garnier Good Spicy Blond 7.33"
-  },
-  "B0H7XMNVV2": {
-   "geprueft": "2026-12-18T04:20:12+00:00",
-   "grund": "Senkung schon 176 h alt",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 5599,
-   "rabatt": 0.49279826071202104,
-   "rang": 233,
-   "referenz": 11039,
-   "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
   }
  },
- "produkte": 5784,
- "tokens": 6575
+ "produkte": 6874,
+ "tokens": 7677
 }
