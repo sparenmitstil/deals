@@ -1,10 +1,10 @@
 {
- "cursor": 527,
+ "cursor": 1563,
  "datum": "2026-12-18",
  "knapp": {
   "B00162ZR2W": {
-   "geprueft": "2026-12-18T07:02:04+00:00",
-   "grund": "Senkung schon 290 h alt",
+   "geprueft": "2026-12-18T13:56:04+00:00",
+   "grund": "Senkung schon 297 h alt",
    "kategorie": "Musikinstrumente & DJ-Equipment",
    "preis": 765,
    "rabatt": 0.6522727272727273,
@@ -12,45 +12,45 @@
    "referenz": 2200,
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
-  "B003AILOX6": {
-   "geprueft": "2026-12-18T12:05:13+00:00",
-   "grund": "Senkung schon 193 h alt",
-   "kategorie": "Musikinstrumente & DJ-Equipment",
-   "preis": 595,
-   "rabatt": 0.5,
-   "rang": 19695,
-   "referenz": 1190,
-   "titel": "Latin Percussion Kuhglocke Beater LP207"
-  },
   "B0775ZLVVD": {
-   "geprueft": "2026-12-18T07:02:04+00:00",
-   "grund": "Senkung schon 176 h alt",
+   "geprueft": "2026-12-18T13:56:04+00:00",
+   "grund": "Senkung schon 183 h alt",
    "kategorie": "Fashion",
    "preis": 530,
    "rabatt": 0.670807453416149,
-   "rang": 1388,
+   "rang": 1510,
    "referenz": 1610,
    "titel": "Amazon Essentials Herren Langärmliges Freizeithemd aus Popeline"
   },
-  "B07D2JNG7K": {
-   "geprueft": "2026-12-18T12:57:11+00:00",
-   "grund": "Senkung schon 251 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 1198,
-   "rabatt": 0.4997912317327766,
-   "rang": 12023,
-   "referenz": 2395,
-   "titel": "GLAMORY Damen Ouvert 20 DEN Strumpfhose"
+  "B07F2D1Q29": {
+   "geprueft": "2026-12-18T13:56:04+00:00",
+   "grund": "Senkung schon 173 h alt",
+   "kategorie": "Fashion",
+   "preis": 501,
+   "rabatt": 0.5995203836930456,
+   "rang": 10355,
+   "referenz": 1251,
+   "titel": "Amazon Essentials Herren Slim Fit Stretch Cargohose Baumwollmischung"
   },
   "B07P5PQJLY": {
-   "geprueft": "2026-12-18T07:02:04+00:00",
-   "grund": "Senkung schon 199 h alt",
+   "geprueft": "2026-12-18T13:56:04+00:00",
+   "grund": "Senkung schon 206 h alt",
    "kategorie": "Fashion",
    "preis": 900,
    "rabatt": 0.5292887029288703,
-   "rang": 910,
+   "rang": 1011,
    "referenz": 1912,
    "titel": "Amazon Essentials Men's Full-Zip Fleece Mock Neck Sweatshirt Sweater"
+  },
+  "B07WBY2SY5": {
+   "geprueft": "2026-12-18T13:56:04+00:00",
+   "grund": "Senkung schon 182 h alt",
+   "kategorie": "Fashion",
+   "preis": 1105,
+   "rabatt": 0.54149377593361,
+   "rang": 13487,
+   "referenz": 2410,
+   "titel": "Amazon Essentials Damen Fleecepullover Langarm Half-Zip mit…"
   },
   "B084DSL8GN": {
    "geprueft": "2026-12-18T09:50:05+00:00",
@@ -83,8 +83,8 @@
    "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100%…"
   },
   "B096NQWRQ5": {
-   "geprueft": "2026-12-18T07:02:04+00:00",
-   "grund": "Senkung schon 185 h alt",
+   "geprueft": "2026-12-18T13:56:04+00:00",
+   "grund": "Senkung schon 192 h alt",
    "kategorie": "Fashion",
    "preis": 867,
    "rabatt": 0.5991678224687933,
@@ -93,12 +93,12 @@
    "titel": "Amazon Essentials Damen Ballerinas mit spitzem Zehenbereich"
   },
   "B096YTW7P7": {
-   "geprueft": "2026-12-18T07:02:04+00:00",
-   "grund": "Senkung schon 262 h alt",
+   "geprueft": "2026-12-18T13:56:04+00:00",
+   "grund": "Senkung schon 269 h alt",
    "kategorie": "Fashion",
    "preis": 820,
    "rabatt": 0.8238453276047261,
-   "rang": 11487,
+   "rang": 9982,
    "referenz": 4655,
    "titel": "Amazon Essentials Herren Classic-Fit-Businesshose mit Erweiterbarem…"
   },
@@ -132,16 +132,6 @@
    "referenz": 4799,
    "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
   },
-  "B0FVLCF99Y": {
-   "geprueft": "2026-12-18T07:02:04+00:00",
-   "grund": "Senkung schon 172 h alt",
-   "kategorie": "Fashion",
-   "preis": 549,
-   "rabatt": 0.5045126353790614,
-   "rang": 1098,
-   "referenz": 1108,
-   "titel": "Amazon Essentials Damen Bikini-Slip aus Baumwolle und Spandex (in…"
-  },
   "B0FXGGG132": {
    "geprueft": "2026-12-18T12:57:11+00:00",
    "grund": "Senkung schon 331 h alt",
@@ -151,8 +141,18 @@
    "rang": 265,
    "referenz": 1940,
    "titel": "Garnier Good Spicy Blond 7.33"
+  },
+  "B0G2MS6GJX": {
+   "geprueft": "2026-12-18T13:56:04+00:00",
+   "grund": "Senkung schon 188 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 535,
+   "rabatt": 0.5496632996632997,
+   "rang": 12178,
+   "referenz": 1188,
+   "titel": "Undercover - Unter Feinden Blu-ray:"
   }
  },
- "produkte": 10102,
- "tokens": 11397
+ "produkte": 11270,
+ "tokens": 12575
 }
