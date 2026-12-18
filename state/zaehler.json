@@ -1,5 +1,5 @@
 {
- "cursor": 1629,
+ "cursor": 388,
  "datum": "2026-12-18",
  "knapp": {
   "B00162ZR2W": {
@@ -31,6 +31,16 @@
    "rang": 1275,
    "referenz": 1751,
    "titel": "Amazon Essentials Damen Bikini-Slip aus Baumwolle und Spandex (in…"
+  },
+  "B07D2JNG7K": {
+   "geprueft": "2026-12-18T19:16:50+00:00",
+   "grund": "Senkung schon 257 h alt",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 1198,
+   "rabatt": 0.4997912317327766,
+   "rang": 12215,
+   "referenz": 2395,
+   "titel": "GLAMORY Damen Ouvert 20 DEN Strumpfhose"
   },
   "B07F2D1Q29": {
    "geprueft": "2026-12-18T13:56:04+00:00",
@@ -132,16 +142,6 @@
    "referenz": 4799,
    "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
   },
-  "B0FXGGG132": {
-   "geprueft": "2026-12-18T12:57:11+00:00",
-   "grund": "Senkung schon 331 h alt",
-   "kategorie": "Kosmetik",
-   "preis": 895,
-   "rabatt": 0.538659793814433,
-   "rang": 265,
-   "referenz": 1940,
-   "titel": "Garnier Good Spicy Blond 7.33"
-  },
   "B0G2MS6GJX": {
    "geprueft": "2026-12-18T13:56:04+00:00",
    "grund": "Senkung schon 188 h alt",
@@ -153,6 +153,6 @@
    "titel": "Undercover - Unter Feinden Blu-ray:"
   }
  },
- "produkte": 16333,
- "tokens": 17796
+ "produkte": 17502,
+ "tokens": 18976
 }
