@@ -1,5 +1,5 @@
 {
- "cursor": 1921,
+ "cursor": 367,
  "datum": "2026-12-18",
  "knapp": {
   "B00162ZR2W": {
@@ -21,6 +21,16 @@
    "rang": 1510,
    "referenz": 1610,
    "titel": "Amazon Essentials Herren Langärmliges Freizeithemd aus Popeline"
+  },
+  "B07CJWMX3C": {
+   "geprueft": "2026-12-18T17:01:44+00:00",
+   "grund": "Senkung schon 217 h alt",
+   "kategorie": "Fashion",
+   "preis": 765,
+   "rabatt": 0.5631067961165048,
+   "rang": 1275,
+   "referenz": 1751,
+   "titel": "Amazon Essentials Damen Bikini-Slip aus Baumwolle und Spandex (in…"
   },
   "B07F2D1Q29": {
    "geprueft": "2026-12-18T13:56:04+00:00",
@@ -62,19 +72,9 @@
    "referenz": 1500,
    "titel": "FALKE Damen Füßlinge Keep Warm W IN Wolle unsichtbar einfarbig 1 Paar"
   },
-  "B085CD6RKK": {
-   "geprueft": "2026-12-18T12:05:13+00:00",
-   "grund": "Senkung schon 254 h alt",
-   "kategorie": "Haustier",
-   "preis": 950,
-   "rabatt": 0.5247623811905953,
-   "rang": 2209,
-   "referenz": 1999,
-   "titel": "HUNTER London Comfort Hundegeschirr"
-  },
   "B08TVMDMGK": {
-   "geprueft": "2026-12-18T10:46:41+00:00",
-   "grund": "Senkung schon 251 h alt",
+   "geprueft": "2026-12-18T17:01:44+00:00",
+   "grund": "Senkung schon 258 h alt",
    "kategorie": "Fashion",
    "preis": 1159,
    "rabatt": 0.5975694444444444,
@@ -153,6 +153,6 @@
    "titel": "Undercover - Unter Feinden Blu-ray:"
   }
  },
- "produkte": 14040,
- "tokens": 15477
+ "produkte": 14828,
+ "tokens": 16273
 }
