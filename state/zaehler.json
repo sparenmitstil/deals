@@ -1,16 +1,76 @@
 {
- "cursor": 1549,
+ "cursor": 2270,
  "datum": "2026-12-18",
  "knapp": {
-  "B07RSCPH4N": {
-   "geprueft": "2026-12-18T04:20:12+00:00",
-   "grund": "Senkung schon 267 h alt",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 1077,
-   "rabatt": 0.17660550458715596,
-   "rang": 67,
-   "referenz": 1308,
-   "titel": "Amazon Basics Vakuumbeutel für Kleidung, Groß, 5er-Pack, Transparent"
+  "B003AILOX6": {
+   "geprueft": "2026-12-18T05:11:51+00:00",
+   "grund": "Senkung schon 186 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 595,
+   "rabatt": 0.5,
+   "rang": 19695,
+   "referenz": 1190,
+   "titel": "Latin Percussion Kuhglocke Beater LP207"
+  },
+  "B00X0VOPJ8": {
+   "geprueft": "2026-12-18T05:11:51+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 139,
+   "rabatt": 0.43265306122448977,
+   "rang": 91,
+   "referenz": 245,
+   "titel": "edding 400 Permanentmarker - schwarz"
+  },
+  "B01N6O5OK7": {
+   "geprueft": "2026-12-18T05:11:51+00:00",
+   "grund": "Senkung schon 182 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 1155,
+   "rabatt": 0.4627906976744186,
+   "rang": 1132,
+   "referenz": 2150,
+   "titel": "Elizabeth Arden White Tea Eau de Toilette für Damen 50 ml"
+  },
+  "B07F221L6P": {
+   "geprueft": "2026-12-18T05:11:51+00:00",
+   "grund": "Senkung schon 211 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 889,
+   "rabatt": 0.4275595621377978,
+   "rang": 1113,
+   "referenz": 1553,
+   "titel": "Sharpie Permanent Marker | Marker Stifte mit feiner Spitze"
+  },
+  "B07XQBS4DD": {
+   "geprueft": "2026-12-18T05:11:51+00:00",
+   "grund": "Senkung schon 168 h alt",
+   "kategorie": "Fashion",
+   "preis": 579,
+   "rabatt": 0.436222005842259,
+   "rang": 13661,
+   "referenz": 1027,
+   "titel": "Amazon Essentials Damen Kurzärmeliges Long-T-Shirt mit…"
+  },
+  "B085CD6RKK": {
+   "geprueft": "2026-12-18T05:11:51+00:00",
+   "grund": "Senkung schon 247 h alt",
+   "kategorie": "Haustier",
+   "preis": 950,
+   "rabatt": 0.5247623811905953,
+   "rang": 2209,
+   "referenz": 1999,
+   "titel": "HUNTER London Comfort Hundegeschirr"
+  },
+  "B08C8GBPJQ": {
+   "geprueft": "2026-12-18T05:11:51+00:00",
+   "grund": "Senkung schon 221 h alt",
+   "kategorie": "Fashion",
+   "preis": 1207,
+   "rabatt": 0.4252380952380952,
+   "rang": 10572,
+   "referenz": 2100,
+   "titel": "Amazon Essentials Herren Cardigan aus 100% Baumwolle"
   },
   "B08TVMDMGK": {
    "geprueft": "2026-12-18T04:20:12+00:00",
@@ -22,16 +82,6 @@
    "referenz": 2880,
    "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100%…"
   },
-  "B09H7T52ZR": {
-   "geprueft": "2026-12-18T04:20:12+00:00",
-   "grund": "Senkung schon 172 h alt",
-   "kategorie": "Fashion",
-   "preis": 642,
-   "rabatt": 0.2034739454094293,
-   "rang": 14354,
-   "referenz": 806,
-   "titel": "Amazon Essentials Damen Klassischer 5-Taschen-Jeansrock mit…"
-  },
   "B09Q953273": {
    "geprueft": "2026-12-18T04:20:12+00:00",
    "grund": "Senkung schon 261 h alt",
@@ -42,35 +92,15 @@
    "referenz": 2399,
    "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
   },
-  "B0BB1V4ZH7": {
-   "geprueft": "2026-12-18T04:20:12+00:00",
-   "grund": "Senkung schon 209 h alt",
-   "kategorie": "Baby",
-   "preis": 559,
-   "rabatt": 0.3003754693366708,
-   "rang": 58,
-   "referenz": 799,
-   "titel": "NUK Kiddy Cup Night Trinkbecher für Kleinkinder"
-  },
-  "B0BTC75ZGW": {
-   "geprueft": "2026-12-18T04:20:12+00:00",
-   "grund": "Senkung schon 224 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 500,
-   "rabatt": 0.3887530562347188,
-   "rang": 13989,
-   "referenz": 818,
-   "titel": "Beter - Kopfhaut-Massagebürste, Shampoo-Bürste"
-  },
-  "B0DC72VG9Q": {
-   "geprueft": "2026-12-18T04:20:12+00:00",
-   "grund": "Senkung schon 193 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 4199,
-   "rabatt": 0.19234468166955188,
-   "rang": 54,
-   "referenz": 5199,
-   "titel": "PHILIPS OneBlade Pro 360 Face & Body"
+  "B0CRRWVBMT": {
+   "geprueft": "2026-12-18T05:11:51+00:00",
+   "grund": "Senkung schon 177 h alt",
+   "kategorie": "Fashion",
+   "preis": 749,
+   "rabatt": 0.49357674104124405,
+   "rang": 16324,
+   "referenz": 1479,
+   "titel": "Sterntaler Schlauchschal aus Feinstrick Mädchen"
   },
   "B0DL43RL1N": {
    "geprueft": "2026-12-18T04:20:12+00:00",
@@ -92,45 +122,25 @@
    "referenz": 4829,
    "titel": "schleich FARM WORLD | Großer Bauernhof aus Holz 42602"
   },
-  "B0F6NLTGZ9": {
-   "geprueft": "2026-12-18T04:20:12+00:00",
-   "grund": "Senkung schon 169 h alt",
+  "B0F6NJBTX6": {
+   "geprueft": "2026-12-18T05:11:51+00:00",
+   "grund": "Senkung schon 189 h alt",
    "kategorie": "Fashion",
-   "preis": 1100,
-   "rabatt": 0.41768131286394916,
-   "rang": 163,
-   "referenz": 1889,
-   "titel": "Amazon Essentials Unterhemden Herren"
+   "preis": 1160,
+   "rabatt": 0.4821428571428571,
+   "rang": 864,
+   "referenz": 2240,
+   "titel": "Amazon Essentials Unterhemden Herren mit V-Ausschnitt"
   },
-  "B0F79XQPND": {
-   "geprueft": "2026-12-18T04:20:12+00:00",
-   "grund": "Senkung schon 183 h alt",
+  "B0FG96219Q": {
+   "geprueft": "2026-12-18T05:11:51+00:00",
+   "grund": "Senkung schon 265 h alt",
    "kategorie": "Fashion",
-   "preis": 529,
-   "rabatt": 0.2683264177040111,
-   "rang": 12666,
-   "referenz": 723,
-   "titel": "Amazon Essentials Damen Funktionsshirt aus Tech Stretch"
-  },
-  "B0FM4LR17Q": {
-   "geprueft": "2026-12-18T04:20:12+00:00",
-   "grund": "Senkung schon 169 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 807,
-   "rabatt": 0.1921921921921922,
-   "rang": 50,
-   "referenz": 999,
-   "titel": "Das Kanu des Manitu"
-  },
-  "B0GV1RMTT9": {
-   "geprueft": "2026-12-18T04:20:12+00:00",
-   "grund": "Senkung schon 329 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 799,
-   "rabatt": 0.33361134278565474,
-   "rang": 9463,
-   "referenz": 1199,
-   "titel": "KPop Demon Hunters Saja Boys Leuchtstab"
+   "preis": 770,
+   "rabatt": 0.47404371584699456,
+   "rang": 10634,
+   "referenz": 1464,
+   "titel": "Amazon Essentials Damen Übergroßer Rundhalspullover aus Mohair-Imitat"
   },
   "B0H7XMNVV2": {
    "geprueft": "2026-12-18T04:20:12+00:00",
@@ -141,18 +151,8 @@
    "rang": 233,
    "referenz": 11039,
    "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
-  },
-  "B0HF6J34BC": {
-   "geprueft": "2026-12-18T04:20:12+00:00",
-   "grund": "Senkung schon 209 h alt",
-   "kategorie": "Sport & Freizeit",
-   "preis": 9399,
-   "rabatt": 0.16117804551539494,
-   "rang": 7667,
-   "referenz": 11205,
-   "titel": "STORMCHASER ACE lunar silver M"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 1885,
+ "tokens": 2195
 }
