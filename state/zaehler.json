@@ -1,20 +1,20 @@
 {
- "cursor": 388,
+ "cursor": 1181,
  "datum": "2026-12-18",
  "knapp": {
   "B00162ZR2W": {
-   "geprueft": "2026-12-18T13:56:04+00:00",
-   "grund": "Senkung schon 297 h alt",
+   "geprueft": "2026-12-18T20:03:25+00:00",
+   "grund": "Senkung schon 303 h alt",
    "kategorie": "Musikinstrumente & DJ-Equipment",
    "preis": 765,
    "rabatt": 0.6522727272727273,
-   "rang": 8338,
+   "rang": 11740,
    "referenz": 2200,
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
   "B0775ZLVVD": {
-   "geprueft": "2026-12-18T13:56:04+00:00",
-   "grund": "Senkung schon 183 h alt",
+   "geprueft": "2026-12-18T20:03:25+00:00",
+   "grund": "Senkung schon 189 h alt",
    "kategorie": "Fashion",
    "preis": 530,
    "rabatt": 0.670807453416149,
@@ -32,33 +32,23 @@
    "referenz": 1751,
    "titel": "Amazon Essentials Damen Bikini-Slip aus Baumwolle und Spandex (in…"
   },
-  "B07D2JNG7K": {
-   "geprueft": "2026-12-18T19:16:50+00:00",
-   "grund": "Senkung schon 257 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 1198,
-   "rabatt": 0.4997912317327766,
-   "rang": 12215,
-   "referenz": 2395,
-   "titel": "GLAMORY Damen Ouvert 20 DEN Strumpfhose"
-  },
   "B07F2D1Q29": {
-   "geprueft": "2026-12-18T13:56:04+00:00",
-   "grund": "Senkung schon 173 h alt",
+   "geprueft": "2026-12-18T20:03:25+00:00",
+   "grund": "Senkung schon 179 h alt",
    "kategorie": "Fashion",
    "preis": 501,
    "rabatt": 0.5995203836930456,
-   "rang": 10355,
+   "rang": 10076,
    "referenz": 1251,
    "titel": "Amazon Essentials Herren Slim Fit Stretch Cargohose Baumwollmischung"
   },
   "B07WBY2SY5": {
-   "geprueft": "2026-12-18T13:56:04+00:00",
-   "grund": "Senkung schon 182 h alt",
+   "geprueft": "2026-12-18T20:03:25+00:00",
+   "grund": "Senkung schon 188 h alt",
    "kategorie": "Fashion",
    "preis": 1105,
    "rabatt": 0.54149377593361,
-   "rang": 13487,
+   "rang": 13484,
    "referenz": 2410,
    "titel": "Amazon Essentials Damen Fleecepullover Langarm Half-Zip mit…"
   },
@@ -83,18 +73,28 @@
    "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100%…"
   },
   "B096NQWRQ5": {
-   "geprueft": "2026-12-18T13:56:04+00:00",
-   "grund": "Senkung schon 192 h alt",
+   "geprueft": "2026-12-18T20:03:25+00:00",
+   "grund": "Senkung schon 198 h alt",
    "kategorie": "Fashion",
    "preis": 867,
    "rabatt": 0.5991678224687933,
-   "rang": 6906,
+   "rang": 7403,
    "referenz": 2163,
    "titel": "Amazon Essentials Damen Ballerinas mit spitzem Zehenbereich"
   },
+  "B096YM9C8J": {
+   "geprueft": "2026-12-18T20:03:25+00:00",
+   "grund": "Senkung schon 170 h alt",
+   "kategorie": "Fashion",
+   "preis": 646,
+   "rabatt": 0.718027062418158,
+   "rang": 6598,
+   "referenz": 2291,
+   "titel": "Amazon Essentials Herren Classic-Fit-Stretch Knitterarm Golfhose"
+  },
   "B096YTW7P7": {
-   "geprueft": "2026-12-18T13:56:04+00:00",
-   "grund": "Senkung schon 269 h alt",
+   "geprueft": "2026-12-18T20:03:25+00:00",
+   "grund": "Senkung schon 275 h alt",
    "kategorie": "Fashion",
    "preis": 820,
    "rabatt": 0.8238453276047261,
@@ -143,8 +143,8 @@
    "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
   },
   "B0G2MS6GJX": {
-   "geprueft": "2026-12-18T13:56:04+00:00",
-   "grund": "Senkung schon 188 h alt",
+   "geprueft": "2026-12-18T20:03:25+00:00",
+   "grund": "Senkung schon 194 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 535,
    "rabatt": 0.5496632996632997,
@@ -153,6 +153,6 @@
    "titel": "Undercover - Unter Feinden Blu-ray:"
   }
  },
- "produkte": 17502,
- "tokens": 18976
+ "produkte": 18411,
+ "tokens": 19891
 }
