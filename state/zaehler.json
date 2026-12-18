@@ -1,7 +1,17 @@
 {
- "cursor": 751,
+ "cursor": 1566,
  "datum": "2026-12-18",
  "knapp": {
+  "B00162ZR2W": {
+   "geprueft": "2026-12-18T07:02:04+00:00",
+   "grund": "Senkung schon 290 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 765,
+   "rabatt": 0.6522727272727273,
+   "rang": 8338,
+   "referenz": 2200,
+   "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
+  },
   "B003AILOX6": {
    "geprueft": "2026-12-18T05:11:51+00:00",
    "grund": "Senkung schon 186 h alt",
@@ -12,15 +22,15 @@
    "referenz": 1190,
    "titel": "Latin Percussion Kuhglocke Beater LP207"
   },
-  "B003G1ODV2": {
-   "geprueft": "2026-12-18T06:05:10+00:00",
-   "grund": "Senkung schon 221 h alt",
-   "kategorie": "Haustier",
-   "preis": 711,
-   "rabatt": 0.48478260869565215,
-   "rang": 3448,
-   "referenz": 1380,
-   "titel": "JBL ArtemioPur Eier zum Anmischen von Lebendfutter, 40 ml"
+  "B0775ZLVVD": {
+   "geprueft": "2026-12-18T07:02:04+00:00",
+   "grund": "Senkung schon 176 h alt",
+   "kategorie": "Fashion",
+   "preis": 530,
+   "rabatt": 0.670807453416149,
+   "rang": 1388,
+   "referenz": 1610,
+   "titel": "Amazon Essentials Herren Langärmliges Freizeithemd aus Popeline"
   },
   "B07D2JNG7K": {
    "geprueft": "2026-12-18T06:05:10+00:00",
@@ -32,15 +42,15 @@
    "referenz": 2395,
    "titel": "GLAMORY Damen Ouvert 20 DEN Strumpfhose"
   },
-  "B082YDZSKW": {
-   "geprueft": "2026-12-18T06:05:10+00:00",
-   "grund": "Senkung schon 221 h alt",
+  "B07P5PQJLY": {
+   "geprueft": "2026-12-18T07:02:04+00:00",
+   "grund": "Senkung schon 199 h alt",
    "kategorie": "Fashion",
-   "preis": 5254,
-   "rabatt": 0.4858596731578433,
-   "rang": 18328,
-   "referenz": 10219,
-   "titel": "GORE WEAR Herren C3 Thermo Trägerhose+, Black/Neon Yellow, M EU"
+   "preis": 900,
+   "rabatt": 0.5292887029288703,
+   "rang": 910,
+   "referenz": 1912,
+   "titel": "Amazon Essentials Men's Full-Zip Fleece Mock Neck Sweatshirt Sweater"
   },
   "B085CD6RKK": {
    "geprueft": "2026-12-18T05:11:51+00:00",
@@ -62,6 +72,26 @@
    "referenz": 2880,
    "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100%…"
   },
+  "B096NQWRQ5": {
+   "geprueft": "2026-12-18T07:02:04+00:00",
+   "grund": "Senkung schon 185 h alt",
+   "kategorie": "Fashion",
+   "preis": 867,
+   "rabatt": 0.5991678224687933,
+   "rang": 6906,
+   "referenz": 2163,
+   "titel": "Amazon Essentials Damen Ballerinas mit spitzem Zehenbereich"
+  },
+  "B096YTW7P7": {
+   "geprueft": "2026-12-18T07:02:04+00:00",
+   "grund": "Senkung schon 262 h alt",
+   "kategorie": "Fashion",
+   "preis": 820,
+   "rabatt": 0.8238453276047261,
+   "rang": 11487,
+   "referenz": 4655,
+   "titel": "Amazon Essentials Herren Classic-Fit-Businesshose mit Erweiterbarem…"
+  },
   "B09Q953273": {
    "geprueft": "2026-12-18T04:20:12+00:00",
    "grund": "Senkung schon 261 h alt",
@@ -71,16 +101,6 @@
    "rang": 16042,
    "referenz": 2399,
    "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
-  },
-  "B0BGGJYM3T": {
-   "geprueft": "2026-12-18T06:05:10+00:00",
-   "grund": "Senkung schon 220 h alt",
-   "kategorie": "Garten",
-   "preis": 1445,
-   "rabatt": 0.4904795486600846,
-   "rang": 5423,
-   "referenz": 2836,
-   "titel": "Amazon Basics Rund, Geriffeltes Keramik-Pflanzgefäß, 20.3 cm, Weiß"
   },
   "B0CRRWVBMT": {
    "geprueft": "2026-12-18T05:11:51+00:00",
@@ -102,35 +122,15 @@
    "referenz": 3130,
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   },
-  "B0F19FLCDW": {
-   "geprueft": "2026-12-18T04:20:12+00:00",
-   "grund": "Senkung schon 221 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 2499,
-   "rabatt": 0.48250155311658727,
-   "rang": 553,
-   "referenz": 4829,
-   "titel": "schleich FARM WORLD | Großer Bauernhof aus Holz 42602"
-  },
-  "B0F6NJBTX6": {
-   "geprueft": "2026-12-18T05:11:51+00:00",
-   "grund": "Senkung schon 189 h alt",
+  "B0FVLCF99Y": {
+   "geprueft": "2026-12-18T07:02:04+00:00",
+   "grund": "Senkung schon 172 h alt",
    "kategorie": "Fashion",
-   "preis": 1160,
-   "rabatt": 0.4821428571428571,
-   "rang": 864,
-   "referenz": 2240,
-   "titel": "Amazon Essentials Unterhemden Herren mit V-Ausschnitt"
-  },
-  "B0FG96219Q": {
-   "geprueft": "2026-12-18T05:11:51+00:00",
-   "grund": "Senkung schon 265 h alt",
-   "kategorie": "Fashion",
-   "preis": 770,
-   "rabatt": 0.47404371584699456,
-   "rang": 10634,
-   "referenz": 1464,
-   "titel": "Amazon Essentials Damen Übergroßer Rundhalspullover aus Mohair-Imitat"
+   "preis": 549,
+   "rabatt": 0.5045126353790614,
+   "rang": 1098,
+   "referenz": 1108,
+   "titel": "Amazon Essentials Damen Bikini-Slip aus Baumwolle und Spandex (in…"
   },
   "B0FXGGG132": {
    "geprueft": "2026-12-18T06:05:10+00:00",
@@ -153,6 +153,6 @@
    "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
   }
  },
- "produkte": 2810,
- "tokens": 3275
+ "produkte": 3775,
+ "tokens": 4395
 }
