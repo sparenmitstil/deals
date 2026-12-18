@@ -1,7 +1,158 @@
 {
- "cursor": 679,
+ "cursor": 1549,
  "datum": "2026-12-18",
- "knapp": {},
- "produkte": 0,
- "tokens": 0
+ "knapp": {
+  "B07RSCPH4N": {
+   "geprueft": "2026-12-18T04:20:12+00:00",
+   "grund": "Senkung schon 267 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 1077,
+   "rabatt": 0.17660550458715596,
+   "rang": 67,
+   "referenz": 1308,
+   "titel": "Amazon Basics Vakuumbeutel für Kleidung, Groß, 5er-Pack, Transparent"
+  },
+  "B08TVMDMGK": {
+   "geprueft": "2026-12-18T04:20:12+00:00",
+   "grund": "Senkung schon 245 h alt",
+   "kategorie": "Fashion",
+   "preis": 1159,
+   "rabatt": 0.5975694444444444,
+   "rang": 1643,
+   "referenz": 2880,
+   "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100%…"
+  },
+  "B09H7T52ZR": {
+   "geprueft": "2026-12-18T04:20:12+00:00",
+   "grund": "Senkung schon 172 h alt",
+   "kategorie": "Fashion",
+   "preis": 642,
+   "rabatt": 0.2034739454094293,
+   "rang": 14354,
+   "referenz": 806,
+   "titel": "Amazon Essentials Damen Klassischer 5-Taschen-Jeansrock mit…"
+  },
+  "B09Q953273": {
+   "geprueft": "2026-12-18T04:20:12+00:00",
+   "grund": "Senkung schon 261 h alt",
+   "kategorie": "Fashion",
+   "preis": 995,
+   "rabatt": 0.5852438516048353,
+   "rang": 16042,
+   "referenz": 2399,
+   "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
+  },
+  "B0BB1V4ZH7": {
+   "geprueft": "2026-12-18T04:20:12+00:00",
+   "grund": "Senkung schon 209 h alt",
+   "kategorie": "Baby",
+   "preis": 559,
+   "rabatt": 0.3003754693366708,
+   "rang": 58,
+   "referenz": 799,
+   "titel": "NUK Kiddy Cup Night Trinkbecher für Kleinkinder"
+  },
+  "B0BTC75ZGW": {
+   "geprueft": "2026-12-18T04:20:12+00:00",
+   "grund": "Senkung schon 224 h alt",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 500,
+   "rabatt": 0.3887530562347188,
+   "rang": 13989,
+   "referenz": 818,
+   "titel": "Beter - Kopfhaut-Massagebürste, Shampoo-Bürste"
+  },
+  "B0DC72VG9Q": {
+   "geprueft": "2026-12-18T04:20:12+00:00",
+   "grund": "Senkung schon 193 h alt",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 4199,
+   "rabatt": 0.19234468166955188,
+   "rang": 54,
+   "referenz": 5199,
+   "titel": "PHILIPS OneBlade Pro 360 Face & Body"
+  },
+  "B0DL43RL1N": {
+   "geprueft": "2026-12-18T04:20:12+00:00",
+   "grund": "Senkung schon 190 h alt",
+   "kategorie": "Elektro-Großgeräte",
+   "preis": 1326,
+   "rabatt": 0.5763578274760384,
+   "rang": 6075,
+   "referenz": 3130,
+   "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
+  },
+  "B0F19FLCDW": {
+   "geprueft": "2026-12-18T04:20:12+00:00",
+   "grund": "Senkung schon 221 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 2499,
+   "rabatt": 0.48250155311658727,
+   "rang": 553,
+   "referenz": 4829,
+   "titel": "schleich FARM WORLD | Großer Bauernhof aus Holz 42602"
+  },
+  "B0F6NLTGZ9": {
+   "geprueft": "2026-12-18T04:20:12+00:00",
+   "grund": "Senkung schon 169 h alt",
+   "kategorie": "Fashion",
+   "preis": 1100,
+   "rabatt": 0.41768131286394916,
+   "rang": 163,
+   "referenz": 1889,
+   "titel": "Amazon Essentials Unterhemden Herren"
+  },
+  "B0F79XQPND": {
+   "geprueft": "2026-12-18T04:20:12+00:00",
+   "grund": "Senkung schon 183 h alt",
+   "kategorie": "Fashion",
+   "preis": 529,
+   "rabatt": 0.2683264177040111,
+   "rang": 12666,
+   "referenz": 723,
+   "titel": "Amazon Essentials Damen Funktionsshirt aus Tech Stretch"
+  },
+  "B0FM4LR17Q": {
+   "geprueft": "2026-12-18T04:20:12+00:00",
+   "grund": "Senkung schon 169 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 807,
+   "rabatt": 0.1921921921921922,
+   "rang": 50,
+   "referenz": 999,
+   "titel": "Das Kanu des Manitu"
+  },
+  "B0GV1RMTT9": {
+   "geprueft": "2026-12-18T04:20:12+00:00",
+   "grund": "Senkung schon 329 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 799,
+   "rabatt": 0.33361134278565474,
+   "rang": 9463,
+   "referenz": 1199,
+   "titel": "KPop Demon Hunters Saja Boys Leuchtstab"
+  },
+  "B0H7XMNVV2": {
+   "geprueft": "2026-12-18T04:20:12+00:00",
+   "grund": "Senkung schon 176 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 5599,
+   "rabatt": 0.49279826071202104,
+   "rang": 233,
+   "referenz": 11039,
+   "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
+  },
+  "B0HF6J34BC": {
+   "geprueft": "2026-12-18T04:20:12+00:00",
+   "grund": "Senkung schon 209 h alt",
+   "kategorie": "Sport & Freizeit",
+   "preis": 9399,
+   "rabatt": 0.16117804551539494,
+   "rang": 7667,
+   "referenz": 11205,
+   "titel": "STORMCHASER ACE lunar silver M"
+  }
+ },
+ "produkte": 1020,
+ "tokens": 1175
 }
