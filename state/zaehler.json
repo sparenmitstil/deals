@@ -1,5 +1,5 @@
 {
- "cursor": 2066,
+ "cursor": 527,
  "datum": "2026-12-18",
  "knapp": {
   "B00162ZR2W": {
@@ -33,8 +33,8 @@
    "titel": "Amazon Essentials Herren Langärmliges Freizeithemd aus Popeline"
   },
   "B07D2JNG7K": {
-   "geprueft": "2026-12-18T06:05:10+00:00",
-   "grund": "Senkung schon 244 h alt",
+   "geprueft": "2026-12-18T12:57:11+00:00",
+   "grund": "Senkung schon 251 h alt",
    "kategorie": "Drogerie & Körperpflege",
    "preis": 1198,
    "rabatt": 0.4997912317327766,
@@ -143,8 +143,8 @@
    "titel": "Amazon Essentials Damen Bikini-Slip aus Baumwolle und Spandex (in…"
   },
   "B0FXGGG132": {
-   "geprueft": "2026-12-18T06:05:10+00:00",
-   "grund": "Senkung schon 324 h alt",
+   "geprueft": "2026-12-18T12:57:11+00:00",
+   "grund": "Senkung schon 331 h alt",
    "kategorie": "Kosmetik",
    "preis": 895,
    "rabatt": 0.538659793814433,
@@ -153,6 +153,6 @@
    "titel": "Garnier Good Spicy Blond 7.33"
   }
  },
- "produkte": 9223,
- "tokens": 10356
+ "produkte": 10102,
+ "tokens": 11397
 }
