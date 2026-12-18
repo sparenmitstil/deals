@@ -1,5 +1,5 @@
 {
- "cursor": 943,
+ "cursor": 1537,
  "datum": "2026-12-18",
  "knapp": {
   "B00162ZR2W": {
@@ -103,8 +103,8 @@
    "titel": "Amazon Essentials Herren Classic-Fit-Businesshose mit Erweiterbarem…"
   },
   "B09Q953273": {
-   "geprueft": "2026-12-18T04:20:12+00:00",
-   "grund": "Senkung schon 261 h alt",
+   "geprueft": "2026-12-18T11:23:58+00:00",
+   "grund": "Senkung schon 268 h alt",
    "kategorie": "Fashion",
    "preis": 995,
    "rabatt": 0.5852438516048353,
@@ -112,25 +112,25 @@
    "referenz": 2399,
    "titel": "Amazon Essentials Jungen Kurzärmelige T-Shirts"
   },
-  "B0CRRWVBMT": {
-   "geprueft": "2026-12-18T05:11:51+00:00",
-   "grund": "Senkung schon 177 h alt",
-   "kategorie": "Fashion",
-   "preis": 749,
-   "rabatt": 0.49357674104124405,
-   "rang": 16324,
-   "referenz": 1479,
-   "titel": "Sterntaler Schlauchschal aus Feinstrick Mädchen"
-  },
   "B0DL43RL1N": {
-   "geprueft": "2026-12-18T04:20:12+00:00",
-   "grund": "Senkung schon 190 h alt",
+   "geprueft": "2026-12-18T11:23:58+00:00",
+   "grund": "Senkung schon 197 h alt",
    "kategorie": "Elektro-Großgeräte",
    "preis": 1326,
    "rabatt": 0.5763578274760384,
-   "rang": 6075,
+   "rang": 8141,
    "referenz": 3130,
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
+  },
+  "B0FVDWNLPD": {
+   "geprueft": "2026-12-18T11:23:58+00:00",
+   "grund": "Senkung schon 171 h alt",
+   "kategorie": "Fashion",
+   "preis": 2250,
+   "rabatt": 0.5311523234007085,
+   "rang": 5747,
+   "referenz": 4799,
+   "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
   },
   "B0FVLCF99Y": {
    "geprueft": "2026-12-18T07:02:04+00:00",
@@ -153,6 +153,6 @@
    "titel": "Garnier Good Spicy Blond 7.33"
   }
  },
- "produkte": 7832,
- "tokens": 8796
+ "produkte": 8561,
+ "tokens": 9533
 }
