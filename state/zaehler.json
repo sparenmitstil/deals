@@ -1,5 +1,5 @@
 {
- "cursor": 1181,
+ "cursor": 1236,
  "datum": "2026-12-18",
  "knapp": {
   "B00162ZR2W": {
@@ -123,12 +123,12 @@
    "titel": "Amazon Essentials Herren Oversize-Pullover mit Rundhalsausschnitt…"
   },
   "B0DL43RL1N": {
-   "geprueft": "2026-12-18T11:23:58+00:00",
-   "grund": "Senkung schon 197 h alt",
+   "geprueft": "2026-12-18T20:40:58+00:00",
+   "grund": "Senkung schon 206 h alt",
    "kategorie": "Elektro-Großgeräte",
    "preis": 1326,
    "rabatt": 0.5763578274760384,
-   "rang": 8141,
+   "rang": 8128,
    "referenz": 3130,
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   },
@@ -153,6 +153,6 @@
    "titel": "Undercover - Unter Feinden Blu-ray:"
   }
  },
- "produkte": 18411,
- "tokens": 19891
+ "produkte": 18490,
+ "tokens": 19975
 }
