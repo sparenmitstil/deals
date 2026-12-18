@@ -1,5 +1,5 @@
 {
- "cursor": 0,
+ "cursor": 943,
  "datum": "2026-12-18",
  "knapp": {
   "B00162ZR2W": {
@@ -73,12 +73,12 @@
    "titel": "HUNTER London Comfort Hundegeschirr"
   },
   "B08TVMDMGK": {
-   "geprueft": "2026-12-18T04:20:12+00:00",
-   "grund": "Senkung schon 245 h alt",
+   "geprueft": "2026-12-18T10:46:41+00:00",
+   "grund": "Senkung schon 251 h alt",
    "kategorie": "Fashion",
    "preis": 1159,
    "rabatt": 0.5975694444444444,
-   "rang": 1643,
+   "rang": 1761,
    "referenz": 2880,
    "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100%…"
   },
@@ -153,6 +153,6 @@
    "titel": "Garnier Good Spicy Blond 7.33"
   }
  },
- "produkte": 6874,
- "tokens": 7677
+ "produkte": 7832,
+ "tokens": 8796
 }
