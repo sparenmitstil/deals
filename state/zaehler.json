@@ -1,26 +1,36 @@
 {
- "cursor": 593,
+ "cursor": 1028,
  "datum": "2026-12-19",
  "knapp": {
-  "B01MRZBFMN": {
-   "geprueft": "2026-12-19T05:02:51+00:00",
-   "grund": "Senkung schon 242 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 671,
-   "rabatt": 0.46061093247588425,
-   "rang": 8505,
-   "referenz": 1244,
-   "titel": "Gegen die Wand"
+  "B00162ZR2W": {
+   "geprueft": "2026-12-19T05:40:21+00:00",
+   "grund": "Senkung schon 313 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 765,
+   "rabatt": 0.6522727272727273,
+   "rang": 11607,
+   "referenz": 2200,
+   "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
-  "B01N6O5OK7": {
-   "geprueft": "2026-12-19T04:09:16+00:00",
-   "grund": "Senkung schon 205 h alt",
-   "kategorie": "Kosmetik",
-   "preis": 1155,
-   "rabatt": 0.4627906976744186,
-   "rang": 1213,
-   "referenz": 2150,
-   "titel": "Elizabeth Arden White Tea Eau de Toilette für Damen 50 ml"
+  "B0775ZLVVD": {
+   "geprueft": "2026-12-19T05:40:21+00:00",
+   "grund": "Senkung schon 199 h alt",
+   "kategorie": "Fashion",
+   "preis": 530,
+   "rabatt": 0.670807453416149,
+   "rang": 1508,
+   "referenz": 1610,
+   "titel": "Amazon Essentials Herren Langärmliges Freizeithemd aus Popeline"
+  },
+  "B07CJWMX3C": {
+   "geprueft": "2026-12-19T05:40:21+00:00",
+   "grund": "Senkung schon 230 h alt",
+   "kategorie": "Fashion",
+   "preis": 765,
+   "rabatt": 0.5631067961165048,
+   "rang": 1249,
+   "referenz": 1751,
+   "titel": "Amazon Essentials Damen Bikini-Slip aus Baumwolle und Spandex (in…"
   },
   "B07D2JNG7K": {
    "geprueft": "2026-12-19T05:02:51+00:00",
@@ -32,25 +42,35 @@
    "referenz": 2395,
    "titel": "GLAMORY Damen Ouvert 20 DEN Strumpfhose"
   },
-  "B07QJKYX8G": {
-   "geprueft": "2026-12-19T04:09:16+00:00",
-   "grund": "Senkung schon 198 h alt",
+  "B07F2D1Q29": {
+   "geprueft": "2026-12-19T05:40:21+00:00",
+   "grund": "Senkung schon 189 h alt",
    "kategorie": "Fashion",
-   "preis": 942,
-   "rabatt": 0.45674740484429066,
-   "rang": 1335,
-   "referenz": 1734,
-   "titel": "Amazon Essentials Damen Leichte V-Ausschnitt Baumwollmisch-Strickjacke"
+   "preis": 501,
+   "rabatt": 0.5995203836930456,
+   "rang": 10020,
+   "referenz": 1251,
+   "titel": "Amazon Essentials Herren Slim Fit Stretch Cargohose Baumwollmischung"
   },
-  "B082YDZSKW": {
-   "geprueft": "2026-12-19T05:02:51+00:00",
-   "grund": "Senkung schon 244 h alt",
+  "B07P5PQJLY": {
+   "geprueft": "2026-12-19T05:40:21+00:00",
+   "grund": "Senkung schon 221 h alt",
    "kategorie": "Fashion",
-   "preis": 5254,
-   "rabatt": 0.4858596731578433,
-   "rang": 19720,
-   "referenz": 10219,
-   "titel": "GORE WEAR Herren C3 Thermo Trägerhose+, Black/Neon Yellow, M EU"
+   "preis": 900,
+   "rabatt": 0.5292887029288703,
+   "rang": 1015,
+   "referenz": 1912,
+   "titel": "Amazon Essentials Men's Full-Zip Fleece Mock Neck Sweatshirt Sweater"
+  },
+  "B07WBY2SY5": {
+   "geprueft": "2026-12-19T05:40:21+00:00",
+   "grund": "Senkung schon 197 h alt",
+   "kategorie": "Fashion",
+   "preis": 1105,
+   "rabatt": 0.54149377593361,
+   "rang": 14070,
+   "referenz": 2410,
+   "titel": "Amazon Essentials Damen Fleecepullover Langarm Half-Zip mit…"
   },
   "B085CD6RKK": {
    "geprueft": "2026-12-19T04:09:16+00:00",
@@ -62,35 +82,35 @@
    "referenz": 1999,
    "titel": "HUNTER London Comfort Hundegeschirr"
   },
-  "B0861YRXQY": {
-   "geprueft": "2026-12-19T05:02:51+00:00",
-   "grund": "Senkung schon 208 h alt",
+  "B096NQWRQ5": {
+   "geprueft": "2026-12-19T05:40:21+00:00",
+   "grund": "Senkung schon 207 h alt",
    "kategorie": "Fashion",
-   "preis": 2017,
-   "rabatt": 0.45323936026023315,
-   "rang": 17111,
-   "referenz": 3689,
-   "titel": "Amazon Essentials Damen Leichte Wasserabweisende Steppjacke mit…"
+   "preis": 867,
+   "rabatt": 0.5991678224687933,
+   "rang": 7404,
+   "referenz": 2163,
+   "titel": "Amazon Essentials Damen Ballerinas mit spitzem Zehenbereich"
   },
-  "B087NC98QM": {
-   "geprueft": "2026-12-19T05:02:51+00:00",
-   "grund": "Senkung schon 234 h alt",
-   "kategorie": "Auto & Motorrad",
-   "preis": 1383,
-   "rabatt": 0.4629126213592233,
-   "rang": 14745,
-   "referenz": 2575,
-   "titel": "SPTA Polierschwamm, 34tlg 80mm Polierschwämme Polieren Pad Schwamm…"
+  "B096YJB2K7": {
+   "geprueft": "2026-12-19T05:40:21+00:00",
+   "grund": "Senkung schon 179 h alt",
+   "kategorie": "Fashion",
+   "preis": 801,
+   "rabatt": 0.6056129985228951,
+   "rang": 6669,
+   "referenz": 2031,
+   "titel": "Amazon Essentials Herren Classic-Fit-Stretch Knitterarm Golfhose"
   },
-  "B09CLHTX3Y": {
-   "geprueft": "2026-12-19T04:09:16+00:00",
-   "grund": "Senkung schon 182 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 1275,
-   "rabatt": 0.47161210111893903,
-   "rang": 6070,
-   "referenz": 2413,
-   "titel": "Shieldmixer Hero Pro Classic Shaker Supergirls Classic"
+  "B096YTW7P7": {
+   "geprueft": "2026-12-19T05:40:21+00:00",
+   "grund": "Senkung schon 285 h alt",
+   "kategorie": "Fashion",
+   "preis": 820,
+   "rabatt": 0.8238453276047261,
+   "rang": 9937,
+   "referenz": 4655,
+   "titel": "Amazon Essentials Herren Classic-Fit-Businesshose mit Erweiterbarem…"
   },
   "B0BGGJYM3T": {
    "geprueft": "2026-12-19T05:02:51+00:00",
@@ -112,47 +132,27 @@
    "referenz": 1099,
    "titel": "Semilac Gel Nagellack Deep Forest Green 7 ml Gel für nägel Gellack"
   },
-  "B0DDP3VCRY": {
-   "geprueft": "2026-12-19T04:09:16+00:00",
-   "grund": "Senkung schon 194 h alt",
+  "B0BNC3V8DG": {
+   "geprueft": "2026-12-19T05:40:21+00:00",
+   "grund": "Senkung schon 172 h alt",
    "kategorie": "Fashion",
-   "preis": 619,
-   "rabatt": 0.4584426946631671,
-   "rang": 3590,
-   "referenz": 1143,
-   "titel": "Amazon Essentials Herren-T-Shirt aus Schwerer Baumwolle"
+   "preis": 1446,
+   "rabatt": 0.6070652173913044,
+   "rang": 11679,
+   "referenz": 3680,
+   "titel": "Amazon Essentials Damen Zugeschnittene Stretchstiefelette mit Absatz"
   },
-  "B0DXKLB3RL": {
-   "geprueft": "2026-12-19T04:09:16+00:00",
-   "grund": "Senkung schon 222 h alt",
-   "kategorie": "Fashion",
-   "preis": 720,
-   "rabatt": 0.48201438848920863,
-   "rang": 17851,
-   "referenz": 1390,
-   "titel": "Amazon Essentials Damen Active FormFlex Butterweiche Bikershorts Mit…"
-  },
-  "B0F6NJBTX6": {
-   "geprueft": "2026-12-19T04:09:16+00:00",
-   "grund": "Senkung schon 212 h alt",
-   "kategorie": "Fashion",
-   "preis": 1160,
-   "rabatt": 0.4821428571428571,
-   "rang": 927,
-   "referenz": 2240,
-   "titel": "Amazon Essentials Unterhemden Herren mit V-Ausschnitt"
-  },
-  "B0FZVV1HKN": {
-   "geprueft": "2026-12-19T04:09:16+00:00",
-   "grund": "Senkung schon 184 h alt",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 2250,
-   "rabatt": 0.4873547505126452,
-   "rang": 495,
-   "referenz": 4389,
-   "titel": "STANLEY 1913 IceFlow Bottle Twist Flip 0.71L"
+  "B0G2MS6GJX": {
+   "geprueft": "2026-12-19T05:40:21+00:00",
+   "grund": "Senkung schon 203 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 535,
+   "rabatt": 0.5496632996632997,
+   "rang": 12695,
+   "referenz": 1188,
+   "titel": "Undercover - Unter Feinden Blu-ray:"
   }
  },
- "produkte": 1945,
- "tokens": 2255
+ "produkte": 2530,
+ "tokens": 2995
 }
