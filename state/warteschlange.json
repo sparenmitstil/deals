@@ -144,7 +144,7 @@
    "Dokumentenecht nach DIN ISO 14145-2 – Abdruck trocknet rasch, bleibt wischfest, kein Entfernen ohne Spuren zu…"
   ],
   "gefunden": "2026-12-19T06:18:19+00:00",
-  "geprueft": "2026-12-19T16:59:43+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
   "kategorie": "Bürobedarf & Schreibwaren",
   "preis": 641,
   "rabatt": 0.43722563652326607,
@@ -801,11 +801,11 @@
    "Susumu Mitsunaka"
   ],
   "gefunden": "2026-12-19T09:20:55+00:00",
-  "geprueft": "2026-12-19T16:15:24+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 1465,
   "rabatt": 0.43588756257219874,
-  "rang": 5715,
+  "rang": 8886,
   "referenz": 2597,
   "titel": "Haikyu!! - Staffel 2 - Vol.1 - DVD:"
  },
@@ -1064,11 +1064,11 @@
   "bild_url": "https://m.media-amazon.com/images/I/51dQLyfmghL.jpg",
   "bullets": [],
   "gefunden": "2026-12-19T09:20:55+00:00",
-  "geprueft": "2026-12-19T09:20:55+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
   "kategorie": "Games",
   "preis": 1288,
   "rabatt": 0.35015136226034305,
-  "rang": 15898,
+  "rang": 16847,
   "referenz": 1982,
   "titel": "Madden NFL 20 - Standard Edition - Xbox One:"
  },
@@ -1149,11 +1149,11 @@
    "Hautfreundlich – Bambus Toilettenpapier ist von Natur aus seidig glatt und hautfreundlich. Im Vergleich zu anderen…"
   ],
   "gefunden": "2026-12-18T20:40:58+00:00",
-  "geprueft": "2026-12-19T06:18:19+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
   "kategorie": "Drogerie & Körperpflege",
   "preis": 1347,
   "rabatt": 0.3502170767004341,
-  "rang": 6294,
+  "rang": 5374,
   "referenz": 2073,
   "titel": "The Cheeky Panda Bambus Toilettenpapier 3-Lagig Großpackung"
  },
@@ -1616,23 +1616,6 @@
   "referenz": 1300,
   "titel": "Hot Wheels Unleashed Day One Edition (Xbox Series X)"
  },
- "B08Y5DG6C6": {
-  "asin": "B08Y5DG6C6",
-  "bild_url": "https://m.media-amazon.com/images/I/81jufg216-L.jpg",
-  "bullets": [
-   "Exklusiv entworfen für Tablet iPad Air 27,9 cm (11 Zoll) M2, 2024 (Modellnummer: A2902/A2903/A2904), iPad Air 5.…",
-   "Um 360° drehbar, für einen flexiblen Wechsel zwischen Hoch- und Querformat. Weckt das Gerät automatisch auf oder…",
-   "Mit integriertem Apple-Stifthalter zum leichten Greifen und Mitnehmen deines iPad-Stifts. Stift nicht enthalten."
-  ],
-  "gefunden": "2026-12-18T17:01:44+00:00",
-  "geprueft": "2026-12-19T14:14:17+00:00",
-  "kategorie": "Computer & Zubehör",
-  "preis": 844,
-  "rabatt": 0.35026943802925325,
-  "rang": 10848,
-  "referenz": 1299,
-  "titel": "Fintie Hülle für iPad Air 11 Zoll (27,9 cm) M2 (2024)"
- },
  "B09168V179": {
   "asin": "B09168V179",
   "bild_url": "https://m.media-amazon.com/images/I/51mju5H5AbL.jpg",
@@ -1683,6 +1666,23 @@
   "rang": 3001,
   "referenz": 1649,
   "titel": "Evil Inside (PS5)"
+ },
+ "B092KDZL83": {
+  "asin": "B092KDZL83",
+  "bild_url": "https://m.media-amazon.com/images/I/81CPMsBRoCL.jpg",
+  "bullets": [
+   "Eindrucksvolle visuellen Qualität mit einer Atmosphäre, die Spieler in Momente epischer Mittelalter-Action-Filme aus…",
+   "Die Einführung der Cross-Play-Funktion sprengt die Grenzen zwischen Spielern auf Konsolen und PC",
+   "Epische Mittelalter-Umgebungen: Ausgedehnte Mittelalter-Umgebungen, von Wettkampf-Ringen bis zu Belagerungsplätzen…"
+  ],
+  "gefunden": "2026-12-19T17:33:02+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
+  "kategorie": "Games",
+  "preis": 944,
+  "rabatt": 0.3503097040605644,
+  "rang": 5339,
+  "referenz": 1453,
+  "titel": "Chivalry 2 Steelbook Edition (PC) (64-Bit)"
  },
  "B092MJ4ZB9": {
   "asin": "B092MJ4ZB9",
@@ -1735,6 +1735,23 @@
   "referenz": 6499,
   "titel": "GLORIOUS GMMK 2 (65%) Mechanische Tastatur, Fox Weiß - ES QWERTY"
  },
+ "B0986576YF": {
+  "asin": "B0986576YF",
+  "bild_url": "https://m.media-amazon.com/images/I/71fENHcxPUL.jpg",
+  "bullets": [
+   "Deutsch, Japanisch",
+   "BRD",
+   "Hikaru Yamaguchi"
+  ],
+  "gefunden": "2026-12-19T17:33:02+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 1397,
+  "rabatt": 0.48201705598813493,
+  "rang": 8037,
+  "referenz": 2697,
+  "titel": "Given - Staffel 1 - Vol.2 - Blu-ray:"
+ },
  "B09DPSZH6G": {
   "asin": "B09DPSZH6G",
   "bild_url": "https://m.media-amazon.com/images/I/71UHbQMhuWL.jpg",
@@ -1785,23 +1802,6 @@
   "rang": 18726,
   "referenz": 2771,
   "titel": "SEAC Azzurra, Schnorchelflossen für Erwachsene und Kinder"
- },
- "B09HCLZKF5": {
-  "asin": "B09HCLZKF5",
-  "bild_url": "https://m.media-amazon.com/images/I/61eA48vVB2L.jpg",
-  "bullets": [
-   "KLASSISCHE PASSFORM: Enge, aber bequeme Passform mit Bewegungsfreiheit.",
-   "BAUMWOLL-MODAL-JERSEY: Superweicher Baumwoll-Modal-Jersey mit zusätzlichem Stretch für ganztägigen Tragekomfort.",
-   "ESSENTIAL T-SHIRT: Dieses vielseitige T-Shirt ist ein klassisches Kleidungsstück, das du perfekt unter deiner…"
-  ],
-  "gefunden": "2026-12-18T17:01:44+00:00",
-  "geprueft": "2026-12-19T14:56:42+00:00",
-  "kategorie": "Fashion",
-  "preis": 786,
-  "rabatt": 0.1511879049676026,
-  "rang": 7204,
-  "referenz": 926,
-  "titel": "Amazon Essentials Damen Große Größen Klassische Passform V-Ausschnitt T-Shirt mit Kurzen…"
  },
  "B09HCTVLHJ": {
   "asin": "B09HCTVLHJ",
@@ -1957,11 +1957,11 @@
    "🔥Praktische Seitentasche - Die Seitentasche kann mit einem langen Klettverschluss verschlossen werden und bietet genug…"
   ],
   "gefunden": "2026-12-19T09:20:55+00:00",
-  "geprueft": "2026-12-19T09:20:55+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
   "kategorie": "Computer & Zubehör",
   "preis": 898,
   "rabatt": 0.3502170767004341,
-  "rang": 2187,
+  "rang": 2467,
   "referenz": 1382,
   "titel": "MoKo Tablet Tasche, Tablet Sleeve Tasche für 13 Zoll iPad Pro M4 2024 OLED"
  },
@@ -2104,7 +2104,7 @@
    "🔠 Mit innovativer ABC-Leiste & Spezialfeldern – Die integrierte Buchstabenermittlung verhindert Schummelei und sorgt…"
   ],
   "gefunden": "2026-12-19T11:13:22+00:00",
-  "geprueft": "2026-12-19T15:36:57+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
   "kategorie": "Spielzeug",
   "preis": 795,
   "rabatt": 0.20420420420420415,
@@ -2317,6 +2317,19 @@
   "referenz": 2087,
   "titel": "Junk Food Clothing x NFL – Classic Team Logo"
  },
+ "B0BTGH3966": {
+  "asin": "B0BTGH3966",
+  "bild_url": "https://m.media-amazon.com/images/I/818btvKsjYL.jpg",
+  "bullets": [],
+  "gefunden": "2026-12-19T17:33:02+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 1333,
+  "rabatt": 0.2987901104681746,
+  "rang": 13390,
+  "referenz": 1901,
+  "titel": "McQuade - Der Wolf - Mediabook - Cover B - Limited Edition (Blu-ray+DVD)"
+ },
  "B0BTYW787H": {
   "asin": "B0BTYW787H",
   "bild_url": "https://m.media-amazon.com/images/I/71MyFZt-7NL.jpg",
@@ -2520,23 +2533,6 @@
   "rang": 4932,
   "referenz": 1386,
   "titel": "VEEKTOMX Power Bank 10000mAh PD 22,5W, 3 Ausgänge & 2 Eingänge, Klein"
- },
- "B0C7QL1YTM": {
-  "asin": "B0C7QL1YTM",
-  "bild_url": "https://m.media-amazon.com/images/I/6107rfn5S9L.jpg",
-  "bullets": [
-   "Die von Verbrechen geplagte Welt von PAYDAY fühlt sich lebendiger und realistischer an als je zuvor",
-   "Die Payday-Gang hat immer alles dabei, was für den Job benötigt wird, darunter neue Spezialhandys, Mini-Kameras und…",
-   "Koop-Spaß - Nicht jeder hat es verdient, bei so etwas Wichtigem wie einem Raubüberfall an deiner Seite zu stehen"
-  ],
-  "gefunden": "2026-12-18T17:01:44+00:00",
-  "geprueft": "2026-12-19T14:14:17+00:00",
-  "kategorie": "Games",
-  "preis": 4423,
-  "rabatt": 0.3500367376928729,
-  "rang": 4087,
-  "referenz": 6805,
-  "titel": "PAYDAY 3 Collector's Edition (PlayStation 5)"
  },
  "B0C86HXM8C": {
   "asin": "B0C86HXM8C",
@@ -3256,11 +3252,11 @@
    "Durch das Infinity Air Design entsteht ein grenzenloses TV-Erlebnis mit einem ansprechenden, minimalistischen Design"
   ],
   "gefunden": "2026-12-19T09:20:55+00:00",
-  "geprueft": "2026-12-19T09:20:55+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
   "kategorie": "Elektronik & Foto",
   "preis": 124366,
   "rabatt": 0.3499989546965484,
-  "rang": 19031,
+  "rang": 19030,
   "referenz": 191332,
   "titel": "Samsung Neo QLED 8K QN900D Fernseher 65 Zoll"
  },
@@ -3443,23 +3439,6 @@
   "referenz": 1727,
   "titel": "UNDECLARED WAR - Cover A Blu-ray:"
  },
- "B0D4DVHTST": {
-  "asin": "B0D4DVHTST",
-  "bild_url": "https://m.media-amazon.com/images/I/817Oh2P1QoL.jpg",
-  "bullets": [
-   "Mehr als 60 individuelle Schläge. Schlage aus verschiedenen Winkeln und Richtungen zu",
-   "Mehrere KI-Stile und Schwierigkeitsstufen für alle, von Amateuren bis zu Boxmeistern",
-   "Zum Start gibt es mehr als 70 lizenzierte Kämpfer, und es werden noch mehr werden"
-  ],
-  "gefunden": "2026-12-18T17:01:44+00:00",
-  "geprueft": "2026-12-19T11:56:11+00:00",
-  "kategorie": "Games",
-  "preis": 2094,
-  "rabatt": 0.3498913380937597,
-  "rang": 3262,
-  "referenz": 3221,
-  "titel": "Undisputed Deluxe WBC Edition (PS5)"
- },
  "B0D4Q5KH9M": {
   "asin": "B0D4Q5KH9M",
   "bild_url": "https://m.media-amazon.com/images/I/91Z4bnv2nSL.jpg",
@@ -3486,11 +3465,11 @@
    "Aus Vintage-Stretch: Bequeme, niedrige Stretch-Jeans mit klassischer Anmut und bequemem Tragegefühl"
   ],
   "gefunden": "2026-12-19T09:20:55+00:00",
-  "geprueft": "2026-12-19T09:20:55+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
   "kategorie": "Fashion",
   "preis": 3043,
   "rabatt": 0.19004524886877827,
-  "rang": 2462,
+  "rang": 2469,
   "referenz": 3757,
   "titel": "Levi's 724 High Rise Straight Headwinds Ahead"
  },
@@ -3691,23 +3670,6 @@
   "referenz": 7778,
   "titel": "Skechers Damen Contour Foam In Motion Slip-InTurnschuhe"
  },
- "B0DCHBQVB8": {
-  "asin": "B0DCHBQVB8",
-  "bild_url": "https://m.media-amazon.com/images/I/71U43OoA6rL.jpg",
-  "bullets": [
-   "9 Modularitätspunkte: Das hochmodulare Design macht das Tauschen von Teilen beim GMMK 3 zu einem Kinderspiel. Passe…",
-   "Modulares Dichtungssystem (MDS): Die internen Dichtungssysteme der GMMK-3-Tastatur im einfachen Bausatzdesign kannst…",
-   "Programmierbarer Drehknopf: Drehe den Knopf zum Einstellen der Lautstärke und drücke ihn, um Medien zu…"
-  ],
-  "gefunden": "2026-12-18T17:01:44+00:00",
-  "geprueft": "2026-12-18T17:01:44+00:00",
-  "kategorie": "Games",
-  "preis": 2413,
-  "rabatt": 0.34994612068965514,
-  "rang": 10179,
-  "referenz": 3712,
-  "titel": "GLORIOUS GMMK 3 75% Barebones Tastatur-Kit (Schwarz) - ANSI/US-Layout"
- },
  "B0DCQ9FPJB": {
   "asin": "B0DCQ9FPJB",
   "bild_url": "https://m.media-amazon.com/images/I/9113lte-exL.jpg",
@@ -3850,21 +3812,6 @@
   "rang": 8459,
   "referenz": 4627,
   "titel": "Avilia Elektrischer Ofen aus Edelstahl 36 l und 1420 W mit praktischem Timer und…"
- },
- "B0DJB4MQLQ": {
-  "asin": "B0DJB4MQLQ",
-  "bild_url": "https://m.media-amazon.com/images/I/81cehmsKqfL.jpg",
-  "bullets": [
-   "Brokenwood - Mord in Neuseeland - Staffel 7 (6 Folgen)3 DVDs:"
-  ],
-  "gefunden": "2026-12-18T17:01:44+00:00",
-  "geprueft": "2026-12-19T14:14:17+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 884,
-  "rabatt": 0.35,
-  "rang": 1363,
-  "referenz": 1360,
-  "titel": "Brokenwood - Mord in Neuseeland - Staffel 7 (6 Folgen)3 DVDs:"
  },
  "B0DK5SQ87G": {
   "asin": "B0DK5SQ87G",
@@ -4458,11 +4405,11 @@
    "G-Star Label hinten"
   ],
   "gefunden": "2026-12-19T06:18:19+00:00",
-  "geprueft": "2026-12-19T06:18:19+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
   "kategorie": "Fashion",
   "preis": 4450,
   "rabatt": 0.42926766705143005,
-  "rang": 1610,
+  "rang": 1892,
   "referenz": 7797,
   "titel": "G-STAR Herren 3301 Slim Jeans, Mehrfarben (Faded new Moon Restored 51001-C052-H443)"
  },
@@ -4526,23 +4473,6 @@
   "referenz": 1029,
   "titel": "Clown in a Cornfield Blu-ray:"
  },
- "B0F9YG4WDN": {
-  "asin": "B0F9YG4WDN",
-  "bild_url": "https://m.media-amazon.com/images/I/515+dxk6+rL.jpg",
-  "bullets": [
-   "SHAMPU: Es ist eine Flasche Zwiebelzwiebel, die mit diesem Babaria Zwiebelchampu Zwiebel eine dauerhafte Versorgung…",
-   "GERUCHSLOS UND OHNE MATILE: Im Gegensatz zu anderen Zwiebel-Shampoos wurde diese Formel ohne Duft entwickelt, wodurch…",
-   "Frei von Parabenen und für alle Haartypen geeignet: Frei von aggressiven Chemikalien wie Parabenen, ist dieses…"
-  ],
-  "gefunden": "2026-12-19T16:59:43+00:00",
-  "geprueft": "2026-12-19T16:59:43+00:00",
-  "kategorie": "Kosmetik",
-  "preis": 724,
-  "rabatt": 0.5682766845557543,
-  "rang": 14784,
-  "referenz": 1677,
-  "titel": "Champu Zwiebel Babaria 380 ml Antioxidans Shampoo | geruchlos"
- },
  "B0FBFHGVH1": {
   "asin": "B0FBFHGVH1",
   "bild_url": "https://m.media-amazon.com/images/I/41HfXNh2+NL.jpg",
@@ -4559,6 +4489,23 @@
   "rang": 15662,
   "referenz": 6465,
   "titel": "Reebok Unisex Court Advance Sneaker, Chalk Simplegrey Gum, 40.5 EU"
+ },
+ "B0FBFYKHWZ": {
+  "asin": "B0FBFYKHWZ",
+  "bild_url": "https://m.media-amazon.com/images/I/61u6viZuPHL.jpg",
+  "bullets": [
+   "PERFEKT FÜR: Training – für maximale Leistung konzipiert.",
+   "LEISTUNGSORIENTIERTES DESIGN: Jedes Detail sorgt für einen Wettbewerbsvorteil.",
+   "ECHTE PASSFORM: Regulär – bequem und passend."
+  ],
+  "gefunden": "2026-12-19T17:33:02+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
+  "kategorie": "Fashion",
+  "preis": 6000,
+  "rabatt": 0.49979157982492706,
+  "rang": 18682,
+  "referenz": 11995,
+  "titel": "Reebok Nano X5 Edge"
  },
  "B0FBGG7PJK": {
   "asin": "B0FBGG7PJK",
@@ -4660,23 +4607,6 @@
   "referenz": 1303,
   "titel": "Amazon Essentials Herren Amazon Essentials Herren Jeanshemd Langarm"
  },
- "B0FFTSB7SY": {
-  "asin": "B0FFTSB7SY",
-  "bild_url": "https://m.media-amazon.com/images/I/81OGoWLx1WL.jpg",
-  "bullets": [
-   "Basic Pullover in Unifarben mit tonaler Logo-Stickerei auf der Brust. Mit Rippbündchen am Saum.",
-   "Passform: Regular Fit - gerader Schnitt | Unser Model ist 190 cm groß und trägt Größe M",
-   "langärmlig & mit Rundhalsausschnitt"
-  ],
-  "gefunden": "2026-12-18T17:01:44+00:00",
-  "geprueft": "2026-12-19T14:14:17+00:00",
-  "kategorie": "Fashion",
-  "preis": 1599,
-  "rabatt": 0.44843049327354256,
-  "rang": 373,
-  "referenz": 2899,
-  "titel": "TOM TAILOR Strickpullover mit Crewneck"
- },
  "B0FFW4P95Z": {
   "asin": "B0FFW4P95Z",
   "bild_url": "https://m.media-amazon.com/images/I/81x-7bc+7hL.jpg",
@@ -4701,11 +4631,11 @@
    "95 Prozent Cotton 5 Prozent Elastane"
   ],
   "gefunden": "2026-12-18T17:39:16+00:00",
-  "geprueft": "2026-12-19T09:20:55+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
   "kategorie": "Fashion",
   "preis": 1609,
   "rabatt": 0.10011185682326618,
-  "rang": 7625,
+  "rang": 5460,
   "referenz": 1788,
   "titel": "BOSS BoxerBr 3P Power 10276620 01"
  },
@@ -4794,23 +4724,6 @@
   "referenz": 1390,
   "titel": "Bayer Chic 2000 Puppenschlafsack | Puppenkleidung | Sternchen Türkis"
  },
- "B0FLF6ZM2X": {
-  "asin": "B0FLF6ZM2X",
-  "bild_url": "https://m.media-amazon.com/images/I/513F+WpstiL.jpg",
-  "bullets": [
-   "Entdecke das perfekte Trainingsarmband – aus langlebigem und wasserbeständigem Silikon und mit Perforationen, die…",
-   "Kompatibel mit Google Pixel Watch, Google Pixel Watch 2, Google Pixel Watch 3 (41 mm) und Google Pixel Watch 4 (41 mm).",
-   "Das Silikon-Armband hat einen Verschluss aus Kunststoff und Anstöße aus Edelstahl. Klein passt für 130–175 mm…"
-  ],
-  "gefunden": "2026-12-18T17:01:44+00:00",
-  "geprueft": "2026-12-18T17:01:44+00:00",
-  "kategorie": "Elektronik & Foto",
-  "preis": 1157,
-  "rabatt": 0.35,
-  "rang": 10886,
-  "referenz": 1780,
-  "titel": "Active Sportarmband für Google Pixel Watch"
- },
  "B0FLF85X6S": {
   "asin": "B0FLF85X6S",
   "bild_url": "https://m.media-amazon.com/images/I/61j7rCzB4sL.jpg",
@@ -4854,11 +4767,11 @@
    "Ideal zu folgenden Anlässen: Freizeit, Alltag, Sport, Urlaub, Strand, Homeoffice, Wochenende, Frühling, Sommer"
   ],
   "gefunden": "2026-12-19T09:20:55+00:00",
-  "geprueft": "2026-12-19T09:20:55+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
   "kategorie": "Fashion",
   "preis": 624,
   "rabatt": 0.4347826086956522,
-  "rang": 15366,
+  "rang": 15361,
   "referenz": 1104,
   "titel": "TOM TAILOR Herren T-Shirt"
  },
@@ -4929,6 +4842,21 @@
   "rang": 18254,
   "referenz": 2288,
   "titel": "Mattel Jurassic World Adventskalender, 24 Tage, 19 Mini-Dinosaurier"
+ },
+ "B0FY6H6XFD": {
+  "asin": "B0FY6H6XFD",
+  "bild_url": "https://m.media-amazon.com/images/I/71AT7Yr2acL.jpg",
+  "bullets": [
+   "100 Prozent Cotton"
+  ],
+  "gefunden": "2026-12-19T17:33:02+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
+  "kategorie": "Fashion",
+  "preis": 3024,
+  "rabatt": 0.1347639484978541,
+  "rang": 17867,
+  "referenz": 3495,
+  "titel": "BOSS Pio 2 10279643 01"
  },
  "B0FY71CPND": {
   "asin": "B0FY71CPND",
@@ -5285,7 +5213,7 @@
    "HUNDERTE LIZENZIERTE FAHRZEUGE – Sammle legendäre Autos aus verschiedenen Epochen und Fahrzeugklassen – von…"
   ],
   "gefunden": "2026-12-19T08:46:34+00:00",
-  "geprueft": "2026-12-19T15:36:57+00:00",
+  "geprueft": "2026-12-19T17:33:02+00:00",
   "kategorie": "Games",
   "preis": 2999,
   "rabatt": 0.25006251562890724,

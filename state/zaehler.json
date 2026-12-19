@@ -1,5 +1,5 @@
 {
- "cursor": 1126,
+ "cursor": 1754,
  "datum": "2026-12-19",
  "knapp": {
   "B00162ZR2W": {
@@ -53,12 +53,12 @@
    "titel": "Amazon Essentials Damen Fleecepullover Langarm Half-Zip mit…"
   },
   "B08TVMDMGK": {
-   "geprueft": "2026-12-19T09:20:55+00:00",
-   "grund": "Senkung schon 274 h alt",
+   "geprueft": "2026-12-19T17:33:02+00:00",
+   "grund": "Senkung schon 282 h alt",
    "kategorie": "Fashion",
    "preis": 1159,
    "rabatt": 0.5975694444444444,
-   "rang": 1785,
+   "rang": 1981,
    "referenz": 2880,
    "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100%…"
   },
@@ -153,6 +153,6 @@
    "titel": "BANDAI Dragon Ball Super Machiboke Gashapon Blind Pack Zufallsfigur"
   }
  },
- "produkte": 14967,
- "tokens": 16433
+ "produkte": 15619,
+ "tokens": 17094
 }
