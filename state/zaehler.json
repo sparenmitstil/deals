@@ -1,5 +1,5 @@
 {
- "cursor": 1050,
+ "cursor": 1804,
  "datum": "2026-12-19",
  "knapp": {
   "B00162ZR2W": {
@@ -62,16 +62,6 @@
    "referenz": 2410,
    "titel": "Amazon Essentials Damen Fleecepullover Langarm Half-Zip mit…"
   },
-  "B085CD6RKK": {
-   "geprueft": "2026-12-19T04:09:16+00:00",
-   "grund": "Senkung schon 270 h alt",
-   "kategorie": "Haustier",
-   "preis": 950,
-   "rabatt": 0.5247623811905953,
-   "rang": 2781,
-   "referenz": 1999,
-   "titel": "HUNTER London Comfort Hundegeschirr"
-  },
   "B096NQWRQ5": {
    "geprueft": "2026-12-19T05:40:21+00:00",
    "grund": "Senkung schon 207 h alt",
@@ -90,6 +80,16 @@
    "rabatt": 0.6056129985228951,
    "rang": 6669,
    "referenz": 2031,
+   "titel": "Amazon Essentials Herren Classic-Fit-Stretch Knitterarm Golfhose"
+  },
+  "B096YM9C8J": {
+   "geprueft": "2026-12-19T08:46:34+00:00",
+   "grund": "Senkung schon 182 h alt",
+   "kategorie": "Fashion",
+   "preis": 646,
+   "rabatt": 0.718027062418158,
+   "rang": 6670,
+   "referenz": 2291,
    "titel": "Amazon Essentials Herren Classic-Fit-Stretch Knitterarm Golfhose"
   },
   "B096YTW7P7": {
@@ -153,6 +153,6 @@
    "titel": "Undercover - Unter Feinden Blu-ray:"
   }
  },
- "produkte": 5030,
- "tokens": 5816
+ "produkte": 5799,
+ "tokens": 6595
 }
