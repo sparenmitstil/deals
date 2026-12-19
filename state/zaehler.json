@@ -1,7 +1,17 @@
 {
- "cursor": 2106,
+ "cursor": 593,
  "datum": "2026-12-19",
  "knapp": {
+  "B01MRZBFMN": {
+   "geprueft": "2026-12-19T05:02:51+00:00",
+   "grund": "Senkung schon 242 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 671,
+   "rabatt": 0.46061093247588425,
+   "rang": 8505,
+   "referenz": 1244,
+   "titel": "Gegen die Wand"
+  },
   "B01N6O5OK7": {
    "geprueft": "2026-12-19T04:09:16+00:00",
    "grund": "Senkung schon 205 h alt",
@@ -12,25 +22,15 @@
    "referenz": 2150,
    "titel": "Elizabeth Arden White Tea Eau de Toilette für Damen 50 ml"
   },
-  "B07F221L6P": {
-   "geprueft": "2026-12-19T04:09:16+00:00",
-   "grund": "Senkung schon 234 h alt",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 889,
-   "rabatt": 0.4275595621377978,
-   "rang": 1016,
-   "referenz": 1553,
-   "titel": "Sharpie Permanent Marker | Marker Stifte mit feiner Spitze"
-  },
-  "B07FDRXR8Y": {
-   "geprueft": "2026-12-19T04:09:16+00:00",
-   "grund": "Senkung schon 196 h alt",
-   "kategorie": "Fashion",
-   "preis": 713,
-   "rabatt": 0.408298755186722,
-   "rang": 3106,
-   "referenz": 1205,
-   "titel": "Amazon Essentials Damen Fleece-Kapuzenpullover in normaler Passform"
+  "B07D2JNG7K": {
+   "geprueft": "2026-12-19T05:02:51+00:00",
+   "grund": "Senkung schon 267 h alt",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 1198,
+   "rabatt": 0.4997912317327766,
+   "rang": 12557,
+   "referenz": 2395,
+   "titel": "GLAMORY Damen Ouvert 20 DEN Strumpfhose"
   },
   "B07QJKYX8G": {
    "geprueft": "2026-12-19T04:09:16+00:00",
@@ -42,6 +42,16 @@
    "referenz": 1734,
    "titel": "Amazon Essentials Damen Leichte V-Ausschnitt Baumwollmisch-Strickjacke"
   },
+  "B082YDZSKW": {
+   "geprueft": "2026-12-19T05:02:51+00:00",
+   "grund": "Senkung schon 244 h alt",
+   "kategorie": "Fashion",
+   "preis": 5254,
+   "rabatt": 0.4858596731578433,
+   "rang": 19720,
+   "referenz": 10219,
+   "titel": "GORE WEAR Herren C3 Thermo Trägerhose+, Black/Neon Yellow, M EU"
+  },
   "B085CD6RKK": {
    "geprueft": "2026-12-19T04:09:16+00:00",
    "grund": "Senkung schon 270 h alt",
@@ -52,25 +62,25 @@
    "referenz": 1999,
    "titel": "HUNTER London Comfort Hundegeschirr"
   },
-  "B08C8GBPJQ": {
-   "geprueft": "2026-12-19T04:09:16+00:00",
-   "grund": "Senkung schon 244 h alt",
+  "B0861YRXQY": {
+   "geprueft": "2026-12-19T05:02:51+00:00",
+   "grund": "Senkung schon 208 h alt",
    "kategorie": "Fashion",
-   "preis": 1207,
-   "rabatt": 0.4252380952380952,
-   "rang": 10541,
-   "referenz": 2100,
-   "titel": "Amazon Essentials Herren Cardigan aus 100% Baumwolle"
+   "preis": 2017,
+   "rabatt": 0.45323936026023315,
+   "rang": 17111,
+   "referenz": 3689,
+   "titel": "Amazon Essentials Damen Leichte Wasserabweisende Steppjacke mit…"
   },
-  "B08G81P4FZ": {
-   "geprueft": "2026-12-19T04:09:16+00:00",
-   "grund": "Senkung schon 169 h alt",
-   "kategorie": "Beleuchtung",
-   "preis": 599,
-   "rabatt": 0.4110127826941986,
-   "rang": 9891,
-   "referenz": 1017,
-   "titel": "Idena LED Deko-Leuchtstern Warmweiß, ca. 23 x 23 cm"
+  "B087NC98QM": {
+   "geprueft": "2026-12-19T05:02:51+00:00",
+   "grund": "Senkung schon 234 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 1383,
+   "rabatt": 0.4629126213592233,
+   "rang": 14745,
+   "referenz": 2575,
+   "titel": "SPTA Polierschwamm, 34tlg 80mm Polierschwämme Polieren Pad Schwamm…"
   },
   "B09CLHTX3Y": {
    "geprueft": "2026-12-19T04:09:16+00:00",
@@ -82,6 +92,26 @@
    "referenz": 2413,
    "titel": "Shieldmixer Hero Pro Classic Shaker Supergirls Classic"
   },
+  "B0BGGJYM3T": {
+   "geprueft": "2026-12-19T05:02:51+00:00",
+   "grund": "Senkung schon 243 h alt",
+   "kategorie": "Garten",
+   "preis": 1445,
+   "rabatt": 0.4904795486600846,
+   "rang": 3709,
+   "referenz": 2836,
+   "titel": "Amazon Basics Rund, Geriffeltes Keramik-Pflanzgefäß, 20.3 cm, Weiß"
+  },
+  "B0BJPX3JD3": {
+   "geprueft": "2026-12-19T05:02:51+00:00",
+   "grund": "Senkung schon 298 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 550,
+   "rabatt": 0.4995450409463148,
+   "rang": 19391,
+   "referenz": 1099,
+   "titel": "Semilac Gel Nagellack Deep Forest Green 7 ml Gel für nägel Gellack"
+  },
   "B0DDP3VCRY": {
    "geprueft": "2026-12-19T04:09:16+00:00",
    "grund": "Senkung schon 194 h alt",
@@ -91,16 +121,6 @@
    "rang": 3590,
    "referenz": 1143,
    "titel": "Amazon Essentials Herren-T-Shirt aus Schwerer Baumwolle"
-  },
-  "B0DKK4N7GY": {
-   "geprueft": "2026-12-19T04:09:16+00:00",
-   "grund": "Senkung schon 178 h alt",
-   "kategorie": "Fashion",
-   "preis": 1779,
-   "rabatt": 0.40080835298080164,
-   "rang": 1264,
-   "referenz": 2969,
-   "titel": "JACK & JONES Male Strickpullover Einfarbig Strickpullover"
   },
   "B0DXKLB3RL": {
    "geprueft": "2026-12-19T04:09:16+00:00",
@@ -122,16 +142,6 @@
    "referenz": 2240,
    "titel": "Amazon Essentials Unterhemden Herren mit V-Ausschnitt"
   },
-  "B0FDH4DJTQ": {
-   "geprueft": "2026-12-19T04:09:16+00:00",
-   "grund": "Senkung schon 244 h alt",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 809,
-   "rabatt": 0.42296718972895864,
-   "rang": 1757,
-   "referenz": 1402,
-   "titel": "Mepal - Obstbox Campus - 300 ml - Barbie"
-  },
   "B0FZVV1HKN": {
    "geprueft": "2026-12-19T04:09:16+00:00",
    "grund": "Senkung schon 184 h alt",
@@ -141,18 +151,8 @@
    "rang": 495,
    "referenz": 4389,
    "titel": "STANLEY 1913 IceFlow Bottle Twist Flip 0.71L"
-  },
-  "B0GVG6J999": {
-   "geprueft": "2026-12-19T04:09:16+00:00",
-   "grund": "Senkung schon 176 h alt",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 999,
-   "rabatt": 0.42914285714285716,
-   "rang": 16419,
-   "referenz": 1750,
-   "titel": "David Bowie 2027 (Änderungen) 30 x 30 Quadratischer Kalender 30 x 30…"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 1945,
+ "tokens": 2255
 }
