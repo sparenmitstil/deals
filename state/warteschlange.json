@@ -372,23 +372,6 @@
   "referenz": 1036,
   "titel": "Clairefontaine 8300C Penale 22x5x3cm aus Leder Naturbraun"
  },
- "B010D29H08": {
-  "asin": "B010D29H08",
-  "bild_url": "https://m.media-amazon.com/images/I/71GWWwdAZzL.jpg",
-  "bullets": [
-   "Atmungsaktive Indoor- und Outdoor-Weste: Das weiche und wärmende Kinder-Oberteil ist der ideale Begleiter auch an…",
-   "Der Verschluss des Fleece-Oberteils mit Stehkragen hat einen Kinnschutz, so dass die Weste einfach und sicher…",
-   "Atmungsaktive Indoor- und Outdoor-Weste: Das weiche und wärmende Kinder-Oberteil ist der ideale Begleiter auch an…"
-  ],
-  "gefunden": "2026-12-18T19:16:50+00:00",
-  "geprueft": "2026-12-19T19:10:44+00:00",
-  "kategorie": "Fashion",
-  "preis": 1014,
-  "rabatt": 0.3097345132743363,
-  "rang": 8663,
-  "referenz": 1469,
-  "titel": "Playshoes Fleece Weste Unisex Kinder Outdoor-Oberteil, grün, 98"
- },
  "B015R0HTQ0": {
   "asin": "B015R0HTQ0",
   "bild_url": "https://m.media-amazon.com/images/I/51dKMRDMEML.jpg",
@@ -598,11 +581,11 @@
    "Bel Air-Klassiker"
   ],
   "gefunden": "2026-12-19T11:13:22+00:00",
-  "geprueft": "2026-12-19T11:13:22+00:00",
+  "geprueft": "2026-12-19T19:54:56+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 1799,
   "rabatt": 0.41742227979274615,
-  "rang": 13857,
+  "rang": 13861,
   "referenz": 3088,
   "titel": "Alban Berg: Lulu (Bayerische Staatsoper 2015) 2 DVDs:"
  },
@@ -666,7 +649,7 @@
    "Verbinde die Schienen mit den Schienensträngen aus deinen vorhandenen Sets wie dem LEGO Personenzug (60197), um noch…"
   ],
   "gefunden": "2026-12-19T04:09:16+00:00",
-  "geprueft": "2026-12-19T18:10:35+00:00",
+  "geprueft": "2026-12-19T19:54:56+00:00",
   "kategorie": "Spielzeug",
   "preis": 1199,
   "rabatt": 0.16095171448565426,
@@ -856,6 +839,23 @@
   "rang": 9792,
   "referenz": 1018,
   "titel": "Pentel SESF30C-GX Brush Sign Pen Artist"
+ },
+ "B07H46J59Z": {
+  "asin": "B07H46J59Z",
+  "bild_url": "https://m.media-amazon.com/images/I/71sS944E2RL.jpg",
+  "bullets": [
+   "Weiche Kopfbedeckung für optimale Passform und sicheren Halt",
+   "Geeignet für Kinder ab 18 Monate, Ideal als Schutz vor direkter Sonneneinstrahlung dank praktischem Schirm",
+   "Leichtes Anziehen durch anschmiegsame Form, Rutschfester Halt durch Gummizug hinten"
+  ],
+  "gefunden": "2026-12-19T19:54:56+00:00",
+  "geprueft": "2026-12-19T19:54:56+00:00",
+  "kategorie": "Fashion",
+  "preis": 599,
+  "rabatt": 0.4915110356536503,
+  "rang": 14472,
+  "referenz": 1178,
+  "titel": "Sterntaler Unisex Schirmmütze Mit Nackenschutz Unisex Samtblau 51"
  },
  "B07HHY6MKY": {
   "asin": "B07HHY6MKY",
@@ -1345,23 +1345,6 @@
   "referenz": 1520,
   "titel": "Amazon Essentials Herren Kurze Hosen Chino Shorts 100% Baumwolle, Minzgrün, 29W"
  },
- "B08PKMT2DV": {
-  "asin": "B08PKMT2DV",
-  "bild_url": "https://m.media-amazon.com/images/I/5193HFeUB7L.jpg",
-  "bullets": [
-   "KABELLOSE LICHTSTEUERUNG – Steuern Sie Ihre Smart Home Beleuchtung ganz ohne Verkabelung; ändern Sie die Helligkeit…",
-   "SETUP OHNE INSTALLATION – Befestigen Sie den Schalter an einem beliebigen Ort, oder nutzen Sie ihn als Fernbedienung…",
-   "DIMMEN UND SZENENSTEUERUNG – Passen Sie die Helligkeit stufenlos an oder wechseln Sie zwischen verschiedenen…"
-  ],
-  "gefunden": "2026-12-18T19:16:50+00:00",
-  "geprueft": "2026-12-19T18:10:35+00:00",
-  "kategorie": "Baumarkt",
-  "preis": 1299,
-  "rabatt": 0.134,
-  "rang": 94,
-  "referenz": 1500,
-  "titel": "Philips Hue Dimmer Switch Lichtschalter, Weiß"
- },
  "B08QTWFXM6": {
   "asin": "B08QTWFXM6",
   "bild_url": "https://m.media-amazon.com/images/I/71SmeGaWK2L.jpg",
@@ -1609,11 +1592,11 @@
    "Austauschbare mechanische Schalter & Tastenkappen: Die Hot-Swap-Sockel des GMMK 2 Compact sind speziell auf die…"
   ],
   "gefunden": "2026-12-19T11:13:22+00:00",
-  "geprueft": "2026-12-19T11:13:22+00:00",
+  "geprueft": "2026-12-19T19:54:56+00:00",
   "kategorie": "Games",
   "preis": 4224,
   "rabatt": 0.3500538544391445,
-  "rang": 4534,
+  "rang": 4536,
   "referenz": 6499,
   "titel": "GLORIOUS GMMK 2 (65%) Mechanische Tastatur, Fox Weiß - ES QWERTY"
  },
@@ -1682,6 +1665,23 @@
   "rang": 18726,
   "referenz": 2771,
   "titel": "SEAC Azzurra, Schnorchelflossen für Erwachsene und Kinder"
+ },
+ "B09GKWKZLJ": {
+  "asin": "B09GKWKZLJ",
+  "bild_url": "https://m.media-amazon.com/images/I/71TTOwFCUHL.jpg",
+  "bullets": [
+   "Gummibesatz an der flossenspitzeSchnorchelflossen mit geschlossenem futeil",
+   "Hält kühl und bequem",
+   "Langlebig"
+  ],
+  "gefunden": "2026-12-19T19:54:56+00:00",
+  "geprueft": "2026-12-19T19:54:56+00:00",
+  "kategorie": "Sport & Freizeit",
+  "preis": 1149,
+  "rabatt": 0.512929207291225,
+  "rang": 18724,
+  "referenz": 2359,
+  "titel": "SEAC Unisex-Adult Azzurra Schnorchelflossen für Erwachsene und Kinder geschlossenes…"
  },
  "B09HCTVLHJ": {
   "asin": "B09HCTVLHJ",
@@ -2000,7 +2000,7 @@
    "🔠 Mit innovativer ABC-Leiste & Spezialfeldern – Die integrierte Buchstabenermittlung verhindert Schummelei und sorgt…"
   ],
   "gefunden": "2026-12-19T11:13:22+00:00",
-  "geprueft": "2026-12-19T17:33:02+00:00",
+  "geprueft": "2026-12-19T19:54:56+00:00",
   "kategorie": "Spielzeug",
   "preis": 795,
   "rabatt": 0.20420420420420415,
@@ -2094,11 +2094,11 @@
    "Teen Vamp"
   ],
   "gefunden": "2026-12-19T11:13:22+00:00",
-  "geprueft": "2026-12-19T11:13:22+00:00",
+  "geprueft": "2026-12-19T19:54:56+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 974,
   "rabatt": 0.3502334889926618,
-  "rang": 2716,
+  "rang": 2717,
   "referenz": 1499,
   "titel": "TEEN VAMP- Cover B - Limited 2K-HD-remastered Blu-ray:"
  },
@@ -2226,6 +2226,23 @@
   "referenz": 1901,
   "titel": "McQuade - Der Wolf - Mediabook - Cover B - Limited Edition (Blu-ray+DVD)"
  },
+ "B0BTQ138SL": {
+  "asin": "B0BTQ138SL",
+  "bild_url": "https://m.media-amazon.com/images/I/61tf-XNJgAL.jpg",
+  "bullets": [
+   "Sicherer Schutz für die Nintendo Switch Konsole",
+   "Bietet viel Platz unter anderem für die Switch Spiele",
+   "Hochwertige Verarbeitung"
+  ],
+  "gefunden": "2026-12-19T19:54:56+00:00",
+  "geprueft": "2026-12-19T19:54:56+00:00",
+  "kategorie": "Games",
+  "preis": 999,
+  "rabatt": 0.47586568730325285,
+  "rang": 13797,
+  "referenz": 1906,
+  "titel": "Freaks and Geeks Freaks and Geeks Harry Potter Hogwarts Legacy Logo Case Schützhülle…"
+ },
  "B0BTYW787H": {
   "asin": "B0BTYW787H",
   "bild_url": "https://m.media-amazon.com/images/I/71MyFZt-7NL.jpg",
@@ -2344,6 +2361,23 @@
   "rang": 6822,
   "referenz": 2199,
   "titel": "Bestron elektrischer Multi-Zerkleinerer"
+ },
+ "B0C53J2BLP": {
+  "asin": "B0C53J2BLP",
+  "bild_url": "https://m.media-amazon.com/images/I/61wPpIiPsKL.jpg",
+  "bullets": [
+   "NORMALE PASSFORM: Eng anliegende, aber bequeme Passform an Taille und Hüfte. Leicht auslaufend hin zum Saum. Sitzt an…",
+   "PONTE: Mittelschwere Ponté-Qualität mit weicher Oberfläche, der perfekte Begleiter für jeden Tag.",
+   "MINIROCK AUS PONTÉ: Diesen vielseitigen Minirock kannst du ganz einfach überziehen. Er ist unglaublich bequem und…"
+  ],
+  "gefunden": "2026-12-19T19:54:56+00:00",
+  "geprueft": "2026-12-19T19:54:56+00:00",
+  "kategorie": "Fashion",
+  "preis": 1040,
+  "rabatt": 0.5476294040887342,
+  "rang": 15180,
+  "referenz": 2299,
+  "titel": "Amazon Essentials Damen Ausgestellter Minirock aus Ponte-Stoff zum Hineinschlüpfen"
  },
  "B0C53ZH7D7": {
   "asin": "B0C53ZH7D7",
@@ -2519,22 +2553,6 @@
   "rang": 3880,
   "referenz": 1120,
   "titel": "FALKE Unisex Sneakersocken Cool Kick Sneaker U SN weich atmungsaktiv schnelltrocknend…"
- },
- "B0CG877XZD": {
-  "asin": "B0CG877XZD",
-  "bild_url": "https://m.media-amazon.com/images/I/81CRkPJvDwL.jpg",
-  "bullets": [
-   "Ghoulies IV - Limited Edition",
-   "Physischer Film"
-  ],
-  "gefunden": "2026-12-18T19:16:50+00:00",
-  "geprueft": "2026-12-19T05:02:51+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 1221,
-  "rabatt": 0.34984025559105436,
-  "rang": 9833,
-  "referenz": 1878,
-  "titel": "Ghoulies IV - Limited Edition Blu-ray:"
  },
  "B0CG8TC1HM": {
   "asin": "B0CG8TC1HM",
@@ -3090,23 +3108,6 @@
   "referenz": 787,
   "titel": "BGS Diy 35810 | VDE-Schraubendreher-Satz | 3-tlg."
  },
- "B0D25TMXK6": {
-  "asin": "B0D25TMXK6",
-  "bild_url": "https://m.media-amazon.com/images/I/61r9Qg6jdQL.jpg",
-  "bullets": [
-   "REGULAR FIT: Klassisches Herren T Shirt mit geradem Schnitt und bequemer Passform – tragbar im Alltag bei der Arbeit…",
-   "RUNDHALS: Ausgestattet mit Ripp Rundhalsausschnitt und kurzen Ärmeln – zeitloses Design das sich leicht kombinieren…",
-   "BEQUEM UND PFLEGELEICHT: Angenehmer Stoff mit weicher Haptik – strapazierfähig atmungsaktiv und einfach zu waschen"
-  ],
-  "gefunden": "2026-12-18T19:16:50+00:00",
-  "geprueft": "2026-12-18T19:16:50+00:00",
-  "kategorie": "Fashion",
-  "preis": 541,
-  "rabatt": 0.2843915343915344,
-  "rang": 617,
-  "referenz": 756,
-  "titel": "Build Your Brand Herren T-Shirt Round Neck"
- },
  "B0D25TSCFY": {
   "asin": "B0D25TSCFY",
   "bild_url": "https://m.media-amazon.com/images/I/61r9Qg6jdQL.jpg",
@@ -3129,11 +3130,11 @@
   "bild_url": "https://m.media-amazon.com/images/I/71mTpOlfH1L.jpg",
   "bullets": [],
   "gefunden": "2026-12-19T11:13:22+00:00",
-  "geprueft": "2026-12-19T11:13:22+00:00",
+  "geprueft": "2026-12-19T19:54:56+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 552,
   "rabatt": 0.34982332155477036,
-  "rang": 4022,
+  "rang": 4023,
   "referenz": 849,
   "titel": "Manhunt - No Way Back - Blood for Blood - UNCUT"
  },
@@ -3187,23 +3188,6 @@
   "rang": 2,
   "referenz": 1049,
   "titel": "MORE Chunky Flavour, Vanilla Perfection, 150 g, vegan"
- },
- "B0D3QVG5BG": {
-  "asin": "B0D3QVG5BG",
-  "bild_url": "https://m.media-amazon.com/images/I/71sGGNmD8NL.jpg",
-  "bullets": [
-   "Videospiel PlayStation 5 der Marke. 2K GAMES",
-   "Farbe: mehrfarbig",
-   "Maße: 13,6 x 17 x 1,6 cm"
-  ],
-  "gefunden": "2026-12-18T19:16:50+00:00",
-  "geprueft": "2026-12-19T05:02:51+00:00",
-  "kategorie": "Games",
-  "preis": 1141,
-  "rabatt": 0.24236387782204516,
-  "rang": 7463,
-  "referenz": 1506,
-  "titel": "2K GAMES Playstation 5 Top Spin 2K25 (FR) Videospiel"
  },
  "B0D47DB145": {
   "asin": "B0D47DB145",
@@ -3415,13 +3399,26 @@
   "bild_url": "https://m.media-amazon.com/images/I/71UC2+a2taL.jpg",
   "bullets": [],
   "gefunden": "2026-12-19T11:13:22+00:00",
-  "geprueft": "2026-12-19T11:13:22+00:00",
+  "geprueft": "2026-12-19T19:54:56+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 972,
   "rabatt": 0.3498327759197324,
-  "rang": 1716,
+  "rang": 1717,
   "referenz": 1495,
   "titel": "Samurai Cop - Uncut - Limited Edition Blu-ray:"
+ },
+ "B0D9J2N5KP": {
+  "asin": "B0D9J2N5KP",
+  "bild_url": "https://m.media-amazon.com/images/I/71r9x4FfYpL.jpg",
+  "bullets": [],
+  "gefunden": "2026-12-19T19:54:56+00:00",
+  "geprueft": "2026-12-19T19:54:56+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 698,
+  "rabatt": 0.35009310986964615,
+  "rang": 5235,
+  "referenz": 1074,
+  "titel": "HORROR HOUSE 2 - Limited Edition - UNCUT Blu-ray:"
  },
  "B0D9KYGWP6": {
   "asin": "B0D9KYGWP6",
@@ -3660,23 +3657,6 @@
   "referenz": 902,
   "titel": "Samsung Kindsuit Case EF-VS936 für das Galaxy S25+"
  },
- "B0DQQYPTDM": {
-  "asin": "B0DQQYPTDM",
-  "bild_url": "https://m.media-amazon.com/images/I/81Yve-0coLL.jpg",
-  "bullets": [
-   "Love blooms on the battlefield on the go! – Previously released in Japan on PS Vita in 2014, Western fans can finally…",
-   "Explore New Frontiers and Nirvana! – With Map Exploration, players can freely explore two maps: the Royal Capital…",
-   "Chronicles of the Maiden of the Cursed Sword – Chronicle mode helps you keep track of your current route, note missing…"
-  ],
-  "gefunden": "2026-12-18T19:16:50+00:00",
-  "geprueft": "2026-12-19T13:42:41+00:00",
-  "kategorie": "Games",
-  "preis": 2147,
-  "rabatt": 0.290482485128883,
-  "rang": 5017,
-  "referenz": 3026,
-  "titel": "Battlefield Waltz (Day One Edition)"
- },
  "B0DRCMPQZM": {
   "asin": "B0DRCMPQZM",
   "bild_url": "https://m.media-amazon.com/images/I/61Og-4c-GsL.jpg",
@@ -3754,11 +3734,11 @@
    "Board wird inkl. Montagematerial geliefert"
   ],
   "gefunden": "2026-12-18T20:03:25+00:00",
-  "geprueft": "2026-12-19T11:13:22+00:00",
+  "geprueft": "2026-12-19T19:54:56+00:00",
   "kategorie": "Bürobedarf & Schreibwaren",
   "preis": 508,
   "rabatt": 0.320855614973262,
-  "rang": 17880,
+  "rang": 17900,
   "referenz": 748,
   "titel": "Idena Whiteboard mit Alurahmen, zur Wandmontage geeignet"
  },
@@ -3876,6 +3856,23 @@
   "rang": 14433,
   "referenz": 1545,
   "titel": "LEUCHTTURM1917 372627 Wochenkalender Medium (A5) 2026"
+ },
+ "B0F142QV6S": {
+  "asin": "B0F142QV6S",
+  "bild_url": "https://m.media-amazon.com/images/I/51VyuNilZsL.jpg",
+  "bullets": [
+   "18 Monate (01. Juli 2025 - 31. Dezember 2026) lang die perfekte Symbiose aus Kalender und Notizbuch mit…",
+   "Das beliebte Kalendermodell verbindet unsere liebsten Alltagshelfer, den Kalender und das Notizbuch, auf besonders…",
+   "Mit 3-Jahresübersicht (2025, 2026, 2027), Projektplaner, einigen heraustrennbare Blätter für Notizen im hinteren Teil…"
+  ],
+  "gefunden": "2026-12-19T19:54:56+00:00",
+  "geprueft": "2026-12-19T19:54:56+00:00",
+  "kategorie": "Bürobedarf & Schreibwaren",
+  "preis": 975,
+  "rabatt": 0.35,
+  "rang": 14433,
+  "referenz": 1500,
+  "titel": "LEUCHTTURM1917 372618 Wochenkalender & Notizbuch Medium (A5) 2026"
  },
  "B0F165D6SG": {
   "asin": "B0F165D6SG",
@@ -4256,23 +4253,6 @@
   "referenz": 2746,
   "titel": "Triumph Damen Amourette Wp Bra, Olive Gold, 95D EU"
  },
- "B0FF5CMHND": {
-  "asin": "B0FF5CMHND",
-  "bild_url": "https://m.media-amazon.com/images/I/817ioDOnenL.jpg",
-  "bullets": [
-   "OVERSIZED FIT: Bequeme, großzügige Passform an Schultern, Brust und Taille",
-   "DENIM CHAMBRAY: Leichte, atmungsaktive Baumwolle für Komfort und Strapazierfähigkeit.",
-   "MODERNER DENIM MIT KNOPFLEISTE: Unverzichtbares Update eines vielseitigen Klassikers, neu interpretiert mit einer…"
-  ],
-  "gefunden": "2026-12-18T19:16:50+00:00",
-  "geprueft": "2026-12-19T05:02:51+00:00",
-  "kategorie": "Fashion",
-  "preis": 855,
-  "rabatt": 0.3438219493476592,
-  "rang": 18118,
-  "referenz": 1303,
-  "titel": "Amazon Essentials Herren Amazon Essentials Herren Jeanshemd Langarm"
- },
  "B0FFW4P95Z": {
   "asin": "B0FFW4P95Z",
   "bild_url": "https://m.media-amazon.com/images/I/81x-7bc+7hL.jpg",
@@ -4425,23 +4405,6 @@
   "rang": 650,
   "referenz": 1037,
   "titel": "Amazon Essentials Damen Atmungsaktive High-Leg-Slips Aus Baumwolle Und Elasthan"
- },
- "B0FW9LM998": {
-  "asin": "B0FW9LM998",
-  "bild_url": "https://m.media-amazon.com/images/I/71FZ8JTF0IL.jpg",
-  "bullets": [
-   "Reguläre Passform",
-   "Klettverschluss",
-   "Obermaterial aus Synthetikleder und Textil"
-  ],
-  "gefunden": "2026-12-18T19:16:50+00:00",
-  "geprueft": "2026-12-19T13:42:41+00:00",
-  "kategorie": "Fashion",
-  "preis": 1238,
-  "rabatt": 0.10029069767441856,
-  "rang": 9573,
-  "referenz": 1376,
-  "titel": "adidas Unisex Baby Tensaur Sport 3.0 Infants Shoes"
  },
  "B0FX3DVFGV": {
   "asin": "B0FX3DVFGV",
@@ -4770,23 +4733,6 @@
   "referenz": 1499,
   "titel": "Kosmos Flip 7 Voll Fies Kartenspiel mit noch mehr Risiko"
  },
- "B0H3PSTZXX": {
-  "asin": "B0H3PSTZXX",
-  "bild_url": "https://m.media-amazon.com/images/I/81LX2Drb30L.jpg",
-  "bullets": [
-   "Marvel's Wolverine ist ein actiongeladenes Abenteuer von Insomniac Games, dem gefeierten Studio hinter der \"Marvel's…",
-   "Es wurde in Zusammenarbeit mit Marvel Games entwickelt und bietet eine brandneue Originalstory, die auf der legendären…",
-   "Atemberaubende Grafik. Erlebe die unbändige Kraft von Wolverines Zorn auf PlayStation5-Konsolen."
-  ],
-  "gefunden": "2026-12-18T19:16:50+00:00",
-  "geprueft": "2026-12-19T19:10:44+00:00",
-  "kategorie": "Games",
-  "preis": 2999,
-  "rabatt": 0.14191702432045783,
-  "rang": 14,
-  "referenz": 3495,
-  "titel": "Marvel's Wolverine"
- },
  "B0H4WKZS39": {
   "asin": "B0H4WKZS39",
   "bild_url": "https://m.media-amazon.com/images/I/71iN5V3VJCL.jpg",
@@ -4813,7 +4759,7 @@
    "HUNDERTE LIZENZIERTE FAHRZEUGE – Sammle legendäre Autos aus verschiedenen Epochen und Fahrzeugklassen – von…"
   ],
   "gefunden": "2026-12-19T08:46:34+00:00",
-  "geprueft": "2026-12-19T17:33:02+00:00",
+  "geprueft": "2026-12-19T19:54:56+00:00",
   "kategorie": "Games",
   "preis": 2999,
   "rabatt": 0.25006251562890724,

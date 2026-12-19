@@ -1,5 +1,5 @@
 {
- "cursor": 1292,
+ "cursor": 2142,
  "datum": "2026-12-19",
  "knapp": {
   "B00162ZR2W": {
@@ -73,12 +73,12 @@
    "titel": "Amazon Essentials Damen Ballerinas mit spitzem Zehenbereich"
   },
   "B096YJB2K7": {
-   "geprueft": "2026-12-19T05:40:21+00:00",
-   "grund": "Senkung schon 179 h alt",
+   "geprueft": "2026-12-19T19:54:56+00:00",
+   "grund": "Senkung schon 193 h alt",
    "kategorie": "Fashion",
    "preis": 801,
    "rabatt": 0.6056129985228951,
-   "rang": 6669,
+   "rang": 6537,
    "referenz": 2031,
    "titel": "Amazon Essentials Herren Classic-Fit-Stretch Knitterarm Golfhose"
   },
@@ -153,6 +153,6 @@
    "titel": "BANDAI Dragon Ball Super Machiboke Gashapon Blind Pack Zufallsfigur"
   }
  },
- "produkte": 17540,
- "tokens": 19038
+ "produkte": 18408,
+ "tokens": 19913
 }
