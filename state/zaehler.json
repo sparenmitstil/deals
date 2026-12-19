@@ -1,5 +1,5 @@
 {
- "cursor": 1028,
+ "cursor": 1488,
  "datum": "2026-12-19",
  "knapp": {
   "B00162ZR2W": {
@@ -31,16 +31,6 @@
    "rang": 1249,
    "referenz": 1751,
    "titel": "Amazon Essentials Damen Bikini-Slip aus Baumwolle und Spandex (in…"
-  },
-  "B07D2JNG7K": {
-   "geprueft": "2026-12-19T05:02:51+00:00",
-   "grund": "Senkung schon 267 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 1198,
-   "rabatt": 0.4997912317327766,
-   "rang": 12557,
-   "referenz": 2395,
-   "titel": "GLAMORY Damen Ouvert 20 DEN Strumpfhose"
   },
   "B07F2D1Q29": {
    "geprueft": "2026-12-19T05:40:21+00:00",
@@ -112,25 +102,15 @@
    "referenz": 4655,
    "titel": "Amazon Essentials Herren Classic-Fit-Businesshose mit Erweiterbarem…"
   },
-  "B0BGGJYM3T": {
-   "geprueft": "2026-12-19T05:02:51+00:00",
-   "grund": "Senkung schon 243 h alt",
-   "kategorie": "Garten",
-   "preis": 1445,
-   "rabatt": 0.4904795486600846,
-   "rang": 3709,
-   "referenz": 2836,
-   "titel": "Amazon Basics Rund, Geriffeltes Keramik-Pflanzgefäß, 20.3 cm, Weiß"
-  },
-  "B0BJPX3JD3": {
-   "geprueft": "2026-12-19T05:02:51+00:00",
-   "grund": "Senkung schon 298 h alt",
-   "kategorie": "Kosmetik",
-   "preis": 550,
-   "rabatt": 0.4995450409463148,
-   "rang": 19391,
-   "referenz": 1099,
-   "titel": "Semilac Gel Nagellack Deep Forest Green 7 ml Gel für nägel Gellack"
+  "B0BJDZGHLY": {
+   "geprueft": "2026-12-19T06:18:19+00:00",
+   "grund": "Senkung schon 195 h alt",
+   "kategorie": "Fashion",
+   "preis": 1260,
+   "rabatt": 0.5578947368421052,
+   "rang": 16005,
+   "referenz": 2850,
+   "titel": "Amazon Essentials Herren Oversize-Pullover mit Rundhalsausschnitt…"
   },
   "B0BNC3V8DG": {
    "geprueft": "2026-12-19T05:40:21+00:00",
@@ -141,6 +121,26 @@
    "rang": 11679,
    "referenz": 3680,
    "titel": "Amazon Essentials Damen Zugeschnittene Stretchstiefelette mit Absatz"
+  },
+  "B0DL43RL1N": {
+   "geprueft": "2026-12-19T06:18:19+00:00",
+   "grund": "Senkung schon 216 h alt",
+   "kategorie": "Elektro-Großgeräte",
+   "preis": 1326,
+   "rabatt": 0.5763578274760384,
+   "rang": 8352,
+   "referenz": 3130,
+   "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
+  },
+  "B0FVDWNLPD": {
+   "geprueft": "2026-12-19T06:18:19+00:00",
+   "grund": "Senkung schon 190 h alt",
+   "kategorie": "Fashion",
+   "preis": 2250,
+   "rabatt": 0.5311523234007085,
+   "rang": 5337,
+   "referenz": 4799,
+   "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
   },
   "B0G2MS6GJX": {
    "geprueft": "2026-12-19T05:40:21+00:00",
@@ -153,6 +153,6 @@
    "titel": "Undercover - Unter Feinden Blu-ray:"
   }
  },
- "produkte": 2530,
- "tokens": 2995
+ "produkte": 3135,
+ "tokens": 3755
 }
