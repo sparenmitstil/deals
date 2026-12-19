@@ -1,5 +1,5 @@
 {
- "cursor": 351,
+ "cursor": 1071,
  "datum": "2026-12-19",
  "knapp": {
   "B00162ZR2W": {
@@ -103,12 +103,12 @@
    "titel": "Amazon Essentials Herren Classic-Fit-Businesshose mit Erweiterbarem…"
   },
   "B0BJDZGHLY": {
-   "geprueft": "2026-12-19T06:18:19+00:00",
-   "grund": "Senkung schon 195 h alt",
+   "geprueft": "2026-12-19T14:56:42+00:00",
+   "grund": "Senkung schon 204 h alt",
    "kategorie": "Fashion",
    "preis": 1260,
    "rabatt": 0.5578947368421052,
-   "rang": 16005,
+   "rang": 22122,
    "referenz": 2850,
    "titel": "Amazon Essentials Herren Oversize-Pullover mit Rundhalsausschnitt…"
   },
@@ -123,12 +123,12 @@
    "titel": "Amazon Essentials Damen Zugeschnittene Stretchstiefelette mit Absatz"
   },
   "B0DL43RL1N": {
-   "geprueft": "2026-12-19T06:18:19+00:00",
-   "grund": "Senkung schon 216 h alt",
+   "geprueft": "2026-12-19T14:56:42+00:00",
+   "grund": "Senkung schon 224 h alt",
    "kategorie": "Elektro-Großgeräte",
    "preis": 1326,
    "rabatt": 0.5763578274760384,
-   "rang": 8352,
+   "rang": 9718,
    "referenz": 3130,
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   },
@@ -153,6 +153,6 @@
    "titel": "BANDAI Dragon Ball Super Machiboke Gashapon Blind Pack Zufallsfigur"
   }
  },
- "produkte": 11706,
- "tokens": 13134
+ "produkte": 12537,
+ "tokens": 13974
 }
