@@ -1,5 +1,5 @@
 {
- "cursor": 278,
+ "cursor": 1126,
  "datum": "2026-12-19",
  "knapp": {
   "B00162ZR2W": {
@@ -83,12 +83,12 @@
    "titel": "Amazon Essentials Herren Classic-Fit-Stretch Knitterarm Golfhose"
   },
   "B096YM9C8J": {
-   "geprueft": "2026-12-19T08:46:34+00:00",
-   "grund": "Senkung schon 182 h alt",
+   "geprueft": "2026-12-19T16:59:43+00:00",
+   "grund": "Senkung schon 190 h alt",
    "kategorie": "Fashion",
    "preis": 646,
    "rabatt": 0.718027062418158,
-   "rang": 6670,
+   "rang": 6536,
    "referenz": 2291,
    "titel": "Amazon Essentials Herren Classic-Fit-Stretch Knitterarm Golfhose"
   },
@@ -153,6 +153,6 @@
    "titel": "BANDAI Dragon Ball Super Machiboke Gashapon Blind Pack Zufallsfigur"
   }
  },
- "produkte": 14099,
- "tokens": 15557
+ "produkte": 14967,
+ "tokens": 16433
 }

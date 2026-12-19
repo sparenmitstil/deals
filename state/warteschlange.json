@@ -144,7 +144,7 @@
    "Dokumentenecht nach DIN ISO 14145-2 – Abdruck trocknet rasch, bleibt wischfest, kein Entfernen ohne Spuren zu…"
   ],
   "gefunden": "2026-12-19T06:18:19+00:00",
-  "geprueft": "2026-12-19T16:15:24+00:00",
+  "geprueft": "2026-12-19T16:59:43+00:00",
   "kategorie": "Bürobedarf & Schreibwaren",
   "preis": 641,
   "rabatt": 0.43722563652326607,
@@ -313,7 +313,7 @@
    "Das Geheimnis des einzigartigen Geschmacks liegt in der besonderen Rezeptur, den ausgesuchten Zutaten und der…"
   ],
   "gefunden": "2026-12-19T14:56:42+00:00",
-  "geprueft": "2026-12-19T14:56:42+00:00",
+  "geprueft": "2026-12-19T16:59:43+00:00",
   "kategorie": "Lebensmittel & Getränke",
   "preis": 2326,
   "rabatt": 0.10331534309946033,
@@ -597,11 +597,11 @@
   "bild_url": "https://m.media-amazon.com/images/I/91hvs4THnuL.jpg",
   "bullets": [],
   "gefunden": "2026-12-19T08:46:34+00:00",
-  "geprueft": "2026-12-19T08:46:34+00:00",
+  "geprueft": "2026-12-19T16:59:43+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 799,
   "rabatt": 0.40239341810022433,
-  "rang": 3009,
+  "rang": 1976,
   "referenz": 1337,
   "titel": "Underworld: Blood Wars (DVD)"
  },
@@ -682,30 +682,13 @@
    "VIELSEITIGES POLOSHIRT: Ideal für Freizeitausflüge, im Büro oder auf dem Golfplatz"
   ],
   "gefunden": "2026-12-19T08:46:34+00:00",
-  "geprueft": "2026-12-19T08:46:34+00:00",
+  "geprueft": "2026-12-19T16:59:43+00:00",
   "kategorie": "Fashion",
   "preis": 580,
   "rabatt": 0.4732061762034514,
-  "rang": 3497,
+  "rang": 2681,
   "referenz": 1101,
   "titel": "Amazon Essentials Herren Poloshirt Slim Fit Baumwolle Piqué Kurzarm, Washed Red, M"
- },
- "B077MRBLYN": {
-  "asin": "B077MRBLYN",
-  "bild_url": "https://m.media-amazon.com/images/I/51A0WUtRS9L.jpg",
-  "bullets": [
-   "Optimale Einstellung & Qualität: Präzise drehbare Fassung für ideale Filterwirkung, hochwertiges Objektivglas…",
-   "Farb- und Kontrastverstärkung: Verstärkt Bildtiefe und Kontrast, z.B. intensiviert Himmelsblau, hebt Wolken hervor…",
-   "Einzigartige Bildeffekte: Unersetzbar durch Nachbearbeitungssoftware, macht Objekte hinter spiegelnden Oberflächen wie…"
-  ],
-  "gefunden": "2026-12-18T16:21:41+00:00",
-  "geprueft": "2026-12-18T16:21:41+00:00",
-  "kategorie": "Elektronik & Foto",
-  "preis": 2997,
-  "rabatt": 0.34261899539372664,
-  "rang": 6158,
-  "referenz": 4559,
-  "titel": "Hama Polfilter 77 mm Wide (Zirkular Polarisationsfilter"
  },
  "B07886R8ZT": {
   "asin": "B07886R8ZT",
@@ -933,11 +916,11 @@
    "SICHERE AUFBEWAHRUNG: Zwei große Seitentaschen mit Reißverschluss bieten ausreichend Platz, um Schlüssel oder andere…"
   ],
   "gefunden": "2026-12-19T08:46:34+00:00",
-  "geprueft": "2026-12-19T08:46:34+00:00",
+  "geprueft": "2026-12-19T16:59:43+00:00",
   "kategorie": "Fashion",
   "preis": 1349,
   "rabatt": 0.3348126232741617,
-  "rang": 17982,
+  "rang": 17936,
   "referenz": 2028,
   "titel": "Joma Trainings-Sweatshirt für Herren/Jungen"
  },
@@ -1076,23 +1059,6 @@
   "referenz": 1154,
   "titel": "Playshoes zweiteilig Schwimmshirt Badeshorts Badebekleidung Unisex Kinder,Herzchen,74-80"
  },
- "B07PN69HF7": {
-  "asin": "B07PN69HF7",
-  "bild_url": "https://m.media-amazon.com/images/I/815wtZ-i2lL.jpg",
-  "bullets": [
-   "TRAGEKOMFORT UND PASSFORM: Diese Combat Boots mit Profilsohle haben eine wattierte Innsensohle mit hochwertigem…",
-   "MATERIAL: Die Schuhe von Amazon Essentials sind aus qualitativ hochwertigen Lederalternativen gefertigt. Das…",
-   "STYLE: Diese Ankle Boots haben eine Rückziehlasche, Metallösen, durchgehend schwere Nähte und eine Profilsohle."
-  ],
-  "gefunden": "2026-12-18T16:21:41+00:00",
-  "geprueft": "2026-12-18T16:21:41+00:00",
-  "kategorie": "Fashion",
-  "preis": 1490,
-  "rabatt": 0.29182509505703425,
-  "rang": 6832,
-  "referenz": 2104,
-  "titel": "Amazon Essentials Damen Kampfstiefel Schnür-Stiefeletten, Schwarz, Größe 40"
- },
  "B07QNYS1M4": {
   "asin": "B07QNYS1M4",
   "bild_url": "https://m.media-amazon.com/images/I/51dQLyfmghL.jpg",
@@ -1156,23 +1122,6 @@
   "rang": 3703,
   "referenz": 1296,
   "titel": "WORKPRO Steckschlüsselsatz 39-tlg. Umschaltknarre 3/8\" Ratschen mit Schnellspannfunktion…"
- },
- "B07RN38J8F": {
-  "asin": "B07RN38J8F",
-  "bild_url": "https://m.media-amazon.com/images/I/81IFgZWmk4L.jpg",
-  "bullets": [
-   "Spin-off der erfolgreichen Ip Man-Reihe mit starkem Cast und großartigen Kampfszenen",
-   "Mit Dave Bautista (GUARDIANS OF THE GALAXY), Michelle Yeoh (TIGER & DRAGON), Max Zhang (IP MAN 3) und Tony Jaa (ONG…",
-   "Regie führte Yuen Wo-Ping (KILL BILL 1&2 (Stunts)), produziert von Donnie Yen und Raymond Wong (IP MAN 1-4)"
-  ],
-  "gefunden": "2026-12-18T16:21:41+00:00",
-  "geprueft": "2026-12-19T05:02:51+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 799,
-  "rabatt": 0.37431480031323416,
-  "rang": 16901,
-  "referenz": 1277,
-  "titel": "Master Z - The Ip Man Legacy"
  },
  "B07SC5C6X8": {
   "asin": "B07SC5C6X8",
@@ -1999,23 +1948,6 @@
   "referenz": 2475,
   "titel": "ULTRA FORCE - Hongkong Cop - Im Namen der Rache"
  },
- "B09VTG3K8D": {
-  "asin": "B09VTG3K8D",
-  "bild_url": "https://m.media-amazon.com/images/I/71AcsDBE-zL.jpg",
-  "bullets": [
-   "SICHERHEIT & ZERTIFIZIERUNG: Der O’Neal Trailfinder SPLIT Mountainbike Helm ist EN1078 & CPSC zertifiziert und bietet…",
-   "EINFACHE ANPASSUNG: Das Verstellsystem im Nacken lässt sich einhändig bedienen und ermöglicht eine präzise Anpassung…",
-   "LEICHT & STABIL: Mit nur rund 330 g ist der Helm angenehm leicht & reduziert die Nackenbelastung - besonders langlebig…"
-  ],
-  "gefunden": "2026-12-18T16:21:41+00:00",
-  "geprueft": "2026-12-19T05:02:51+00:00",
-  "kategorie": "Sport & Freizeit",
-  "preis": 4544,
-  "rabatt": 0.3700263413281575,
-  "rang": 2426,
-  "referenz": 7213,
-  "titel": "O'NEAL TRAILFINDER Fahrradhelm Split für MTB EN1078 Zertifiziert Größe S/M"
- },
  "B09WDRNG4F": {
   "asin": "B09WDRNG4F",
   "bild_url": "https://m.media-amazon.com/images/I/71tbQ2HE9BL.jpg",
@@ -2147,23 +2079,6 @@
   "rang": 2195,
   "referenz": 1050,
   "titel": "Star Trek: Lower Decks - Staffel 2 2 Blu-rays:"
- },
- "B0B5ZD6YB2": {
-  "asin": "B0B5ZD6YB2",
-  "bild_url": "https://m.media-amazon.com/images/I/71fx2gpJS3L.jpg",
-  "bullets": [
-   "Kompatibilität: Vorderseite Hülle kompatibel NUR mit Xbox One S/X Controller(Modell 1708), NICHT geeignet für andere…",
-   "Präzise Schnitte: Alle Tasten sind weiterhin frei zugänglich und uneingeschränkt bedienbar. Hervorragende Verarbeitung…",
-   "Individuelles Design: Das außergewöhnliche Design bringt die individuelle Seite des Controllers zum Vorschein. Wäre…"
-  ],
-  "gefunden": "2026-12-19T08:46:34+00:00",
-  "geprueft": "2026-12-19T08:46:34+00:00",
-  "kategorie": "Games",
-  "preis": 596,
-  "rabatt": 0.35005452562704475,
-  "rang": 4098,
-  "referenz": 917,
-  "titel": "eXtremeRate Gehäuse für Xbox One X/S Controller"
  },
  "B0B7NR3FB7": {
   "asin": "B0B7NR3FB7",
@@ -2479,11 +2394,11 @@
    "Samtweiche Haptik & Matt Rückseite: Diese matte Handyhülle iPhone 11 Pro aus umweltfreundlichen Materialien bietet mit…"
   ],
   "gefunden": "2026-12-19T08:46:34+00:00",
-  "geprueft": "2026-12-19T08:46:34+00:00",
+  "geprueft": "2026-12-19T16:59:43+00:00",
   "kategorie": "Elektronik & Foto",
   "preis": 918,
   "rabatt": 0.34985835694050993,
-  "rang": 19306,
+  "rang": 21459,
   "referenz": 1412,
   "titel": "Anqrp Matt Zero Serie für iPhone 11 Pro Hülle dünn Militärischer Schutz & Kameraschutz…"
  },
@@ -3273,11 +3188,11 @@
    "Luigi's Mansion 2 HD"
   ],
   "gefunden": "2026-12-19T08:46:34+00:00",
-  "geprueft": "2026-12-19T08:46:34+00:00",
+  "geprueft": "2026-12-19T16:59:43+00:00",
   "kategorie": "Games",
   "preis": 1605,
   "rabatt": 0.34993924665856624,
-  "rang": 274,
+  "rang": 282,
   "referenz": 2469,
   "titel": "Luigi's Mansion 2 HD - Nintendo Switch:"
  },
@@ -3365,19 +3280,6 @@
   "rang": 3378,
   "referenz": 1277,
   "titel": "KabelDirekt – 4K HDMI-Verlängerung – 5x7,5m – Stecker auf Buchse"
- },
- "B0D16BTWFB": {
-  "asin": "B0D16BTWFB",
-  "bild_url": "https://m.media-amazon.com/images/I/81jjL7IH5hL.jpg",
-  "bullets": [],
-  "gefunden": "2026-12-18T16:21:41+00:00",
-  "geprueft": "2026-12-19T05:02:51+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 799,
-  "rabatt": 0.2440870387890255,
-  "rang": 4365,
-  "referenz": 1057,
-  "titel": "THE KILLER - A New Generation - Unrated & Uncensored Director’s Cut Blu-ray: (Limited…"
  },
  "B0D1KRQYKC": {
   "asin": "B0D1KRQYKC",
@@ -3622,6 +3524,19 @@
   "referenz": 824,
   "titel": "Name IT Unisex Nbnkab Noos Leggings, Elderberry, 80 EU"
  },
+ "B0D61NWDR5": {
+  "asin": "B0D61NWDR5",
+  "bild_url": "https://m.media-amazon.com/images/I/81F1J3G15kL.jpg",
+  "bullets": [],
+  "gefunden": "2026-12-19T16:59:43+00:00",
+  "geprueft": "2026-12-19T16:59:43+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 974,
+  "rabatt": 0.3502334889926618,
+  "rang": 1113,
+  "referenz": 1499,
+  "titel": "CHUCK NORRIS: Der Boss von San Francisco - Cover B Blu-ray:"
+ },
  "B0D6GM45WL": {
   "asin": "B0D6GM45WL",
   "bild_url": "https://m.media-amazon.com/images/I/71MfGOwxiyL.jpg",
@@ -3631,11 +3546,11 @@
    "Angenehm zu Tragen und Pflegeleicht"
   ],
   "gefunden": "2026-12-19T08:46:34+00:00",
-  "geprueft": "2026-12-19T08:46:34+00:00",
+  "geprueft": "2026-12-19T16:59:43+00:00",
   "kategorie": "Fashion",
   "preis": 2902,
   "rabatt": 0.41901901901901906,
-  "rang": 8893,
+  "rang": 10314,
   "referenz": 4995,
   "titel": "ICHI IHKATE Damen Blazer Jackenblazer Anzugsjacke mit 1-Knopf-Form Stretch Reverskragen…"
  },
@@ -4067,23 +3982,6 @@
   "rang": 5017,
   "referenz": 3026,
   "titel": "Battlefield Waltz (Day One Edition)"
- },
- "B0DQXX47GB": {
-  "asin": "B0DQXX47GB",
-  "bild_url": "https://m.media-amazon.com/images/I/61A9jyrpFXL.jpg",
-  "bullets": [
-   "MULTIFUNKTIONAL: Der Mepal Vita Basic Bento Lunchbowl, multifunktional und ideal für unterwegs. Nehmen Sie Salat…",
-   "4 FÄCHER: Diese Bentobox ist ideal für die Mitnahme von Mahlzeiten für unterwegs. Der Lunchbowl hat 2 herausnehmbare…",
-   "AUSLAUFSICHER: Die Mepal Vita Salatbox to-go ist auslaufsicher und lässt sich dank des einzigartigen Schraubdeckels…"
-  ],
-  "gefunden": "2026-12-18T16:21:41+00:00",
-  "geprueft": "2026-12-19T13:42:41+00:00",
-  "kategorie": "Küche, Haushalt & Wohnen",
-  "preis": 1049,
-  "rabatt": 0.30483764082173626,
-  "rang": 15997,
-  "referenz": 1509,
-  "titel": "Mepal - Basic Bento Schüssel Vita - 1,5 l - Vivid mauve"
  },
  "B0DRCFPMF9": {
   "asin": "B0DRCFPMF9",
@@ -4543,7 +4441,7 @@
    "Das Tee Geschenkset enthält 30 Bio-Teebeutel in 5 köstlichen Sorten: Zitrone, Ingwer & Manuka-Honig, Night Time…"
   ],
   "gefunden": "2026-12-18T17:39:16+00:00",
-  "geprueft": "2026-12-19T14:56:42+00:00",
+  "geprueft": "2026-12-19T16:59:43+00:00",
   "kategorie": "Lebensmittel & Getränke",
   "preis": 899,
   "rabatt": 0.10010010010010006,
@@ -4584,21 +4482,6 @@
   "rang": 1807,
   "referenz": 1720,
   "titel": "Amazon Essentials Unterhemd Herren Slim Fit Unterhemden mit Rundhalsausschnitt"
- },
- "B0F6TRP31C": {
-  "asin": "B0F6TRP31C",
-  "bild_url": "https://m.media-amazon.com/images/I/513rrCidqRL.jpg",
-  "bullets": [
-   "100 Prozent Cotton"
-  ],
-  "gefunden": "2026-12-18T16:21:41+00:00",
-  "geprueft": "2026-12-18T16:21:41+00:00",
-  "kategorie": "Fashion",
-  "preis": 4921,
-  "rabatt": 0.1000365764447696,
-  "rang": 10896,
-  "referenz": 5468,
-  "titel": "BOSS Westart 10234591 02"
  },
  "B0F7RT8L4J": {
   "asin": "B0F7RT8L4J",
@@ -4643,6 +4526,23 @@
   "referenz": 1029,
   "titel": "Clown in a Cornfield Blu-ray:"
  },
+ "B0F9YG4WDN": {
+  "asin": "B0F9YG4WDN",
+  "bild_url": "https://m.media-amazon.com/images/I/515+dxk6+rL.jpg",
+  "bullets": [
+   "SHAMPU: Es ist eine Flasche Zwiebelzwiebel, die mit diesem Babaria Zwiebelchampu Zwiebel eine dauerhafte Versorgung…",
+   "GERUCHSLOS UND OHNE MATILE: Im Gegensatz zu anderen Zwiebel-Shampoos wurde diese Formel ohne Duft entwickelt, wodurch…",
+   "Frei von Parabenen und für alle Haartypen geeignet: Frei von aggressiven Chemikalien wie Parabenen, ist dieses…"
+  ],
+  "gefunden": "2026-12-19T16:59:43+00:00",
+  "geprueft": "2026-12-19T16:59:43+00:00",
+  "kategorie": "Kosmetik",
+  "preis": 724,
+  "rabatt": 0.5682766845557543,
+  "rang": 14784,
+  "referenz": 1677,
+  "titel": "Champu Zwiebel Babaria 380 ml Antioxidans Shampoo | geruchlos"
+ },
  "B0FBFHGVH1": {
   "asin": "B0FBFHGVH1",
   "bild_url": "https://m.media-amazon.com/images/I/41HfXNh2+NL.jpg",
@@ -4659,6 +4559,21 @@
   "rang": 15662,
   "referenz": 6465,
   "titel": "Reebok Unisex Court Advance Sneaker, Chalk Simplegrey Gum, 40.5 EU"
+ },
+ "B0FBGG7PJK": {
+  "asin": "B0FBGG7PJK",
+  "bild_url": "https://m.media-amazon.com/images/I/71gupO9JxnL.jpg",
+  "bullets": [
+   "Object, Hose, Erwachsener, Weiter Beinschnitt, Elastisches Taille, Mittlere Taille, Detail"
+  ],
+  "gefunden": "2026-12-19T16:59:43+00:00",
+  "geprueft": "2026-12-19T16:59:43+00:00",
+  "kategorie": "Fashion",
+  "preis": 1849,
+  "rabatt": 0.5950503723171265,
+  "rang": 16374,
+  "referenz": 4566,
+  "titel": "Objlisa Wide Pant Noos"
  },
  "B0FBWYV6P3": {
   "asin": "B0FBWYV6P3",
@@ -4871,11 +4786,11 @@
    "⭐ Modernes Sternchen-Design: Das frische Design in Türkis mit niedlichen weißen Sternen ist ein toller Blickfang und…"
   ],
   "gefunden": "2026-12-19T08:46:34+00:00",
-  "geprueft": "2026-12-19T16:15:24+00:00",
+  "geprueft": "2026-12-19T16:59:43+00:00",
   "kategorie": "Baby",
   "preis": 799,
   "rabatt": 0.4251798561151079,
-  "rang": 12270,
+  "rang": 16239,
   "referenz": 1390,
   "titel": "Bayer Chic 2000 Puppenschlafsack | Puppenkleidung | Sternchen Türkis"
  },
@@ -5248,23 +5163,6 @@
   "referenz": 3379,
   "titel": "STANLEY 1913 Quencher H2.0 FlowState Trinkbecher 0.89L - Cranberry"
  },
- "B0GNMNZWV3": {
-  "asin": "B0GNMNZWV3",
-  "bild_url": "https://m.media-amazon.com/images/I/712rCFGXxXL.jpg",
-  "bullets": [
-   "ULTRALEICHT & SPORTLICH: Leichte Sneaker von ara, die Sie unbeschwert durch den Tag begleiten",
-   "WEICHES OBERMATERIAL & WEITE PASSFORM: Schmiegt sich angenehm an den Fuß an und bietet viel Platz",
-   "RUNDUM GEPOLSTERTER SCHAFT: Die weiche Polsterung sorgt für noch mehr Tragekomfort"
-  ],
-  "gefunden": "2026-12-18T16:21:41+00:00",
-  "geprueft": "2026-12-18T16:21:41+00:00",
-  "kategorie": "Fashion",
-  "preis": 6245,
-  "rabatt": 0.3751875937968985,
-  "rang": 18756,
-  "referenz": 9995,
-  "titel": "ARA Damen Sapporo Schwarz 38.5 EU Weit"
- },
  "B0GNSQ2SF1": {
   "asin": "B0GNSQ2SF1",
   "bild_url": "https://m.media-amazon.com/images/I/81S8e+I2akL.jpg",
@@ -5336,7 +5234,7 @@
    "Jetzt auch 13 mal die 13 im Kartenset - Die Frage stellt sich mehr denn je: Stopp oder noch eine?"
   ],
   "gefunden": "2026-12-19T08:06:35+00:00",
-  "geprueft": "2026-12-19T14:56:42+00:00",
+  "geprueft": "2026-12-19T16:59:43+00:00",
   "kategorie": "Spielzeug",
   "preis": 999,
   "rabatt": 0.3335557038025351,
@@ -5353,7 +5251,7 @@
    "Atemberaubende Grafik. Erlebe die unbändige Kraft von Wolverines Zorn auf PlayStation5-Konsolen."
   ],
   "gefunden": "2026-12-18T19:16:50+00:00",
-  "geprueft": "2026-12-19T14:14:17+00:00",
+  "geprueft": "2026-12-19T16:59:43+00:00",
   "kategorie": "Games",
   "preis": 2999,
   "rabatt": 0.14191702432045783,
