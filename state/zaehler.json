@@ -1,5 +1,5 @@
 {
- "cursor": 1804,
+ "cursor": 26,
  "datum": "2026-12-19",
  "knapp": {
   "B00162ZR2W": {
@@ -42,16 +42,6 @@
    "referenz": 1251,
    "titel": "Amazon Essentials Herren Slim Fit Stretch Cargohose Baumwollmischung"
   },
-  "B07P5PQJLY": {
-   "geprueft": "2026-12-19T05:40:21+00:00",
-   "grund": "Senkung schon 221 h alt",
-   "kategorie": "Fashion",
-   "preis": 900,
-   "rabatt": 0.5292887029288703,
-   "rang": 1015,
-   "referenz": 1912,
-   "titel": "Amazon Essentials Men's Full-Zip Fleece Mock Neck Sweatshirt Sweater"
-  },
   "B07WBY2SY5": {
    "geprueft": "2026-12-19T05:40:21+00:00",
    "grund": "Senkung schon 197 h alt",
@@ -61,6 +51,16 @@
    "rang": 14070,
    "referenz": 2410,
    "titel": "Amazon Essentials Damen Fleecepullover Langarm Half-Zip mit…"
+  },
+  "B08TVMDMGK": {
+   "geprueft": "2026-12-19T09:20:55+00:00",
+   "grund": "Senkung schon 274 h alt",
+   "kategorie": "Fashion",
+   "preis": 1159,
+   "rabatt": 0.5975694444444444,
+   "rang": 1785,
+   "referenz": 2880,
+   "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100%…"
   },
   "B096NQWRQ5": {
    "geprueft": "2026-12-19T05:40:21+00:00",
@@ -153,6 +153,6 @@
    "titel": "Undercover - Unter Feinden Blu-ray:"
   }
  },
- "produkte": 5799,
- "tokens": 6595
+ "produkte": 6339,
+ "tokens": 7295
 }
