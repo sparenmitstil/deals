@@ -1,5 +1,5 @@
 {
- "cursor": 708,
+ "cursor": 1747,
  "datum": "2026-12-20",
  "knapp": {
   "B00162ZR2W": {
@@ -123,7 +123,7 @@
    "titel": "Amazon Essentials Herren Classic-Fit-Businesshose mit Erweiterbarem…"
   },
   "B09RSQV6CT": {
-   "geprueft": "2026-12-20T14:21:49+00:00",
+   "geprueft": "2026-12-20T16:58:33+00:00",
    "grund": "unter 5 €",
    "kategorie": "Drogerie & Körperpflege",
    "preis": 245,
@@ -153,6 +153,6 @@
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   }
  },
- "produkte": 13577,
- "tokens": 15017
+ "produkte": 14745,
+ "tokens": 16197
 }
