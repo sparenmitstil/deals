@@ -1,5 +1,5 @@
 {
- "cursor": 490,
+ "cursor": 1559,
  "datum": "2026-12-20",
  "knapp": {
   "B00162ZR2W": {
@@ -41,16 +41,6 @@
    "rang": 943,
    "referenz": 1610,
    "titel": "Amazon Essentials Herren Langärmliges Freizeithemd aus Popeline"
-  },
-  "B07CJWMX3C": {
-   "geprueft": "2026-12-20T15:08:21+00:00",
-   "grund": "Senkung schon 263 h alt",
-   "kategorie": "Fashion",
-   "preis": 765,
-   "rabatt": 0.5631067961165048,
-   "rang": 1803,
-   "referenz": 1751,
-   "titel": "Amazon Essentials Damen Bikini-Slip aus Baumwolle und Spandex (in…"
   },
   "B07F2D1Q29": {
    "geprueft": "2026-12-20T15:08:21+00:00",
@@ -103,12 +93,12 @@
    "titel": "Amazon Essentials Herren Classic-Fit-Stretch Knitterarm Golfhose"
   },
   "B096YM9C8J": {
-   "geprueft": "2026-12-20T05:40:00+00:00",
-   "grund": "Senkung schon 203 h alt",
+   "geprueft": "2026-12-20T18:49:06+00:00",
+   "grund": "Senkung schon 216 h alt",
    "kategorie": "Fashion",
    "preis": 646,
    "rabatt": 0.718027062418158,
-   "rang": 6585,
+   "rang": 6331,
    "referenz": 2291,
    "titel": "Amazon Essentials Herren Classic-Fit-Stretch Knitterarm Golfhose"
   },
@@ -123,7 +113,7 @@
    "titel": "Amazon Essentials Herren Classic-Fit-Businesshose mit Erweiterbarem…"
   },
   "B09RSQV6CT": {
-   "geprueft": "2026-12-20T16:58:33+00:00",
+   "geprueft": "2026-12-20T18:49:06+00:00",
    "grund": "unter 5 €",
    "kategorie": "Drogerie & Körperpflege",
    "preis": 245,
@@ -151,8 +141,18 @@
    "rang": 3284,
    "referenz": 3130,
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
+  },
+  "B0GWMHDM64": {
+   "geprueft": "2026-12-20T18:49:06+00:00",
+   "grund": "Senkung schon 265 h alt",
+   "kategorie": "Fashion",
+   "preis": 4496,
+   "rabatt": 0.6478145072849757,
+   "rang": 3716,
+   "referenz": 12766,
+   "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 15833,
- "tokens": 17297
+ "produkte": 16921,
+ "tokens": 18395
 }
