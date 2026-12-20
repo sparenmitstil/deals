@@ -97,23 +97,6 @@
   "referenz": 1604,
   "titel": "Sweet charity FR Import:"
  },
- "B002D8P43A": {
-  "asin": "B002D8P43A",
-  "bild_url": "https://m.media-amazon.com/images/I/61B6fft6WGL.jpg",
-  "bullets": [
-   "Schaft aus Birnbaumholz",
-   "gefederter Metallclip",
-   "Metallkappe und -spitze matt verchromt"
-  ],
-  "gefunden": "2026-12-20T09:03:12+00:00",
-  "geprueft": "2026-12-20T18:49:06+00:00",
-  "kategorie": "Bürobedarf & Schreibwaren",
-  "preis": 2417,
-  "rabatt": 0.4245238095238095,
-  "rang": 12350,
-  "referenz": 4200,
-  "titel": "FABER-CASTELL - Drehbleistift e-motion Birnbaum Schwarz, 1,4 mm"
- },
  "B00352M8SW": {
   "asin": "B00352M8SW",
   "bild_url": "https://m.media-amazon.com/images/I/813t++NVs0L.jpg",
@@ -231,23 +214,6 @@
   "rang": 2055,
   "referenz": 6397,
   "titel": "CMP - Damenhosen, Schwarz, M"
- },
- "B004EIFCHK": {
-  "asin": "B004EIFCHK",
-  "bild_url": "https://m.media-amazon.com/images/I/51lM+8zr9ZL.jpg",
-  "bullets": [
-   "Anzahl Ethernet-Ports RJ-45-Schalt-Basis-: 16. Telefonbuch Mac: 8",
-   "Switching-Kapazität: 32 Gbit/s. Netzstandards: IEEE 802.1p, IEEE 802.3, IEEE 802.3 ab, IEEE 802.3, IEEE 802.3u, IEEE…",
-   "Verpackungsabmessungen (L x B x H): 133.0 x 215.0 x 42.0 mm"
-  ],
-  "gefunden": "2026-12-19T19:10:44+00:00",
-  "geprueft": "2026-12-20T05:03:46+00:00",
-  "kategorie": "Computer & Zubehör",
-  "preis": 2900,
-  "rabatt": 0.34992154225509975,
-  "rang": 8225,
-  "referenz": 4461,
-  "titel": "ZyXEL GS1100-16 Netzwerkschalter"
  },
  "B005TR3VQE": {
   "asin": "B005TR3VQE",
@@ -594,13 +560,30 @@
    "Verbinde die Schienen mit den Schienensträngen aus deinen vorhandenen Sets wie dem LEGO Personenzug (60197), um noch…"
   ],
   "gefunden": "2026-12-20T06:17:22+00:00",
-  "geprueft": "2026-12-20T17:53:27+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
   "kategorie": "Spielzeug",
   "preis": 1199,
   "rabatt": 0.16095171448565426,
   "rang": 86,
   "referenz": 1429,
   "titel": "LEGO City Schienen 60205"
+ },
+ "B078YMWXMH": {
+  "asin": "B078YMWXMH",
+  "bild_url": "https://m.media-amazon.com/images/I/61r6AnLRQ4L.jpg",
+  "bullets": [
+   "Organisiert: Lässt sich sicher an praktisch jedem Mikrofonständer befestigen und hält bis zu sieben dynamische…",
+   "Praktisch. Die halb-elliptische Form der Halterung ermöglicht es, die Mikrofone in einer versetzten Anordnung um den…",
+   "Schützt. Die leichte Aluminiumkonstruktion bietet die nötige Stabilität, um eine zuverlässige Halterung für Mikrofone…"
+  ],
+  "gefunden": "2026-12-20T19:41:16+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
+  "kategorie": "Musikinstrumente & DJ-Equipment",
+  "preis": 2239,
+  "rabatt": 0.3498838559814169,
+  "rang": 13117,
+  "referenz": 3444,
+  "titel": "On-Stage, Multi-Mikrofonhalter (Mikrofon-Organizer und Display für Handmikrofone"
  },
  "B0792FKCV8": {
   "asin": "B0792FKCV8",
@@ -793,11 +776,11 @@
    "Paramount Pictures Universal Pictures"
   ],
   "gefunden": "2026-12-20T12:15:23+00:00",
-  "geprueft": "2026-12-20T12:15:23+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 504,
   "rabatt": 0.34967741935483876,
-  "rang": 10517,
+  "rang": 15601,
   "referenz": 775,
   "titel": "Elmar Wepper - Majestic Collection"
  },
@@ -950,6 +933,23 @@
   "referenz": 811,
   "titel": "LYCANDER LMC378 Gaming-Maus, kabelgebunden"
  },
+ "B07W6YHV1Z": {
+  "asin": "B07W6YHV1Z",
+  "bild_url": "https://m.media-amazon.com/images/I/61zJk6mr0UL.jpg",
+  "bullets": [
+   "Dri-fit-technologie",
+   "Perfekte Atmungsaktivität",
+   "Standard Passform"
+  ],
+  "gefunden": "2026-12-20T19:41:16+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
+  "kategorie": "Fashion",
+  "preis": 918,
+  "rabatt": 0.4568047337278106,
+  "rang": 17985,
+  "referenz": 1690,
+  "titel": "Nike Herren M Nk Dry Park Vii Jsy Trikot, Tour Yellow/Black, S EU"
+ },
  "B07Y6V5T1C": {
   "asin": "B07Y6V5T1C",
   "bild_url": "https://m.media-amazon.com/images/I/51OdMSsRvlS.jpg",
@@ -993,11 +993,11 @@
    "Temperaturausgleichend und hautsympathisch durch 100 % atmungsaktive Baumwolle, Waschbar bis 60 Grad – Perfekte…"
   ],
   "gefunden": "2026-12-20T12:15:23+00:00",
-  "geprueft": "2026-12-20T12:15:23+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
   "kategorie": "Küche, Haushalt & Wohnen",
   "preis": 902,
   "rabatt": 0.41428571428571426,
-  "rang": 14685,
+  "rang": 14684,
   "referenz": 1540,
   "titel": "Setex - Feinbiber Bettlaken mit Gummizug kuschelig weich"
  },
@@ -1390,21 +1390,6 @@
   "referenz": 6499,
   "titel": "GLORIOUS GMMK 2 (65%) Mechanische Tastatur, Fox Weiß - ES QWERTY"
  },
- "B0997BXFSB": {
-  "asin": "B0997BXFSB",
-  "bild_url": "https://m.media-amazon.com/images/I/51NPaHB6r0L.jpg",
-  "bullets": [
-   "NBA 2K22 Amazon Steelbook - Xbox One:"
-  ],
-  "gefunden": "2026-12-19T19:10:44+00:00",
-  "geprueft": "2026-12-19T19:10:44+00:00",
-  "kategorie": "Games",
-  "preis": 1982,
-  "rabatt": 0.3501639344262295,
-  "rang": 10279,
-  "referenz": 3050,
-  "titel": "NBA 2K22 Amazon Steelbook - Xbox One:"
- },
  "B09DPSZH6G": {
   "asin": "B09DPSZH6G",
   "bild_url": "https://m.media-amazon.com/images/I/71UHbQMhuWL.jpg",
@@ -1597,23 +1582,6 @@
   "referenz": 2042,
   "titel": "DNF Duel (PS4)"
  },
- "B09YPJH3XX": {
-  "asin": "B09YPJH3XX",
-  "bild_url": "https://m.media-amazon.com/images/I/81n2Vq7QlyL.jpg",
-  "bullets": [
-   "Die Fortsetzung des weltweit erfolgreichen Horroraction Klassikers Darkman, produziert von DR. STRANGE 2-Regisseur Sam…",
-   "Mit DIE MUMIE-Star Arnold Vosloo in der Titelrolle und Larry Drake, der als Oberfiesling Durant zurückkehrt",
-   "Nach längerer Indizierung, endlich wieder frei erhältlich"
-  ],
-  "gefunden": "2026-12-19T19:10:44+00:00",
-  "geprueft": "2026-12-20T14:21:49+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 999,
-  "rabatt": 0.41200706297822254,
-  "rang": 7057,
-  "referenz": 1699,
-  "titel": "Darkman 2 - Durants Rückkehr"
- },
  "B0B2LN77RC": {
   "asin": "B0B2LN77RC",
   "bild_url": "https://m.media-amazon.com/images/I/61lLotaILfL.jpg",
@@ -1713,23 +1681,6 @@
   "rang": 1174,
   "referenz": 1050,
   "titel": "Star Trek: Lower Decks - Staffel 2 2 Blu-rays:"
- },
- "B0B6XNQHDV": {
-  "asin": "B0B6XNQHDV",
-  "bild_url": "https://m.media-amazon.com/images/I/71o+oua+GdL.jpg",
-  "bullets": [
-   "Martial Arts",
-   "Kung Fu",
-   "Jackie Chan"
-  ],
-  "gefunden": "2026-12-19T19:10:44+00:00",
-  "geprueft": "2026-12-20T14:21:49+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 1619,
-  "rabatt": 0.34691407825736187,
-  "rang": 2483,
-  "referenz": 2479,
-  "titel": "Der Todesschrei des gelben Panthers aka KUNG FU: The Head Crusher"
  },
  "B0B7NR3FB7": {
   "asin": "B0B7NR3FB7",
@@ -1880,7 +1831,7 @@
   "bild_url": "https://m.media-amazon.com/images/I/81nYgBmOXlL.jpg",
   "bullets": [],
   "gefunden": "2026-12-20T14:21:49+00:00",
-  "geprueft": "2026-12-20T18:49:06+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
   "kategorie": "Elektronik & Foto",
   "preis": 1947,
   "rabatt": 0.4181111775254035,
@@ -2095,11 +2046,11 @@
    "Hochwertig: KabelDirekt-HDMI-Kabel werden in Deutschland entwickelt und strengen Funktionstests unterzogen. Das…"
   ],
   "gefunden": "2026-12-19T20:37:42+00:00",
-  "geprueft": "2026-12-20T12:15:23+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
   "kategorie": "Elektronik & Foto",
   "preis": 670,
   "rabatt": 0.28188638799571275,
-  "rang": 7835,
+  "rang": 7193,
   "referenz": 933,
   "titel": "KabelDirekt – 4K HDMI-Kabel – 12,5m – Nylon, Metall – für PS5"
  },
@@ -2230,19 +2181,6 @@
   "rang": 3229,
   "referenz": 2999,
   "titel": "Lenovo Tab Pen Plus"
- },
- "B0CDP135PM": {
-  "asin": "B0CDP135PM",
-  "bild_url": "https://m.media-amazon.com/images/I/61ZqnTbTQsL.jpg",
-  "bullets": [],
-  "gefunden": "2026-12-19T19:10:44+00:00",
-  "geprueft": "2026-12-19T19:10:44+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 884,
-  "rabatt": 0.35,
-  "rang": 22500,
-  "referenz": 1360,
-  "titel": "Tough and Deadly - Cover B"
  },
  "B0CG7NBW23": {
   "asin": "B0CG7NBW23",
@@ -2590,11 +2528,11 @@
    "Moderne Tom Tailor Jeans mit zeitlosem Design & bequemen Schnitt - ideal für den Alltag oder ins Büro."
   ],
   "gefunden": "2026-12-20T12:15:23+00:00",
-  "geprueft": "2026-12-20T12:15:23+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
   "kategorie": "Fashion",
   "preis": 2560,
   "rabatt": 0.4603709949409781,
-  "rang": 10797,
+  "rang": 10800,
   "referenz": 4744,
   "titel": "Tom Tailor Herren Marvin Straight Jeans,10157 - Blue Rinse Denim, 29/30"
  },
@@ -2649,6 +2587,23 @@
   "referenz": 1299,
   "titel": "Cableguys Minis Tails Handy Ständer & Ohrhörerhalter"
  },
+ "B0CT8SFMSZ": {
+  "asin": "B0CT8SFMSZ",
+  "bild_url": "https://m.media-amazon.com/images/I/71r5zs+LzzL.jpg",
+  "bullets": [
+   "Professionelle Klangqualität: Das drahtlose SYNCO mikrofon handy gewährleistet eine hervorragende Audioqualität mit…",
+   "Klare Aufnahmen in einer Reichweite von 150m: Das SYNCO Ansteckmikrofon mit Syncoder 3.0 und intelligentem DSP-Chip…",
+   "Plug-Play, einfach zu bedienen: Stecken Sie den Empfänger in Ihr Gerät, dann drücken Sie die Taste des Senders für 3…"
+  ],
+  "gefunden": "2026-12-20T19:41:16+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
+  "kategorie": "Elektronik & Foto",
+  "preis": 2020,
+  "rabatt": 0.3500643500643501,
+  "rang": 9116,
+  "referenz": 3108,
+  "titel": "SYNCO Lavalier Mikrofon Wireless für iPhone"
+ },
  "B0CV4779J4": {
   "asin": "B0CV4779J4",
   "bild_url": "https://m.media-amazon.com/images/I/81KGJhnINOL.jpg",
@@ -2692,11 +2647,11 @@
    "Packungsinhalt: 1100ml Düsenreiniger Druckkopf Reinigungsflüssigkeit , 1 Silikon Düsenreiniger Schlauch, 1 5 ml…"
   ],
   "gefunden": "2026-12-20T12:15:23+00:00",
-  "geprueft": "2026-12-20T12:15:23+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
   "kategorie": "Computer & Zubehör",
   "preis": 520,
   "rabatt": 0.35,
-  "rang": 16549,
+  "rang": 16542,
   "referenz": 800,
   "titel": "HALLOLUX Druckkopfreiniger 100ML Düsenreiniger Druckkopf Reinigungsflüssigkeit mit…"
  },
@@ -2722,7 +2677,7 @@
    "FLACHER, SYMMETRISCHER UND REVERSIBLER SAUGER. Dies ist die von Kinderzahnärzten am meisten empfohlene Form. Sie…"
   ],
   "gefunden": "2026-12-20T07:25:59+00:00",
-  "geprueft": "2026-12-20T18:49:06+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
   "kategorie": "Baby",
   "preis": 1295,
   "rabatt": 0.42032229185317815,
@@ -2769,7 +2724,7 @@
    "Hauptmaterial: 100% Baumwolle / Rib Einsatz: 95% Baumwolle / 5% Elasthan"
   ],
   "gefunden": "2026-12-20T13:20:05+00:00",
-  "geprueft": "2026-12-20T13:20:05+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
   "kategorie": "Fashion",
   "preis": 1099,
   "rabatt": 0.3891050583657587,
@@ -2786,11 +2741,11 @@
    "Durch das Infinity Air Design entsteht ein grenzenloses TV-Erlebnis mit einem ansprechenden, minimalistischen Design"
   ],
   "gefunden": "2026-12-20T12:15:23+00:00",
-  "geprueft": "2026-12-20T12:15:23+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
   "kategorie": "Elektronik & Foto",
   "preis": 124366,
   "rabatt": 0.3499989546965484,
-  "rang": 17693,
+  "rang": 17694,
   "referenz": 191332,
   "titel": "Samsung Neo QLED 8K QN900D Fernseher 65 Zoll"
  },
@@ -2931,7 +2886,7 @@
    "VOLLER GESCHMACK: In jeder Geschmacksrichtung sind passend ausgewählte Stückchen enthalten, die zusammen mit dem…"
   ],
   "gefunden": "2026-12-20T13:20:05+00:00",
-  "geprueft": "2026-12-20T17:53:27+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
   "kategorie": "Lebensmittel & Getränke",
   "preis": 899,
   "rabatt": 0.14299332697807432,
@@ -3082,6 +3037,23 @@
   "referenz": 1500,
   "titel": "New Era NFL New York Jets T-Shirt Herren & Damen Weiß Gr. XS"
  },
+ "B0D8TNYBSW": {
+  "asin": "B0D8TNYBSW",
+  "bild_url": "https://m.media-amazon.com/images/I/6104VpCM55L.jpg",
+  "bullets": [
+   "PULLOVER MIT OFFIZIELLER LIZENZ: Als echtes NFL Sweatshirt überzeugt der Hoodie Damen und Herren durch den…",
+   "AUTHENTISCHER LOOK: Dieser Kapuzenpullover im ikonischen Cincinnati Bengals Design bietet dir die Mischung aus…",
+   "FLEECE PULLOVER MIT TOP KOMFORT: Das extra weiche Baumwoll-Polyester-Fleece mit einer Grammatur von 280g/m² macht den…"
+  ],
+  "gefunden": "2026-12-20T19:41:16+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
+  "kategorie": "Fashion",
+  "preis": 2400,
+  "rabatt": 0.2822966507177034,
+  "rang": 8646,
+  "referenz": 3344,
+  "titel": "New Era NFL Cincinnati Bengals Hoodie Herren & Damen Schwarz Gr. XXL"
+ },
  "B0D9J18LS6": {
   "asin": "B0D9J18LS6",
   "bild_url": "https://m.media-amazon.com/images/I/71UC2+a2taL.jpg",
@@ -3214,7 +3186,7 @@
    "Werde zur Zombieschlächter-Ikone - Dir stehen sechs Charaktere zur Auswahl, jeder mit eigener Persönlichkeit und…"
   ],
   "gefunden": "2026-12-19T20:37:42+00:00",
-  "geprueft": "2026-12-20T12:15:23+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
   "kategorie": "Games",
   "preis": 1167,
   "rabatt": 0.3502227171492205,
@@ -3299,6 +3271,23 @@
   "referenz": 1519,
   "titel": "Karate Tiger 3 - Blood Brothers - Limited Clear Edition Blu-ray:"
  },
+ "B0DK5GP8HT": {
+  "asin": "B0DK5GP8HT",
+  "bild_url": "https://m.media-amazon.com/images/I/510oVzdBHiL.jpg",
+  "bullets": [
+   "Knopfverschluss",
+   "5-Pocket-Design",
+   "Bietet Tragekomfort"
+  ],
+  "gefunden": "2026-12-20T19:41:16+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
+  "kategorie": "Fashion",
+  "preis": 7000,
+  "rabatt": 0.4998213647731332,
+  "rang": 11646,
+  "referenz": 13995,
+  "titel": "G-STAR Herren Dakota Regular Straight Jeans"
+ },
  "B0DK5SQ87G": {
   "asin": "B0DK5SQ87G",
   "bild_url": "https://m.media-amazon.com/images/I/71m+s4xKuUL.jpg",
@@ -3381,23 +3370,6 @@
   "rang": 3844,
   "referenz": 1146,
   "titel": "Straße der Lust"
- },
- "B0DP71LZ9J": {
-  "asin": "B0DP71LZ9J",
-  "bild_url": "https://m.media-amazon.com/images/I/71hGiX46B4L.jpg",
-  "bullets": [
-   "Elegantes Erscheinungsbild: Das im Lederlook gefertigte Case akzentuiert das schlanke Design des Galaxy Smartphone und…",
-   "Pragmatisch: Das Kindsuit Case sieht nicht nur elegant und hochwertig aus, sondern bietet auch Schutz vor Kratzern und…",
-   "Maßgeschneidertes Zubehör: Original Samsung Cover sind passgenau auf Samsung Smartphones und ihre Einsatzzwecke…"
-  ],
-  "gefunden": "2026-12-19T19:10:44+00:00",
-  "geprueft": "2026-12-20T14:21:49+00:00",
-  "kategorie": "Elektronik & Foto",
-  "preis": 650,
-  "rabatt": 0.27937915742793795,
-  "rang": 14803,
-  "referenz": 902,
-  "titel": "Samsung Kindsuit Case EF-VS936 für das Galaxy S25+"
  },
  "B0DQQYPTDM": {
   "asin": "B0DQQYPTDM",
@@ -3595,11 +3567,11 @@
    "DETAILS: Ausgestattet mit weich gepolstertem Haken-und-Ösen-Verschluss und komfortabel verstellbaren Trägern. Die…"
   ],
   "gefunden": "2026-12-20T06:17:22+00:00",
-  "geprueft": "2026-12-20T14:21:49+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
   "kategorie": "Fashion",
   "preis": 1420,
   "rabatt": 0.48344852673699523,
-  "rang": 9184,
+  "rang": 11992,
   "referenz": 2749,
   "titel": "Amazon Essentials Damen Scoop-Bralette aus Baumwolljersey, 2er-Pack, Schwarz/Weiß, S"
  },
@@ -3686,23 +3658,6 @@
   "referenz": 1625,
   "titel": "GREEN INFERNO - Scanavo Edition - Uncut Blu-ray:"
  },
- "B0F13ZWPSC": {
-  "asin": "B0F13ZWPSC",
-  "bild_url": "https://m.media-amazon.com/images/I/51sWB8Cb+RL.jpg",
-  "bullets": [
-   "18 Monate (01. Juli 2025 – 31. Dezember 2026) als Wochenkalender (A5) mit Hardcover-Einband in deutscher Ausführung.",
-   "Die horizontale Ausrichtung der Wochentage sorgt für maximal große Tagesfelder: viel Raum und Übersicht für eine gute…",
-   "Mit 3-Jahresübersicht (2025, 2026, 2027), Planungsübersicht (Juli 2025 – Dezember 2027), einigen heraustrennbaren…"
-  ],
-  "gefunden": "2026-12-19T19:10:44+00:00",
-  "geprueft": "2026-12-19T19:10:44+00:00",
-  "kategorie": "Bürobedarf & Schreibwaren",
-  "preis": 1004,
-  "rabatt": 0.3501618122977346,
-  "rang": 14433,
-  "referenz": 1545,
-  "titel": "LEUCHTTURM1917 372627 Wochenkalender Medium (A5) 2026"
- },
  "B0F142QV6S": {
   "asin": "B0F142QV6S",
   "bild_url": "https://m.media-amazon.com/images/I/51VyuNilZsL.jpg",
@@ -3737,23 +3692,6 @@
   "referenz": 946,
   "titel": "fischer Bilderkralle, Bilderhaken in weiß"
  },
- "B0F2G7QCLT": {
-  "asin": "B0F2G7QCLT",
-  "bild_url": "https://m.media-amazon.com/images/I/61CjRfpgzTL.jpg",
-  "bullets": [
-   "Reguläre Passform",
-   "Schnürsenkel",
-   "Obermaterial aus Synthetik und Textil-Mesh"
-  ],
-  "gefunden": "2026-12-19T19:10:44+00:00",
-  "geprueft": "2026-12-19T19:10:44+00:00",
-  "kategorie": "Fashion",
-  "preis": 3790,
-  "rabatt": 0.41692307692307695,
-  "rang": 8530,
-  "referenz": 6500,
-  "titel": "adidas Herren Duramo Sl 2 Running Shoes, Solar Yellow/Powder Plum/Aurora Plum, 37 1/3 EU"
- },
  "B0F2WRJ5GT": {
   "asin": "B0F2WRJ5GT",
   "bild_url": "https://m.media-amazon.com/images/I/71XmyrEltrL.jpg",
@@ -3770,23 +3708,6 @@
   "rang": 491,
   "referenz": 3990,
   "titel": "TOM TAILOR Herren Jeans"
- },
- "B0F3B91BM5": {
-  "asin": "B0F3B91BM5",
-  "bild_url": "https://m.media-amazon.com/images/I/515yrKlsBKL.jpg",
-  "bullets": [
-   "Die volle Power der koreanischen Skincare von Erborian in einem Multi-Talent-Serum! Das Versprechen: Nach nur einer…",
-   "17 Super-Inhaltsstoffe, darunter Koreanischer Ginseng, Centella und Yuzu, die gemeinsam in Synergie wirken, um 7…",
-   "10% PHA: Unterstützt die Zell-Erneuerung, entfernt abgestorbene Hautzellen und sorgt für eine glatte, verbesserte…"
-  ],
-  "gefunden": "2026-12-19T19:10:44+00:00",
-  "geprueft": "2026-12-20T14:21:49+00:00",
-  "kategorie": "Kosmetik",
-  "preis": 1169,
-  "rabatt": 0.2770562770562771,
-  "rang": 11557,
-  "referenz": 1617,
-  "titel": "Erborian Skin Therapy Light Gesichtsserum Hyaluron PHA, Nachtserum, 10 ml"
  },
  "B0F3JL6X8D": {
   "asin": "B0F3JL6X8D",
@@ -3805,23 +3726,6 @@
   "referenz": 1318,
   "titel": "adidas Unisex Kinder Entrada 26 Training Kids Sweatshirt"
  },
- "B0F43S2TR3": {
-  "asin": "B0F43S2TR3",
-  "bild_url": "https://m.media-amazon.com/images/I/71AcESsFZIL.jpg",
-  "bullets": [
-   "Entdecke die Pukka Lieblingstee-Geschenkdose, ein stilvoll gestaltetes Tee Set unserer beliebtesten Bio-Teemischungen…",
-   "Perfekt als Geschenk zu jedem Anlass: Ob zum Geburtstag, Weihnachten, Muttertag, Valentinstag oder einfach als…",
-   "Das Tee Geschenkset enthält 30 Bio-Teebeutel in 5 köstlichen Sorten: Zitrone, Ingwer & Manuka-Honig, Night Time…"
-  ],
-  "gefunden": "2026-12-19T19:10:44+00:00",
-  "geprueft": "2026-12-20T17:53:27+00:00",
-  "kategorie": "Lebensmittel & Getränke",
-  "preis": 899,
-  "rabatt": 0.10010010010010006,
-  "rang": 21,
-  "referenz": 999,
-  "titel": "Pukka Bio Tee Geschenkset Schlaf & Entspannung 30 Beutel"
- },
  "B0F43W6J7F": {
   "asin": "B0F43W6J7F",
   "bild_url": "https://m.media-amazon.com/images/I/91ew3MMU0aL.jpg",
@@ -3836,6 +3740,23 @@
   "rang": 19434,
   "referenz": 3456,
   "titel": "JACK & JONES Jjesoho Sweat Crew Neck Noos"
+ },
+ "B0F633KC1D": {
+  "asin": "B0F633KC1D",
+  "bild_url": "https://m.media-amazon.com/images/I/41BvK1PsL9L.jpg",
+  "bullets": [
+   "Breite: Regulär",
+   "Zehentyp: Abgerundet",
+   "Verschluss: Schnürsenkel"
+  ],
+  "gefunden": "2026-12-20T19:41:16+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
+  "kategorie": "Fashion",
+  "preis": 2695,
+  "rabatt": 0.40044493882091214,
+  "rang": 10223,
+  "referenz": 4495,
+  "titel": "PUMA Unisex Shuffle Downtown Sneaker, White-White-New Navy, 40 EU"
  },
  "B0F6CTZHTP": {
   "asin": "B0F6CTZHTP",
@@ -3989,6 +3910,23 @@
   "rang": 10,
   "referenz": 4599,
   "titel": "Amazon Echo Dot Kids (5. Gen.), Sternenstaub"
+ },
+ "B0FFHCLY2Y": {
+  "asin": "B0FFHCLY2Y",
+  "bild_url": "https://m.media-amazon.com/images/I/71NiBPvtyML.jpg",
+  "bullets": [
+   "Aus strapazierfähigem Textil",
+   "Atmungsaktives Baumwollfutter",
+   "Lässt sich mittels Klettriemen weit öffnen"
+  ],
+  "gefunden": "2026-12-20T19:41:16+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
+  "kategorie": "Fashion",
+  "preis": 1698,
+  "rabatt": 0.2992158481221626,
+  "rang": 17433,
+  "referenz": 2423,
+  "titel": "Superfit Jungen BILL TÜRKIS 8400"
  },
  "B0FFTSB7SY": {
   "asin": "B0FFTSB7SY",
@@ -4182,11 +4120,11 @@
    "SHIRT"
   ],
   "gefunden": "2026-12-20T12:15:23+00:00",
-  "geprueft": "2026-12-20T12:15:23+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
   "kategorie": "Fashion",
   "preis": 5400,
   "rabatt": 0.45999999999999996,
-  "rang": 17514,
+  "rang": 17511,
   "referenz": 10000,
   "titel": "REG Classic POPLIN Shirt"
  },
@@ -4340,6 +4278,23 @@
   "rang": 3690,
   "referenz": 2836,
   "titel": "Ribcage Straight Ankle She Is Ready"
+ },
+ "B0G35BDN53": {
+  "asin": "B0G35BDN53",
+  "bild_url": "https://m.media-amazon.com/images/I/61xOj6mq5VL.jpg",
+  "bullets": [
+   "LEVI'S KLASSISCHES DESIGN: Für die Tage, an denen Skinny-Jeans nicht reichen",
+   "BUNDHÖHE: Mit hohe Bundhöhe",
+   "Abgeschlossen mit einem flared leg"
+  ],
+  "gefunden": "2026-12-20T19:41:16+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
+  "kategorie": "Fashion",
+  "preis": 2993,
+  "rabatt": 0.17684268426842686,
+  "rang": 8307,
+  "referenz": 3636,
+  "titel": "726 Hr Flare True Blue Light"
  },
  "B0G35HSWHQ": {
   "asin": "B0G35HSWHQ",
@@ -4585,7 +4540,7 @@
    "HUNDERTE LIZENZIERTE FAHRZEUGE – Sammle legendäre Autos aus verschiedenen Epochen und Fahrzeugklassen – von…"
   ],
   "gefunden": "2026-12-20T10:57:18+00:00",
-  "geprueft": "2026-12-20T16:58:33+00:00",
+  "geprueft": "2026-12-20T19:41:16+00:00",
   "kategorie": "Games",
   "preis": 2999,
   "rabatt": 0.25006251562890724,
