@@ -1,5 +1,5 @@
 {
- "cursor": 302,
+ "cursor": 1351,
  "datum": "2026-12-20",
  "knapp": {
   "B00162ZR2W": {
@@ -113,7 +113,7 @@
    "titel": "Amazon Essentials Herren Classic-Fit-Businesshose mit Erweiterbarem…"
   },
   "B09RSQV6CT": {
-   "geprueft": "2026-12-20T11:36:35+00:00",
+   "geprueft": "2026-12-20T14:21:49+00:00",
    "grund": "unter 5 €",
    "kategorie": "Drogerie & Körperpflege",
    "preis": 245,
@@ -153,6 +153,6 @@
    "titel": "BANDAI Dragon Ball Super Machiboke Gashapon Blind Pack Zufallsfigur"
   }
  },
- "produkte": 10491,
- "tokens": 11895
+ "produkte": 11661,
+ "tokens": 13079
 }
