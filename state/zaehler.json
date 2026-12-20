@@ -1,5 +1,5 @@
 {
- "cursor": 414,
+ "cursor": 961,
  "datum": "2026-12-20",
  "knapp": {
   "B00162ZR2W": {
@@ -112,6 +112,16 @@
    "referenz": 4655,
    "titel": "Amazon Essentials Herren Classic-Fit-Businesshose mit Erweiterbarem…"
   },
+  "B09RSQV6CT": {
+   "geprueft": "2026-12-20T09:39:13+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 245,
+   "rabatt": 0.6925972396486826,
+   "rang": 32,
+   "referenz": 797,
+   "titel": "Odol-med3 Zahnpasta White and Shine"
+  },
   "B0BNC3V8DG": {
    "geprueft": "2026-12-20T05:40:00+00:00",
    "grund": "Senkung schon 196 h alt",
@@ -132,16 +142,6 @@
    "referenz": 3130,
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   },
-  "B0G2MS6GJX": {
-   "geprueft": "2026-12-20T05:40:00+00:00",
-   "grund": "Senkung schon 227 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 535,
-   "rabatt": 0.5496632996632997,
-   "rang": 17820,
-   "referenz": 1188,
-   "titel": "Undercover - Unter Feinden Blu-ray:"
-  },
   "B0HLZVB4HB": {
    "geprueft": "2026-12-20T05:40:00+00:00",
    "grund": "Senkung schon 226 h alt",
@@ -153,6 +153,6 @@
    "titel": "BANDAI Dragon Ball Super Machiboke Gashapon Blind Pack Zufallsfigur"
   }
  },
- "produkte": 5779,
- "tokens": 6873
+ "produkte": 6341,
+ "tokens": 7597
 }
