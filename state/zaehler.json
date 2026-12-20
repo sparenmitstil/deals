@@ -1,5 +1,5 @@
 {
- "cursor": 2125,
+ "cursor": 708,
  "datum": "2026-12-20",
  "knapp": {
   "B00162ZR2W": {
@@ -73,12 +73,12 @@
    "titel": "Amazon Essentials Herren Chinohose, Komfortabler"
   },
   "B08TVMDMGK": {
-   "geprueft": "2026-12-20T06:17:22+00:00",
-   "grund": "Senkung schon 295 h alt",
+   "geprueft": "2026-12-20T15:59:53+00:00",
+   "grund": "Senkung schon 305 h alt",
    "kategorie": "Fashion",
    "preis": 1159,
    "rabatt": 0.5975694444444444,
-   "rang": 1996,
+   "rang": 2426,
    "referenz": 2880,
    "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100%…"
   },
@@ -143,16 +143,16 @@
    "titel": "Amazon Essentials Damen Zugeschnittene Stretchstiefelette mit Absatz"
   },
   "B0DL43RL1N": {
-   "geprueft": "2026-12-20T06:17:22+00:00",
-   "grund": "Senkung schon 240 h alt",
+   "geprueft": "2026-12-20T15:59:53+00:00",
+   "grund": "Senkung schon 249 h alt",
    "kategorie": "Elektro-Großgeräte",
    "preis": 1326,
    "rabatt": 0.5763578274760384,
-   "rang": 9724,
+   "rang": 3284,
    "referenz": 3130,
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   }
  },
- "produkte": 12567,
- "tokens": 13995
+ "produkte": 13577,
+ "tokens": 15017
 }
