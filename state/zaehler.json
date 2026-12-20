@@ -1,5 +1,5 @@
 {
- "cursor": 261,
+ "cursor": 759,
  "datum": "2026-12-20",
  "knapp": {
   "B00162ZR2W": {
@@ -113,7 +113,7 @@
    "titel": "Amazon Essentials Herren Classic-Fit-Businesshose mit Erweiterbarem…"
   },
   "B09RSQV6CT": {
-   "geprueft": "2026-12-20T18:49:06+00:00",
+   "geprueft": "2026-12-20T20:21:35+00:00",
    "grund": "unter 5 €",
    "kategorie": "Drogerie & Körperpflege",
    "preis": 245,
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 17951,
- "tokens": 19434
+ "produkte": 18487,
+ "tokens": 19976
 }
