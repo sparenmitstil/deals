@@ -1,5 +1,5 @@
 {
- "cursor": 1977,
+ "cursor": 117,
  "datum": "2026-12-20",
  "knapp": {
   "B00162ZR2W": {
@@ -21,6 +21,16 @@
    "rang": 11519,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
+  },
+  "B011B5I2RU": {
+   "geprueft": "2026-12-20T06:17:22+00:00",
+   "grund": "Senkung schon 192 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 2970,
+   "rabatt": 0.5423728813559322,
+   "rang": 9554,
+   "referenz": 6490,
+   "titel": "Stagg 3 Professionelles dynamisches Mikrofon"
   },
   "B0775ZLVVD": {
    "geprueft": "2026-12-20T05:40:00+00:00",
@@ -62,25 +72,15 @@
    "referenz": 1699,
    "titel": "Amazon Essentials Herren Chinohose, Komfortabler"
   },
-  "B07P5PQJLY": {
-   "geprueft": "2026-12-20T05:40:00+00:00",
-   "grund": "Senkung schon 245 h alt",
-   "kategorie": "Fashion",
-   "preis": 900,
-   "rabatt": 0.5292887029288703,
-   "rang": 909,
-   "referenz": 1912,
-   "titel": "Amazon Essentials Men's Full-Zip Fleece Mock Neck Sweatshirt Sweater"
-  },
-  "B085CD6RKK": {
-   "geprueft": "2026-12-20T05:03:46+00:00",
+  "B08TVMDMGK": {
+   "geprueft": "2026-12-20T06:17:22+00:00",
    "grund": "Senkung schon 295 h alt",
-   "kategorie": "Haustier",
-   "preis": 950,
-   "rabatt": 0.5247623811905953,
-   "rang": 3263,
-   "referenz": 1999,
-   "titel": "HUNTER London Comfort Hundegeschirr"
+   "kategorie": "Fashion",
+   "preis": 1159,
+   "rabatt": 0.5975694444444444,
+   "rang": 1996,
+   "referenz": 2880,
+   "titel": "Amazon Essentials Herren Pullover mit Viertelreißverschluss aus 100%…"
   },
   "B096NQWRQ5": {
    "geprueft": "2026-12-20T05:40:00+00:00",
@@ -112,16 +112,6 @@
    "referenz": 4655,
    "titel": "Amazon Essentials Herren Classic-Fit-Businesshose mit Erweiterbarem…"
   },
-  "B09TPKHSWQ": {
-   "geprueft": "2026-12-20T04:08:22+00:00",
-   "grund": "Senkung schon 198 h alt",
-   "kategorie": "Fashion",
-   "preis": 708,
-   "rabatt": 0.5014084507042254,
-   "rang": 8862,
-   "referenz": 1420,
-   "titel": "Amazon Essentials Herren Kurzärmeliges T-Shirt mit…"
-  },
   "B0BNC3V8DG": {
    "geprueft": "2026-12-20T05:40:00+00:00",
    "grund": "Senkung schon 196 h alt",
@@ -131,6 +121,16 @@
    "rang": 13704,
    "referenz": 3680,
    "titel": "Amazon Essentials Damen Zugeschnittene Stretchstiefelette mit Absatz"
+  },
+  "B0DL43RL1N": {
+   "geprueft": "2026-12-20T06:17:22+00:00",
+   "grund": "Senkung schon 240 h alt",
+   "kategorie": "Elektro-Großgeräte",
+   "preis": 1326,
+   "rabatt": 0.5763578274760384,
+   "rang": 9724,
+   "referenz": 3130,
+   "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   },
   "B0G2MS6GJX": {
    "geprueft": "2026-12-20T05:40:00+00:00",
@@ -153,6 +153,6 @@
    "titel": "BANDAI Dragon Ball Super Machiboke Gashapon Blind Pack Zufallsfigur"
   }
  },
- "produkte": 2550,
- "tokens": 3015
+ "produkte": 3135,
+ "tokens": 3755
 }
