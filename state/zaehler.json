@@ -1,36 +1,76 @@
 {
- "cursor": 1562,
+ "cursor": 1977,
  "datum": "2026-12-20",
  "knapp": {
-  "B01MRZBFMN": {
-   "geprueft": "2026-12-20T05:03:46+00:00",
-   "grund": "Senkung schon 266 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 671,
-   "rabatt": 0.46061093247588425,
-   "rang": 5252,
-   "referenz": 1244,
-   "titel": "Gegen die Wand"
+  "B00162ZR2W": {
+   "geprueft": "2026-12-20T05:40:00+00:00",
+   "grund": "Senkung schon 337 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 765,
+   "rabatt": 0.6522727272727273,
+   "rang": 7097,
+   "referenz": 2200,
+   "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
-  "B01N6O5OK7": {
-   "geprueft": "2026-12-20T05:03:46+00:00",
-   "grund": "Senkung schon 230 h alt",
-   "kategorie": "Kosmetik",
-   "preis": 1155,
-   "rabatt": 0.4627906976744186,
-   "rang": 890,
-   "referenz": 2150,
-   "titel": "Elizabeth Arden White Tea Eau de Toilette für Damen 50 ml"
+  "B005T3TAA4": {
+   "geprueft": "2026-12-20T05:40:00+00:00",
+   "grund": "Senkung schon 183 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 794,
+   "rabatt": 0.6912908242612752,
+   "rang": 11519,
+   "referenz": 2572,
+   "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
-  "B07QJKYX8G": {
-   "geprueft": "2026-12-20T04:08:22+00:00",
-   "grund": "Senkung schon 222 h alt",
+  "B0775ZLVVD": {
+   "geprueft": "2026-12-20T05:40:00+00:00",
+   "grund": "Senkung schon 223 h alt",
    "kategorie": "Fashion",
-   "preis": 942,
-   "rabatt": 0.45674740484429066,
-   "rang": 1120,
-   "referenz": 1734,
-   "titel": "Amazon Essentials Damen Leichte V-Ausschnitt Baumwollmisch-Strickjacke"
+   "preis": 530,
+   "rabatt": 0.670807453416149,
+   "rang": 1191,
+   "referenz": 1610,
+   "titel": "Amazon Essentials Herren Langärmliges Freizeithemd aus Popeline"
+  },
+  "B07CJWMX3C": {
+   "geprueft": "2026-12-20T05:40:00+00:00",
+   "grund": "Senkung schon 254 h alt",
+   "kategorie": "Fashion",
+   "preis": 765,
+   "rabatt": 0.5631067961165048,
+   "rang": 1297,
+   "referenz": 1751,
+   "titel": "Amazon Essentials Damen Bikini-Slip aus Baumwolle und Spandex (in…"
+  },
+  "B07F2D1Q29": {
+   "geprueft": "2026-12-20T05:40:00+00:00",
+   "grund": "Senkung schon 213 h alt",
+   "kategorie": "Fashion",
+   "preis": 501,
+   "rabatt": 0.5995203836930456,
+   "rang": 12053,
+   "referenz": 1251,
+   "titel": "Amazon Essentials Herren Slim Fit Stretch Cargohose Baumwollmischung"
+  },
+  "B07JLV8DSL": {
+   "geprueft": "2026-12-20T05:40:00+00:00",
+   "grund": "Senkung schon 182 h alt",
+   "kategorie": "Fashion",
+   "preis": 500,
+   "rabatt": 0.7057092407298411,
+   "rang": 1660,
+   "referenz": 1699,
+   "titel": "Amazon Essentials Herren Chinohose, Komfortabler"
+  },
+  "B07P5PQJLY": {
+   "geprueft": "2026-12-20T05:40:00+00:00",
+   "grund": "Senkung schon 245 h alt",
+   "kategorie": "Fashion",
+   "preis": 900,
+   "rabatt": 0.5292887029288703,
+   "rang": 909,
+   "referenz": 1912,
+   "titel": "Amazon Essentials Men's Full-Zip Fleece Mock Neck Sweatshirt Sweater"
   },
   "B085CD6RKK": {
    "geprueft": "2026-12-20T05:03:46+00:00",
@@ -42,35 +82,35 @@
    "referenz": 1999,
    "titel": "HUNTER London Comfort Hundegeschirr"
   },
-  "B08WK9NPP9": {
-   "geprueft": "2026-12-20T04:08:22+00:00",
-   "grund": "Senkung schon 181 h alt",
+  "B096NQWRQ5": {
+   "geprueft": "2026-12-20T05:40:00+00:00",
+   "grund": "Senkung schon 231 h alt",
    "kategorie": "Fashion",
-   "preis": 800,
-   "rabatt": 0.4736842105263158,
-   "rang": 7637,
-   "referenz": 1520,
-   "titel": "Amazon Essentials Kleinkind Jungen Flanell Button Down Shirt Yellow…"
+   "preis": 867,
+   "rabatt": 0.5991678224687933,
+   "rang": 7473,
+   "referenz": 2163,
+   "titel": "Amazon Essentials Damen Ballerinas mit spitzem Zehenbereich"
   },
-  "B09CLHTX3Y": {
-   "geprueft": "2026-12-20T05:03:46+00:00",
-   "grund": "Senkung schon 207 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 1275,
-   "rabatt": 0.47161210111893903,
-   "rang": 5792,
-   "referenz": 2413,
-   "titel": "Shieldmixer Hero Pro Classic Shaker Supergirls Classic"
-  },
-  "B09GG6TXCC": {
-   "geprueft": "2026-12-20T04:08:22+00:00",
-   "grund": "Senkung schon 189 h alt",
+  "B096YM9C8J": {
+   "geprueft": "2026-12-20T05:40:00+00:00",
+   "grund": "Senkung schon 203 h alt",
    "kategorie": "Fashion",
-   "preis": 4367,
-   "rabatt": 0.4540567570946368,
-   "rang": 21080,
-   "referenz": 7999,
-   "titel": "Marc O'Polo Denim Damen Jeanshose mit Stretch-Anteil Skinny Fit"
+   "preis": 646,
+   "rabatt": 0.718027062418158,
+   "rang": 6585,
+   "referenz": 2291,
+   "titel": "Amazon Essentials Herren Classic-Fit-Stretch Knitterarm Golfhose"
+  },
+  "B096YTW7P7": {
+   "geprueft": "2026-12-20T05:40:00+00:00",
+   "grund": "Senkung schon 309 h alt",
+   "kategorie": "Fashion",
+   "preis": 820,
+   "rabatt": 0.8238453276047261,
+   "rang": 14440,
+   "referenz": 4655,
+   "titel": "Amazon Essentials Herren Classic-Fit-Businesshose mit Erweiterbarem…"
   },
   "B09TPKHSWQ": {
    "geprueft": "2026-12-20T04:08:22+00:00",
@@ -82,77 +122,37 @@
    "referenz": 1420,
    "titel": "Amazon Essentials Herren Kurzärmeliges T-Shirt mit…"
   },
-  "B0CS9YKSH7": {
-   "geprueft": "2026-12-20T05:03:46+00:00",
-   "grund": "Senkung schon 222 h alt",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 799,
-   "rabatt": 0.4288777698355969,
-   "rang": 3,
-   "referenz": 1399,
-   "titel": "Best Body Nutrition Vital Drink Zerop (1000ml) Green Apple"
-  },
-  "B0DDP3VCRY": {
-   "geprueft": "2026-12-20T04:08:22+00:00",
-   "grund": "Senkung schon 218 h alt",
+  "B0BNC3V8DG": {
+   "geprueft": "2026-12-20T05:40:00+00:00",
+   "grund": "Senkung schon 196 h alt",
    "kategorie": "Fashion",
-   "preis": 619,
-   "rabatt": 0.4584426946631671,
-   "rang": 4100,
-   "referenz": 1143,
-   "titel": "Amazon Essentials Herren-T-Shirt aus Schwerer Baumwolle"
+   "preis": 1446,
+   "rabatt": 0.6070652173913044,
+   "rang": 13704,
+   "referenz": 3680,
+   "titel": "Amazon Essentials Damen Zugeschnittene Stretchstiefelette mit Absatz"
   },
-  "B0F6NJBTX6": {
-   "geprueft": "2026-12-20T04:08:22+00:00",
-   "grund": "Senkung schon 236 h alt",
-   "kategorie": "Fashion",
-   "preis": 1160,
-   "rabatt": 0.4821428571428571,
-   "rang": 889,
-   "referenz": 2240,
-   "titel": "Amazon Essentials Unterhemden Herren mit V-Ausschnitt"
+  "B0G2MS6GJX": {
+   "geprueft": "2026-12-20T05:40:00+00:00",
+   "grund": "Senkung schon 227 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 535,
+   "rabatt": 0.5496632996632997,
+   "rang": 17820,
+   "referenz": 1188,
+   "titel": "Undercover - Unter Feinden Blu-ray:"
   },
-  "B0FGQ9VB9F": {
-   "geprueft": "2026-12-20T04:08:22+00:00",
-   "grund": "Senkung schon 172 h alt",
-   "kategorie": "Fashion",
-   "preis": 699,
-   "rabatt": 0.5003573981415297,
-   "rang": 10544,
-   "referenz": 1399,
-   "titel": "Sterntaler Adventure Socks Uni – Babysocken mit transparenter…"
-  },
-  "B0FZVV1HKN": {
-   "geprueft": "2026-12-20T05:03:46+00:00",
-   "grund": "Senkung schon 209 h alt",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 2250,
-   "rabatt": 0.4873547505126452,
-   "rang": 607,
-   "referenz": 4389,
-   "titel": "STANLEY 1913 IceFlow Bottle Twist Flip 0.71L"
-  },
-  "B0GVG6J999": {
-   "geprueft": "2026-12-20T05:03:46+00:00",
-   "grund": "Senkung schon 201 h alt",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 999,
-   "rabatt": 0.42914285714285716,
-   "rang": 17228,
-   "referenz": 1750,
-   "titel": "David Bowie 2027 (Änderungen) 30 x 30 Quadratischer Kalender 30 x 30…"
-  },
-  "B0H7XMNVV2": {
-   "geprueft": "2026-12-20T04:08:22+00:00",
-   "grund": "Senkung schon 224 h alt",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 5599,
-   "rabatt": 0.49279826071202104,
-   "rang": 264,
-   "referenz": 11039,
-   "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
+  "B0HLZVB4HB": {
+   "geprueft": "2026-12-20T05:40:00+00:00",
+   "grund": "Senkung schon 226 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 599,
+   "rabatt": 0.5611721611721612,
+   "rang": 17970,
+   "referenz": 1365,
+   "titel": "BANDAI Dragon Ball Super Machiboke Gashapon Blind Pack Zufallsfigur"
   }
  },
- "produkte": 1985,
- "tokens": 2295
+ "produkte": 2550,
+ "tokens": 3015
 }
