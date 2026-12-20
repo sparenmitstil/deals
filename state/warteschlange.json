@@ -182,23 +182,6 @@
   "referenz": 899,
   "titel": "Nike Unisex Classic Ii Cushion Fussball Socken, Mehrfarbig (Midnight Navy/White), M EU"
  },
- "B003TY5FW2": {
-  "asin": "B003TY5FW2",
-  "bild_url": "https://m.media-amazon.com/images/I/51AaGZpH5AL.jpg",
-  "bullets": [
-   "FLEXIBLE 3-FACHE VERSTELLBARKEIT - Die Führleine FREESTYLE lässt sich blitzschnell anpassen - perfekt für verschiedene…",
-   "ROBUST & STRAPAZIERFÄHIG - Der feste Polyamidkern sorgt für außergewöhnliche Stabilität, während die weiche Tau-Optik…",
-   "WETTERFEST & PFLEGELEICHT - Regen, Wind und Sonne können dieser Leine nichts anhaben - sie bleibt auch bei täglichem…"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T10:15:39+00:00",
-  "kategorie": "Haustier",
-  "preis": 2400,
-  "rabatt": 0.39924906132665827,
-  "rang": 3614,
-  "referenz": 3995,
-  "titel": "HUNTER Freestyle Verstellbare Führleine"
- },
  "B003ZYV4CG": {
   "asin": "B003ZYV4CG",
   "bild_url": "https://m.media-amazon.com/images/I/511PSDZMdFL.jpg",
@@ -215,22 +198,6 @@
   "rang": 19662,
   "referenz": 9276,
   "titel": "STRONG - SlimSat SA61 - Kompakte Satellitenantenne"
- },
- "B0041KXYDA": {
-  "asin": "B0041KXYDA",
-  "bild_url": "https://m.media-amazon.com/images/I/71qVVBEZQeL.jpg",
-  "bullets": [
-   "Gattaca La porta dell'universo (Luxus-Edition) IT Import:",
-   "PHYSISCHE FOLIE"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T10:15:39+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 1036,
-  "rabatt": 0.3516896120150188,
-  "rang": 2535,
-  "referenz": 1598,
-  "titel": "Gattaca - La porta dell'universo (deluxe edition) IT Import:"
  },
  "B004C5QCK6": {
   "asin": "B004C5QCK6",
@@ -282,6 +249,23 @@
   "rang": 8225,
   "referenz": 4461,
   "titel": "ZyXEL GS1100-16 Netzwerkschalter"
+ },
+ "B005MG8TXM": {
+  "asin": "B005MG8TXM",
+  "bild_url": "https://m.media-amazon.com/images/I/51VHLsivMSL.jpg",
+  "bullets": [
+   "Farbintensität und Haftstärke: Das Markierungsspray überzeugt durch eine intensive Farbgebung und schnelltrocknende…",
+   "Sichtbarkeit und Sicherheit: Die hohe Farbintensität sorgt für optimale Sichtbarkeit. Landwirte behalten ihre Tiere…",
+   "Anwendung und Vielseitigkeit: Das Viehzeichenspray eignet sich hervorragend für die Kennzeichnung von Rindern…"
+  ],
+  "gefunden": "2026-12-20T13:20:05+00:00",
+  "geprueft": "2026-12-20T13:20:05+00:00",
+  "kategorie": "Gewerbe, Industrie & Wissenschaft",
+  "preis": 539,
+  "rabatt": 0.4555555555555556,
+  "rang": 9237,
+  "referenz": 990,
+  "titel": "Agritura Kerbl TopMarker Markierungsspray für Rinder/Schweine, 400 ml, Rot"
  },
  "B005TR3VQE": {
   "asin": "B005TR3VQE",
@@ -452,23 +436,6 @@
   "referenz": 1469,
   "titel": "Playshoes Fleece Weste Unisex Kinder Outdoor-Oberteil, grün, 98"
  },
- "B015R0HTQ0": {
-  "asin": "B015R0HTQ0",
-  "bild_url": "https://m.media-amazon.com/images/I/51dKMRDMEML.jpg",
-  "bullets": [
-   "Schnellwechselmechanismus: Schnellwechselmechanismus ermöglicht es, die Klinge leicht freizusetzen und das Messer…",
-   "Integriertes Klingenmagazin: Leichter ABS-Griff mit Aufbewahrung für Klingen , darin sind 5 zusätzliche Klingen…",
-   "Klingen im hohe Standardqualität: Klingen sind aus SK5 Hartstahl gefertigt und sorgen für extra scharf und langlebig."
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T10:15:39+00:00",
-  "kategorie": "Baumarkt",
-  "preis": 561,
-  "rabatt": 0.25100133511348466,
-  "rang": 546,
-  "referenz": 749,
-  "titel": "WORKPRO Teppichmesser Faltbares Cuttermesser Universalmesser"
- },
  "B015XB54IS": {
   "asin": "B015XB54IS",
   "bild_url": "https://m.media-amazon.com/images/I/714lvtwZp9L.jpg",
@@ -495,11 +462,11 @@
    "Die kurzen Laufsocken aus Baumwolle und Funktionsmaterial sind atmungsaktiv, die 3-lagige Sohlenkonstruktion leitet…"
   ],
   "gefunden": "2026-12-19T14:56:42+00:00",
-  "geprueft": "2026-12-20T06:17:22+00:00",
+  "geprueft": "2026-12-20T13:20:05+00:00",
   "kategorie": "Fashion",
   "preis": 665,
   "rabatt": 0.5,
-  "rang": 2568,
+  "rang": 2484,
   "referenz": 1330,
   "titel": "Falke Women's Ru4 Endurance Short W Sso Baumwolle Funktionsmaterial Antiblasen Weiß…"
  },
@@ -682,7 +649,7 @@
    "Verbinde die Schienen mit den Schienensträngen aus deinen vorhandenen Sets wie dem LEGO Personenzug (60197), um noch…"
   ],
   "gefunden": "2026-12-20T06:17:22+00:00",
-  "geprueft": "2026-12-20T10:57:18+00:00",
+  "geprueft": "2026-12-20T13:20:05+00:00",
   "kategorie": "Spielzeug",
   "preis": 1199,
   "rabatt": 0.16095171448565426,
@@ -784,7 +751,7 @@
    "SKINNY JEAN: Mit ihrem klassischen Five-Pocket-Denim-Styling ist unsere schmalste Jeans ideal für den Alltag."
   ],
   "gefunden": "2026-12-20T05:40:00+00:00",
-  "geprueft": "2026-12-20T11:36:35+00:00",
+  "geprueft": "2026-12-20T13:20:05+00:00",
   "kategorie": "Fashion",
   "preis": 803,
   "rabatt": 0.5003111387678905,
@@ -1008,23 +975,6 @@
   "referenz": 1608,
   "titel": "Nike Jungen Y Nk Df Park Iii Short Nb Kurze Hose, Safety Orange/Black, S EU"
  },
- "B07WWHJ6VH": {
-  "asin": "B07WWHJ6VH",
-  "bild_url": "https://m.media-amazon.com/images/I/81rpCyXDLbL.jpg",
-  "bullets": [
-   "Revisonsklappe mit geschraubter Gipskartoneinlage(12,5 mm)",
-   "Nenngröße (mm): 300 x 300",
-   "Einbaumaß (mm): 310 x 310"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-19T19:10:44+00:00",
-  "kategorie": "Baumarkt",
-  "preis": 3544,
-  "rabatt": 0.4236461213205399,
-  "rang": 2936,
-  "referenz": 6149,
-  "titel": "Revisonsklappe 300x300mm, Alu-Eco Flex mit Gipskarton-Einlage"
- },
  "B07Y6V5T1C": {
   "asin": "B07Y6V5T1C",
   "bild_url": "https://m.media-amazon.com/images/I/51OdMSsRvlS.jpg",
@@ -1244,23 +1194,6 @@
   "referenz": 6999,
   "titel": "Skechers Herren Squad Sr Myton Sneaker, White Textile Synthetic, 45.5 EU"
  },
- "B08P62CTLS": {
-  "asin": "B08P62CTLS",
-  "bild_url": "https://m.media-amazon.com/images/I/81m5hQtW2qL.jpg",
-  "bullets": [
-   "SLIM FIT: An den Schultern, am Körper und an den Ärmeln anliegend",
-   "SCHNELLTROCKNEND UND BEQUEM: Der leichte Stoff trocknet schnell und ist angenehm elastisch",
-   "BADESHIRT: Das kurzärmelige Shirt ist für sportliche Aktivitäten ausgelegt und trägt sich den ganzen Tag bequem…"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T10:15:39+00:00",
-  "kategorie": "Fashion",
-  "preis": 608,
-  "rabatt": 0.35181236673773986,
-  "rang": 13781,
-  "referenz": 938,
-  "titel": "Amazon Essentials Herren UV-Shirt Schwimmshirt Kurzarm Schnelltrocknend UPF 50…"
- },
  "B08P64BCHZ": {
   "asin": "B08P64BCHZ",
   "bild_url": "https://m.media-amazon.com/images/I/71avq+J-sUL.jpg",
@@ -1380,23 +1313,6 @@
   "referenz": 1300,
   "titel": "Hot Wheels Unleashed Day One Edition (Xbox Series X)"
  },
- "B09168V179": {
-  "asin": "B09168V179",
-  "bild_url": "https://m.media-amazon.com/images/I/51mju5H5AbL.jpg",
-  "bullets": [
-   "dryCELL: Technologie von PUMA zum Transport der Feuchtigkeit nach außen für trockenen Tragekomfort",
-   "Aus recycelten Materialien: Hergestellt aus Recyclingfasern für einen geringeren ökologischen Footprint",
-   "Rundhalsausschnitt"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T10:57:18+00:00",
-  "kategorie": "Fashion",
-  "preis": 1341,
-  "rabatt": 0.120655737704918,
-  "rang": 9055,
-  "referenz": 1525,
-  "titel": "PUMA Herren Teamliga Jersey Shirt, Smoked Pearl-puma White, 3XL EU"
- },
  "B091ZMMSJ6": {
   "asin": "B091ZMMSJ6",
   "bild_url": "https://m.media-amazon.com/images/I/51kf0y7BbUL.jpg",
@@ -1447,23 +1363,6 @@
   "rang": 133,
   "referenz": 643,
   "titel": "Amazon Essentials Damen Regular-Fit Langarm-T-Shirt Rundhalsausschnitt, Grün, XS"
- },
- "B092ZHHDTZ": {
-  "asin": "B092ZHHDTZ",
-  "bild_url": "https://m.media-amazon.com/images/I/61ZmdJi6hZS.jpg",
-  "bullets": [
-   "ROBUST UND EXTRA LANGLEBIG: WORKPRO Klappsäge mit schwarze Beschichtung besteht aus hochwertigem Stahl. Nach der…",
-   "VERSTELLBAR UND GÜRTELTASCHE: Die Position des Sägeblattes kann eingestellt werden. Sie können den Winkel zwischen…",
-   "ABSOLUTE SICHERHEIT UND ERGONOMIE: Diese Astsäge verfügt über ein sicheres Verriegelungssystem.Sie können die Säge mit…"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T10:57:18+00:00",
-  "kategorie": "Baumarkt",
-  "preis": 620,
-  "rabatt": 0.2503022974607013,
-  "rang": 1059,
-  "referenz": 827,
-  "titel": "WORKPRO Handsäge Astsäge Klappbar, Multifunktions Klappsäge"
  },
  "B0997BXFSB": {
   "asin": "B0997BXFSB",
@@ -1641,23 +1540,6 @@
   "rang": 5896,
   "referenz": 3299,
   "titel": "CHERRY XTRFY GP5, XL Gaming-Mauspad aus Stoff (920 x 400 x 3 mm)"
- },
- "B0B2LN77RC": {
-  "asin": "B0B2LN77RC",
-  "bild_url": "https://m.media-amazon.com/images/I/61lLotaILfL.jpg",
-  "bullets": [
-   "Klassische weiße Kunststoff-Kleiderbügel – die Packung enthält 50 weiße Kunststoff-Kleiderbügel mit den Maßen je 40,64…",
-   "Patentiertes Design: Der Kunststoffbügel verfügt über ein einzigartiges Rahmendesign (0150763440001), das den Halt und…",
-   "Vielseitig einsetzbar: Diese leichten Kleiderbügel aus Kunststoff sind eine ideale Wahl zum Aufhängen aller Arten von…"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T10:15:39+00:00",
-  "kategorie": "Küche, Haushalt & Wohnen",
-  "preis": 1397,
-  "rabatt": 0.3011505752876438,
-  "rang": 7123,
-  "referenz": 1999,
-  "titel": "Utopia Home 50er Pack Kunststoffbügel Platzsparend"
  },
  "B0B3517NPX": {
   "asin": "B0B3517NPX",
@@ -2445,23 +2327,6 @@
   "referenz": 2318,
   "titel": "Neptunia Game Maker R:Evolution - Day One Edition (PS5)"
  },
- "B0CQN3SP94": {
-  "asin": "B0CQN3SP94",
-  "bild_url": "https://m.media-amazon.com/images/I/81keGSWfQoL.jpg",
-  "bullets": [
-   "Leaf, das sanfte, liebenswerte Einhorn von Ava (separat erhältlich), 28 cm groß mit beweglichem Kopf, lässt die…",
-   "Einhorn Leaf ist mit viel Liebe zum Detail gestaltet und zeigt mit ihrem Rankenmuster, welche Magie in ihr steckt…",
-   "Für realistisches Rollenspiel können Trense und Sattel abgenommen werden, damit Leaf nach Herzenslust gestriegelt…"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T10:57:18+00:00",
-  "kategorie": "Spielzeug",
-  "preis": 1320,
-  "rabatt": 0.31285788651743884,
-  "rang": 1118,
-  "referenz": 1921,
-  "titel": "Unicorn Academy Einhorn Leaf - ca. 28 cm großes Einhorn von Ava zur beliebten…"
- },
  "B0CRHVD52P": {
   "asin": "B0CRHVD52P",
   "bild_url": "https://m.media-amazon.com/images/I/61sullkmxcL.jpg",
@@ -2522,11 +2387,11 @@
    "Artikel fällt eher etwas kleiner aus. Bei einer Wahl zwischen zwei Größen empfehlen wir, die größere Größe zu wählen."
   ],
   "gefunden": "2026-12-20T06:17:22+00:00",
-  "geprueft": "2026-12-20T06:17:22+00:00",
+  "geprueft": "2026-12-20T13:20:05+00:00",
   "kategorie": "Fashion",
   "preis": 697,
   "rabatt": 0.2895005096839959,
-  "rang": 17534,
+  "rang": 12894,
   "referenz": 981,
   "titel": "TOM TAILOR Herren T-Shirt mit Logo-Print aus Baumwolle, nighttime blue, M"
  },
@@ -2598,23 +2463,6 @@
   "referenz": 1299,
   "titel": "Cableguys Minis Tails Handy Ständer & Ohrhörerhalter"
  },
- "B0CV4779J4": {
-  "asin": "B0CV4779J4",
-  "bild_url": "https://m.media-amazon.com/images/I/81KGJhnINOL.jpg",
-  "bullets": [
-   "KOMFORT UND PASSFORM: Diese Stiefel mit hohem Absatz verfügen über eine gepolsterte Innensohle aus hochwertigem…",
-   "MATERIAL: Schuhe von Amazon Essentials sind aus hochwertigen alternativen Ledermaterialien gefertigt. Dieser Stil…",
-   "STIL: Diese Stiefel verfügen über einen modernen Blockabsatz, umgeschlagene Säume ohne Nähte und eine weiche…"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T10:15:39+00:00",
-  "kategorie": "Fashion",
-  "preis": 2030,
-  "rabatt": 0.46395563770794823,
-  "rang": 5442,
-  "referenz": 3787,
-  "titel": "Amazon Essentials Damen Hohe Stiefel mit Hohem Absatz, Schlange Kunstleder, 40 EU"
- },
  "B0CW54LLR8": {
   "asin": "B0CW54LLR8",
   "bild_url": "https://m.media-amazon.com/images/I/71FovBl6CJL.jpg",
@@ -2662,23 +2510,6 @@
   "referenz": 2234,
   "titel": "Suavinex, 2er-Pack Schnuller Babys 0/6 Monate"
  },
- "B0CYTBWPCC": {
-  "asin": "B0CYTBWPCC",
-  "bild_url": "https://m.media-amazon.com/images/I/41HHWlVcnDL.jpg",
-  "bullets": [
-   "Reguläre Passform",
-   "Schnürsenkel",
-   "Obermaterial aus beschichtetem Leder"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-19T12:47:34+00:00",
-  "kategorie": "Fashion",
-  "preis": 2429,
-  "rabatt": 0.10003705075954061,
-  "rang": 191,
-  "referenz": 2699,
-  "titel": "adidas Damen VL Court 3.0 Shoes, Wonder Silver/Off White/Gum, 37 1/3 EU"
- },
  "B0CYWMVT9G": {
   "asin": "B0CYWMVT9G",
   "bild_url": "https://m.media-amazon.com/images/I/71iLx1+wd4L.jpg",
@@ -2692,22 +2523,22 @@
   "referenz": 1377,
   "titel": "MORDLUST Limited Edition: Blu-ray:"
  },
- "B0CZ9T69TW": {
-  "asin": "B0CZ9T69TW",
-  "bild_url": "https://m.media-amazon.com/images/I/718D3doGnZL.jpg",
+ "B0CZP475YG": {
+  "asin": "B0CZP475YG",
+  "bild_url": "https://m.media-amazon.com/images/I/81-HVkRUVtL.jpg",
   "bullets": [
-   "Angenehmes Tragegefühl – adidas AEROREADY wurde entwickelt, um den Schweiß deines Körpers zu regulieren, und sorgt so…",
-   "Entwickelt für eine Standardpassform – weder zu eng noch zu locker.",
-   "Der elastische Bund mit integrierten Kordeln ermöglicht eine individuelle Passform."
+   "Regulär geschnitten",
+   "Rundhalsausschnitt",
+   "Hauptmaterial: 100% Baumwolle / Rib Einsatz: 95% Baumwolle / 5% Elasthan"
   ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T10:15:39+00:00",
+  "gefunden": "2026-12-20T13:20:05+00:00",
+  "geprueft": "2026-12-20T13:20:05+00:00",
   "kategorie": "Fashion",
-  "preis": 1150,
-  "rabatt": 0.19636617749825303,
-  "rang": 5848,
-  "referenz": 1431,
-  "titel": "adidas Herren Squadra 25 Shorts, Team Power Red 2/Team Power Red 2/White, XL"
+  "preis": 1099,
+  "rabatt": 0.3891050583657587,
+  "rang": 8614,
+  "referenz": 1799,
+  "titel": "adidas Unisex Kinder Essentials Shirt, Dark Blue/White, 7-8 Years"
  },
  "B0CZS32X9R": {
   "asin": "B0CZS32X9R",
@@ -2742,23 +2573,6 @@
   "rang": 5346,
   "referenz": 3892,
   "titel": "Roland GO:Podcast | Video‑Podcast‑Studio für Smartphones"
- },
- "B0D1KRQYKC": {
-  "asin": "B0D1KRQYKC",
-  "bild_url": "https://m.media-amazon.com/images/I/71P9FPyEhEL.jpg",
-  "bullets": [
-   "kompakter VDE Werkzeugsatz (nicht nur) für Elektriker | für Arbeiten an unterschiedlichen Einsatzorten wie auf…",
-   "bestehend aus einem Kreuzschlitz-Schraubendreher, einem Schlitz-Schraubendreher mit magnetischen Spitzen und einem…",
-   "runde, abgesetzte Klingenform | mit Aufhängebohrung | Größencodierung auf dem Griff | ergonomische Griffform |…"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T05:03:46+00:00",
-  "kategorie": "Baumarkt",
-  "preis": 539,
-  "rabatt": 0.3151207115628971,
-  "rang": 20149,
-  "referenz": 787,
-  "titel": "BGS Diy 35810 | VDE-Schraubendreher-Satz | 3-tlg."
  },
  "B0D33VP3LS": {
   "asin": "B0D33VP3LS",
@@ -2807,6 +2621,40 @@
   "referenz": 2159,
   "titel": "Playshoes Gummistiefel Halbschaft Blumen Unisex Kinder Gummistiefel, Petrol Blumen, 18 EU"
  },
+ "B0D3M1JNDG": {
+  "asin": "B0D3M1JNDG",
+  "bild_url": "https://m.media-amazon.com/images/I/71-RX8CCesL.jpg",
+  "bullets": [
+   "VIELSEITIG EINSETZBAR: Egal, ob fermentierte Milchprodukte, Dessertspeisen oder Getränke wie Kaffee und Matcha – das…",
+   "VIELE VORTEILE: Mit nur 6 bis 12 kcal pro Portion¹ (3 g Pulver) ist das Geschmackspulver mit Inulin perfekt für einen…",
+   "VOLLER GESCHMACK: In jeder Geschmacksrichtung sind passend ausgewählte Stückchen enthalten, die zusammen mit dem…"
+  ],
+  "gefunden": "2026-12-20T13:20:05+00:00",
+  "geprueft": "2026-12-20T13:20:05+00:00",
+  "kategorie": "Lebensmittel & Getränke",
+  "preis": 899,
+  "rabatt": 0.14299332697807432,
+  "rang": 2,
+  "referenz": 1049,
+  "titel": "MORE Chunky Flavour, Vanilla Perfection, 150 g, vegan"
+ },
+ "B0D47DB145": {
+  "asin": "B0D47DB145",
+  "bild_url": "https://m.media-amazon.com/images/I/71zkK1bY6UL.jpg",
+  "bullets": [
+   "Der ideale Begleiter für regnerische und kalte Tage - Wasserdichter, gefütterter und sehr leichter Regenstiefel aus…",
+   "Das weiche Material passt sich perfekt an die Kinderfüße an. TPE ist recyclebar, UV-Beständig und sehr leicht, der…",
+   "Am Schaftende haben die Matsch-Stiefel Stulpen mit einem Zugband und Stopper. Sand oder auch Wasser kann nicht so…"
+  ],
+  "gefunden": "2026-12-20T13:20:05+00:00",
+  "geprueft": "2026-12-20T13:20:05+00:00",
+  "kategorie": "Fashion",
+  "preis": 1160,
+  "rabatt": 0.4197098549274637,
+  "rang": 3729,
+  "referenz": 1999,
+  "titel": "Playshoes Regenstiefel Gefüttert Unisex Kinder Gummistiefel, Blau Gefüttert, 22 EU"
+ },
  "B0D4CFS883": {
   "asin": "B0D4CFS883",
   "bild_url": "https://m.media-amazon.com/images/I/812jyNKRyWL.jpg",
@@ -2854,21 +2702,6 @@
   "referenz": 5845,
   "titel": "Levi's 541 Athletic Taper Midnight"
  },
- "B0D5VCXD44": {
-  "asin": "B0D5VCXD44",
-  "bild_url": "https://m.media-amazon.com/images/I/81BZXUbTBSL.jpg",
-  "bullets": [
-   "Stoff mit gerippter Struktur"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T07:25:59+00:00",
-  "kategorie": "Fashion",
-  "preis": 545,
-  "rabatt": 0.33859223300970875,
-  "rang": 2313,
-  "referenz": 824,
-  "titel": "NAME IT Nbnkab Legging Noos"
- },
  "B0D5VFRF3G": {
   "asin": "B0D5VFRF3G",
   "bild_url": "https://m.media-amazon.com/images/I/81BZXUbTBSL.jpg",
@@ -2896,19 +2729,6 @@
   "rang": 1257,
   "referenz": 1499,
   "titel": "CHUCK NORRIS: Der Boss von San Francisco - Cover B Blu-ray:"
- },
- "B0D79WVFW4": {
-  "asin": "B0D79WVFW4",
-  "bild_url": "https://m.media-amazon.com/images/I/61dtx1PBY2L.jpg",
-  "bullets": [],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T04:08:22+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 591,
-  "rabatt": 0.34983498349834985,
-  "rang": 12856,
-  "referenz": 909,
-  "titel": "Stephen King's Night of the Crow - Cover B"
  },
  "B0D7MKFPN4": {
   "asin": "B0D7MKFPN4",
@@ -3045,23 +2865,6 @@
   "referenz": 1796,
   "titel": "Dead Island 2 Ultimate Edition (PlayStation 5)"
  },
- "B0DH3YYYB5": {
-  "asin": "B0DH3YYYB5",
-  "bild_url": "https://m.media-amazon.com/images/I/71b1CnYZeqL.jpg",
-  "bullets": [
-   "Eastern",
-   "Pink film",
-   "Pinku eiga"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T10:15:39+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 1202,
-  "rabatt": 0.3499188750676041,
-  "rang": 7668,
-  "referenz": 1849,
-  "titel": "Im Kloster der heissen Nonnen - Cover B Blu-ray:"
- },
  "B0DH411B9N": {
   "asin": "B0DH411B9N",
   "bild_url": "https://m.media-amazon.com/images/I/71T6eb1g1CL.jpg",
@@ -3074,6 +2877,19 @@
   "rang": 7668,
   "referenz": 1849,
   "titel": "Im Kloster der heissen Nonnen - Cover A Blu-ray:"
+ },
+ "B0DH417BC7": {
+  "asin": "B0DH417BC7",
+  "bild_url": "https://m.media-amazon.com/images/I/71zmcJd-LgL.jpg",
+  "bullets": [],
+  "gefunden": "2026-12-20T13:20:05+00:00",
+  "geprueft": "2026-12-20T13:20:05+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 1151,
+  "rabatt": 0.3500846979107849,
+  "rang": 3998,
+  "referenz": 1771,
+  "titel": "Blast - Uncut - Limited Uncut Edition Blu-ray:"
  },
  "B0DJB4MQLQ": {
   "asin": "B0DJB4MQLQ",
@@ -3207,6 +3023,23 @@
   "referenz": 1509,
   "titel": "Mepal - Basic Bento Schüssel Vita - 1,5 l - Vivid mauve"
  },
+ "B0DRCFPMF9": {
+  "asin": "B0DRCFPMF9",
+  "bild_url": "https://m.media-amazon.com/images/I/71FCKQFofAL.jpg",
+  "bullets": [
+   "BH mit leichter Polsterung und formenden Bügeln",
+   "Cups aus glatter Qualität mit Details aus Spitze",
+   "Mit LYCRA für eine perfekte Anpassung an den Körper und maximale Bewegungsfreiheit"
+  ],
+  "gefunden": "2026-12-20T13:20:05+00:00",
+  "geprueft": "2026-12-20T13:20:05+00:00",
+  "kategorie": "Fashion",
+  "preis": 2548,
+  "rabatt": 0.3926102502979738,
+  "rang": 4286,
+  "referenz": 4195,
+  "titel": "Triumph Damen BH Amourette Spotlight WHP X"
+ },
  "B0DRCMPQZM": {
   "asin": "B0DRCMPQZM",
   "bild_url": "https://m.media-amazon.com/images/I/61Og-4c-GsL.jpg",
@@ -3267,30 +3100,13 @@
    "Artikel fällt eher etwas kleiner aus. Bei einer Wahl zwischen zwei Größen empfehlen wir, die größere Größe zu wählen."
   ],
   "gefunden": "2026-12-20T06:17:22+00:00",
-  "geprueft": "2026-12-20T06:17:22+00:00",
+  "geprueft": "2026-12-20T13:20:05+00:00",
   "kategorie": "Fashion",
   "preis": 2159,
   "rabatt": 0.2477351916376307,
-  "rang": 17934,
+  "rang": 17681,
   "referenz": 2870,
   "titel": "TOM TAILOR Herren Hose"
- },
- "B0DSQM9F9C": {
-  "asin": "B0DSQM9F9C",
-  "bild_url": "https://m.media-amazon.com/images/I/71qLsLjGsVL.jpg",
-  "bullets": [
-   "Basic Pullover in Unifarben mit tonaler Logo-Stickerei auf der Brust. Mit Rippbündchen am Saum.",
-   "Passform: Regular Fit - gerader Schnitt | Unser Model ist 190 cm groß und trägt Größe M",
-   "langärmlig & mit V-Ausschnitt"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T10:15:39+00:00",
-  "kategorie": "Fashion",
-  "preis": 1174,
-  "rabatt": 0.36711590296495955,
-  "rang": 16183,
-  "referenz": 1855,
-  "titel": "Tom Tailor Herren 1039811 Strickpullover mit V-Ausschnitt"
  },
  "B0DT1GDQJH": {
   "asin": "B0DT1GDQJH",
@@ -3637,7 +3453,7 @@
    "ECHTE PASSFORM: Regulär – bequem und passend."
   ],
   "gefunden": "2026-12-19T17:33:02+00:00",
-  "geprueft": "2026-12-20T10:15:39+00:00",
+  "geprueft": "2026-12-20T13:20:05+00:00",
   "kategorie": "Fashion",
   "preis": 6000,
   "rabatt": 0.49979157982492706,
@@ -3678,23 +3494,6 @@
   "rang": 959,
   "referenz": 10995,
   "titel": "Classic Leather"
- },
- "B0FCLR1SX9": {
-  "asin": "B0FCLR1SX9",
-  "bild_url": "https://m.media-amazon.com/images/I/61vjjPmFv7L.jpg",
-  "bullets": [
-   "Leichter, atmungsaktiver Spacer-BH mit Bügel",
-   "T-Shirt BH mit glatten Cups",
-   "Träger aus Spitze und Spitze im Steg und an den Seitenteilen"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T10:15:39+00:00",
-  "kategorie": "Fashion",
-  "preis": 2471,
-  "rabatt": 0.10014566642388933,
-  "rang": 15742,
-  "referenz": 2746,
-  "titel": "Triumph Damen Amourette Wp Bra, Olive Gold, 95D EU"
  },
  "B0FD3JGD8N": {
   "asin": "B0FD3JGD8N",
@@ -3812,23 +3611,6 @@
   "rang": 19539,
   "referenz": 12531,
   "titel": "JVC Nearphones HA-NP1T-GN im Earcuff-Design"
- },
- "B0FGQ1HC45": {
-  "asin": "B0FGQ1HC45",
-  "bild_url": "https://m.media-amazon.com/images/I/71uJ9+xtH3L.jpg",
-  "bullets": [
-   "KOMFORTABLE ADVENTURE SOCKS FÜR AKTIVE KINDER – Leichte Socken mit transparenter Sohle, die kleinen Füßen angenehm…",
-   "ANPASSBARE INNENSOHLE FÜR OPTIMALE PASSFORM – Herausnehmbare Innensohlen ermöglichen einfache Größenkontrolle und…",
-   "ELASTISCH UND FLEXIBEL – Passt sich sanft an die Fußform an, ohne einzuengen, und bietet maximale Bewegungsfreiheit."
-  ],
-  "gefunden": "2026-12-20T11:36:35+00:00",
-  "geprueft": "2026-12-20T12:15:23+00:00",
-  "kategorie": "Fashion",
-  "preis": 699,
-  "rabatt": 0.5003573981415297,
-  "rang": 11335,
-  "referenz": 1399,
-  "titel": "Sterntaler Adventure Socks Uni – Babysocken mit transparenter profilierter Gummisohle"
  },
  "B0FH1TZZ9N": {
   "asin": "B0FH1TZZ9N",
@@ -3990,7 +3772,7 @@
    "Straight Fit"
   ],
   "gefunden": "2026-12-20T05:40:00+00:00",
-  "geprueft": "2026-12-20T12:15:23+00:00",
+  "geprueft": "2026-12-20T13:20:05+00:00",
   "kategorie": "Fashion",
   "preis": 7000,
   "rabatt": 0.5,
@@ -4113,23 +3895,6 @@
   "referenz": 4818,
   "titel": "Ribcage Wide Leg H223 You're Excused"
  },
- "B0G35LMK9T": {
-  "asin": "B0G35LMK9T",
-  "bild_url": "https://m.media-amazon.com/images/I/71fQDVmgc5L.jpg",
-  "bullets": [
-   "LEVI'S KLASSISCHES DESIGN: Schließe deine Augen. Denke an Jeans. Jetzt öffne sie. Es waren 501 Originals, oder? Mit…",
-   "Bis heute sind sie nie aus der Mode gekommen. Und das werden sie auch nie.",
-   "LÄNGE: Dieser Stil bietet zudem eine schmeichelhafte, verkürzte Silhouette."
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-19T12:47:34+00:00",
-  "kategorie": "Fashion",
-  "preis": 4930,
-  "rabatt": 0.1704526333501598,
-  "rang": 1991,
-  "referenz": 5943,
-  "titel": "501 Crop Array Away"
- },
  "B0G65QKDWQ": {
   "asin": "B0G65QKDWQ",
   "bild_url": "https://m.media-amazon.com/images/I/61txmLYPJdL.jpg",
@@ -4197,23 +3962,6 @@
   "referenz": 2999,
   "titel": "Schiesser Damen Schlafhose lang Webflanell - Mix + Relax"
  },
- "B0GGTKLL4Y": {
-  "asin": "B0GGTKLL4Y",
-  "bild_url": "https://m.media-amazon.com/images/I/61MqBD6ZONL.jpg",
-  "bullets": [
-   "Die atmungsaktive Funktionsunterhose aus Funktionsmaterial hält Sie dank der feuchtigkeitsableitenden…",
-   "Wärmezonen am Oberschenkel schützen Sie vor Kälte; durch spezielle Flexzonen am Knie können Sie sich ohne…",
-   "Beim Tennis, Laufen oder Wandern- die Funktionsunterwäsche ist die erste Schicht Ihres Outfits, begleitet Sie bei…"
-  ],
-  "gefunden": "2026-12-19T14:14:17+00:00",
-  "geprueft": "2026-12-20T12:15:23+00:00",
-  "kategorie": "Fashion",
-  "preis": 2750,
-  "rabatt": 0.5416666666666667,
-  "rang": 14164,
-  "referenz": 6000,
-  "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
- },
  "B0GHPH395L": {
   "asin": "B0GHPH395L",
   "bild_url": "https://m.media-amazon.com/images/I/61XvqlOdt1L.jpg",
@@ -4240,11 +3988,11 @@
    "Sicher & Universell: Integrierter Anschnallgurt schützt Lieblingspuppen und Kuscheltiere bis zu einer Größe von 50 cm."
   ],
   "gefunden": "2026-12-19T14:56:42+00:00",
-  "geprueft": "2026-12-20T06:17:22+00:00",
+  "geprueft": "2026-12-20T13:20:05+00:00",
   "kategorie": "Spielzeug",
   "preis": 1078,
   "rabatt": 0.36213017751479293,
-  "rang": 9774,
+  "rang": 8907,
   "referenz": 1690,
   "titel": "Bayer Chic 2000 Puppenbuggy Funny, Puppenwagen, Mini-Buggy, pink Einhorn"
  },
@@ -4296,6 +4044,23 @@
   "rang": 10826,
   "referenz": 856,
   "titel": "SIGEL Weihnachtsbriefpapier Little Pines A4 25 Blatt"
+ },
+ "B0GNZ1676G": {
+  "asin": "B0GNZ1676G",
+  "bild_url": "https://m.media-amazon.com/images/I/61ArvcCqtPL.jpg",
+  "bullets": [
+   "Sparen Sie mit unserem A3-Papier: ideal für Zuhause und Büro. Qualität und Menge ohne Ihr Budget zu belasten. Perfekt…",
+   "A3 Papier in verschiedenen Grammaturen erhältlich – von leichtem Papier für den täglichen Druck bis hin zu starkem…",
+   "Vielseitig einsetzbar: Multifunktionspapier kompatibel mit Laser- und Tintenstrahldruckern, Kopierern und Faxgeräten."
+  ],
+  "gefunden": "2026-12-20T13:20:05+00:00",
+  "geprueft": "2026-12-20T13:20:05+00:00",
+  "kategorie": "Bürobedarf & Schreibwaren",
+  "preis": 5297,
+  "rabatt": 0.10006795786612299,
+  "rang": 7541,
+  "referenz": 5886,
+  "titel": "A3 Papier 200g 400 Blatt, Multifunktionspapier für Laser- und Tintenstrahldrucker"
  },
  "B0GPY8Z2L7": {
   "asin": "B0GPY8Z2L7",
@@ -4353,7 +4118,7 @@
    "HUNDERTE LIZENZIERTE FAHRZEUGE – Sammle legendäre Autos aus verschiedenen Epochen und Fahrzeugklassen – von…"
   ],
   "gefunden": "2026-12-20T10:57:18+00:00",
-  "geprueft": "2026-12-20T10:57:18+00:00",
+  "geprueft": "2026-12-20T13:20:05+00:00",
   "kategorie": "Games",
   "preis": 2999,
   "rabatt": 0.25006251562890724,
@@ -4377,39 +4142,5 @@
   "rang": 4691,
   "referenz": 1399,
   "titel": "LEDYA Weihnachtsbaum Lichterkette, 2 Stück, 2 m, 10 LEDs, Warmweiß, Metall"
- },
- "B0HCZGYZB8": {
-  "asin": "B0HCZGYZB8",
-  "bild_url": "https://m.media-amazon.com/images/I/71YKFUS54pL.jpg",
-  "bullets": [
-   "Lebensmittelechtes Material: Hergestellt aus hochwertigem Edelstahl 304, ungiftig und rostfrei; garantiert keinen…",
-   "Doppelwandige Isolierung: Hält Getränke 12 Stunden lang heiß und 24 Stunden lang kalt. Genießen Sie morgens Ihren…",
-   "Tragbar und vielseitig einsetzbar: Mit praktischem Schultergurt für einfaches Tragen unterwegs; ideal für…"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T06:17:22+00:00",
-  "kategorie": "Sport & Freizeit",
-  "preis": 879,
-  "rabatt": 0.1003070624360286,
-  "rang": 4086,
-  "referenz": 977,
-  "titel": "Motswedi Trinkflasche, 750 ml BPA-Frei"
- },
- "B0HJ2C261B": {
-  "asin": "B0HJ2C261B",
-  "bild_url": "https://m.media-amazon.com/images/I/71uhI45OVxL.jpg",
-  "bullets": [
-   "Höhenverstellbar: Sitzfläche 73 cm x 35 cm. Höhe einfach von 48 cm bis 58 cm verstellbar – passt sich Nutzern aller…",
-   "Mit Stauraum: Kombiniert Hocker und Aufbewahrungsbox: für Notenblätter, kleine Metronome und Zubehör. Ihr vielseitiger…",
-   "Komfortabel und langlebig: Die Sitzfläche ist mit 3,5 cm dickem, hochdichtem rückstellfähigem Schaumstoff gepolstert…"
-  ],
-  "gefunden": "2026-12-19T12:47:34+00:00",
-  "geprueft": "2026-12-20T10:15:39+00:00",
-  "kategorie": "Musikinstrumente & DJ-Equipment",
-  "preis": 4399,
-  "rabatt": 0.15142746913580252,
-  "rang": 314,
-  "referenz": 5184,
-  "titel": "Clevich Klavierhocker Höhenverstellbar 48-58CM, Pianobank mit Stauraum"
  }
 }
