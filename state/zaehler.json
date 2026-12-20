@@ -1,7 +1,158 @@
 {
- "cursor": 2170,
+ "cursor": 740,
  "datum": "2026-12-20",
- "knapp": {},
- "produkte": 0,
- "tokens": 0
+ "knapp": {
+  "B07QJKYX8G": {
+   "geprueft": "2026-12-20T04:08:22+00:00",
+   "grund": "Senkung schon 222 h alt",
+   "kategorie": "Fashion",
+   "preis": 942,
+   "rabatt": 0.45674740484429066,
+   "rang": 1120,
+   "referenz": 1734,
+   "titel": "Amazon Essentials Damen Leichte V-Ausschnitt Baumwollmisch-Strickjacke"
+  },
+  "B089LY9ZBD": {
+   "geprueft": "2026-12-20T04:08:22+00:00",
+   "grund": "Senkung schon 257 h alt",
+   "kategorie": "Haustier",
+   "preis": 2399,
+   "rabatt": 0.2121510673234811,
+   "rang": 5953,
+   "referenz": 3045,
+   "titel": "hansgrohe DogShower - Hundedusche mit 3 Strahlarten"
+  },
+  "B08C8GBPJQ": {
+   "geprueft": "2026-12-20T04:08:22+00:00",
+   "grund": "Senkung schon 268 h alt",
+   "kategorie": "Fashion",
+   "preis": 1207,
+   "rabatt": 0.4252380952380952,
+   "rang": 8477,
+   "referenz": 2100,
+   "titel": "Amazon Essentials Herren Cardigan aus 100% Baumwolle"
+  },
+  "B08T7M4L77": {
+   "geprueft": "2026-12-20T04:08:22+00:00",
+   "grund": "Senkung schon 207 h alt",
+   "kategorie": "Fashion",
+   "preis": 951,
+   "rabatt": 0.37393021724818964,
+   "rang": 1459,
+   "referenz": 1519,
+   "titel": "Amazon Essentials Damen Sommer Strickjacke Leicht Ohne Knöpfe (in…"
+  },
+  "B08WK9NPP9": {
+   "geprueft": "2026-12-20T04:08:22+00:00",
+   "grund": "Senkung schon 181 h alt",
+   "kategorie": "Fashion",
+   "preis": 800,
+   "rabatt": 0.4736842105263158,
+   "rang": 7637,
+   "referenz": 1520,
+   "titel": "Amazon Essentials Kleinkind Jungen Flanell Button Down Shirt Yellow…"
+  },
+  "B09GG6TXCC": {
+   "geprueft": "2026-12-20T04:08:22+00:00",
+   "grund": "Senkung schon 189 h alt",
+   "kategorie": "Fashion",
+   "preis": 4367,
+   "rabatt": 0.4540567570946368,
+   "rang": 21080,
+   "referenz": 7999,
+   "titel": "Marc O'Polo Denim Damen Jeanshose mit Stretch-Anteil Skinny Fit"
+  },
+  "B09TPKHSWQ": {
+   "geprueft": "2026-12-20T04:08:22+00:00",
+   "grund": "Senkung schon 198 h alt",
+   "kategorie": "Fashion",
+   "preis": 708,
+   "rabatt": 0.5014084507042254,
+   "rang": 8862,
+   "referenz": 1420,
+   "titel": "Amazon Essentials Herren Kurzärmeliges T-Shirt mit…"
+  },
+  "B0CTCFWBQC": {
+   "geprueft": "2026-12-20T04:08:22+00:00",
+   "grund": "Senkung schon 674 h alt",
+   "kategorie": "Haustier",
+   "preis": 823,
+   "rabatt": 0.3135946622185154,
+   "rang": 11,
+   "referenz": 1199,
+   "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
+  },
+  "B0DDP3VCRY": {
+   "geprueft": "2026-12-20T04:08:22+00:00",
+   "grund": "Senkung schon 218 h alt",
+   "kategorie": "Fashion",
+   "preis": 619,
+   "rabatt": 0.4584426946631671,
+   "rang": 4100,
+   "referenz": 1143,
+   "titel": "Amazon Essentials Herren-T-Shirt aus Schwerer Baumwolle"
+  },
+  "B0DJ3D5J8D": {
+   "geprueft": "2026-12-20T04:08:22+00:00",
+   "grund": "Senkung schon 218 h alt",
+   "kategorie": "Fashion",
+   "preis": 2199,
+   "rabatt": 0.3256669733210672,
+   "rang": 19708,
+   "referenz": 3261,
+   "titel": "TOM TAILOR Damen Tapered Relaxed Hose mit Kordelzug"
+  },
+  "B0F6NJBTX6": {
+   "geprueft": "2026-12-20T04:08:22+00:00",
+   "grund": "Senkung schon 236 h alt",
+   "kategorie": "Fashion",
+   "preis": 1160,
+   "rabatt": 0.4821428571428571,
+   "rang": 889,
+   "referenz": 2240,
+   "titel": "Amazon Essentials Unterhemden Herren mit V-Ausschnitt"
+  },
+  "B0FDH4DJTQ": {
+   "geprueft": "2026-12-20T04:08:22+00:00",
+   "grund": "Senkung schon 268 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 809,
+   "rabatt": 0.42296718972895864,
+   "rang": 1705,
+   "referenz": 1402,
+   "titel": "Mepal - Obstbox Campus - 300 ml - Barbie"
+  },
+  "B0FGQ9VB9F": {
+   "geprueft": "2026-12-20T04:08:22+00:00",
+   "grund": "Senkung schon 172 h alt",
+   "kategorie": "Fashion",
+   "preis": 699,
+   "rabatt": 0.5003573981415297,
+   "rang": 10544,
+   "referenz": 1399,
+   "titel": "Sterntaler Adventure Socks Uni – Babysocken mit transparenter…"
+  },
+  "B0H1WMHNL1": {
+   "geprueft": "2026-12-20T04:08:22+00:00",
+   "grund": "Senkung schon 168 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 999,
+   "rabatt": 0.3335557038025351,
+   "rang": 22,
+   "referenz": 1499,
+   "titel": "Kosmos Flip 7 Voll Fies Kartenspiel mit noch mehr Risiko"
+  },
+  "B0H7XMNVV2": {
+   "geprueft": "2026-12-20T04:08:22+00:00",
+   "grund": "Senkung schon 224 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 5599,
+   "rabatt": 0.49279826071202104,
+   "rang": 264,
+   "referenz": 11039,
+   "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
+  }
+ },
+ "produkte": 1020,
+ "tokens": 1175
 }
