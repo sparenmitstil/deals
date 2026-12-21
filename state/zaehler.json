@@ -1,14 +1,14 @@
 {
- "cursor": 2057,
+ "cursor": 606,
  "datum": "2026-12-21",
  "knapp": {
   "B00162ZR2W": {
-   "geprueft": "2026-12-21T05:59:52+00:00",
-   "grund": "Senkung schon 361 h alt",
+   "geprueft": "2026-12-21T14:35:27+00:00",
+   "grund": "Senkung schon 370 h alt",
    "kategorie": "Musikinstrumente & DJ-Equipment",
    "preis": 765,
    "rabatt": 0.6522727272727273,
-   "rang": 15315,
+   "rang": 7457,
    "referenz": 2200,
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
@@ -33,24 +33,14 @@
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
   "B005T3TAA4": {
-   "geprueft": "2026-12-21T05:59:52+00:00",
-   "grund": "Senkung schon 208 h alt",
+   "geprueft": "2026-12-21T14:35:27+00:00",
+   "grund": "Senkung schon 216 h alt",
    "kategorie": "Auto & Motorrad",
    "preis": 794,
    "rabatt": 0.6912908242612752,
-   "rang": 12327,
+   "rang": 9983,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
-  },
-  "B00ID4CWZ6": {
-   "geprueft": "2026-12-21T05:59:52+00:00",
-   "grund": "Senkung schon 168 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 3999,
-   "rabatt": 0.5000625078134766,
-   "rang": 6425,
-   "referenz": 7999,
-   "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
   "B011B5I2RU": {
    "geprueft": "2026-12-21T07:24:18+00:00",
@@ -101,6 +91,16 @@
    "rang": 8312,
    "referenz": 2318,
    "titel": "Amazon Essentials Herren Slim-Fit-Stretch-Ganztags-Golfhose"
+  },
+  "B096YKFSLS": {
+   "geprueft": "2026-12-21T14:35:27+00:00",
+   "grund": "Senkung schon 236 h alt",
+   "kategorie": "Fashion",
+   "preis": 563,
+   "rabatt": 0.7542557835006547,
+   "rang": 5074,
+   "referenz": 2291,
+   "titel": "Amazon Essentials Herren Classic-Fit-Stretch Knitterarm Golfhose"
   },
   "B09RSQV6CT": {
    "geprueft": "2026-12-21T12:32:03+00:00",
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 9067,
- "tokens": 10453
+ "produkte": 10036,
+ "tokens": 11433
 }
