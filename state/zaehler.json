@@ -1,16 +1,36 @@
 {
- "cursor": 1629,
+ "cursor": 199,
  "datum": "2026-12-21",
  "knapp": {
-  "B0028IP6VK": {
-   "geprueft": "2026-12-21T05:00:04+00:00",
-   "grund": "Senkung schon 232 h alt",
-   "kategorie": "Haustier",
-   "preis": 1699,
-   "rabatt": 0.38285506719941886,
-   "rang": 3418,
-   "referenz": 2753,
-   "titel": "HUNTER Freestyle Retrieverleine"
+  "B00162ZR2W": {
+   "geprueft": "2026-12-21T05:59:52+00:00",
+   "grund": "Senkung schon 361 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 765,
+   "rabatt": 0.6522727272727273,
+   "rang": 15315,
+   "referenz": 2200,
+   "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
+  },
+  "B005T3TAA4": {
+   "geprueft": "2026-12-21T05:59:52+00:00",
+   "grund": "Senkung schon 208 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 794,
+   "rabatt": 0.6912908242612752,
+   "rang": 12327,
+   "referenz": 2572,
+   "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
+  },
+  "B00ID4CWZ6": {
+   "geprueft": "2026-12-21T05:59:52+00:00",
+   "grund": "Senkung schon 168 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3999,
+   "rabatt": 0.5000625078134766,
+   "rang": 6425,
+   "referenz": 7999,
+   "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
   "B01MRZBFMN": {
    "geprueft": "2026-12-21T05:00:04+00:00",
@@ -62,16 +82,6 @@
    "referenz": 1017,
    "titel": "Idena LED Deko-Leuchtstern Warmweiß, ca. 23 x 23 cm"
   },
-  "B08T6B2Z4D": {
-   "geprueft": "2026-12-21T05:00:04+00:00",
-   "grund": "Senkung schon 184 h alt",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 999,
-   "rabatt": 0.4,
-   "rang": 1005,
-   "referenz": 1665,
-   "titel": "Coppa Cocktails Amaretto Sour 14,9% Vol. - fertig gemixt, 0,7l"
-  },
   "B09CLHTX3Y": {
    "geprueft": "2026-12-21T05:00:04+00:00",
    "grund": "Senkung schon 231 h alt",
@@ -92,16 +102,6 @@
    "referenz": 4958,
    "titel": "Polymaker PLA PRO Filament 1,75 mm Gold"
   },
-  "B0BB1V4ZH7": {
-   "geprueft": "2026-12-21T05:00:04+00:00",
-   "grund": "Senkung schon 282 h alt",
-   "kategorie": "Baby",
-   "preis": 559,
-   "rabatt": 0.3003754693366708,
-   "rang": 53,
-   "referenz": 799,
-   "titel": "NUK Kiddy Cup Night Trinkbecher für Kleinkinder"
-  },
   "B0CS9YKSH7": {
    "geprueft": "2026-12-21T05:00:04+00:00",
    "grund": "Senkung schon 245 h alt",
@@ -112,25 +112,15 @@
    "referenz": 1399,
    "titel": "Best Body Nutrition Vital Drink Zerop (1000ml) Green Apple"
   },
-  "B0D35QHJT2": {
-   "geprueft": "2026-12-21T05:00:04+00:00",
-   "grund": "Senkung schon 285 h alt",
-   "kategorie": "Baby",
-   "preis": 1400,
-   "rabatt": 0.375,
-   "rang": 11958,
-   "referenz": 2240,
-   "titel": "Splash About Happy Nappy Badanzug"
-  },
-  "B0DFMSZ7ZT": {
-   "geprueft": "2026-12-21T05:00:04+00:00",
-   "grund": "Senkung schon 212 h alt",
-   "kategorie": "Computer & Zubehör",
-   "preis": 4540,
-   "rabatt": 0.3640565905589018,
-   "rang": 9747,
-   "referenz": 7139,
-   "titel": "MSI Roamii BE Lite - 1 Pack Mesh-Router"
+  "B0FNN8YMC6": {
+   "geprueft": "2026-12-21T05:59:52+00:00",
+   "grund": "Senkung schon 173 h alt",
+   "kategorie": "Games",
+   "preis": 1999,
+   "rabatt": 0.4738088970781784,
+   "rang": 1794,
+   "referenz": 3799,
+   "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
   },
   "B0FZVV1HKN": {
    "geprueft": "2026-12-21T05:00:04+00:00",
@@ -151,8 +141,18 @@
    "rang": 15591,
    "referenz": 1750,
    "titel": "David Bowie 2027 (Änderungen) 30 x 30 Quadratischer Kalender 30 x 30…"
+  },
+  "B0GWMHDM64": {
+   "geprueft": "2026-12-21T05:59:52+00:00",
+   "grund": "Senkung schon 276 h alt",
+   "kategorie": "Fashion",
+   "preis": 4496,
+   "rabatt": 0.6478145072849757,
+   "rang": 3701,
+   "referenz": 12766,
+   "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 2040,
+ "tokens": 2350
 }
