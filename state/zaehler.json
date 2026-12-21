@@ -1,5 +1,5 @@
 {
- "cursor": 775,
+ "cursor": 1723,
  "datum": "2026-12-21",
  "knapp": {
   "B000SHS5X4": {
@@ -103,7 +103,7 @@
    "titel": "Amazon Essentials Herren Classic-Fit-Stretch Knitterarm Golfhose"
   },
   "B09RSQV6CT": {
-   "geprueft": "2026-12-21T17:24:26+00:00",
+   "geprueft": "2026-12-21T19:47:28+00:00",
    "grund": "unter 5 €",
    "kategorie": "Drogerie & Körperpflege",
    "preis": 245,
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 15163,
- "tokens": 16613
+ "produkte": 16192,
+ "tokens": 17650
 }
