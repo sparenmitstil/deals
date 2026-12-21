@@ -1,5 +1,5 @@
 {
- "cursor": 1572,
+ "cursor": 335,
  "datum": "2026-12-21",
  "knapp": {
   "B000SHS5X4": {
@@ -83,12 +83,12 @@
    "titel": "Artevasi, VENEZIA RECHTECKIGE UNTERTASSE ANTHRAZIT"
   },
   "B085CD6RKK": {
-   "geprueft": "2026-12-21T05:00:04+00:00",
-   "grund": "Senkung schon 319 h alt",
+   "geprueft": "2026-12-21T16:28:49+00:00",
+   "grund": "Senkung schon 330 h alt",
    "kategorie": "Haustier",
    "preis": 950,
    "rabatt": 0.5247623811905953,
-   "rang": 3670,
+   "rang": 6037,
    "referenz": 1999,
    "titel": "HUNTER London Comfort Hundegeschirr"
   },
@@ -123,12 +123,12 @@
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   },
   "B0FB6NWCXF": {
-   "geprueft": "2026-12-21T08:36:38+00:00",
-   "grund": "Senkung schon 171 h alt",
+   "geprueft": "2026-12-21T16:28:49+00:00",
+   "grund": "Senkung schon 179 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 3599,
    "rabatt": 0.5263850506645611,
-   "rang": 53,
+   "rang": 45,
    "referenz": 7599,
    "titel": "Zertifiziert und generalüberholt Amazon Fire TV Stick 4K Plus"
   },
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 11125,
- "tokens": 12533
+ "produkte": 12274,
+ "tokens": 13693
 }
