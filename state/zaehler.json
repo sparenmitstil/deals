@@ -1,5 +1,5 @@
 {
- "cursor": 199,
+ "cursor": 1072,
  "datum": "2026-12-21",
  "knapp": {
   "B00162ZR2W": {
@@ -11,6 +11,26 @@
    "rang": 15315,
    "referenz": 2200,
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
+  },
+  "B001MF43MS": {
+   "geprueft": "2026-12-21T07:24:18+00:00",
+   "grund": "Senkung schon 175 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 670,
+   "rabatt": 0.522111269614836,
+   "rang": 15930,
+   "referenz": 1402,
+   "titel": "Wiha Bit Professional PlusMinus/Pozidriv 1/4\" (32494) SL/PZ1 x 50 mm"
+  },
+  "B002UZS0NW": {
+   "geprueft": "2026-12-21T07:24:18+00:00",
+   "grund": "Senkung schon 213 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 999,
+   "rabatt": 0.5238322211630124,
+   "rang": 5117,
+   "referenz": 2098,
+   "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
   "B005T3TAA4": {
    "geprueft": "2026-12-21T05:59:52+00:00",
@@ -32,35 +52,25 @@
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
-  "B01MRZBFMN": {
-   "geprueft": "2026-12-21T05:00:04+00:00",
-   "grund": "Senkung schon 290 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 671,
-   "rabatt": 0.46061093247588425,
-   "rang": 8624,
-   "referenz": 1244,
-   "titel": "Gegen die Wand"
+  "B011B5I2RU": {
+   "geprueft": "2026-12-21T07:24:18+00:00",
+   "grund": "Senkung schon 217 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 2970,
+   "rabatt": 0.5423728813559322,
+   "rang": 12722,
+   "referenz": 6490,
+   "titel": "Stagg 3 Professionelles dynamisches Mikrofon"
   },
-  "B01N6O5OK7": {
-   "geprueft": "2026-12-21T05:00:04+00:00",
-   "grund": "Senkung schon 254 h alt",
-   "kategorie": "Kosmetik",
-   "preis": 1155,
-   "rabatt": 0.4627906976744186,
-   "rang": 1028,
-   "referenz": 2150,
-   "titel": "Elizabeth Arden White Tea Eau de Toilette für Damen 50 ml"
-  },
-  "B07F221L6P": {
-   "geprueft": "2026-12-21T05:00:04+00:00",
-   "grund": "Senkung schon 283 h alt",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 889,
-   "rabatt": 0.4275595621377978,
-   "rang": 700,
-   "referenz": 1553,
-   "titel": "Sharpie Permanent Marker | Marker Stifte mit feiner Spitze"
+  "B0775PYGGD": {
+   "geprueft": "2026-12-21T07:24:18+00:00",
+   "grund": "Senkung schon 239 h alt",
+   "kategorie": "Fashion",
+   "preis": 501,
+   "rabatt": 0.7564414195430238,
+   "rang": 781,
+   "referenz": 2057,
+   "titel": "Amazon Essentials Herren Slim Fit Knitterfreie Freizeit Chino Hose"
   },
   "B085CD6RKK": {
    "geprueft": "2026-12-21T05:00:04+00:00",
@@ -72,75 +82,65 @@
    "referenz": 1999,
    "titel": "HUNTER London Comfort Hundegeschirr"
   },
-  "B08G81P4FZ": {
-   "geprueft": "2026-12-21T05:00:04+00:00",
-   "grund": "Senkung schon 218 h alt",
-   "kategorie": "Beleuchtung",
-   "preis": 599,
-   "rabatt": 0.4110127826941986,
-   "rang": 10353,
-   "referenz": 1017,
-   "titel": "Idena LED Deko-Leuchtstern Warmweiß, ca. 23 x 23 cm"
+  "B096YG3BZW": {
+   "geprueft": "2026-12-21T07:24:18+00:00",
+   "grund": "Senkung schon 254 h alt",
+   "kategorie": "Fashion",
+   "preis": 1043,
+   "rabatt": 0.5500431406384815,
+   "rang": 8312,
+   "referenz": 2318,
+   "titel": "Amazon Essentials Herren Slim-Fit-Stretch-Ganztags-Golfhose"
   },
-  "B09CLHTX3Y": {
-   "geprueft": "2026-12-21T05:00:04+00:00",
-   "grund": "Senkung schon 231 h alt",
+  "B09RSQV6CT": {
+   "geprueft": "2026-12-21T07:24:18+00:00",
+   "grund": "unter 5 €",
    "kategorie": "Drogerie & Körperpflege",
-   "preis": 1275,
-   "rabatt": 0.47161210111893903,
-   "rang": 5231,
-   "referenz": 2413,
-   "titel": "Shieldmixer Hero Pro Classic Shaker Supergirls Classic"
+   "preis": 245,
+   "rabatt": 0.6925972396486826,
+   "rang": 32,
+   "referenz": 797,
+   "titel": "Odol-med3 Zahnpasta White and Shine"
   },
-  "B0B8HY63WY": {
-   "geprueft": "2026-12-21T05:00:04+00:00",
-   "grund": "Senkung schon 188 h alt",
-   "kategorie": "Gewerbe, Industrie & Wissenschaft",
-   "preis": 2704,
-   "rabatt": 0.45461879790238,
-   "rang": 8006,
-   "referenz": 4958,
-   "titel": "Polymaker PLA PRO Filament 1,75 mm Gold"
+  "B0DD2P3ZRJ": {
+   "geprueft": "2026-12-21T07:24:18+00:00",
+   "grund": "Senkung schon 178 h alt",
+   "kategorie": "Haustier",
+   "preis": 600,
+   "rabatt": 0.49958298582151794,
+   "rang": 484,
+   "referenz": 1199,
+   "titel": "HUNTER Neopren Vario Plus Hundehalsung"
   },
-  "B0CS9YKSH7": {
-   "geprueft": "2026-12-21T05:00:04+00:00",
-   "grund": "Senkung schon 245 h alt",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 799,
-   "rabatt": 0.4288777698355969,
-   "rang": 3,
-   "referenz": 1399,
-   "titel": "Best Body Nutrition Vital Drink Zerop (1000ml) Green Apple"
+  "B0DL43RL1N": {
+   "geprueft": "2026-12-21T07:24:18+00:00",
+   "grund": "Senkung schon 265 h alt",
+   "kategorie": "Elektro-Großgeräte",
+   "preis": 1326,
+   "rabatt": 0.5763578274760384,
+   "rang": 3286,
+   "referenz": 3130,
+   "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   },
-  "B0FNN8YMC6": {
-   "geprueft": "2026-12-21T05:59:52+00:00",
-   "grund": "Senkung schon 173 h alt",
-   "kategorie": "Games",
-   "preis": 1999,
-   "rabatt": 0.4738088970781784,
-   "rang": 1794,
-   "referenz": 3799,
-   "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
-  },
-  "B0FZVV1HKN": {
-   "geprueft": "2026-12-21T05:00:04+00:00",
-   "grund": "Senkung schon 233 h alt",
-   "kategorie": "Küche, Haushalt & Wohnen",
+  "B0FVDWNLPD": {
+   "geprueft": "2026-12-21T07:24:18+00:00",
+   "grund": "Senkung schon 239 h alt",
+   "kategorie": "Fashion",
    "preis": 2250,
-   "rabatt": 0.4873547505126452,
-   "rang": 733,
-   "referenz": 4389,
-   "titel": "STANLEY 1913 IceFlow Bottle Twist Flip 0.71L"
+   "rabatt": 0.5311523234007085,
+   "rang": 4753,
+   "referenz": 4799,
+   "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
   },
-  "B0GVG6J999": {
-   "geprueft": "2026-12-21T05:00:04+00:00",
-   "grund": "Senkung schon 225 h alt",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 999,
-   "rabatt": 0.42914285714285716,
-   "rang": 15591,
-   "referenz": 1750,
-   "titel": "David Bowie 2027 (Änderungen) 30 x 30 Quadratischer Kalender 30 x 30…"
+  "B0GGVW3BX9": {
+   "geprueft": "2026-12-21T07:24:18+00:00",
+   "grund": "Senkung schon 174 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 4999,
+   "rabatt": 0.5000500050005001,
+   "rang": 145,
+   "referenz": 9999,
+   "titel": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke"
   },
   "B0GWMHDM64": {
    "geprueft": "2026-12-21T05:59:52+00:00",
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 2040,
- "tokens": 2350
+ "produkte": 3060,
+ "tokens": 3525
 }
