@@ -1,5 +1,5 @@
 {
- "cursor": 622,
+ "cursor": 1556,
  "datum": "2026-12-21",
  "knapp": {
   "B00162ZR2W": {
@@ -72,6 +72,16 @@
    "referenz": 2057,
    "titel": "Amazon Essentials Herren Slim Fit Knitterfreie Freizeit Chino Hose"
   },
+  "B0851BXS4G": {
+   "geprueft": "2026-12-21T10:36:58+00:00",
+   "grund": "Senkung schon 310 h alt",
+   "kategorie": "Garten",
+   "preis": 669,
+   "rabatt": 0.7206680584551148,
+   "rang": 19057,
+   "referenz": 2395,
+   "titel": "Artevasi, VENEZIA RECHTECKIGE UNTERTASSE ANTHRAZIT"
+  },
   "B085CD6RKK": {
    "geprueft": "2026-12-21T05:00:04+00:00",
    "grund": "Senkung schon 319 h alt",
@@ -93,12 +103,12 @@
    "titel": "Amazon Essentials Herren Slim-Fit-Stretch-Ganztags-Golfhose"
   },
   "B09RSQV6CT": {
-   "geprueft": "2026-12-21T07:24:18+00:00",
+   "geprueft": "2026-12-21T10:36:58+00:00",
    "grund": "unter 5 €",
    "kategorie": "Drogerie & Körperpflege",
    "preis": 245,
    "rabatt": 0.6925972396486826,
-   "rang": 32,
+   "rang": 41,
    "referenz": 797,
    "titel": "Odol-med3 Zahnpasta White and Shine"
   },
@@ -132,16 +142,6 @@
    "referenz": 4799,
    "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
   },
-  "B0GGVW3BX9": {
-   "geprueft": "2026-12-21T07:24:18+00:00",
-   "grund": "Senkung schon 174 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 4999,
-   "rabatt": 0.5000500050005001,
-   "rang": 145,
-   "referenz": 9999,
-   "titel": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke"
-  },
   "B0GWMHDM64": {
    "geprueft": "2026-12-21T05:59:52+00:00",
    "grund": "Senkung schon 276 h alt",
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 5100,
- "tokens": 5891
+ "produkte": 6078,
+ "tokens": 7030
 }
