@@ -1,5 +1,5 @@
 {
- "cursor": 1072,
+ "cursor": 1982,
  "datum": "2026-12-21",
  "knapp": {
   "B00162ZR2W": {
@@ -102,16 +102,6 @@
    "referenz": 797,
    "titel": "Odol-med3 Zahnpasta White and Shine"
   },
-  "B0DD2P3ZRJ": {
-   "geprueft": "2026-12-21T07:24:18+00:00",
-   "grund": "Senkung schon 178 h alt",
-   "kategorie": "Haustier",
-   "preis": 600,
-   "rabatt": 0.49958298582151794,
-   "rang": 484,
-   "referenz": 1199,
-   "titel": "HUNTER Neopren Vario Plus Hundehalsung"
-  },
   "B0DL43RL1N": {
    "geprueft": "2026-12-21T07:24:18+00:00",
    "grund": "Senkung schon 265 h alt",
@@ -121,6 +111,16 @@
    "rang": 3286,
    "referenz": 3130,
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
+  },
+  "B0FB6NWCXF": {
+   "geprueft": "2026-12-21T08:36:38+00:00",
+   "grund": "Senkung schon 171 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 3599,
+   "rabatt": 0.5263850506645611,
+   "rang": 53,
+   "referenz": 7599,
+   "titel": "Zertifiziert und generalüberholt Amazon Fire TV Stick 4K Plus"
   },
   "B0FVDWNLPD": {
    "geprueft": "2026-12-21T07:24:18+00:00",
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 3060,
- "tokens": 3525
+ "produkte": 4080,
+ "tokens": 4709
 }
