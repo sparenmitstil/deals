@@ -1,5 +1,5 @@
 {
- "cursor": 1363,
+ "cursor": 2158,
  "datum": "2026-12-21",
  "knapp": {
   "B000SHS5X4": {
@@ -73,8 +73,8 @@
    "titel": "Amazon Essentials Herren Slim Fit Knitterfreie Freizeit Chino Hose"
   },
   "B0851BXS4G": {
-   "geprueft": "2026-12-21T10:36:58+00:00",
-   "grund": "Senkung schon 310 h alt",
+   "geprueft": "2026-12-21T18:06:26+00:00",
+   "grund": "Senkung schon 317 h alt",
    "kategorie": "Garten",
    "preis": 669,
    "rabatt": 0.7206680584551148,
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 13383,
- "tokens": 14814
+ "produkte": 14211,
+ "tokens": 15650
 }
