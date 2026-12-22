@@ -1,5 +1,5 @@
 {
- "cursor": 1123,
+ "cursor": 2129,
  "datum": "2026-12-22",
  "knapp": {
   "B00162ZR2W": {
@@ -73,8 +73,8 @@
    "titel": "Artevasi, VENEZIA RECHTECKIGE UNTERTASSE ANTHRAZIT"
   },
   "B085CD6RKK": {
-   "geprueft": "2026-12-22T07:51:46+00:00",
-   "grund": "Senkung schon 346 h alt",
+   "geprueft": "2026-12-22T15:31:00+00:00",
+   "grund": "Senkung schon 354 h alt",
    "kategorie": "Haustier",
    "preis": 950,
    "rabatt": 0.5247623811905953,
@@ -153,6 +153,6 @@
    "titel": "G-Star Women's Deck 2.0 High Loose Jeans Grau (Faded Rock Bottom…"
   }
  },
- "produkte": 10903,
- "tokens": 12300
+ "produkte": 12034,
+ "tokens": 13443
 }
