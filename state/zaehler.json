@@ -1,5 +1,5 @@
 {
- "cursor": 295,
+ "cursor": 1123,
  "datum": "2026-12-22",
  "knapp": {
   "B00162ZR2W": {
@@ -103,12 +103,12 @@
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   },
   "B0FB6NWCXF": {
-   "geprueft": "2026-12-22T06:33:05+00:00",
-   "grund": "Senkung schon 193 h alt",
+   "geprueft": "2026-12-22T14:34:30+00:00",
+   "grund": "Senkung schon 201 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 3599,
    "rabatt": 0.5263850506645611,
-   "rang": 45,
+   "rang": 46,
    "referenz": 7599,
    "titel": "Zertifiziert und generalüberholt Amazon Fire TV Stick 4K Plus"
   },
@@ -153,6 +153,6 @@
    "titel": "G-Star Women's Deck 2.0 High Loose Jeans Grau (Faded Rock Bottom…"
   }
  },
- "produkte": 9953,
- "tokens": 11341
+ "produkte": 10903,
+ "tokens": 12300
 }
