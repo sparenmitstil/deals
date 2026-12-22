@@ -1,17 +1,7 @@
 {
- "cursor": 1547,
+ "cursor": 295,
  "datum": "2026-12-22",
  "knapp": {
-  "B000SHS5X4": {
-   "geprueft": "2026-12-22T05:32:56+00:00",
-   "grund": "Senkung schon 211 h alt",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 660,
-   "rabatt": 0.519650655021834,
-   "rang": 20739,
-   "referenz": 1374,
-   "titel": "Filofax Einlegeblätter A5, Aufgaben"
-  },
   "B00162ZR2W": {
    "geprueft": "2026-12-22T12:30:35+00:00",
    "grund": "Senkung schon 392 h alt",
@@ -23,22 +13,22 @@
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
   "B001MF43MS": {
-   "geprueft": "2026-12-22T05:32:56+00:00",
-   "grund": "Senkung schon 197 h alt",
+   "geprueft": "2026-12-22T13:45:40+00:00",
+   "grund": "Senkung schon 205 h alt",
    "kategorie": "Baumarkt",
    "preis": 670,
    "rabatt": 0.522111269614836,
-   "rang": 13876,
+   "rang": 19274,
    "referenz": 1402,
    "titel": "Wiha Bit Professional PlusMinus/Pozidriv 1/4\" (32494) SL/PZ1 x 50 mm"
   },
   "B002UZS0NW": {
-   "geprueft": "2026-12-22T05:32:56+00:00",
-   "grund": "Senkung schon 235 h alt",
+   "geprueft": "2026-12-22T13:45:40+00:00",
+   "grund": "Senkung schon 243 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 999,
    "rabatt": 0.5238322211630124,
-   "rang": 5669,
+   "rang": 5064,
    "referenz": 2098,
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
@@ -53,12 +43,12 @@
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
   "B0775PYGGD": {
-   "geprueft": "2026-12-22T05:32:56+00:00",
-   "grund": "Senkung schon 261 h alt",
+   "geprueft": "2026-12-22T13:45:40+00:00",
+   "grund": "Senkung schon 269 h alt",
    "kategorie": "Fashion",
    "preis": 501,
    "rabatt": 0.7564414195430238,
-   "rang": 664,
+   "rang": 804,
    "referenz": 2057,
    "titel": "Amazon Essentials Herren Slim Fit Knitterfreie Freizeit Chino Hose"
   },
@@ -103,12 +93,12 @@
    "titel": "Odol-med3 Zahnpasta White and Shine"
   },
   "B0DL43RL1N": {
-   "geprueft": "2026-12-22T05:32:56+00:00",
-   "grund": "Senkung schon 287 h alt",
+   "geprueft": "2026-12-22T13:45:40+00:00",
+   "grund": "Senkung schon 295 h alt",
    "kategorie": "Elektro-Großgeräte",
    "preis": 1326,
    "rabatt": 0.5763578274760384,
-   "rang": 3545,
+   "rang": 3518,
    "referenz": 3130,
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   },
@@ -151,8 +141,18 @@
    "rang": 7652,
    "referenz": 6000,
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
+  },
+  "B0GWML4FBR": {
+   "geprueft": "2026-12-22T13:45:40+00:00",
+   "grund": "Senkung schon 264 h alt",
+   "kategorie": "Fashion",
+   "preis": 5400,
+   "rabatt": 0.55,
+   "rang": 17133,
+   "referenz": 12000,
+   "titel": "G-Star Women's Deck 2.0 High Loose Jeans Grau (Faded Rock Bottom…"
   }
  },
- "produkte": 8783,
- "tokens": 10161
+ "produkte": 9953,
+ "tokens": 11341
 }
