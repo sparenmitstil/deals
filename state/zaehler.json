@@ -1,5 +1,5 @@
 {
- "cursor": 1677,
+ "cursor": 372,
  "datum": "2026-12-22",
  "knapp": {
   "B000SHS5X4": {
@@ -51,16 +51,6 @@
    "rang": 10060,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
-  },
-  "B00ID4CWZ6": {
-   "geprueft": "2026-12-22T04:33:34+00:00",
-   "grund": "Senkung schon 191 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 3999,
-   "rabatt": 0.5000625078134766,
-   "rang": 5983,
-   "referenz": 7999,
-   "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
   "B0775PYGGD": {
    "geprueft": "2026-12-22T05:32:56+00:00",
@@ -142,6 +132,16 @@
    "referenz": 4799,
    "titel": "adidas Unisex Kinder Vl Court 3.0 Kids Shoes"
   },
+  "B0GGTGZPMF": {
+   "geprueft": "2026-12-22T08:55:36+00:00",
+   "grund": "Senkung schon 173 h alt",
+   "kategorie": "Fashion",
+   "preis": 2750,
+   "rabatt": 0.5416666666666667,
+   "rang": 8099,
+   "referenz": 6000,
+   "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
+  },
   "B0GGTKLL4Y": {
    "geprueft": "2026-12-22T04:33:34+00:00",
    "grund": "Senkung schon 171 h alt",
@@ -153,6 +153,6 @@
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
   }
  },
- "produkte": 4080,
- "tokens": 4703
+ "produkte": 5100,
+ "tokens": 5884
 }
