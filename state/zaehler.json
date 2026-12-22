@@ -1,7 +1,158 @@
 {
- "cursor": 480,
+ "cursor": 1350,
  "datum": "2026-12-22",
- "knapp": {},
- "produkte": 0,
- "tokens": 0
+ "knapp": {
+  "B00162ZR2W": {
+   "geprueft": "2026-12-22T04:33:34+00:00",
+   "grund": "Senkung schon 384 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 765,
+   "rabatt": 0.6522727272727273,
+   "rang": 7478,
+   "referenz": 2200,
+   "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
+  },
+  "B005T3TAA4": {
+   "geprueft": "2026-12-22T04:33:34+00:00",
+   "grund": "Senkung schon 230 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 794,
+   "rabatt": 0.6912908242612752,
+   "rang": 10060,
+   "referenz": 2572,
+   "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
+  },
+  "B00ID4CWZ6": {
+   "geprueft": "2026-12-22T04:33:34+00:00",
+   "grund": "Senkung schon 191 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3999,
+   "rabatt": 0.5000625078134766,
+   "rang": 5983,
+   "referenz": 7999,
+   "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
+  },
+  "B07K785MZN": {
+   "geprueft": "2026-12-22T04:33:34+00:00",
+   "grund": "Senkung schon 174 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 756,
+   "rabatt": 0.5233291298865069,
+   "rang": 300,
+   "referenz": 1586,
+   "titel": "Brennenstuhl Bremounta Steckdosenleiste 5-fach mit USB-Ladefunktion"
+  },
+  "B0851BXS4G": {
+   "geprueft": "2026-12-22T04:33:34+00:00",
+   "grund": "Senkung schon 328 h alt",
+   "kategorie": "Garten",
+   "preis": 669,
+   "rabatt": 0.7206680584551148,
+   "rang": 21518,
+   "referenz": 2395,
+   "titel": "Artevasi, VENEZIA RECHTECKIGE UNTERTASSE ANTHRAZIT"
+  },
+  "B08M9XDKZP": {
+   "geprueft": "2026-12-22T04:33:34+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 103,
+   "rabatt": 0.20155038759689925,
+   "rang": 49,
+   "referenz": 129,
+   "titel": "Zentis Marzipan-Kartoffeln 100 g, verfeinert mit dunklem Kakaopuder"
+  },
+  "B09QZFLWXD": {
+   "geprueft": "2026-12-22T04:33:34+00:00",
+   "grund": "Senkung schon 393 h alt",
+   "kategorie": "Fashion",
+   "preis": 699,
+   "rabatt": 0.3003003003003003,
+   "rang": 3055,
+   "referenz": 999,
+   "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
+  },
+  "B09RSQV6CT": {
+   "geprueft": "2026-12-22T04:33:34+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 245,
+   "rabatt": 0.6925972396486826,
+   "rang": 41,
+   "referenz": 797,
+   "titel": "Odol-med3 Zahnpasta White and Shine"
+  },
+  "B0BB1V4ZH7": {
+   "geprueft": "2026-12-22T04:33:34+00:00",
+   "grund": "Senkung schon 305 h alt",
+   "kategorie": "Baby",
+   "preis": 559,
+   "rabatt": 0.3003754693366708,
+   "rang": 50,
+   "referenz": 799,
+   "titel": "NUK Kiddy Cup Night Trinkbecher für Kleinkinder"
+  },
+  "B0D21N6YWL": {
+   "geprueft": "2026-12-22T04:33:34+00:00",
+   "grund": "Senkung schon 317 h alt",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 4241,
+   "rabatt": 0.2810645872181726,
+   "rang": 15856,
+   "referenz": 5899,
+   "titel": "Snailax faltbares Fußbad mit Wärmefunktion für Zuhause"
+  },
+  "B0FD44RDQV": {
+   "geprueft": "2026-12-22T04:33:34+00:00",
+   "grund": "Senkung schon 192 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3499,
+   "rabatt": 0.23918243096325287,
+   "rang": 10,
+   "referenz": 4599,
+   "titel": "Amazon Echo Dot Kids (5. Gen.), Sternenstaub"
+  },
+  "B0FHJ8363M": {
+   "geprueft": "2026-12-22T04:33:34+00:00",
+   "grund": "Senkung schon 180 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 2299,
+   "rabatt": 0.4524886877828054,
+   "rang": 296,
+   "referenz": 4199,
+   "titel": "Zertifiziert und generalüberholt Ring Innenkamera Plus (Indoor…"
+  },
+  "B0FNN8YMC6": {
+   "geprueft": "2026-12-22T04:33:34+00:00",
+   "grund": "Senkung schon 195 h alt",
+   "kategorie": "Games",
+   "preis": 1999,
+   "rabatt": 0.4738088970781784,
+   "rang": 1622,
+   "referenz": 3799,
+   "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
+  },
+  "B0G512VSG6": {
+   "geprueft": "2026-12-22T04:33:34+00:00",
+   "grund": "Senkung schon 169 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 1952,
+   "rabatt": 0.4852320675105485,
+   "rang": 14337,
+   "referenz": 3792,
+   "titel": "BARSDAR Lange Blond Perücke mit Pony"
+  },
+  "B0GGTKLL4Y": {
+   "geprueft": "2026-12-22T04:33:34+00:00",
+   "grund": "Senkung schon 171 h alt",
+   "kategorie": "Fashion",
+   "preis": 2750,
+   "rabatt": 0.5416666666666667,
+   "rang": 7652,
+   "referenz": 6000,
+   "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
+  }
+ },
+ "produkte": 1020,
+ "tokens": 1175
 }
