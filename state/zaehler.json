@@ -1,5 +1,5 @@
 {
- "cursor": 911,
+ "cursor": 1547,
  "datum": "2026-12-22",
  "knapp": {
   "B000SHS5X4": {
@@ -13,12 +13,12 @@
    "titel": "Filofax Einlegeblätter A5, Aufgaben"
   },
   "B00162ZR2W": {
-   "geprueft": "2026-12-22T04:33:34+00:00",
-   "grund": "Senkung schon 384 h alt",
+   "geprueft": "2026-12-22T12:30:35+00:00",
+   "grund": "Senkung schon 392 h alt",
    "kategorie": "Musikinstrumente & DJ-Equipment",
    "preis": 765,
    "rabatt": 0.6522727272727273,
-   "rang": 7478,
+   "rang": 7473,
    "referenz": 2200,
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
@@ -43,12 +43,12 @@
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
   "B005T3TAA4": {
-   "geprueft": "2026-12-22T04:33:34+00:00",
-   "grund": "Senkung schon 230 h alt",
+   "geprueft": "2026-12-22T12:30:35+00:00",
+   "grund": "Senkung schon 238 h alt",
    "kategorie": "Auto & Motorrad",
    "preis": 794,
    "rabatt": 0.6912908242612752,
-   "rang": 10060,
+   "rang": 13106,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
@@ -143,8 +143,8 @@
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
   },
   "B0GGTKLL4Y": {
-   "geprueft": "2026-12-22T04:33:34+00:00",
-   "grund": "Senkung schon 171 h alt",
+   "geprueft": "2026-12-22T12:30:35+00:00",
+   "grund": "Senkung schon 179 h alt",
    "kategorie": "Fashion",
    "preis": 2750,
    "rabatt": 0.5416666666666667,
@@ -153,6 +153,6 @@
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
   }
  },
- "produkte": 8015,
- "tokens": 9285
+ "produkte": 8783,
+ "tokens": 10161
 }
