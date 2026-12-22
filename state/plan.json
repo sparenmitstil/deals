@@ -1,9 +1,33 @@
 {
  "datum": "2026-12-22",
- "deals": {},
+ "deals": {
+  "B00L33WFAQ": {
+   "asin": "B00L33WFAQ",
+   "bild_url": "https://m.media-amazon.com/images/I/51GOam+rjXL.jpg",
+   "bullets": [
+    "Schaffen Sie eine gemütliche und warme Atmosphäre in Ihrem Zuhause mit dieser grauen Smartwares Ceiling Dream…",
+    "Die Deckenleuchte hat zwei E14-Fassungen und eignet sich für Leuchtelemente mit maximal 40 W. Es können auch…",
+    "Wenn Ihnen eine Hängeleuchte lieber ist als eine Deckenleuchte, können Sie die Deckenleuchte mit der Smartwares…"
+   ],
+   "gefunden": "2026-12-22T04:33:34+00:00",
+   "geprueft": "2026-12-22T07:51:46+00:00",
+   "kategorie": "Beleuchtung",
+   "preis": 799,
+   "preis_eingeplant": 799,
+   "push": true,
+   "rabatt": 0.6175203446625179,
+   "rang": 6200,
+   "referenz": 2089,
+   "slot": "2026-12-22T09:00:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Smartwares%20Deckenleuchte%2C%20Metall%2C%20Grau%2C%2030%20cm%2C%20gerade%20%E2%88%9261%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*Smartwares Deckenleuchte, Metall, Grau, 30 cm*\n📦 Beleuchtung\n\nVorher: ~20,89 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *7,99 €* (−61 %)\n\n• Schaffen Sie eine gemütliche und warme Atmosphäre in Ihrem Zuhause mit dieser grauen Smartwares Ceiling Dream…\n• Die Deckenleuchte hat zwei E14-Fassungen und eignet sich für Leuchtelemente mit maximal 40 W. Es können auch…\n• Wenn Ihnen eine Hängeleuchte lieber ist als eine Deckenleuchte, können Sie die Deckenleuchte mit der Smartwares…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B00L33WFAQ?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B00L33WFAQ\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 22.12.2026, 08:51 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "Smartwares Deckenleuchte, Metall, Grau, 30 cm"
+  }
+ },
  "slots": [
   {
-   "asin": null,
+   "asin": "B00L33WFAQ",
    "zeit": "2026-12-22T09:00:00+00:00"
   },
   {
