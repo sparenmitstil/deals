@@ -1,10 +1,10 @@
 {
- "cursor": 2165,
+ "cursor": 868,
  "datum": "2026-12-23",
  "knapp": {
   "B00162ZR2W": {
-   "geprueft": "2026-12-23T12:59:52+00:00",
-   "grund": "Senkung schon 416 h alt",
+   "geprueft": "2026-12-23T20:44:30+00:00",
+   "grund": "Senkung schon 424 h alt",
    "kategorie": "Musikinstrumente & DJ-Equipment",
    "preis": 765,
    "rabatt": 0.6522727272727273,
@@ -13,12 +13,12 @@
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
   "B002UZS0NW": {
-   "geprueft": "2026-12-23T12:59:52+00:00",
-   "grund": "Senkung schon 266 h alt",
+   "geprueft": "2026-12-23T20:44:30+00:00",
+   "grund": "Senkung schon 274 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 999,
    "rabatt": 0.5238322211630124,
-   "rang": 4510,
+   "rang": 4517,
    "referenz": 2098,
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
@@ -153,6 +153,6 @@
    "titel": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke"
   }
  },
- "produkte": 16798,
- "tokens": 18244
+ "produkte": 17892,
+ "tokens": 19343
 }
