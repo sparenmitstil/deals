@@ -1,5 +1,5 @@
 {
- "cursor": 2283,
+ "cursor": 1110,
  "datum": "2026-12-23",
  "knapp": {
   "B00162ZR2W": {
@@ -123,12 +123,12 @@
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   },
   "B0FB6NWCXF": {
-   "geprueft": "2026-12-23T05:51:55+00:00",
-   "grund": "Senkung schon 216 h alt",
+   "geprueft": "2026-12-23T18:53:51+00:00",
+   "grund": "Senkung schon 229 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 3599,
    "rabatt": 0.5263850506645611,
-   "rang": 40,
+   "rang": 43,
    "referenz": 7599,
    "titel": "Zertifiziert und generalüberholt Amazon Fire TV Stick 4K Plus"
   },
@@ -153,6 +153,6 @@
    "titel": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke"
   }
  },
- "produkte": 14540,
- "tokens": 15968
+ "produkte": 15710,
+ "tokens": 17150
 }
