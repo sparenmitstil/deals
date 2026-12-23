@@ -152,6 +152,23 @@
   "referenz": 769,
   "titel": "BGS 7232 | Kraft-Steckschlüssel-Einsatz Sechskant, tief | SW 32 mm"
  },
+ "B001PTD82C": {
+  "asin": "B001PTD82C",
+  "bild_url": "https://m.media-amazon.com/images/I/41jQgTSZYPL.jpg",
+  "bullets": [
+   "FLEXIBEL EINSTELLBAR: Die 3-fache Verstellmöglichkeit ermöglicht eine einfache Anpassung der Leinenlänge für jede…",
+   "ROBUSTES NYLONMATERIAL: Besonders strapazierfähig und langlebig – ideal für Spaziergänge, Training und Sport.",
+   "PFLEGELEICHT UND WETTERFEST: Unempfindliches Gewebe lässt sich leicht reinigen und trotzt jeder Witterung."
+  ],
+  "gefunden": "2026-12-23T12:04:27+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
+  "kategorie": "Haustier",
+  "preis": 1050,
+  "rabatt": 0.22680412371134018,
+  "rang": 6851,
+  "referenz": 1358,
+  "titel": "HUNTER Verstellbare Führleine"
+ },
  "B002391QK4": {
   "asin": "B002391QK4",
   "bild_url": "https://m.media-amazon.com/images/I/51rcCoWJLQS.jpg",
@@ -297,22 +314,22 @@
   "referenz": 1272,
   "titel": "STABILO - Premium-Filzstift - Pen 68"
  },
- "B006MGE4UI": {
-  "asin": "B006MGE4UI",
-  "bild_url": "https://m.media-amazon.com/images/I/61gope7H9pL.jpg",
+ "B00A7XPWYY": {
+  "asin": "B00A7XPWYY",
+  "bild_url": "https://m.media-amazon.com/images/I/51lh3-9o+tL.jpg",
   "bullets": [
-   "Stilvolles Design – Die BIGSO OSKAR Dokumentenbox A4 überzeugt durch ihr elegantes und zugleich praktisches Design.…",
-   "Sichere Aufbewahrung – Diese Aufbewahrungsbox mit Deckel schützt wichtige Unterlagen zuverlässig vor Staub, Schmutz…",
-   "Saubere Ablage – Mit dieser Schreibtischablage bringen Sie Ordnung und Struktur in Ihr Büro. Die Dokumentenbox A4…"
+   "Hochgeschwindigkeitsdatenübertragung: Der JetFlash 780 nutzt USB 3.0-Technologie für schnelle Datenübertragungen…",
+   "Umfangreiche Speicheroptionen: Der JetFlash 780 ist in verschiedenen Kapazitäten erhältlich und bietet ausreichend…",
+   "Schlankes und stilvolles Design: Der JetFlash 780 verfügt über ein modernes, schlankes Design, das ihn tragbar und…"
   ],
-  "gefunden": "2026-12-22T11:46:07+00:00",
-  "geprueft": "2026-12-22T19:26:26+00:00",
-  "kategorie": "Bürobedarf & Schreibwaren",
-  "preis": 1019,
-  "rabatt": 0.3655043586550436,
-  "rang": 1647,
-  "referenz": 1606,
-  "titel": "BIGSO BOX OF SWEDEN OSKAR Dokumentenbox A4"
+  "gefunden": "2026-12-23T12:04:27+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
+  "kategorie": "Computer & Zubehör",
+  "preis": 13280,
+  "rabatt": 0.3461992910594722,
+  "rang": 17561,
+  "referenz": 20312,
+  "titel": "Transcend 64GB JetFlash 780 USB 3.1 Gen 1 USB Stick TS64GJF780 Schwarz"
  },
  "B00DHJGSOS": {
   "asin": "B00DHJGSOS",
@@ -467,23 +484,6 @@
   "referenz": 1431,
   "titel": "Ravensburger - Avengers Mini-Memory-Spiel"
  },
- "B01J92GS1Y": {
-  "asin": "B01J92GS1Y",
-  "bild_url": "https://m.media-amazon.com/images/I/51c1j7SyuiL.jpg",
-  "bullets": [
-   "HOCHWIDERSTANDSFÄHIGES GEWEBE: Gefertigt aus Köper aus 65 % Polyester und 35 % Baumwolle (200 g/m²). Kombiniert…",
-   "HOHE HALTBARKEIT: Verstärkte Konstruktion mit doppelter Sicherheitsnaht für Widerstandsfähigkeit im täglichen Einsatz.",
-   "5 TASCHEN: 1 Brusttasche mit Reißverschluss, 2 untere Aufsatztaschen, 1 hintere Aufsatztasche und 1 Werkzeugtasche am…"
-  ],
-  "gefunden": "2026-12-22T11:46:07+00:00",
-  "geprueft": "2026-12-22T11:46:07+00:00",
-  "kategorie": "Fashion",
-  "preis": 3056,
-  "rabatt": 0.40752229546335794,
-  "rang": 9944,
-  "referenz": 5158,
-  "titel": "Velilla 214 Italienischer Arbeitsoverall - Marineblau - Größe 64"
- },
  "B01KO09DLW": {
   "asin": "B01KO09DLW",
   "bild_url": "https://m.media-amazon.com/images/I/61xpURltZIL.jpg",
@@ -493,7 +493,7 @@
    "Praktischer Griff: Integrierter Holzgriff mit Aufhängeband; erleichtert das Aufnehmen und Transportieren sowie die…"
   ],
   "gefunden": "2026-12-23T09:14:40+00:00",
-  "geprueft": "2026-12-23T09:14:40+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
   "kategorie": "Küche, Haushalt & Wohnen",
   "preis": 505,
   "rabatt": 0.2097026604068858,
@@ -1014,6 +1014,23 @@
   "referenz": 2906,
   "titel": "Levi's Damen Jeanshose Classic Mid Rise, Straight Fit, Blau (Cave Wall), W29/L30"
  },
+ "B07Y4MSZD3": {
+  "asin": "B07Y4MSZD3",
+  "bild_url": "https://m.media-amazon.com/images/I/71IXZh+frZL.jpg",
+  "bullets": [
+   "Deutsch, Japanisch",
+   "DVD",
+   "Morio Asaka"
+  ],
+  "gefunden": "2026-12-23T12:04:27+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 1069,
+  "rabatt": 0.12233169129720856,
+  "rang": 14306,
+  "referenz": 1218,
+  "titel": "Cardcaptor Sakura - The Movie - DVD:"
+ },
  "B082BR8MKW": {
   "asin": "B082BR8MKW",
   "bild_url": "https://m.media-amazon.com/images/I/61ZmDKgh+GL.jpg",
@@ -1159,7 +1176,7 @@
    "DIMMEN UND SZENENSTEUERUNG – Passen Sie die Helligkeit stufenlos an oder wechseln Sie zwischen verschiedenen…"
   ],
   "gefunden": "2026-12-23T07:03:21+00:00",
-  "geprueft": "2026-12-23T10:16:32+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
   "kategorie": "Baumarkt",
   "preis": 1299,
   "rabatt": 0.134,
@@ -2150,6 +2167,40 @@
   "referenz": 2904,
   "titel": "Crocs Unisex Kinder Baya Glitter Clog T Clog, (Glitter) Pink Rose, 19/20 EU"
  },
+ "B0CT91GPGQ": {
+  "asin": "B0CT91GPGQ",
+  "bild_url": "https://m.media-amazon.com/images/I/51dfLyOEl5L.jpg",
+  "bullets": [
+   "2-in-1: Für sofortiges glatt gestyltes Haar oder für Locken und Wellen.",
+   "Schutz vor Frizz, Luftfeuchtigkeit und Hitze bis 230°C. Ideal auch als Finish-Spray.",
+   "Ideal für alle Haartexturen."
+  ],
+  "gefunden": "2026-12-23T12:04:27+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
+  "kategorie": "Kosmetik",
+  "preis": 755,
+  "rabatt": 0.4271623672230652,
+  "rang": 11487,
+  "referenz": 1318,
+  "titel": "Goldwell StyleSign Hitzeschutzspray bis 230 °C für alle Haartypen 200 ml"
+ },
+ "B0CZ7GZGSS": {
+  "asin": "B0CZ7GZGSS",
+  "bild_url": "https://m.media-amazon.com/images/I/81BsG3GapeL.jpg",
+  "bullets": [
+   "Trocken halten",
+   "Entwickelt für eine Standardpassform – weder zu eng noch zu locker.",
+   "Normale Passform"
+  ],
+  "gefunden": "2026-12-23T12:04:27+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
+  "kategorie": "Fashion",
+  "preis": 1250,
+  "rabatt": 0.2707117852975496,
+  "rang": 18322,
+  "referenz": 1714,
+  "titel": "adidas Herren Squadra 25 Training Performance Sweatshirt, Black/White, XXL Plus Extra Tall"
+ },
  "B0CZ9T69TW": {
   "asin": "B0CZ9T69TW",
   "bild_url": "https://m.media-amazon.com/images/I/718D3doGnZL.jpg",
@@ -2267,6 +2318,23 @@
   "referenz": 4816,
   "titel": "Bright Starts Disney Micky Maus Pop ’N Sit Tragbare Sitzerhöhung"
  },
+ "B0D821GF5S": {
+  "asin": "B0D821GF5S",
+  "bild_url": "https://m.media-amazon.com/images/I/71D+D45CyKL.jpg",
+  "bullets": [
+   "IM BATTLE ÜBERZEUGEN: : Beyblade X begeistert mit einem rasanten, actiongeladenen Kreisel-Spielzeug, das angehende…",
+   "X-CELERATOR BESCHLEUNIGUNGSSCHIENE: Mit dem X-Celerator Beschleunigungssystem geht es in den höchsten Gang. Wenn das…",
+   "EINFACH ZUSAMMENZUBAUENDE TEILE: Die austauschbaren Ebenen wie Blade, Ratsche und Bit der Beyblade X Kreisel lassen…"
+  ],
+  "gefunden": "2026-12-23T12:04:27+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
+  "kategorie": "Spielzeug",
+  "preis": 1811,
+  "rabatt": 0.4833095577746077,
+  "rang": 279,
+  "referenz": 3505,
+  "titel": "Hasbro Beyblade X Wand Wizard 5-70DB UX Starter Pack Kreisel und Starter"
+ },
  "B0D835VKML": {
   "asin": "B0D835VKML",
   "bild_url": "https://m.media-amazon.com/images/I/61Rdyec9cRL.jpg",
@@ -2332,6 +2400,23 @@
   "rang": 10338,
   "referenz": 3344,
   "titel": "New Era NFL Cincinnati Bengals Hoodie Herren & Damen Schwarz Gr. XXL"
+ },
+ "B0D8WLNL8H": {
+  "asin": "B0D8WLNL8H",
+  "bild_url": "https://m.media-amazon.com/images/I/81dFg4w-EAL.jpg",
+  "bullets": [
+   "Die Slim Fit Jeans 3301 ist eine klassische 5-Tocket-Jeans, die vom Oberschenkel bis zum Gesäß schmal geschnitten ist.",
+   "Diese 3301 Mid Waist Jeans basiert auf einer strapazierfähigen Western-Arbeiterhose, reduziert auf die wesentlichen…",
+   "G-Star RAW Label hinten, gefertigt aus lederähnlichem Papiermaterial"
+  ],
+  "gefunden": "2026-12-23T12:04:27+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
+  "kategorie": "Fashion",
+  "preis": 1896,
+  "rabatt": 0.1001423825344091,
+  "rang": 1326,
+  "referenz": 2107,
+  "titel": "G-STAR Herren 3301 Slim Jeans, Blau (Vintage Blue Vapour Destroyed 51001-D936-H103)"
  },
  "B0DFY6JJWD": {
   "asin": "B0DFY6JJWD",
@@ -2443,7 +2528,7 @@
    "praktisch"
   ],
   "gefunden": "2026-12-23T09:14:40+00:00",
-  "geprueft": "2026-12-23T11:10:46+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
   "kategorie": "Fashion",
   "preis": 995,
   "rabatt": 0.4855222337125129,
@@ -2651,6 +2736,23 @@
   "referenz": 3594,
   "titel": "Beck Ultraleicht"
  },
+ "B0DVZRC7LW": {
+  "asin": "B0DVZRC7LW",
+  "bild_url": "https://m.media-amazon.com/images/I/5155We2xs1L.jpg",
+  "bullets": [
+   "THERMISCHER KOMFORT: Innenfutter aus Fleece, das die Körperwärme beim Training, Aufwärmen oder auf Reisen in kühlen…",
+   "ERGONOMISCHES DESIGN: Standardschnitt mit gerippten Bündchen und Saum für eine perfekte Passform, die das Eindringen…",
+   "SICHERE AUFBEWAHRUNG: Zwei große Seitentaschen mit Reißverschluss bieten ausreichend Platz, um Schlüssel oder andere…"
+  ],
+  "gefunden": "2026-12-23T12:04:27+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
+  "kategorie": "Fashion",
+  "preis": 1349,
+  "rabatt": 0.5346671265953777,
+  "rang": 14302,
+  "referenz": 2899,
+  "titel": "Joma Trainings-Sweatshirt für Herren/Jungen"
+ },
  "B0DX7L8R9W": {
   "asin": "B0DX7L8R9W",
   "bild_url": "https://m.media-amazon.com/images/I/81yUYzhd4IL.jpg",
@@ -2680,6 +2782,22 @@
   "rang": 1470,
   "referenz": 1999,
   "titel": "NICI Kuscheltier Dackel 35 cm, braun – weicher Plüschhund – 61898"
+ },
+ "B0F151FGGF": {
+  "asin": "B0F151FGGF",
+  "bild_url": "https://m.media-amazon.com/images/I/71cCECeshiL.jpg",
+  "bullets": [
+   "Hauptmerkmale: Kurzarm, Rückenlänge in der Mitte 77 cm in Größe M, V-Ausschnitt, Seitenschlitze, 65 % Polyester, 35 %…",
+   "Das richtige Shirt für jeden - finden Sie die richtige Größe in unserer Tabelle und genießen Sie eine perfekte…"
+  ],
+  "gefunden": "2026-12-23T12:04:27+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
+  "kategorie": "Fashion",
+  "preis": 917,
+  "rabatt": 0.17387387387387387,
+  "rang": 16330,
+  "referenz": 1110,
+  "titel": "MISEMIYA Unisex 2 Pcs-Casaca Uniformes Sanitarios 2er-Pack-Sanitärhemd 2-817"
  },
  "B0F2B41TJ8": {
   "asin": "B0F2B41TJ8",
@@ -2773,7 +2891,7 @@
    "Das Tee Geschenkset enthält 30 Bio-Teebeutel in 5 köstlichen Sorten: Zitrone, Ingwer & Manuka-Honig, Night Time…"
   ],
   "gefunden": "2026-12-23T07:03:21+00:00",
-  "geprueft": "2026-12-23T09:14:40+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
   "kategorie": "Lebensmittel & Getränke",
   "preis": 899,
   "rabatt": 0.10010010010010006,
@@ -2926,6 +3044,21 @@
   "rang": 8088,
   "referenz": 3665,
   "titel": "NIKE M NK PARK26 FLC Crew Sweatshirt"
+ },
+ "B0FCFZ2K91": {
+  "asin": "B0FCFZ2K91",
+  "bild_url": "https://m.media-amazon.com/images/I/614CpR0hdbL.jpg",
+  "bullets": [
+   "Machine Wash"
+  ],
+  "gefunden": "2026-12-23T12:04:27+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
+  "kategorie": "Fashion",
+  "preis": 4998,
+  "rabatt": 0.3272311212814645,
+  "rang": 195,
+  "referenz": 7429,
+  "titel": "502 Taper White Paper Gd"
  },
  "B0FCG2WGD7": {
   "asin": "B0FCG2WGD7",
@@ -3228,6 +3361,23 @@
   "referenz": 2392,
   "titel": "Puma Unisex Softride Cosmic LT SLIPTECH Sneaker, Feather Gray White, 38 EU"
  },
+ "B0FV8SSQMZ": {
+  "asin": "B0FV8SSQMZ",
+  "bild_url": "https://m.media-amazon.com/images/I/71-Gv9RCxwL.jpg",
+  "bullets": [
+   "Entworfen für: Running",
+   "Breite: Regulär",
+   "Verschluss: Schnürsenkel"
+  ],
+  "gefunden": "2026-12-23T12:04:27+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
+  "kategorie": "Fashion",
+  "preis": 2595,
+  "rabatt": 0.21124620060790278,
+  "rang": 13869,
+  "referenz": 3290,
+  "titel": "PUMA Erwachsene Pounce Lite 2 Laufschuhe 47, Misty Pink White"
+ },
  "B0FV8T5L2H": {
   "asin": "B0FV8T5L2H",
   "bild_url": "https://m.media-amazon.com/images/I/71-Gv9RCxwL.jpg",
@@ -3278,6 +3428,21 @@
   "rang": 336,
   "referenz": 5255,
   "titel": "adidas Damen Breaknet Sleek Shoes, Core Black/Off White/Core Black, 37 1/3 EU"
+ },
+ "B0FWKPZZ3C": {
+  "asin": "B0FWKPZZ3C",
+  "bild_url": "https://m.media-amazon.com/images/I/71SXUOLoxWL.jpg",
+  "bullets": [
+   "Jack&Jones Essentials, Sweatshirt, Erwachsener, Locker geschnitten, Kapuze, Eingesetzte Ärmel, Langarm"
+  ],
+  "gefunden": "2026-12-23T12:04:27+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
+  "kategorie": "Fashion",
+  "preis": 2000,
+  "rabatt": 0.21844470496287616,
+  "rang": 315,
+  "referenz": 2559,
+  "titel": "JACK & JONES Jjestar Jj Sweat Hood Noos"
  },
  "B0FY6LLH36": {
   "asin": "B0FY6LLH36",
@@ -3479,23 +3644,6 @@
   "referenz": 4699,
   "titel": "Ribcage Full Length Find Them"
  },
- "B0GBZYXQVB": {
-  "asin": "B0GBZYXQVB",
-  "bild_url": "https://m.media-amazon.com/images/I/61WeMbJ0tCL.jpg",
-  "bullets": [
-   "lange, karierte Herrenhose in Eisblau und Grün",
-   "aus der beliebten SCHIESSER Serie \"\"Mix+Relax\"\"",
-   "farblich abgesetzter Doppelripp-Bund mit Binderkordel"
-  ],
-  "gefunden": "2026-12-22T11:46:07+00:00",
-  "geprueft": "2026-12-22T19:26:26+00:00",
-  "kategorie": "Fashion",
-  "preis": 2449,
-  "rabatt": 0.3000857387825093,
-  "rang": 14912,
-  "referenz": 3499,
-  "titel": "Schiesser Herren Schlafhose lang Web - Mix + Relax - Cotton"
- },
  "B0GF2NMJ3K": {
   "asin": "B0GF2NMJ3K",
   "bild_url": "https://m.media-amazon.com/images/I/61zLgDg6tjL.jpg",
@@ -3613,6 +3761,23 @@
   "referenz": 856,
   "titel": "SIGEL Weihnachtsbriefpapier Little Pines A4 25 Blatt"
  },
+ "B0GXFP4Z3F": {
+  "asin": "B0GXFP4Z3F",
+  "bild_url": "https://m.media-amazon.com/images/I/71JoNFlUF3L.jpg",
+  "bullets": [
+   "Dir jederzeit eine intensive Feuchtigkeitspflege und ein herrliches Frischegefühl gibt",
+   "Das Erscheinungsbild der Lippen verbessert",
+   "Für ein strahlendes, natürliches Finish sorgt"
+  ],
+  "gefunden": "2026-12-23T12:04:27+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
+  "kategorie": "Kosmetik",
+  "preis": 699,
+  "rabatt": 0.12624999999999997,
+  "rang": 16,
+  "referenz": 800,
+  "titel": "KIKO Milano Kissable Lip Volume Plumping Lip Cream - Farbton 04 Nude Ever"
+ },
  "B0GXWDR6TK": {
   "asin": "B0GXWDR6TK",
   "bild_url": "https://m.media-amazon.com/images/I/61WUPH6bSiL.jpg",
@@ -3689,12 +3854,12 @@
    "Noch mehr Risiko: keine Second Chance mehr, dafür drohen Minuspunkte.",
    "Jetzt auch 13 mal die 13 im Kartenset - Die Frage stellt sich mehr denn je: Stopp oder noch eine?"
   ],
-  "gefunden": "2026-12-22T11:46:07+00:00",
-  "geprueft": "2026-12-23T09:14:40+00:00",
+  "gefunden": "2026-12-23T12:04:27+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
   "kategorie": "Spielzeug",
   "preis": 899,
   "rabatt": 0.10010010010010006,
-  "rang": 9,
+  "rang": 8,
   "referenz": 999,
   "titel": "Kosmos Flip 7 Voll Fies Kartenspiel mit noch mehr Risiko"
  },
@@ -3714,6 +3879,23 @@
   "rang": 8051,
   "referenz": 1402,
   "titel": "GRIFEMA GA2002B Küchenwaage mit LED-Display 1-5000g Edelstahl Schwarz"
+ },
+ "B0HC6B3ZRX": {
+  "asin": "B0HC6B3ZRX",
+  "bild_url": "https://m.media-amazon.com/images/I/81zNhvW5L3L.jpg",
+  "bullets": [
+   "Perfekte Gründlichkeit bei jedem Zug: Braun's bester Rasierer mit 5+1 perfekt synchronisierten Rasiererelementen, um…",
+   "Außergewöhnlicher Hautschutz: Ultradünne Präzisionsklingen rasieren effizienter als jeder vorherige Series 9 Rasierer…",
+   "Maximale Effizienz bei jeder Bartdichte: Die Pro-SensoAdapt Technologie mit hochpräzisen Sensoren analysiert deine…"
+  ],
+  "gefunden": "2026-12-23T12:04:27+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
+  "kategorie": "Drogerie & Körperpflege",
+  "preis": 27899,
+  "rabatt": 0.30922551252847386,
+  "rang": 10354,
+  "referenz": 40388,
+  "titel": "Braun Rasierer Herren Elektrisch Series 9 PRO+, 9667cce, Silber"
  },
  "B0HCZCV4XP": {
   "asin": "B0HCZCV4XP",
@@ -3765,6 +3947,23 @@
   "rang": 1502,
   "referenz": 11732,
   "titel": "G-STAR Women's Kate Boyfriend Jeans Blau (Worn In Blue Storm D15264-E303-B188) 27W/32L"
+ },
+ "B0HGGFJMK4": {
+  "asin": "B0HGGFJMK4",
+  "bild_url": "https://m.media-amazon.com/images/I/81JovjnplkL.jpg",
+  "bullets": [
+   "Hosenschlitz mit Reißverschluss",
+   "5 Taschen",
+   "Bietet Tragekomfort"
+  ],
+  "gefunden": "2026-12-23T12:04:27+00:00",
+  "geprueft": "2026-12-23T12:04:27+00:00",
+  "kategorie": "Fashion",
+  "preis": 6000,
+  "rabatt": 0.4885782475281282,
+  "rang": 1494,
+  "referenz": 11732,
+  "titel": "G-STAR Women's Kate Boyfriend Jeans Grau (Faded Black Magnet D15264-E302-C239) 24W/32L"
  },
  "B0HHRTL9NN": {
   "asin": "B0HHRTL9NN",

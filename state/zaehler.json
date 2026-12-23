@@ -1,5 +1,5 @@
 {
- "cursor": 2208,
+ "cursor": 799,
  "datum": "2026-12-23",
  "knapp": {
   "B00162ZR2W": {
@@ -62,6 +62,16 @@
    "referenz": 1150,
    "titel": "walther design Bilderrahmen stahl 30 x 40 cm Lounge Designrahmen…"
   },
+  "B017GYE1Z2": {
+   "geprueft": "2026-12-23T12:04:27+00:00",
+   "grund": "Senkung schon 191 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 999,
+   "rabatt": 0.6002400960384153,
+   "rang": 13497,
+   "referenz": 2499,
+   "titel": "Smartwares Solar-Wandleuchte, 35 Lumen"
+  },
   "B0BWDY98BF": {
    "geprueft": "2026-12-23T08:12:56+00:00",
    "grund": "Senkung schon 189 h alt",
@@ -112,16 +122,6 @@
    "referenz": 7599,
    "titel": "Zertifiziert und generalüberholt Amazon Fire TV Stick 4K Plus"
   },
-  "B0FZVV1HKN": {
-   "geprueft": "2026-12-23T11:10:46+00:00",
-   "grund": "Senkung schon 287 h alt",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 2250,
-   "rabatt": 0.4873547505126452,
-   "rang": 637,
-   "referenz": 4389,
-   "titel": "STANLEY 1913 IceFlow Bottle Twist Flip 0.71L"
-  },
   "B0GGTKLL4Y": {
    "geprueft": "2026-12-23T08:12:56+00:00",
    "grund": "Senkung schon 199 h alt",
@@ -153,6 +153,6 @@
    "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
   }
  },
- "produkte": 6982,
- "tokens": 8089
+ "produkte": 7900,
+ "tokens": 9164
 }
