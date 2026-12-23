@@ -1,5 +1,5 @@
 {
- "cursor": 1110,
+ "cursor": 2165,
  "datum": "2026-12-23",
  "knapp": {
   "B00162ZR2W": {
@@ -73,12 +73,12 @@
    "titel": "walther design Bilderrahmen stahl 30 x 40 cm Lounge Designrahmen…"
   },
   "B017GYE1Z2": {
-   "geprueft": "2026-12-23T12:04:27+00:00",
-   "grund": "Senkung schon 191 h alt",
+   "geprueft": "2026-12-23T19:49:31+00:00",
+   "grund": "Senkung schon 199 h alt",
    "kategorie": "Beleuchtung",
    "preis": 999,
    "rabatt": 0.6002400960384153,
-   "rang": 13497,
+   "rang": 13493,
    "referenz": 2499,
    "titel": "Smartwares Solar-Wandleuchte, 35 Lumen"
   },
@@ -153,6 +153,6 @@
    "titel": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke"
   }
  },
- "produkte": 15710,
- "tokens": 17150
+ "produkte": 16798,
+ "tokens": 18244
 }
