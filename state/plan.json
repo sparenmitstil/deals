@@ -1,13 +1,60 @@
 {
  "datum": "2026-12-23",
- "deals": {},
+ "deals": {
+  "B0BY33KY3Y": {
+   "asin": "B0BY33KY3Y",
+   "bild_url": "https://m.media-amazon.com/images/I/71uj0+t1aUL.jpg",
+   "bullets": [
+    "ATMUNGSAKTIVES UND SCHNELL TROCKNENDES MATERIAL - Technisches Gewebe, das Feuchtigkeit aufnimmt und Schweiß sofort…",
+    "BEQUEME UND LOCKERE PASSFORM - Lockerer Schnitt mit kurzen Ärmeln für maximale Bewegungsfreiheit bei jeder Sportart…",
+    "SCHEUERFREI MIT FLACHNÄHTEN - Verhindert Hautirritationen – ideal für intensive Workouts oder längeres Tragen, auch…"
+   ],
+   "gefunden": "2026-12-23T08:12:56+00:00",
+   "geprueft": "2026-12-23T08:12:56+00:00",
+   "kategorie": "Fashion",
+   "preis": 699,
+   "preis_eingeplant": 699,
+   "push": true,
+   "rabatt": 0.533689126084056,
+   "rang": 6051,
+   "referenz": 1499,
+   "slot": "2026-12-23T09:25:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Joma%20Herren%20Sport%20T-Shirt%2C%206XS%20-%203XL%2C%20gerade%20%E2%88%9253%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*Joma Herren Sport T-Shirt, 6XS - 3XL*\n📦 Fashion\n\nVorher: ~14,99 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *6,99 €* (−53 %)\n\n• ATMUNGSAKTIVES UND SCHNELL TROCKNENDES MATERIAL - Technisches Gewebe, das Feuchtigkeit aufnimmt und Schweiß sofort…\n• BEQUEME UND LOCKERE PASSFORM - Lockerer Schnitt mit kurzen Ärmeln für maximale Bewegungsfreiheit bei jeder Sportart…\n• SCHEUERFREI MIT FLACHNÄHTEN - Verhindert Hautirritationen – ideal für intensive Workouts oder längeres Tragen, auch…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0BY33KY3Y?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0BY33KY3Y\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 23.12.2026, 09:12 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "Joma Herren Sport T-Shirt, 6XS - 3XL"
+  },
+  "B0F8LD95SX": {
+   "asin": "B0F8LD95SX",
+   "bild_url": "https://m.media-amazon.com/images/I/61RDfS+ERxL.jpg",
+   "bullets": [
+    "Spendet (sofort) sofortige Feuchtigkeit und beruhigt die Kopfhaut",
+    "Stärkt und schützt die Kopfhautbarriere und das Mikrobiom",
+    "Fördert (weiches) geschmeidiges, glänzendes, sichtbar gesundes Haar"
+   ],
+   "gefunden": "2026-12-23T08:12:56+00:00",
+   "geprueft": "2026-12-23T08:12:56+00:00",
+   "kategorie": "Kosmetik",
+   "preis": 869,
+   "preis_eingeplant": 869,
+   "push": true,
+   "rabatt": 0.5721319547021172,
+   "rang": 19829,
+   "referenz": 2031,
+   "slot": "2026-12-23T09:00:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20OLAPLEX%20N%C2%B0.0.5%20Kopfhaut%20Serum%20Feuchtigkeit%2C%2050%20ml%2C%20gerade%20%E2%88%9257%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*OLAPLEX N°.0.5 Kopfhaut Serum Feuchtigkeit, 50 ml*\n📦 Kosmetik\n\nVorher: ~20,31 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *8,69 €* (−57 %)\n\n• Spendet (sofort) sofortige Feuchtigkeit und beruhigt die Kopfhaut\n• Stärkt und schützt die Kopfhautbarriere und das Mikrobiom\n• Fördert (weiches) geschmeidiges, glänzendes, sichtbar gesundes Haar\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0F8LD95SX?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0F8LD95SX\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 23.12.2026, 09:12 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "OLAPLEX N°.0.5 Kopfhaut Serum Feuchtigkeit, 50 ml"
+  }
+ },
  "slots": [
   {
-   "asin": null,
+   "asin": "B0F8LD95SX",
    "zeit": "2026-12-23T09:00:00+00:00"
   },
   {
-   "asin": null,
+   "asin": "B0BY33KY3Y",
    "zeit": "2026-12-23T09:25:00+00:00"
   },
   {

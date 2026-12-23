@@ -1,17 +1,7 @@
 {
- "cursor": 768,
+ "cursor": 1640,
  "datum": "2026-12-23",
  "knapp": {
-  "B000XJB3K4": {
-   "geprueft": "2026-12-23T05:51:55+00:00",
-   "grund": "Senkung schon 252 h alt",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 630,
-   "rabatt": 0.42883046237533995,
-   "rang": 14371,
-   "referenz": 1103,
-   "titel": "Trodat Ersatzkissen 6/4915 für Printy 4915 blau 2 Stück"
-  },
   "B00162ZR2W": {
    "geprueft": "2026-12-23T04:55:34+00:00",
    "grund": "Senkung schon 408 h alt",
@@ -32,15 +22,35 @@
    "referenz": 2098,
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
-  "B00C7QOPZG": {
-   "geprueft": "2026-12-23T04:55:34+00:00",
-   "grund": "Senkung schon 204 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 545,
-   "rabatt": 0.45281124497991965,
-   "rang": 7395,
-   "referenz": 996,
-   "titel": "Rapid Tackerklammern Typ 13, 10mm Klammern"
+  "B005T3TAA4": {
+   "geprueft": "2026-12-23T08:12:56+00:00",
+   "grund": "Senkung schon 258 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 794,
+   "rabatt": 0.6912908242612752,
+   "rang": 12823,
+   "referenz": 2572,
+   "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
+  },
+  "B00ID4CWZ6": {
+   "geprueft": "2026-12-23T08:12:56+00:00",
+   "grund": "Senkung schon 218 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3999,
+   "rabatt": 0.5000625078134766,
+   "rang": 5801,
+   "referenz": 7999,
+   "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
+  },
+  "B00L33WFAQ": {
+   "geprueft": "2026-12-23T08:12:56+00:00",
+   "grund": "Senkung schon 187 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 799,
+   "rabatt": 0.6175203446625179,
+   "rang": 7910,
+   "referenz": 2089,
+   "titel": "Smartwares Deckenleuchte, Metall, Grau, 30 cm"
   },
   "B00O9ZYYZY": {
    "geprueft": "2026-12-23T04:55:34+00:00",
@@ -52,25 +62,15 @@
    "referenz": 1150,
    "titel": "walther design Bilderrahmen stahl 30 x 40 cm Lounge Designrahmen…"
   },
-  "B01F40KY2Y": {
-   "geprueft": "2026-12-23T07:03:21+00:00",
-   "grund": "Senkung schon 206 h alt",
-   "kategorie": "Fashion",
-   "preis": 2924,
-   "rabatt": 0.4331136099263281,
-   "rang": 9942,
-   "referenz": 5158,
-   "titel": "Velilla 214 Italienischer Arbeitsoverall - Weiß - Größe 68"
-  },
-  "B0B8HY63WY": {
-   "geprueft": "2026-12-23T07:03:21+00:00",
-   "grund": "Senkung schon 238 h alt",
-   "kategorie": "Gewerbe, Industrie & Wissenschaft",
-   "preis": 2704,
-   "rabatt": 0.45461879790238,
-   "rang": 10272,
-   "referenz": 4958,
-   "titel": "Polymaker PLA PRO Filament 1,75 mm Gold"
+  "B0BWDY98BF": {
+   "geprueft": "2026-12-23T08:12:56+00:00",
+   "grund": "Senkung schon 189 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1912,
+   "rabatt": 0.5096178507309567,
+   "rang": 3132,
+   "referenz": 3899,
+   "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
   "B0CRRWVBMT": {
    "geprueft": "2026-12-23T07:03:21+00:00",
@@ -112,15 +112,25 @@
    "referenz": 7599,
    "titel": "Zertifiziert und generalüberholt Amazon Fire TV Stick 4K Plus"
   },
-  "B0FHJ8363M": {
-   "geprueft": "2026-12-23T04:55:34+00:00",
-   "grund": "Senkung schon 204 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 2299,
-   "rabatt": 0.4524886877828054,
-   "rang": 363,
-   "referenz": 4199,
-   "titel": "Zertifiziert und generalüberholt Ring Innenkamera Plus (Indoor…"
+  "B0FNN8YMC6": {
+   "geprueft": "2026-12-23T08:12:56+00:00",
+   "grund": "Senkung schon 223 h alt",
+   "kategorie": "Games",
+   "preis": 1999,
+   "rabatt": 0.4738088970781784,
+   "rang": 1886,
+   "referenz": 3799,
+   "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
+  },
+  "B0GGTKLL4Y": {
+   "geprueft": "2026-12-23T08:12:56+00:00",
+   "grund": "Senkung schon 199 h alt",
+   "kategorie": "Fashion",
+   "preis": 2750,
+   "rabatt": 0.5416666666666667,
+   "rang": 8538,
+   "referenz": 6000,
+   "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
   },
   "B0GGVW3BX9": {
    "geprueft": "2026-12-23T04:55:34+00:00",
@@ -131,16 +141,6 @@
    "rang": 119,
    "referenz": 9999,
    "titel": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke"
-  },
-  "B0GVG6J999": {
-   "geprueft": "2026-12-23T07:03:21+00:00",
-   "grund": "Senkung schon 275 h alt",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 999,
-   "rabatt": 0.42914285714285716,
-   "rang": 18619,
-   "referenz": 1750,
-   "titel": "David Bowie 2027 (Änderungen) 30 x 30 Quadratischer Kalender 30 x 30…"
   },
   "B0H7XMNVV2": {
    "geprueft": "2026-12-23T05:51:55+00:00",
@@ -153,6 +153,6 @@
    "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
   }
  },
- "produkte": 3004,
- "tokens": 3470
+ "produkte": 4024,
+ "tokens": 4645
 }
