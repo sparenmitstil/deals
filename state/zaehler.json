@@ -1,7 +1,17 @@
 {
- "cursor": 1366,
+ "cursor": 2189,
  "datum": "2026-12-23",
  "knapp": {
+  "B000XJB3K4": {
+   "geprueft": "2026-12-23T05:51:55+00:00",
+   "grund": "Senkung schon 252 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 630,
+   "rabatt": 0.42883046237533995,
+   "rang": 14371,
+   "referenz": 1103,
+   "titel": "Trodat Ersatzkissen 6/4915 für Printy 4915 blau 2 Stück"
+  },
   "B00162ZR2W": {
    "geprueft": "2026-12-23T04:55:34+00:00",
    "grund": "Senkung schon 408 h alt",
@@ -22,15 +32,15 @@
    "referenz": 2098,
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
-  "B00352M8SW": {
-   "geprueft": "2026-12-23T04:55:34+00:00",
-   "grund": "Senkung schon 180 h alt",
+  "B003TY5FW2": {
+   "geprueft": "2026-12-23T05:51:55+00:00",
+   "grund": "Senkung schon 182 h alt",
    "kategorie": "Haustier",
-   "preis": 1719,
-   "rabatt": 0.21828103683492495,
-   "rang": 47,
-   "referenz": 2199,
-   "titel": "animonda Vom Feinsten Katzenfutter nass Adult Vielfalt (32 x 100 g)"
+   "preis": 2400,
+   "rabatt": 0.39924906132665827,
+   "rang": 3669,
+   "referenz": 3995,
+   "titel": "HUNTER Freestyle Verstellbare Führleine"
   },
   "B00C7QOPZG": {
    "geprueft": "2026-12-23T04:55:34+00:00",
@@ -52,25 +62,45 @@
    "referenz": 1150,
    "titel": "walther design Bilderrahmen stahl 30 x 40 cm Lounge Designrahmen…"
   },
-  "B0BTC75ZGW": {
-   "geprueft": "2026-12-23T04:55:34+00:00",
-   "grund": "Senkung schon 344 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 500,
-   "rabatt": 0.3887530562347188,
-   "rang": 14222,
-   "referenz": 818,
-   "titel": "Beter - Kopfhaut-Massagebürste, Shampoo-Bürste"
+  "B01B5YPLMG": {
+   "geprueft": "2026-12-23T05:51:55+00:00",
+   "grund": "Senkung schon 174 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 590,
+   "rabatt": 0.4260700389105059,
+   "rang": 1100,
+   "referenz": 1028,
+   "titel": "CASCHA Egg Shakers Rasseleier I Percussion Musikintrument I bunte…"
   },
-  "B0D2NWVM3S": {
-   "geprueft": "2026-12-23T04:55:34+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Auto & Motorrad",
-   "preis": 4527,
-   "rabatt": 0.09999999999999998,
-   "rang": 12505,
-   "referenz": 5030,
-   "titel": "Coverado Autositzbezüge Vordersitze"
+  "B09FF49X8L": {
+   "geprueft": "2026-12-23T05:51:55+00:00",
+   "grund": "Senkung schon 389 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 795,
+   "rabatt": 0.42307692307692313,
+   "rang": 17623,
+   "referenz": 1378,
+   "titel": "Briloner Leuchten - Klemmleuchte, Klemmlampe"
+  },
+  "B0BQ1J9C1P": {
+   "geprueft": "2026-12-23T05:51:55+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Spielzeug",
+   "preis": 200,
+   "rabatt": 0.4252873563218391,
+   "rang": 90,
+   "referenz": 348,
+   "titel": "Ultimate Guard Card Covers Toploading 35 pt Transparent (25er-Pack)"
+  },
+  "B0DD2P3ZRJ": {
+   "geprueft": "2026-12-23T05:51:55+00:00",
+   "grund": "Senkung schon 225 h alt",
+   "kategorie": "Haustier",
+   "preis": 600,
+   "rabatt": 0.49958298582151794,
+   "rang": 457,
+   "referenz": 1199,
+   "titel": "HUNTER Neopren Vario Plus Hundehalsung"
   },
   "B0DL43RL1N": {
    "geprueft": "2026-12-23T04:55:34+00:00",
@@ -82,15 +112,15 @@
    "referenz": 3130,
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   },
-  "B0DSC7KKFX": {
-   "geprueft": "2026-12-23T04:55:34+00:00",
-   "grund": "Senkung schon 289 h alt",
-   "kategorie": "Sport & Freizeit",
-   "preis": 1099,
-   "rabatt": 0.31053952321204514,
-   "rang": 53,
-   "referenz": 1594,
-   "titel": "Dunlop Tennisbälle ATP Championship, 8 Bälle (2 x 4)"
+  "B0FB6NWCXF": {
+   "geprueft": "2026-12-23T05:51:55+00:00",
+   "grund": "Senkung schon 216 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 3599,
+   "rabatt": 0.5263850506645611,
+   "rang": 40,
+   "referenz": 7599,
+   "titel": "Zertifiziert und generalüberholt Amazon Fire TV Stick 4K Plus"
   },
   "B0FHJ8363M": {
    "geprueft": "2026-12-23T04:55:34+00:00",
@@ -102,46 +132,6 @@
    "referenz": 4199,
    "titel": "Zertifiziert und generalüberholt Ring Innenkamera Plus (Indoor…"
   },
-  "B0FJ8YC69S": {
-   "geprueft": "2026-12-23T04:55:34+00:00",
-   "grund": "Senkung schon 260 h alt",
-   "kategorie": "Beleuchtung",
-   "preis": 1999,
-   "rabatt": 0.12707423580786026,
-   "rang": 23,
-   "referenz": 2290,
-   "titel": "Philips Hue Essential Smart LED A60 Lampe, E27"
-  },
-  "B0FJFRF6SM": {
-   "geprueft": "2026-12-23T04:55:34+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Garten",
-   "preis": 399,
-   "rabatt": 0.11725663716814161,
-   "rang": 31,
-   "referenz": 452,
-   "titel": "TFA Dostmann Digitales Mini Luftfeuchtigkeitsmesser Innen"
-  },
-  "B0FM4LR17Q": {
-   "geprueft": "2026-12-23T04:55:34+00:00",
-   "grund": "Senkung schon 289 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 807,
-   "rabatt": 0.1921921921921922,
-   "rang": 58,
-   "referenz": 999,
-   "titel": "Das Kanu des Manitu"
-  },
-  "B0FM5BLQHD": {
-   "geprueft": "2026-12-23T04:55:34+00:00",
-   "grund": "Senkung schon 291 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 1122,
-   "rabatt": 0.1362586605080831,
-   "rang": 59,
-   "referenz": 1299,
-   "titel": "Das Kanu des Manitu Blu-ray:"
-  },
   "B0GGVW3BX9": {
    "geprueft": "2026-12-23T04:55:34+00:00",
    "grund": "Senkung schon 220 h alt",
@@ -151,8 +141,18 @@
    "rang": 119,
    "referenz": 9999,
    "titel": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke"
+  },
+  "B0H7XMNVV2": {
+   "geprueft": "2026-12-23T05:51:55+00:00",
+   "grund": "Senkung schon 298 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 5599,
+   "rabatt": 0.49279826071202104,
+   "rang": 220,
+   "referenz": 11039,
+   "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
   }
  },
- "produkte": 1019,
- "tokens": 1175
+ "produkte": 1984,
+ "tokens": 2295
 }
