@@ -1,5 +1,5 @@
 {
- "cursor": 430,
+ "cursor": 1379,
  "datum": "2026-12-23",
  "knapp": {
   "B00162ZR2W": {
@@ -93,12 +93,12 @@
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
   "B0CRRWVBMT": {
-   "geprueft": "2026-12-23T07:03:21+00:00",
-   "grund": "Senkung schon 299 h alt",
+   "geprueft": "2026-12-23T14:55:48+00:00",
+   "grund": "Senkung schon 307 h alt",
    "kategorie": "Fashion",
    "preis": 749,
    "rabatt": 0.49357674104124405,
-   "rang": 17012,
+   "rang": 19255,
    "referenz": 1479,
    "titel": "Sterntaler Schlauchschal aus Feinstrick Mädchen"
   },
@@ -153,6 +153,6 @@
    "titel": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke"
   }
  },
- "produkte": 10063,
- "tokens": 11449
+ "produkte": 11131,
+ "tokens": 12529
 }
