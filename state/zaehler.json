@@ -1,5 +1,5 @@
 {
- "cursor": 2189,
+ "cursor": 768,
  "datum": "2026-12-23",
  "knapp": {
   "B000XJB3K4": {
@@ -32,16 +32,6 @@
    "referenz": 2098,
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
-  "B003TY5FW2": {
-   "geprueft": "2026-12-23T05:51:55+00:00",
-   "grund": "Senkung schon 182 h alt",
-   "kategorie": "Haustier",
-   "preis": 2400,
-   "rabatt": 0.39924906132665827,
-   "rang": 3669,
-   "referenz": 3995,
-   "titel": "HUNTER Freestyle Verstellbare Führleine"
-  },
   "B00C7QOPZG": {
    "geprueft": "2026-12-23T04:55:34+00:00",
    "grund": "Senkung schon 204 h alt",
@@ -62,35 +52,35 @@
    "referenz": 1150,
    "titel": "walther design Bilderrahmen stahl 30 x 40 cm Lounge Designrahmen…"
   },
-  "B01B5YPLMG": {
-   "geprueft": "2026-12-23T05:51:55+00:00",
-   "grund": "Senkung schon 174 h alt",
-   "kategorie": "Musikinstrumente & DJ-Equipment",
-   "preis": 590,
-   "rabatt": 0.4260700389105059,
-   "rang": 1100,
-   "referenz": 1028,
-   "titel": "CASCHA Egg Shakers Rasseleier I Percussion Musikintrument I bunte…"
+  "B01F40KY2Y": {
+   "geprueft": "2026-12-23T07:03:21+00:00",
+   "grund": "Senkung schon 206 h alt",
+   "kategorie": "Fashion",
+   "preis": 2924,
+   "rabatt": 0.4331136099263281,
+   "rang": 9942,
+   "referenz": 5158,
+   "titel": "Velilla 214 Italienischer Arbeitsoverall - Weiß - Größe 68"
   },
-  "B09FF49X8L": {
-   "geprueft": "2026-12-23T05:51:55+00:00",
-   "grund": "Senkung schon 389 h alt",
-   "kategorie": "Beleuchtung",
-   "preis": 795,
-   "rabatt": 0.42307692307692313,
-   "rang": 17623,
-   "referenz": 1378,
-   "titel": "Briloner Leuchten - Klemmleuchte, Klemmlampe"
+  "B0B8HY63WY": {
+   "geprueft": "2026-12-23T07:03:21+00:00",
+   "grund": "Senkung schon 238 h alt",
+   "kategorie": "Gewerbe, Industrie & Wissenschaft",
+   "preis": 2704,
+   "rabatt": 0.45461879790238,
+   "rang": 10272,
+   "referenz": 4958,
+   "titel": "Polymaker PLA PRO Filament 1,75 mm Gold"
   },
-  "B0BQ1J9C1P": {
-   "geprueft": "2026-12-23T05:51:55+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Spielzeug",
-   "preis": 200,
-   "rabatt": 0.4252873563218391,
-   "rang": 90,
-   "referenz": 348,
-   "titel": "Ultimate Guard Card Covers Toploading 35 pt Transparent (25er-Pack)"
+  "B0CRRWVBMT": {
+   "geprueft": "2026-12-23T07:03:21+00:00",
+   "grund": "Senkung schon 299 h alt",
+   "kategorie": "Fashion",
+   "preis": 749,
+   "rabatt": 0.49357674104124405,
+   "rang": 17012,
+   "referenz": 1479,
+   "titel": "Sterntaler Schlauchschal aus Feinstrick Mädchen"
   },
   "B0DD2P3ZRJ": {
    "geprueft": "2026-12-23T05:51:55+00:00",
@@ -142,6 +132,16 @@
    "referenz": 9999,
    "titel": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke"
   },
+  "B0GVG6J999": {
+   "geprueft": "2026-12-23T07:03:21+00:00",
+   "grund": "Senkung schon 275 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 999,
+   "rabatt": 0.42914285714285716,
+   "rang": 18619,
+   "referenz": 1750,
+   "titel": "David Bowie 2027 (Änderungen) 30 x 30 Quadratischer Kalender 30 x 30…"
+  },
   "B0H7XMNVV2": {
    "geprueft": "2026-12-23T05:51:55+00:00",
    "grund": "Senkung schon 298 h alt",
@@ -153,6 +153,6 @@
    "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
   }
  },
- "produkte": 1984,
- "tokens": 2295
+ "produkte": 3004,
+ "tokens": 3470
 }
