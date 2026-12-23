@@ -1,5 +1,5 @@
 {
- "cursor": 1324,
+ "cursor": 2208,
  "datum": "2026-12-23",
  "knapp": {
   "B00162ZR2W": {
@@ -112,15 +112,15 @@
    "referenz": 7599,
    "titel": "Zertifiziert und generalüberholt Amazon Fire TV Stick 4K Plus"
   },
-  "B0FNN8YMC6": {
-   "geprueft": "2026-12-23T08:12:56+00:00",
-   "grund": "Senkung schon 223 h alt",
-   "kategorie": "Games",
-   "preis": 1999,
-   "rabatt": 0.4738088970781784,
-   "rang": 1886,
-   "referenz": 3799,
-   "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
+  "B0FZVV1HKN": {
+   "geprueft": "2026-12-23T11:10:46+00:00",
+   "grund": "Senkung schon 287 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 2250,
+   "rabatt": 0.4873547505126452,
+   "rang": 637,
+   "referenz": 4389,
+   "titel": "STANLEY 1913 IceFlow Bottle Twist Flip 0.71L"
   },
   "B0GGTKLL4Y": {
    "geprueft": "2026-12-23T08:12:56+00:00",
@@ -153,6 +153,6 @@
    "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
   }
  },
- "produkte": 6064,
- "tokens": 7009
+ "produkte": 6982,
+ "tokens": 8089
 }
