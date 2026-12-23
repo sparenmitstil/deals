@@ -1,5 +1,5 @@
 {
- "cursor": 1379,
+ "cursor": 64,
  "datum": "2026-12-23",
  "knapp": {
   "B00162ZR2W": {
@@ -23,8 +23,8 @@
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
   "B005T3TAA4": {
-   "geprueft": "2026-12-23T08:12:56+00:00",
-   "grund": "Senkung schon 258 h alt",
+   "geprueft": "2026-12-23T15:52:02+00:00",
+   "grund": "Senkung schon 265 h alt",
    "kategorie": "Auto & Motorrad",
    "preis": 794,
    "rabatt": 0.6912908242612752,
@@ -33,22 +33,22 @@
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
   "B00ID4CWZ6": {
-   "geprueft": "2026-12-23T08:12:56+00:00",
-   "grund": "Senkung schon 218 h alt",
+   "geprueft": "2026-12-23T15:52:02+00:00",
+   "grund": "Senkung schon 226 h alt",
    "kategorie": "Spielzeug",
    "preis": 3999,
    "rabatt": 0.5000625078134766,
-   "rang": 5801,
+   "rang": 5981,
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
   "B00L33WFAQ": {
-   "geprueft": "2026-12-23T08:12:56+00:00",
-   "grund": "Senkung schon 187 h alt",
+   "geprueft": "2026-12-23T15:52:02+00:00",
+   "grund": "Senkung schon 195 h alt",
    "kategorie": "Beleuchtung",
    "preis": 799,
    "rabatt": 0.6175203446625179,
-   "rang": 7910,
+   "rang": 8559,
    "referenz": 2089,
    "titel": "Smartwares Deckenleuchte, Metall, Grau, 30 cm"
   },
@@ -83,12 +83,12 @@
    "titel": "Smartwares Solar-Wandleuchte, 35 Lumen"
   },
   "B0BWDY98BF": {
-   "geprueft": "2026-12-23T08:12:56+00:00",
-   "grund": "Senkung schon 189 h alt",
+   "geprueft": "2026-12-23T15:52:02+00:00",
+   "grund": "Senkung schon 197 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 1912,
    "rabatt": 0.5096178507309567,
-   "rang": 3132,
+   "rang": 2863,
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
@@ -133,8 +133,8 @@
    "titel": "Zertifiziert und generalüberholt Amazon Fire TV Stick 4K Plus"
   },
   "B0GGTKLL4Y": {
-   "geprueft": "2026-12-23T08:12:56+00:00",
-   "grund": "Senkung schon 199 h alt",
+   "geprueft": "2026-12-23T15:52:02+00:00",
+   "grund": "Senkung schon 206 h alt",
    "kategorie": "Fashion",
    "preis": 2750,
    "rabatt": 0.5416666666666667,
@@ -153,6 +153,6 @@
    "titel": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke"
   }
  },
- "produkte": 11131,
- "tokens": 12529
+ "produkte": 12239,
+ "tokens": 13647
 }
