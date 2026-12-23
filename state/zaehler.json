@@ -1,24 +1,24 @@
 {
- "cursor": 799,
+ "cursor": 1678,
  "datum": "2026-12-23",
  "knapp": {
   "B00162ZR2W": {
-   "geprueft": "2026-12-23T04:55:34+00:00",
-   "grund": "Senkung schon 408 h alt",
+   "geprueft": "2026-12-23T12:59:52+00:00",
+   "grund": "Senkung schon 416 h alt",
    "kategorie": "Musikinstrumente & DJ-Equipment",
    "preis": 765,
    "rabatt": 0.6522727272727273,
-   "rang": 10672,
+   "rang": 6133,
    "referenz": 2200,
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
   "B002UZS0NW": {
-   "geprueft": "2026-12-23T04:55:34+00:00",
-   "grund": "Senkung schon 258 h alt",
+   "geprueft": "2026-12-23T12:59:52+00:00",
+   "grund": "Senkung schon 266 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 999,
    "rabatt": 0.5238322211630124,
-   "rang": 5063,
+   "rang": 4510,
    "referenz": 2098,
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
@@ -51,6 +51,16 @@
    "rang": 7910,
    "referenz": 2089,
    "titel": "Smartwares Deckenleuchte, Metall, Grau, 30 cm"
+  },
+  "B00O9ZYOW2": {
+   "geprueft": "2026-12-23T12:59:52+00:00",
+   "grund": "Senkung schon 205 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 579,
+   "rabatt": 0.49652173913043474,
+   "rang": 20800,
+   "referenz": 1150,
+   "titel": "walther design Bilderrahmen silber 30 x 40 cm Lounge Designrahmen…"
   },
   "B00O9ZYYZY": {
    "geprueft": "2026-12-23T04:55:34+00:00",
@@ -141,18 +151,8 @@
    "rang": 119,
    "referenz": 9999,
    "titel": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke"
-  },
-  "B0H7XMNVV2": {
-   "geprueft": "2026-12-23T05:51:55+00:00",
-   "grund": "Senkung schon 298 h alt",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 5599,
-   "rabatt": 0.49279826071202104,
-   "rang": 220,
-   "referenz": 11039,
-   "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
   }
  },
- "produkte": 7900,
- "tokens": 9164
+ "produkte": 8893,
+ "tokens": 10267
 }
