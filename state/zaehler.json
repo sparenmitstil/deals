@@ -1,5 +1,5 @@
 {
- "cursor": 282,
+ "cursor": 1152,
  "datum": "2026-12-24",
  "knapp": {
   "B000XJB3K4": {
@@ -12,15 +12,15 @@
    "referenz": 1103,
    "titel": "Trodat Ersatzkissen 6/4915 für Printy 4915 blau 2 Stück"
   },
-  "B003TY5FW2": {
-   "geprueft": "2026-12-24T04:56:13+00:00",
-   "grund": "Senkung schon 205 h alt",
-   "kategorie": "Haustier",
-   "preis": 2400,
-   "rabatt": 0.39924906132665827,
-   "rang": 3651,
-   "referenz": 3995,
-   "titel": "HUNTER Freestyle Verstellbare Führleine"
+  "B005T3TAA4": {
+   "geprueft": "2026-12-24T07:04:30+00:00",
+   "grund": "Senkung schon 281 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 794,
+   "rabatt": 0.6912908242612752,
+   "rang": 9485,
+   "referenz": 2572,
+   "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
   "B00C7QOPZG": {
    "geprueft": "2026-12-24T04:56:13+00:00",
@@ -32,15 +32,35 @@
    "referenz": 996,
    "titel": "Rapid Tackerklammern Typ 13, 10mm Klammern"
   },
-  "B00V7XP662": {
-   "geprueft": "2026-12-24T04:56:13+00:00",
-   "grund": "Senkung schon 533 h alt",
-   "kategorie": "Haustier",
-   "preis": 1779,
-   "rabatt": 0.37557037557037554,
-   "rang": 61,
-   "referenz": 2849,
-   "titel": "Ever Clean Katzenstreu Multiple Cat, 10 l, Einheitsgröße, EEVC017"
+  "B00ID4CWZ6": {
+   "geprueft": "2026-12-24T07:04:30+00:00",
+   "grund": "Senkung schon 241 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3999,
+   "rabatt": 0.5000625078134766,
+   "rang": 6277,
+   "referenz": 7999,
+   "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
+  },
+  "B00L33WFAQ": {
+   "geprueft": "2026-12-24T07:04:30+00:00",
+   "grund": "Senkung schon 210 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 799,
+   "rabatt": 0.6175203446625179,
+   "rang": 8528,
+   "referenz": 2089,
+   "titel": "Smartwares Deckenleuchte, Metall, Grau, 30 cm"
+  },
+  "B017GYE1Z2": {
+   "geprueft": "2026-12-24T07:04:30+00:00",
+   "grund": "Senkung schon 210 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 999,
+   "rabatt": 0.6002400960384153,
+   "rang": 14285,
+   "referenz": 2499,
+   "titel": "Smartwares Solar-Wandleuchte, 35 Lumen"
   },
   "B01B5YPLMG": {
    "geprueft": "2026-12-24T05:53:13+00:00",
@@ -52,18 +72,8 @@
    "referenz": 1028,
    "titel": "CASCHA Egg Shakers Rasseleier I Percussion Musikintrument I bunte…"
   },
-  "B0B2LN77RC": {
-   "geprueft": "2026-12-24T04:56:13+00:00",
-   "grund": "Senkung schon 219 h alt",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 1397,
-   "rabatt": 0.3011505752876438,
-   "rang": 4070,
-   "referenz": 1999,
-   "titel": "Utopia Home 50er Pack Kunststoffbügel Platzsparend"
-  },
   "B0BQ1J9C1P": {
-   "geprueft": "2026-12-24T04:56:13+00:00",
+   "geprueft": "2026-12-24T07:04:30+00:00",
    "grund": "unter 5 €",
    "kategorie": "Spielzeug",
    "preis": 200,
@@ -72,25 +82,15 @@
    "referenz": 348,
    "titel": "Ultimate Guard Card Covers Toploading 35 pt Transparent (25er-Pack)"
   },
-  "B0BTC75ZGW": {
-   "geprueft": "2026-12-24T04:56:13+00:00",
-   "grund": "Senkung schon 368 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 500,
-   "rabatt": 0.3887530562347188,
-   "rang": 14789,
-   "referenz": 818,
-   "titel": "Beter - Kopfhaut-Massagebürste, Shampoo-Bürste"
-  },
-  "B0CTCFWBQC": {
-   "geprueft": "2026-12-24T05:53:13+00:00",
-   "grund": "Senkung schon 771 h alt",
-   "kategorie": "Haustier",
-   "preis": 823,
-   "rabatt": 0.3135946622185154,
-   "rang": 9,
-   "referenz": 1199,
-   "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
+  "B0BWDY98BF": {
+   "geprueft": "2026-12-24T07:04:30+00:00",
+   "grund": "Senkung schon 212 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1912,
+   "rabatt": 0.5096178507309567,
+   "rang": 2994,
+   "referenz": 3899,
+   "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
   "B0DL43RL1N": {
    "geprueft": "2026-12-24T04:56:13+00:00",
@@ -102,16 +102,6 @@
    "referenz": 3130,
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   },
-  "B0DSC7KKFX": {
-   "geprueft": "2026-12-24T04:56:13+00:00",
-   "grund": "Senkung schon 313 h alt",
-   "kategorie": "Sport & Freizeit",
-   "preis": 1099,
-   "rabatt": 0.31053952321204514,
-   "rang": 46,
-   "referenz": 1594,
-   "titel": "Dunlop Tennisbälle ATP Championship, 8 Bälle (2 x 4)"
-  },
   "B0FB6NWCXF": {
    "geprueft": "2026-12-24T05:53:13+00:00",
    "grund": "Senkung schon 240 h alt",
@@ -122,6 +112,26 @@
    "referenz": 7599,
    "titel": "Zertifiziert und generalüberholt Amazon Fire TV Stick 4K Plus"
   },
+  "B0FNN8YMC6": {
+   "geprueft": "2026-12-24T07:04:30+00:00",
+   "grund": "Senkung schon 246 h alt",
+   "kategorie": "Games",
+   "preis": 1999,
+   "rabatt": 0.4738088970781784,
+   "rang": 1885,
+   "referenz": 3799,
+   "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
+  },
+  "B0GGTKLL4Y": {
+   "geprueft": "2026-12-24T07:04:30+00:00",
+   "grund": "Senkung schon 222 h alt",
+   "kategorie": "Fashion",
+   "preis": 2750,
+   "rabatt": 0.5416666666666667,
+   "rang": 10087,
+   "referenz": 6000,
+   "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
+  },
   "B0GGVW3BX9": {
    "geprueft": "2026-12-24T04:56:13+00:00",
    "grund": "Senkung schon 244 h alt",
@@ -131,16 +141,6 @@
    "rang": 113,
    "referenz": 9999,
    "titel": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke"
-  },
-  "B0GV1RMTT9": {
-   "geprueft": "2026-12-24T05:53:13+00:00",
-   "grund": "Senkung schon 475 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 799,
-   "rabatt": 0.33361134278565474,
-   "rang": 10859,
-   "referenz": 1199,
-   "titel": "KPop Demon Hunters Saja Boys Leuchtstab"
   },
   "B0H7XMNVV2": {
    "geprueft": "2026-12-24T04:56:13+00:00",
@@ -153,6 +153,6 @@
    "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
   }
  },
- "produkte": 2005,
- "tokens": 2315
+ "produkte": 3025,
+ "tokens": 3490
 }
