@@ -1,5 +1,5 @@
 {
- "cursor": 864,
+ "cursor": 1750,
  "datum": "2026-12-24",
  "knapp": {
   "B00162ZR2W": {
@@ -23,22 +23,22 @@
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
   "B005T3TAA4": {
-   "geprueft": "2026-12-24T07:04:30+00:00",
-   "grund": "Senkung schon 281 h alt",
+   "geprueft": "2026-12-24T14:53:27+00:00",
+   "grund": "Senkung schon 288 h alt",
    "kategorie": "Auto & Motorrad",
    "preis": 794,
    "rabatt": 0.6912908242612752,
-   "rang": 9485,
+   "rang": 11666,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
   "B00ID4CWZ6": {
-   "geprueft": "2026-12-24T07:04:30+00:00",
-   "grund": "Senkung schon 241 h alt",
+   "geprueft": "2026-12-24T14:53:27+00:00",
+   "grund": "Senkung schon 249 h alt",
    "kategorie": "Spielzeug",
    "preis": 3999,
    "rabatt": 0.5000625078134766,
-   "rang": 6277,
+   "rang": 6650,
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
@@ -63,12 +63,12 @@
    "titel": "Smartwares Solar-Wandleuchte, 35 Lumen"
   },
   "B0BWDY98BF": {
-   "geprueft": "2026-12-24T07:04:30+00:00",
-   "grund": "Senkung schon 212 h alt",
+   "geprueft": "2026-12-24T14:53:27+00:00",
+   "grund": "Senkung schon 220 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 1912,
    "rabatt": 0.5096178507309567,
-   "rang": 2994,
+   "rang": 3365,
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
@@ -153,6 +153,6 @@
    "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
   }
  },
- "produkte": 10105,
- "tokens": 11499
+ "produkte": 11113,
+ "tokens": 12517
 }
