@@ -1,5 +1,5 @@
 {
- "cursor": 408,
+ "cursor": 1235,
  "datum": "2026-12-24",
  "knapp": {
   "B00162ZR2W": {
@@ -72,6 +72,16 @@
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
+  "B0DD7QL449": {
+   "geprueft": "2026-12-24T12:06:29+00:00",
+   "grund": "Senkung schon 185 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 1200,
+   "rabatt": 0.49979157982492706,
+   "rang": 18292,
+   "referenz": 2399,
+   "titel": "Fischer & Honsel Tischleuchte Rimini"
+  },
   "B0DL43RL1N": {
    "geprueft": "2026-12-24T04:56:13+00:00",
    "grund": "Senkung schon 334 h alt",
@@ -91,16 +101,6 @@
    "rang": 43,
    "referenz": 7599,
    "titel": "Zertifiziert und generalüberholt Amazon Fire TV Stick 4K Plus"
-  },
-  "B0FNN8YMC6": {
-   "geprueft": "2026-12-24T07:04:30+00:00",
-   "grund": "Senkung schon 246 h alt",
-   "kategorie": "Games",
-   "preis": 1999,
-   "rabatt": 0.4738088970781784,
-   "rang": 1885,
-   "referenz": 3799,
-   "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
   },
   "B0GGTKLL4Y": {
    "geprueft": "2026-12-24T07:04:30+00:00",
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 7105,
- "tokens": 8213
+ "produkte": 7947,
+ "tokens": 9217
 }
