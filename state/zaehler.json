@@ -1,5 +1,5 @@
 {
- "cursor": 2068,
+ "cursor": 602,
  "datum": "2026-12-24",
  "knapp": {
   "B00162ZR2W": {
@@ -13,12 +13,12 @@
    "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
   },
   "B002UZS0NW": {
-   "geprueft": "2026-12-24T08:14:10+00:00",
-   "grund": "Senkung schon 285 h alt",
+   "geprueft": "2026-12-24T20:04:52+00:00",
+   "grund": "Senkung schon 297 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 999,
    "rabatt": 0.5238322211630124,
-   "rang": 4119,
+   "rang": 4124,
    "referenz": 2098,
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
@@ -83,12 +83,12 @@
    "titel": "OKLAHOMA JOHN - Der Sherriff von Rio Rojo"
   },
   "B0DD7QL449": {
-   "geprueft": "2026-12-24T12:06:29+00:00",
-   "grund": "Senkung schon 185 h alt",
+   "geprueft": "2026-12-24T20:04:52+00:00",
+   "grund": "Senkung schon 193 h alt",
    "kategorie": "Beleuchtung",
    "preis": 1200,
    "rabatt": 0.49979157982492706,
-   "rang": 18292,
+   "rang": 18289,
    "referenz": 2399,
    "titel": "Fischer & Honsel Tischleuchte Rimini"
   },
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 16323,
- "tokens": 17777
+ "produkte": 17251,
+ "tokens": 18711
 }
