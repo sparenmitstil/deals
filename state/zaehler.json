@@ -1,5 +1,5 @@
 {
- "cursor": 2112,
+ "cursor": 864,
  "datum": "2026-12-24",
  "knapp": {
   "B00162ZR2W": {
@@ -93,12 +93,12 @@
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   },
   "B0FB6NWCXF": {
-   "geprueft": "2026-12-24T05:53:13+00:00",
-   "grund": "Senkung schon 240 h alt",
+   "geprueft": "2026-12-24T14:01:43+00:00",
+   "grund": "Senkung schon 249 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 3599,
    "rabatt": 0.5263850506645611,
-   "rang": 43,
+   "rang": 47,
    "referenz": 7599,
    "titel": "Zertifiziert und generalüberholt Amazon Fire TV Stick 4K Plus"
   },
@@ -123,12 +123,12 @@
    "titel": "Ring Video-Türspion 2K (neueste Gen.), 60-90 mm Türstärke"
   },
   "B0GGVW3BX9": {
-   "geprueft": "2026-12-24T04:56:13+00:00",
-   "grund": "Senkung schon 244 h alt",
+   "geprueft": "2026-12-24T14:01:43+00:00",
+   "grund": "Senkung schon 253 h alt",
    "kategorie": "Baumarkt",
    "preis": 4999,
    "rabatt": 0.5000500050005001,
-   "rang": 113,
+   "rang": 117,
    "referenz": 9999,
    "titel": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke"
   },
@@ -143,16 +143,16 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   },
   "B0H7XMNVV2": {
-   "geprueft": "2026-12-24T04:56:13+00:00",
-   "grund": "Senkung schon 321 h alt",
+   "geprueft": "2026-12-24T14:01:43+00:00",
+   "grund": "Senkung schon 330 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 5599,
    "rabatt": 0.49279826071202104,
-   "rang": 255,
+   "rang": 275,
    "referenz": 11039,
    "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
   }
  },
- "produkte": 8935,
- "tokens": 10317
+ "produkte": 10105,
+ "tokens": 11499
 }
