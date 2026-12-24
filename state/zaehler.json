@@ -1,16 +1,26 @@
 {
- "cursor": 1152,
+ "cursor": 2032,
  "datum": "2026-12-24",
  "knapp": {
-  "B000XJB3K4": {
-   "geprueft": "2026-12-24T05:53:13+00:00",
-   "grund": "Senkung schon 276 h alt",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 630,
-   "rabatt": 0.42883046237533995,
-   "rang": 19704,
-   "referenz": 1103,
-   "titel": "Trodat Ersatzkissen 6/4915 für Printy 4915 blau 2 Stück"
+  "B00162ZR2W": {
+   "geprueft": "2026-12-24T08:14:10+00:00",
+   "grund": "Senkung schon 435 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 765,
+   "rabatt": 0.6522727272727273,
+   "rang": 8609,
+   "referenz": 2200,
+   "titel": "Thomastik Einzelsaite E 150mittel (1 Paar) verzinnter Silberdraht…"
+  },
+  "B002UZS0NW": {
+   "geprueft": "2026-12-24T08:14:10+00:00",
+   "grund": "Senkung schon 285 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 999,
+   "rabatt": 0.5238322211630124,
+   "rang": 4119,
+   "referenz": 2098,
+   "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
   "B005T3TAA4": {
    "geprueft": "2026-12-24T07:04:30+00:00",
@@ -61,26 +71,6 @@
    "rang": 14285,
    "referenz": 2499,
    "titel": "Smartwares Solar-Wandleuchte, 35 Lumen"
-  },
-  "B01B5YPLMG": {
-   "geprueft": "2026-12-24T05:53:13+00:00",
-   "grund": "Senkung schon 198 h alt",
-   "kategorie": "Musikinstrumente & DJ-Equipment",
-   "preis": 590,
-   "rabatt": 0.4260700389105059,
-   "rang": 1336,
-   "referenz": 1028,
-   "titel": "CASCHA Egg Shakers Rasseleier I Percussion Musikintrument I bunte…"
-  },
-  "B0BQ1J9C1P": {
-   "geprueft": "2026-12-24T07:04:30+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Spielzeug",
-   "preis": 200,
-   "rabatt": 0.4252873563218391,
-   "rang": 46,
-   "referenz": 348,
-   "titel": "Ultimate Guard Card Covers Toploading 35 pt Transparent (25er-Pack)"
   },
   "B0BWDY98BF": {
    "geprueft": "2026-12-24T07:04:30+00:00",
@@ -151,8 +141,18 @@
    "rang": 255,
    "referenz": 11039,
    "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
+  },
+  "B0HFXB142J": {
+   "geprueft": "2026-12-24T08:14:10+00:00",
+   "grund": "Senkung schon 188 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 2250,
+   "rabatt": 0.48956442831215974,
+   "rang": 324,
+   "referenz": 4408,
+   "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 3025,
- "tokens": 3490
+ "produkte": 4045,
+ "tokens": 4671
 }

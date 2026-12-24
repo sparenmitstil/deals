@@ -1,13 +1,58 @@
 {
  "datum": "2026-12-24",
- "deals": {},
+ "deals": {
+  "B00BW4VI7W": {
+   "asin": "B00BW4VI7W",
+   "bild_url": "https://m.media-amazon.com/images/I/51tEhSuvaZL.jpg",
+   "bullets": [
+    "Oval 60W Bullauge: Diese Leuchte bietet eine maximale Leistung von 60W, ideal für eine effektive Ausleuchtung in…",
+    "IP44-Schutz: entwickelt, um Spritzwasser standzuhalten, ist dieses Modell perfekt für den Einsatz im Freien geeignet…",
+    "Elegantes Design: mit einer weißen Farbe und einer robusten Kunststoffbasis fügt sich dieses Bullauge nahtlos in jede…"
+   ],
+   "gefunden": "2026-12-24T07:04:30+00:00",
+   "geprueft": "2026-12-24T08:14:10+00:00",
+   "kategorie": "Beleuchtung",
+   "preis": 650,
+   "preis_eingeplant": 650,
+   "push": true,
+   "rabatt": 0.6748374187093547,
+   "rang": 19392,
+   "referenz": 1999,
+   "slot": "2026-12-24T09:00:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Zenitech%20-%20Ovales%20Bullauge%2060W%20IP44%20E27%2C%20gerade%20%E2%88%9267%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*Zenitech - Ovales Bullauge 60W IP44 E27*\n📦 Beleuchtung\n\nVorher: ~19,99 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *6,50 €* (−67 %)\n\n• Oval 60W Bullauge: Diese Leuchte bietet eine maximale Leistung von 60W, ideal für eine effektive Ausleuchtung in…\n• IP44-Schutz: entwickelt, um Spritzwasser standzuhalten, ist dieses Modell perfekt für den Einsatz im Freien geeignet…\n• Elegantes Design: mit einer weißen Farbe und einer robusten Kunststoffbasis fügt sich dieses Bullauge nahtlos in jede…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B00BW4VI7W?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B00BW4VI7W\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 24.12.2026, 09:14 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "Zenitech - Ovales Bullauge 60W IP44 E27"
+  },
+  "B07W6CFDYC": {
+   "asin": "B07W6CFDYC",
+   "bild_url": "https://m.media-amazon.com/images/I/91hAmAZ8fgL.jpg",
+   "bullets": [
+    "Dieser Artikel hat KEINE Deutsche Sprache und Untertitel."
+   ],
+   "gefunden": "2026-12-24T07:04:30+00:00",
+   "geprueft": "2026-12-24T08:14:10+00:00",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1382,
+   "preis_eingeplant": 1382,
+   "push": true,
+   "rabatt": 0.5916075650118203,
+   "rang": 12222,
+   "referenz": 3384,
+   "slot": "2026-12-24T09:25:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Orph%C3%A9e%20et%20Eurydice%20Chicago%2C%202018%3A%20Blu-ray%3A%2C%20gerade%20%E2%88%9259%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*Orphée et Eurydice Chicago, 2018: Blu-ray:*\n📦 DVD & Blu-ray\n\nVorher: ~33,84 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *13,82 €* (−59 %)\n\n• Dieser Artikel hat KEINE Deutsche Sprache und Untertitel.\n\n👉 Zum Angebot: https://www.amazon.de/dp/B07W6CFDYC?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B07W6CFDYC\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 24.12.2026, 09:14 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "Orphée et Eurydice Chicago, 2018: Blu-ray:"
+  }
+ },
  "slots": [
   {
-   "asin": null,
+   "asin": "B00BW4VI7W",
    "zeit": "2026-12-24T09:00:00+00:00"
   },
   {
-   "asin": null,
+   "asin": "B07W6CFDYC",
    "zeit": "2026-12-24T09:25:00+00:00"
   },
   {
