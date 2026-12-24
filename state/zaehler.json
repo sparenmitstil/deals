@@ -1,7 +1,158 @@
 {
- "cursor": 868,
+ "cursor": 1738,
  "datum": "2026-12-24",
- "knapp": {},
- "produkte": 0,
- "tokens": 0
+ "knapp": {
+  "B00352M8SW": {
+   "geprueft": "2026-12-24T04:56:13+00:00",
+   "grund": "Senkung schon 204 h alt",
+   "kategorie": "Haustier",
+   "preis": 1719,
+   "rabatt": 0.21828103683492495,
+   "rang": 47,
+   "referenz": 2199,
+   "titel": "animonda Vom Feinsten Katzenfutter nass Adult Vielfalt (32 x 100 g)"
+  },
+  "B003HHNVVI": {
+   "geprueft": "2026-12-24T04:56:13+00:00",
+   "grund": "Senkung schon 169 h alt",
+   "kategorie": "Fashion",
+   "preis": 690,
+   "rabatt": 0.23248053392658508,
+   "rang": 5886,
+   "referenz": 899,
+   "titel": "Nike Unisex Classic Ii Cushion Fussball Socken"
+  },
+  "B003TY5FW2": {
+   "geprueft": "2026-12-24T04:56:13+00:00",
+   "grund": "Senkung schon 205 h alt",
+   "kategorie": "Haustier",
+   "preis": 2400,
+   "rabatt": 0.39924906132665827,
+   "rang": 3651,
+   "referenz": 3995,
+   "titel": "HUNTER Freestyle Verstellbare Führleine"
+  },
+  "B00C7QOPZG": {
+   "geprueft": "2026-12-24T04:56:13+00:00",
+   "grund": "Senkung schon 228 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 545,
+   "rabatt": 0.45281124497991965,
+   "rang": 6233,
+   "referenz": 996,
+   "titel": "Rapid Tackerklammern Typ 13, 10mm Klammern"
+  },
+  "B00V7XP662": {
+   "geprueft": "2026-12-24T04:56:13+00:00",
+   "grund": "Senkung schon 533 h alt",
+   "kategorie": "Haustier",
+   "preis": 1779,
+   "rabatt": 0.37557037557037554,
+   "rang": 61,
+   "referenz": 2849,
+   "titel": "Ever Clean Katzenstreu Multiple Cat, 10 l, Einheitsgröße, EEVC017"
+  },
+  "B06XFSZK8W": {
+   "geprueft": "2026-12-24T04:56:13+00:00",
+   "grund": "Senkung schon 329 h alt",
+   "kategorie": "Fashion",
+   "preis": 2099,
+   "rabatt": 0.16006402561024413,
+   "rang": 65,
+   "referenz": 2499,
+   "titel": "Levi's Herren NEW DUNCAN Gürtel, Braun (Dark Brown), 95"
+  },
+  "B0B2LN77RC": {
+   "geprueft": "2026-12-24T04:56:13+00:00",
+   "grund": "Senkung schon 219 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 1397,
+   "rabatt": 0.3011505752876438,
+   "rang": 4070,
+   "referenz": 1999,
+   "titel": "Utopia Home 50er Pack Kunststoffbügel Platzsparend"
+  },
+  "B0BQ1J9C1P": {
+   "geprueft": "2026-12-24T04:56:13+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Spielzeug",
+   "preis": 200,
+   "rabatt": 0.4252873563218391,
+   "rang": 46,
+   "referenz": 348,
+   "titel": "Ultimate Guard Card Covers Toploading 35 pt Transparent (25er-Pack)"
+  },
+  "B0BTC75ZGW": {
+   "geprueft": "2026-12-24T04:56:13+00:00",
+   "grund": "Senkung schon 368 h alt",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 500,
+   "rabatt": 0.3887530562347188,
+   "rang": 14789,
+   "referenz": 818,
+   "titel": "Beter - Kopfhaut-Massagebürste, Shampoo-Bürste"
+  },
+  "B0DL43RL1N": {
+   "geprueft": "2026-12-24T04:56:13+00:00",
+   "grund": "Senkung schon 334 h alt",
+   "kategorie": "Elektro-Großgeräte",
+   "preis": 1326,
+   "rabatt": 0.5763578274760384,
+   "rang": 5114,
+   "referenz": 3130,
+   "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
+  },
+  "B0DSC7KKFX": {
+   "geprueft": "2026-12-24T04:56:13+00:00",
+   "grund": "Senkung schon 313 h alt",
+   "kategorie": "Sport & Freizeit",
+   "preis": 1099,
+   "rabatt": 0.31053952321204514,
+   "rang": 46,
+   "referenz": 1594,
+   "titel": "Dunlop Tennisbälle ATP Championship, 8 Bälle (2 x 4)"
+  },
+  "B0FM4LR17Q": {
+   "geprueft": "2026-12-24T04:56:13+00:00",
+   "grund": "Senkung schon 313 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 807,
+   "rabatt": 0.1921921921921922,
+   "rang": 58,
+   "referenz": 999,
+   "titel": "Das Kanu des Manitu"
+  },
+  "B0GGVW3BX9": {
+   "geprueft": "2026-12-24T04:56:13+00:00",
+   "grund": "Senkung schon 244 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 4999,
+   "rabatt": 0.5000500050005001,
+   "rang": 113,
+   "referenz": 9999,
+   "titel": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke"
+  },
+  "B0H7XMNVV2": {
+   "geprueft": "2026-12-24T04:56:13+00:00",
+   "grund": "Senkung schon 321 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 5599,
+   "rabatt": 0.49279826071202104,
+   "rang": 255,
+   "referenz": 11039,
+   "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
+  },
+  "B0HF6J34BC": {
+   "geprueft": "2026-12-24T04:56:13+00:00",
+   "grund": "Senkung schon 354 h alt",
+   "kategorie": "Sport & Freizeit",
+   "preis": 9399,
+   "rabatt": 0.16117804551539494,
+   "rang": 5527,
+   "referenz": 11205,
+   "titel": "STORMCHASER ACE lunar silver M"
+  }
+ },
+ "produkte": 1020,
+ "tokens": 1175
 }
