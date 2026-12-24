@@ -1,5 +1,5 @@
 {
- "cursor": 602,
+ "cursor": 1303,
  "datum": "2026-12-24",
  "knapp": {
   "B00162ZR2W": {
@@ -133,8 +133,8 @@
    "titel": "Ring Video-Türspion 2K (neueste Gen.), 60-90 mm Türstärke"
   },
   "B0GGVW3BX9": {
-   "geprueft": "2026-12-24T14:01:43+00:00",
-   "grund": "Senkung schon 253 h alt",
+   "geprueft": "2026-12-24T20:46:01+00:00",
+   "grund": "Senkung schon 260 h alt",
    "kategorie": "Baumarkt",
    "preis": 4999,
    "rabatt": 0.5000500050005001,
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Mosa Straight Jeans"
   }
  },
- "produkte": 17251,
- "tokens": 18711
+ "produkte": 18065,
+ "tokens": 19530
 }
