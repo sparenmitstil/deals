@@ -1,5 +1,5 @@
 {
- "cursor": 1235,
+ "cursor": 2112,
  "datum": "2026-12-24",
  "knapp": {
   "B00162ZR2W": {
@@ -83,12 +83,12 @@
    "titel": "Fischer & Honsel Tischleuchte Rimini"
   },
   "B0DL43RL1N": {
-   "geprueft": "2026-12-24T04:56:13+00:00",
-   "grund": "Senkung schon 334 h alt",
+   "geprueft": "2026-12-24T13:02:03+00:00",
+   "grund": "Senkung schon 343 h alt",
    "kategorie": "Elektro-Großgeräte",
    "preis": 1326,
    "rabatt": 0.5763578274760384,
-   "rang": 5114,
+   "rang": 6720,
    "referenz": 3130,
    "titel": "Aktivkohlefilter passend für Liebherr-Kühlschränke 9096989 9882460…"
   },
@@ -111,6 +111,16 @@
    "rang": 10087,
    "referenz": 6000,
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
+  },
+  "B0GGVBDPPY": {
+   "geprueft": "2026-12-24T13:02:03+00:00",
+   "grund": "Senkung schon 250 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 4999,
+   "rabatt": 0.5000500050005001,
+   "rang": 117,
+   "referenz": 9999,
+   "titel": "Ring Video-Türspion 2K (neueste Gen.), 60-90 mm Türstärke"
   },
   "B0GGVW3BX9": {
    "geprueft": "2026-12-24T04:56:13+00:00",
@@ -141,18 +151,8 @@
    "rang": 255,
    "referenz": 11039,
    "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
-  },
-  "B0HFXB142J": {
-   "geprueft": "2026-12-24T08:14:10+00:00",
-   "grund": "Senkung schon 188 h alt",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 2250,
-   "rabatt": 0.48956442831215974,
-   "rang": 324,
-   "referenz": 4408,
-   "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 7947,
- "tokens": 9217
+ "produkte": 8935,
+ "tokens": 10317
 }
