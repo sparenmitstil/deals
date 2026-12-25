@@ -1,5 +1,5 @@
 {
- "cursor": 1061,
+ "cursor": 1997,
  "datum": "2026-12-25",
  "knapp": {
   "B000JCF77K": {
@@ -123,12 +123,12 @@
    "titel": "Ring Video-Türspion 2K (neueste Gen.), 60-90 mm Türstärke"
   },
   "B0GGVW3BX9": {
-   "geprueft": "2026-12-25T12:00:34+00:00",
-   "grund": "Senkung schon 275 h alt",
+   "geprueft": "2026-12-25T18:49:34+00:00",
+   "grund": "Senkung schon 282 h alt",
    "kategorie": "Baumarkt",
    "preis": 4999,
    "rabatt": 0.5000500050005001,
-   "rang": 120,
+   "rang": 119,
    "referenz": 9999,
    "titel": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke"
   },
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 14843,
- "tokens": 16286
+ "produkte": 15814,
+ "tokens": 17268
 }
