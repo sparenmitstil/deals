@@ -1,14 +1,14 @@
 {
- "cursor": 1161,
+ "cursor": 2082,
  "datum": "2026-12-25",
  "knapp": {
   "B002UZS0NW": {
-   "geprueft": "2026-12-25T07:06:45+00:00",
-   "grund": "Senkung schon 308 h alt",
+   "geprueft": "2026-12-25T14:47:59+00:00",
+   "grund": "Senkung schon 316 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 999,
    "rabatt": 0.5238322211630124,
-   "rang": 3918,
+   "rang": 3017,
    "referenz": 2098,
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
@@ -23,8 +23,8 @@
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
   "B00C7QOPZG": {
-   "geprueft": "2026-12-25T07:06:45+00:00",
-   "grund": "Senkung schon 254 h alt",
+   "geprueft": "2026-12-25T14:47:59+00:00",
+   "grund": "Senkung schon 262 h alt",
    "kategorie": "Baumarkt",
    "preis": 545,
    "rabatt": 0.45281124497991965,
@@ -63,8 +63,8 @@
    "titel": "OKLAHOMA JOHN - Der Sherriff von Rio Rojo"
   },
   "B0DD7QL449": {
-   "geprueft": "2026-12-25T07:06:45+00:00",
-   "grund": "Senkung schon 204 h alt",
+   "geprueft": "2026-12-25T14:47:59+00:00",
+   "grund": "Senkung schon 212 h alt",
    "kategorie": "Beleuchtung",
    "preis": 1200,
    "rabatt": 0.49979157982492706,
@@ -143,16 +143,16 @@
    "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
   },
   "B0HFXB142J": {
-   "geprueft": "2026-12-25T07:06:45+00:00",
-   "grund": "Senkung schon 211 h alt",
+   "geprueft": "2026-12-25T14:47:59+00:00",
+   "grund": "Senkung schon 218 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 2250,
    "rabatt": 0.48956442831215974,
-   "rang": 305,
+   "rang": 261,
    "referenz": 4408,
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 9997,
- "tokens": 11390
+ "produkte": 11044,
+ "tokens": 12446
 }
