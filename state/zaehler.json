@@ -1,5 +1,5 @@
 {
- "cursor": 1997,
+ "cursor": 675,
  "datum": "2026-12-25",
  "knapp": {
   "B000JCF77K": {
@@ -33,12 +33,12 @@
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
   "B00ID4CWZ6": {
-   "geprueft": "2026-12-25T12:53:26+00:00",
-   "grund": "Senkung schon 271 h alt",
+   "geprueft": "2026-12-25T19:44:28+00:00",
+   "grund": "Senkung schon 278 h alt",
    "kategorie": "Spielzeug",
    "preis": 3999,
    "rabatt": 0.5000625078134766,
-   "rang": 7976,
+   "rang": 7980,
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
@@ -53,12 +53,12 @@
    "titel": "Mozart: Cosi Fan Tutte (Royal Opera House, 2016) DVD:"
   },
   "B0BWDY98BF": {
-   "geprueft": "2026-12-25T12:53:26+00:00",
-   "grund": "Senkung schon 242 h alt",
+   "geprueft": "2026-12-25T19:44:28+00:00",
+   "grund": "Senkung schon 249 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 1912,
    "rabatt": 0.5096178507309567,
-   "rang": 2601,
+   "rang": 2603,
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
@@ -83,12 +83,12 @@
    "titel": "Fischer & Honsel Tischleuchte Rimini"
   },
   "B0FNN8YMC6": {
-   "geprueft": "2026-12-25T12:53:26+00:00",
-   "grund": "Senkung schon 276 h alt",
+   "geprueft": "2026-12-25T19:44:28+00:00",
+   "grund": "Senkung schon 283 h alt",
    "kategorie": "Games",
    "preis": 1999,
    "rabatt": 0.4738088970781784,
-   "rang": 1440,
+   "rang": 1791,
    "referenz": 3799,
    "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
   },
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 15814,
- "tokens": 17268
+ "produkte": 16903,
+ "tokens": 18365
 }
