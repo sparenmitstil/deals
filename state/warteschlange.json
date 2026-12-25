@@ -344,7 +344,7 @@
    "Mit dem Spiel Activity Familiy Classic von Piatnik ist für actionreichen Spaß gesorgt! Diese Activity-Ausgabe ist eine…"
   ],
   "gefunden": "2026-12-24T12:06:29+00:00",
-  "geprueft": "2026-12-25T05:55:34+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
   "kategorie": "Spielzeug",
   "preis": 1299,
   "rabatt": 0.13342228152101399,
@@ -663,7 +663,7 @@
   "bild_url": "https://m.media-amazon.com/images/I/71nAh0K3JVL.jpg",
   "bullets": [],
   "gefunden": "2026-12-25T04:58:01+00:00",
-  "geprueft": "2026-12-25T04:58:01+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 699,
   "rabatt": 0.5401315789473684,
@@ -772,23 +772,6 @@
   "rang": 6964,
   "referenz": 4199,
   "titel": "G-STAR RAW Damen Lynn Super Skinny Jeans"
- },
- "B07ND8BD3K": {
-  "asin": "B07ND8BD3K",
-  "bild_url": "https://m.media-amazon.com/images/I/71rmJG7687L.jpg",
-  "bullets": [
-   "Professioneller Kaffeegenuss – Hochwertige Filtermaschine für aromatischen Kaffeegenuss am Morgen oder zwischendurch.…",
-   "Schnell und leise – Mit dem Kaffeezubereiter wird Filterkaffee schnell und leise gebrüht, da er über ein effektives…",
-   "Einfache Bedienung – Dank Permanentfilter und transparenter Wasserstandanzeige kann die Filtermaschine leicht befüllt…"
-  ],
-  "gefunden": "2026-12-25T04:58:01+00:00",
-  "geprueft": "2026-12-25T08:16:37+00:00",
-  "kategorie": "Küche, Haushalt & Wohnen",
-  "preis": 3304,
-  "rabatt": 0.5562122229684352,
-  "rang": 7440,
-  "referenz": 7445,
-  "titel": "Severin Kaffeemaschine mit Glaskanne"
  },
  "B07PLKHGQK": {
   "asin": "B07PLKHGQK",
@@ -942,11 +925,11 @@
    "Aus Vintage-Stretch: Bequeme, niedrige Stretch-Jeans mit klassischer Anmut und bequemem Tragegefühl"
   ],
   "gefunden": "2026-12-24T14:53:27+00:00",
-  "geprueft": "2026-12-24T14:53:27+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
   "kategorie": "Fashion",
   "preis": 4745,
   "rabatt": 0.26988767502692723,
-  "rang": 2162,
+  "rang": 2149,
   "referenz": 6499,
   "titel": "Levi's Damen 724 High Rise Straight Jean, Blau (Blue Wave Dark), 33W / 32L"
  },
@@ -1000,6 +983,23 @@
   "rang": 10501,
   "referenz": 4781,
   "titel": "Lee - Jeans Herren - Slim Tapered Fit - Luke - Schwarz Rinse"
+ },
+ "B07VNKZZ7D": {
+  "asin": "B07VNKZZ7D",
+  "bild_url": "https://m.media-amazon.com/images/I/81mqgRq3+pL.jpg",
+  "bullets": [
+   "🎅Mehrere Stile: Weihnachtskugel-Ornamente haben drei spezielle Oberflächen: glänzend, matt und glitzernd. Schön und…",
+   "🎊Universalgröße: Der Abstand zu Christbaumschmuck beträgt 1,57 Zoll im Durchmesser. Leichtgewicht für die meisten…",
+   "🎉Vorinstallierter Haken: Das Paket enthält 24 Goldkugeln. Jedes kugelförmige Ornament ist zur einfachen Verwendung mit…"
+  ],
+  "gefunden": "2026-12-25T09:12:16+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
+  "kategorie": "Küche, Haushalt & Wohnen",
+  "preis": 1999,
+  "rabatt": 0.5176158301158301,
+  "rang": 13018,
+  "referenz": 4144,
+  "titel": "Aitsite 101 Stück Christbaumkugeln Rot Weihnachtskugeln 6CM/4 cm/2 cm Kunststoff…"
  },
  "B07W1WVWP3": {
   "asin": "B07W1WVWP3",
@@ -1202,6 +1202,40 @@
   "rang": 4952,
   "referenz": 1299,
   "titel": "Inferno"
+ },
+ "B08LNW8TLT": {
+  "asin": "B08LNW8TLT",
+  "bild_url": "https://m.media-amazon.com/images/I/61hPdK5D9YL.jpg",
+  "bullets": [
+   "Das Original: wiederverwendbare Neopren-Schwimmwindel von Splash About - UPF 50+",
+   "Unterteil aus 1 mm dickem geschmeidigem, dehnbarem Neopren, mit superweichen, eng sitzenden, tiefen Stoffbändern mit…",
+   "Oberteil aus superweichem, dehnbarem Nylon-Lycra"
+  ],
+  "gefunden": "2026-12-25T09:12:16+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
+  "kategorie": "Baby",
+  "preis": 1400,
+  "rabatt": 0.4736842105263158,
+  "rang": 10991,
+  "referenz": 2660,
+  "titel": "Splash About Happy Nappy Badanzug"
+ },
+ "B08PKMT2DV": {
+  "asin": "B08PKMT2DV",
+  "bild_url": "https://m.media-amazon.com/images/I/5193HFeUB7L.jpg",
+  "bullets": [
+   "KABELLOSE LICHTSTEUERUNG – Steuern Sie Ihre Smart Home Beleuchtung ganz ohne Verkabelung; ändern Sie die Helligkeit…",
+   "SETUP OHNE INSTALLATION – Befestigen Sie den Schalter an einem beliebigen Ort, oder nutzen Sie ihn als Fernbedienung…",
+   "DIMMEN UND SZENENSTEUERUNG – Passen Sie die Helligkeit stufenlos an oder wechseln Sie zwischen verschiedenen…"
+  ],
+  "gefunden": "2026-12-25T09:12:16+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
+  "kategorie": "Baumarkt",
+  "preis": 1299,
+  "rabatt": 0.134,
+  "rang": 16,
+  "referenz": 1500,
+  "titel": "Philips Hue Dimmer Switch Lichtschalter, Weiß"
  },
  "B08PVNCVNC": {
   "asin": "B08PVNCVNC",
@@ -2427,6 +2461,23 @@
   "referenz": 2335,
   "titel": "Tommy Hilfiger Damen Jeans Hose Classic Straight Fit, Blau (Nos Mid Blue), 30W/25L"
  },
+ "B0D9H5YV21": {
+  "asin": "B0D9H5YV21",
+  "bild_url": "https://m.media-amazon.com/images/I/61QLnNMzfML.jpg",
+  "bullets": [
+   "Innensohle aus Leder",
+   "Leichter Einstieg und Halt dank 3 Klettverschlüssen",
+   "Perfekt für alle Böden: Sohle färbt nicht ab"
+  ],
+  "gefunden": "2026-12-25T09:12:16+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
+  "kategorie": "Fashion",
+  "preis": 1082,
+  "rabatt": 0.3283674736188703,
+  "rang": 18424,
+  "referenz": 1611,
+  "titel": "Superfit Weiblich FUSSBETTPANTOFFEL Weiß/Rosa 1090"
+ },
  "B0DGHM2QZW": {
   "asin": "B0DGHM2QZW",
   "bild_url": "https://m.media-amazon.com/images/I/41LFSkyeiXL.jpg",
@@ -2643,6 +2694,23 @@
   "referenz": 2179,
   "titel": "Viellette S/S Satin Top - Noos"
  },
+ "B0DQ8GPRYJ": {
+  "asin": "B0DQ8GPRYJ",
+  "bild_url": "https://m.media-amazon.com/images/I/713NI3QUsxL.jpg",
+  "bullets": [
+   "Echtes Leder",
+   "Swing2GO: Innensohle mit Fußgewölbestütze sorgt für Energy Rebound",
+   "Herausnehmbare Einlegesohle"
+  ],
+  "gefunden": "2026-12-25T09:12:16+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
+  "kategorie": "Fashion",
+  "preis": 3485,
+  "rabatt": 0.4610269099907207,
+  "rang": 18490,
+  "referenz": 6466,
+  "titel": "Rieker W2200-91"
+ },
  "B0DQWFQ51G": {
   "asin": "B0DQWFQ51G",
   "bild_url": "https://m.media-amazon.com/images/I/81GC-6fCc-L.jpg",
@@ -2659,6 +2727,23 @@
   "rang": 133,
   "referenz": 9440,
   "titel": "Braun Multigroom All-in-One Series 7, 18-in-1 Trimmer, AIO7585, Grau"
+ },
+ "B0DQYLJR63": {
+  "asin": "B0DQYLJR63",
+  "bild_url": "https://m.media-amazon.com/images/I/71UIL90DkJL.jpg",
+  "bullets": [
+   "Aus strapazierfähiger Baumwolle",
+   "Mit strapazierfähigem Baumwollfutter",
+   "Perfekter Halt dank verstellbarem Klettverschluss"
+  ],
+  "gefunden": "2026-12-25T09:12:16+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
+  "kategorie": "Fashion",
+  "preis": 1103,
+  "rabatt": 0.57495183044316,
+  "rang": 14325,
+  "referenz": 2595,
+  "titel": "Superfit Mädchen Bubble Hellgrün/Mehrfarbig 7530 Hausschuhe"
  },
  "B0DRCFPMF9": {
   "asin": "B0DRCFPMF9",
@@ -2686,7 +2771,7 @@
    "„Der Morgen kommt“ Du hast nur noch ein Jahr zu leben und begleitest Gustave, Maelle und ihre Expeditionskollegen auf…"
   ],
   "gefunden": "2026-12-25T07:06:45+00:00",
-  "geprueft": "2026-12-25T07:06:45+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
   "kategorie": "Games",
   "preis": 2667,
   "rabatt": 0.11070356785595203,
@@ -2912,6 +2997,23 @@
   "referenz": 7500,
   "titel": "G-STAR Herren 3301 Slim Jeans, Mehrfarben (Worn in lunar Blue Coated 51001-D930-H548)"
  },
+ "B0F4X97SNW": {
+  "asin": "B0F4X97SNW",
+  "bild_url": "https://m.media-amazon.com/images/I/815Ztvb794L.jpg",
+  "bullets": [
+   "Knopf- und Reißverschluss",
+   "5-Pocket-Design",
+   "Extradimension durch 3D-Design"
+  ],
+  "gefunden": "2026-12-25T09:12:16+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
+  "kategorie": "Fashion",
+  "preis": 3000,
+  "rabatt": 0.4487320837927232,
+  "rang": 11914,
+  "referenz": 5442,
+  "titel": "G-STAR Damen Contor 3D Loose Jeans, Blau (Vintage Gold Digger D27745-D788-H117), 24W / 32L"
+ },
  "B0F4XFD1Q7": {
   "asin": "B0F4XFD1Q7",
   "bild_url": "https://m.media-amazon.com/images/I/815Ztvb794L.jpg",
@@ -3025,6 +3127,21 @@
   "rang": 5539,
   "referenz": 4280,
   "titel": "BOSS Tee Long 10256064 01"
+ },
+ "B0F6YQRNJY": {
+  "asin": "B0F6YQRNJY",
+  "bild_url": "https://m.media-amazon.com/images/I/81G8iqyn8BL.jpg",
+  "bullets": [
+   "teamLIGA26 Training 1/4 Zip Top"
+  ],
+  "gefunden": "2026-12-25T09:12:16+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
+  "kategorie": "Fashion",
+  "preis": 984,
+  "rabatt": 0.11191335740072206,
+  "rang": 16534,
+  "referenz": 1108,
+  "titel": "Puma teamLIGA26 Training 1/4 Zip Top"
  },
  "B0F79RKMYS": {
   "asin": "B0F79RKMYS",
@@ -3774,23 +3891,6 @@
   "referenz": 5936,
   "titel": "501 '90S Cash Out STF"
  },
- "B0G35999X6": {
-  "asin": "B0G35999X6",
-  "bild_url": "https://m.media-amazon.com/images/I/71irID6aYZL.jpg",
-  "bullets": [
-   "LEVI'S KLASSISCHES DESIGN: BUNDHÖHE: Wie unsere 720 High-Rise Super Skinny, aber etwas weniger eng am Bein.",
-   "Modell ist: 173 cm, Taillenumfang 27, Trägt Größe 27",
-   "BUNDHÖHE: Unsere 721 High-Rise Skinny Jeans haben dieselbe figurschmeichelnde Passform, die Sie lieben, mit einer…"
-  ],
-  "gefunden": "2026-12-25T04:58:01+00:00",
-  "geprueft": "2026-12-25T08:16:37+00:00",
-  "kategorie": "Fashion",
-  "preis": 4331,
-  "rabatt": 0.5965533302282254,
-  "rang": 1347,
-  "referenz": 10735,
-  "titel": "721 High Rise Skinny True Blue Rinse"
- },
  "B0G35DBSWJ": {
   "asin": "B0G35DBSWJ",
   "bild_url": "https://m.media-amazon.com/images/I/71irID6aYZL.jpg",
@@ -3807,21 +3907,6 @@
   "rang": 1320,
   "referenz": 5225,
   "titel": "721 High Rise Skinny True Blue Rinse"
- },
- "B0G35GM31R": {
-  "asin": "B0G35GM31R",
-  "bild_url": "https://m.media-amazon.com/images/I/71Eq7wbNZDL.jpg",
-  "bullets": [
-   "Machine Wash"
-  ],
-  "gefunden": "2026-12-24T15:51:31+00:00",
-  "geprueft": "2026-12-24T15:51:31+00:00",
-  "kategorie": "Fashion",
-  "preis": 3401,
-  "rabatt": 0.10002646202699128,
-  "rang": 169,
-  "referenz": 3779,
-  "titel": "502 Taper As Night Falls"
  },
  "B0G35J2T76": {
   "asin": "B0G35J2T76",
@@ -3873,6 +3958,40 @@
   "rang": 7045,
   "referenz": 4732,
   "titel": "726 Hr Flare Slowly There No Dx"
+ },
+ "B0G4H586YN": {
+  "asin": "B0G4H586YN",
+  "bild_url": "https://m.media-amazon.com/images/I/61XESdQsSfL.jpg",
+  "bullets": [
+   "LEVI'S KLASSISCHES DESIGN: Eine klassische, beinverlängernde Bootcut-Silhouette",
+   "Modell ist: 178 cm, Taillenumfang 29, Trägt Größe 29",
+   "BUNDHÖHE: Fits schmal thrau Ihre hip und thigh mit eine hohe Bundhöhe das holds Sie in"
+  ],
+  "gefunden": "2026-12-25T09:12:16+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
+  "kategorie": "Fashion",
+  "preis": 3047,
+  "rabatt": 0.10011813349084464,
+  "rang": 2750,
+  "referenz": 3386,
+  "titel": "725 High Rise Bootcut Good Find"
+ },
+ "B0G4MD7S15": {
+  "asin": "B0G4MD7S15",
+  "bild_url": "https://m.media-amazon.com/images/I/61+BNX-bGjL.jpg",
+  "bullets": [
+   "BEQUEME KINDER-FLEECEJACKE FÜR DEN ALLTAG: Diese Aigle Fleecejacke begleitet Mädchen und Jungen in der Schule wie bei…",
+   "IDEAL FÜR DRAUSSEN: Diese Kinder-Fleecejacke begleitet Ausflüge, Spaziergänge, Outdoor-Aktivitäten und Schultage. Eine…",
+   "IN EINER BEWEGUNG ANGEZOGEN, AUCH GANZ ALLEIN: der Reißverschluss vorne erleichtert das An- und Ausziehen der Jacke im…"
+  ],
+  "gefunden": "2026-12-25T09:12:16+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
+  "kategorie": "Fashion",
+  "preis": 1070,
+  "rabatt": 0.1000841042893188,
+  "rang": 4619,
+  "referenz": 1189,
+  "titel": "Aigle Fleecejacke für Kinder, Mädchen und Jungen"
  },
  "B0G4WKK89Z": {
   "asin": "B0G4WKK89Z",
@@ -4215,7 +4334,7 @@
    "Gesäßtaschen"
   ],
   "gefunden": "2026-12-25T04:58:01+00:00",
-  "geprueft": "2026-12-25T08:16:37+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
   "kategorie": "Fashion",
   "preis": 5490,
   "rabatt": 0.5776923076923077,
@@ -4247,7 +4366,7 @@
    "Paddy 10241663 01"
   ],
   "gefunden": "2026-12-25T04:58:01+00:00",
-  "geprueft": "2026-12-25T08:16:37+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
   "kategorie": "Fashion",
   "preis": 4194,
   "rabatt": 0.5803901950975487,
@@ -4281,7 +4400,7 @@
    "Jetzt auch 13 mal die 13 im Kartenset - Die Frage stellt sich mehr denn je: Stopp oder noch eine?"
   ],
   "gefunden": "2026-12-24T14:01:43+00:00",
-  "geprueft": "2026-12-25T05:55:34+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
   "kategorie": "Spielzeug",
   "preis": 899,
   "rabatt": 0.10010010010010006,
@@ -4305,6 +4424,23 @@
   "rang": 6807,
   "referenz": 23999,
   "titel": "Braun Rasierer Herren Elektrisch Series 9 Sport, 9110si, Schwarz"
+ },
+ "B0H9SR5JZ9": {
+  "asin": "B0H9SR5JZ9",
+  "bild_url": "https://m.media-amazon.com/images/I/61dH27YsRCL.jpg",
+  "bullets": [
+   "EINFACHE REPARATUR VON BOHRLÖCHERN & RISSEN – Gebrauchsfertige Spachtelmasse zum schnellen Verschließen von…",
+   "DIREKT ANWENDBAR AUS DER TUBE – 400 g in handlicher Kunststofftube mit integrierter Auftragsspitze. Präzises…",
+   "SCHNELL TROCKNEND & GUT ÜBERSTREICHBAR – Bereits nach ca. 15 Minuten oberflächlich angetrocknet. Ideal für zügiges…"
+  ],
+  "gefunden": "2026-12-25T09:12:16+00:00",
+  "geprueft": "2026-12-25T09:12:16+00:00",
+  "kategorie": "Baumarkt",
+  "preis": 749,
+  "rabatt": 0.13510392609699773,
+  "rang": 36,
+  "referenz": 866,
+  "titel": "BauFan Bohrloch- & Rissfüller Weiß 350 g +50 g extra"
  },
  "B0HCP5LRPY": {
   "asin": "B0HCP5LRPY",
