@@ -1,7 +1,17 @@
 {
- "cursor": 1592,
+ "cursor": 385,
  "datum": "2026-12-25",
  "knapp": {
+  "B000JCF77K": {
+   "geprueft": "2026-12-25T17:24:27+00:00",
+   "grund": "Senkung schon 243 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1099,
+   "rabatt": 0.46908212560386475,
+   "rang": 14061,
+   "referenz": 2070,
+   "titel": "Ohnsorg - Theater: Willems Vermächtnis"
+  },
   "B002UZS0NW": {
    "geprueft": "2026-12-25T14:47:59+00:00",
    "grund": "Senkung schon 316 h alt",
@@ -71,16 +81,6 @@
    "rang": 19392,
    "referenz": 2399,
    "titel": "Fischer & Honsel Tischleuchte Rimini"
-  },
-  "B0FHJ8363M": {
-   "geprueft": "2026-12-25T13:54:57+00:00",
-   "grund": "Senkung schon 261 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 2299,
-   "rabatt": 0.4524886877828054,
-   "rang": 420,
-   "referenz": 4199,
-   "titel": "Zertifiziert und generalüberholt Ring Innenkamera Plus (Indoor…"
   },
   "B0FNN8YMC6": {
    "geprueft": "2026-12-25T12:53:26+00:00",
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 13002,
- "tokens": 14427
+ "produkte": 14132,
+ "tokens": 15566
 }
