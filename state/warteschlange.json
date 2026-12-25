@@ -89,11 +89,11 @@
    "FSK 12"
   ],
   "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-25T11:07:18+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 799,
   "rabatt": 0.14909478168264112,
-  "rang": 618,
+  "rang": 649,
   "referenz": 939,
   "titel": "Prestige - Die Meister der Magie"
  },
@@ -137,30 +137,13 @@
    "PHYSISCHE FOLIE"
   ],
   "gefunden": "2026-12-25T12:00:34+00:00",
-  "geprueft": "2026-12-25T12:00:34+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 1036,
   "rabatt": 0.3516896120150188,
-  "rang": 2787,
+  "rang": 2789,
   "referenz": 1598,
   "titel": "Gattaca - La porta dell'universo (deluxe edition) IT Import:"
- },
- "B0045YKTDA": {
-  "asin": "B0045YKTDA",
-  "bild_url": "https://m.media-amazon.com/images/I/71y5iHLj4yL.jpg",
-  "bullets": [
-   "A MODO MIO ESPRESSO DELIZIOSO: Eine elegante, blumig inspirierte Mischung, geeignet für Milchzubereitungen. Verpassen…",
-   "AROMANOTEN: Der Lavazza A Modo Mio Espresso Delizioso zeichnet sich durch seine blumige Noten aus, die für einen süßen…",
-   "MISCHUNG: Die A Modo Mio Espresso Delizioso Kapseln von Lavazza werden aus 100% Arabica-Kaffee aus Brasilien und…"
-  ],
-  "gefunden": "2026-12-24T17:44:15+00:00",
-  "geprueft": "2026-12-24T17:44:15+00:00",
-  "kategorie": "Lebensmittel & Getränke",
-  "preis": 655,
-  "rabatt": 0.10027472527472525,
-  "rang": 6705,
-  "referenz": 728,
-  "titel": "Lavazza, A Modo Mio Espresso Delizioso"
  },
  "B008OWYU16": {
   "asin": "B008OWYU16",
@@ -196,6 +179,23 @@
   "referenz": 1828,
   "titel": "NOBAPAD 10 cm x 3 m 20 Stk Polsterbinde aus synthetischer Watte"
  },
+ "B00D1V5UN2": {
+  "asin": "B00D1V5UN2",
+  "bild_url": "https://m.media-amazon.com/images/I/31F3+i7PktL.jpg",
+  "bullets": [
+   "Bohrerdurchmesser: 10 mm",
+   "Gesamtlänge: 210 mm",
+   "Besonderheit: Vier spiraliges Dura Design"
+  ],
+  "gefunden": "2026-12-25T18:00:34+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
+  "kategorie": "Baumarkt",
+  "preis": 635,
+  "rabatt": 0.42220200181983625,
+  "rang": 7282,
+  "referenz": 1099,
+  "titel": "Bosch Professional Hammerbohrer SDS plus-3 (für Beton"
+ },
  "B00E9SX55Q": {
   "asin": "B00E9SX55Q",
   "bild_url": "https://m.media-amazon.com/images/I/71aKKKqbN6L.jpg",
@@ -227,6 +227,23 @@
   "rang": 19897,
   "referenz": 1309,
   "titel": "R.I.P.D. Blu-ray:"
+ },
+ "B00EOAO8BY": {
+  "asin": "B00EOAO8BY",
+  "bild_url": "https://m.media-amazon.com/images/I/81zw8iJz1WL.jpg",
+  "bullets": [
+   "Regular Fit Poloshirt mit 3-Knopfleiste",
+   "Kurze Ärmel mit Flachstrickbündchen",
+   "Standardlänge"
+  ],
+  "gefunden": "2026-12-25T18:00:34+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
+  "kategorie": "Fashion",
+  "preis": 5900,
+  "rabatt": 0.40970485242621313,
+  "rang": 11848,
+  "referenz": 9995,
+  "titel": "BOSS Herren Paddy Poloshirt Polohemd, Klassisches Weiß, XL"
  },
  "B00EPAB834": {
   "asin": "B00EPAB834",
@@ -339,7 +356,7 @@
    "Mit dem Spiel Activity Familiy Classic von Piatnik ist für actionreichen Spaß gesorgt! Diese Activity-Ausgabe ist eine…"
   ],
   "gefunden": "2026-12-25T13:54:57+00:00",
-  "geprueft": "2026-12-25T15:45:16+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
   "kategorie": "Spielzeug",
   "preis": 1299,
   "rabatt": 0.13342228152101399,
@@ -386,11 +403,11 @@
   "bild_url": "https://m.media-amazon.com/images/I/71cwbU1UL-L.jpg",
   "bullets": [],
   "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-25T11:07:18+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 1799,
   "rabatt": 0.37251482385769097,
-  "rang": 14095,
+  "rang": 14105,
   "referenz": 2867,
   "titel": "Küstenwache - Staffel 17 7 DVDs:"
  },
@@ -826,6 +843,21 @@
   "referenz": 1995,
   "titel": "Only & Sons NOS Onsloom Slim Jog 3631 PIM DNM Noos"
  },
+ "B07R81HNLY": {
+  "asin": "B07R81HNLY",
+  "bild_url": "https://m.media-amazon.com/images/I/81IIHYhZCOL.jpg",
+  "bullets": [
+   "Only & Sons, Jeans, Erwachsener, Slim Fit, Gürtelschlaufen, Reißverschluss"
+  ],
+  "gefunden": "2026-12-25T18:00:34+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
+  "kategorie": "Fashion",
+  "preis": 1596,
+  "rabatt": 0.19999999999999996,
+  "rang": 1176,
+  "referenz": 1995,
+  "titel": "Only & Sons NOS Onsloom Slim Jog 3631 PIM DNM Noos"
+ },
  "B07RX7G2WG": {
   "asin": "B07RX7G2WG",
   "bild_url": "https://m.media-amazon.com/images/I/41VcXxO9+8L.jpg",
@@ -903,30 +935,13 @@
    "Temperaturausgleichend und hautsympathisch durch 100 % atmungsaktive Baumwolle, Waschbar bis 60 Grad – Perfekte…"
   ],
   "gefunden": "2026-12-25T14:47:59+00:00",
-  "geprueft": "2026-12-25T17:24:27+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
   "kategorie": "Küche, Haushalt & Wohnen",
   "preis": 1200,
   "rabatt": 0.41520467836257313,
   "rang": 19771,
   "referenz": 2052,
   "titel": "Setex - Feinbiber Bettlaken mit Gummizug kuschelig weich"
- },
- "B082BRBM9F": {
-  "asin": "B082BRBM9F",
-  "bild_url": "https://m.media-amazon.com/images/I/51r+TwGz70L.jpg",
-  "bullets": [
-   "SCHWIMMSANDALEN: Die arena Hydrosoft II Hook Sandalen für Damen und Herren sind bequem, ultraleicht und…",
-   "WEICH & SICHER: Superweiche Innensohle mit optimaler Dämpfung; griffige Außensohle für maximalen Tragekomfort und…",
-   "DRAINAGE-ÖFFNUNGEN: Das Design mit Drainage-Öffnungen ermöglicht eine schnelle Ableitung des Wassers und sorgt für ein…"
-  ],
-  "gefunden": "2026-12-24T17:44:15+00:00",
-  "geprueft": "2026-12-25T15:45:16+00:00",
-  "kategorie": "Fashion",
-  "preis": 1124,
-  "rabatt": 0.1907847372210223,
-  "rang": 11193,
-  "referenz": 1389,
-  "titel": "ARENA Hydrosoft II Hook Badeschuhe für Damen und Herren"
  },
  "B082VH7J74": {
   "asin": "B082VH7J74",
@@ -971,11 +986,11 @@
    "\"EXIT\", der norwegische \"Wolf of Wall Street\". (Filmtopp.se)"
   ],
   "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-25T11:07:18+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 1499,
   "rabatt": 0.4001600640256102,
-  "rang": 14582,
+  "rang": 14592,
   "referenz": 2499,
   "titel": "Exit - Staffel 1"
  },
@@ -1010,6 +1025,23 @@
   "rang": 4952,
   "referenz": 1299,
   "titel": "Inferno"
+ },
+ "B08JH5QB1L": {
+  "asin": "B08JH5QB1L",
+  "bild_url": "https://m.media-amazon.com/images/I/71x3hvZSMoL.jpg",
+  "bullets": [
+   "Jungenunterhemden in Blau mit Fußball-Motiv auf der Brust und in Weiß mit Fußball-Allover",
+   "aus der SCHIESSER-Serie „Fine Rib“",
+   "im praktischen Doppelpack"
+  ],
+  "gefunden": "2026-12-25T18:00:34+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
+  "kategorie": "Fashion",
+  "preis": 995,
+  "rabatt": 0.1179078014184397,
+  "rang": 16981,
+  "referenz": 1128,
+  "titel": "Schiesser Jungen 2 PACK Unterhemd Feinripp Multipack - Größe 92 bis 140"
  },
  "B08PKMT2DV": {
   "asin": "B08PKMT2DV",
@@ -1393,23 +1425,6 @@
   "referenz": 2199,
   "titel": "Playshoes Winter-Bootie Verkehr"
  },
- "B0B6KBXDRG": {
-  "asin": "B0B6KBXDRG",
-  "bild_url": "https://m.media-amazon.com/images/I/71vFdjxATqL.jpg",
-  "bullets": [
-   "LOCKERER FIT: Mädchen T-Shirt im Loose Fit mit überschnittenen Schultern – sorgt für entspannte Passform und bequemen…",
-   "BIO-BAUMWOLLE: Nachhaltig, weich und atmungsaktiv – das Shirt bietet hohen Tragekomfort und ist ideal für Schule…",
-   "LÄSSIGER STYLE: Minimalistisches Design macht das Oberteil vielseitig kombinierbar – passt zu Jeans, Shorts, Leggings…"
-  ],
-  "gefunden": "2026-12-24T17:44:15+00:00",
-  "geprueft": "2026-12-25T15:45:16+00:00",
-  "kategorie": "Fashion",
-  "preis": 749,
-  "rabatt": 0.3184713375796179,
-  "rang": 7510,
-  "referenz": 1099,
-  "titel": "Urban Classics Mädchen T-Shirt Essentials Extended Shoulder Tee, Salvia, 158/164"
- },
  "B0B6WRJ8J9": {
   "asin": "B0B6WRJ8J9",
   "bild_url": "https://m.media-amazon.com/images/I/81wOgtbtGjL.jpg",
@@ -1568,7 +1583,7 @@
    "Gerade geschnittenes Bein"
   ],
   "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-25T11:07:18+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
   "kategorie": "Fashion",
   "preis": 2075,
   "rabatt": 0.26704344754503706,
@@ -1814,6 +1829,23 @@
   "referenz": 1630,
   "titel": "adidas Herren Squadra 25 Shorts, Team Green/White, M"
  },
+ "B0CZB9HPQT": {
+  "asin": "B0CZB9HPQT",
+  "bild_url": "https://m.media-amazon.com/images/I/71YoraY649L.jpg",
+  "bullets": [
+   "Angenehmes Tragegefühl – adidas AEROREADY wurde entwickelt, um den Schweiß deines Körpers zu regulieren, und sorgt so…",
+   "Entwickelt für eine Standardpassform – weder zu eng noch zu locker.",
+   "Der elastische Bund mit integrierten Kordeln ermöglicht eine individuelle Passform."
+  ],
+  "gefunden": "2026-12-25T18:00:34+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
+  "kategorie": "Fashion",
+  "preis": 1000,
+  "rabatt": 0.2006394884092726,
+  "rang": 8925,
+  "referenz": 1251,
+  "titel": "adidas Unisex Kinder Squadra 25 Kids Comfort Shorts, White/Team Royal Blue, 9-10 Years"
+ },
  "B0CZP3S1S2": {
   "asin": "B0CZP3S1S2",
   "bild_url": "https://m.media-amazon.com/images/I/81-HVkRUVtL.jpg",
@@ -1830,23 +1862,6 @@
   "rang": 4729,
   "referenz": 1799,
   "titel": "adidas Unisex Kinder Essentials Shirt, Dark Blue/White, 9-10 Years"
- },
- "B0CZPFVJT5": {
-  "asin": "B0CZPFVJT5",
-  "bild_url": "https://m.media-amazon.com/images/I/61raweNNDpL.jpg",
-  "bullets": [
-   "Regulär geschnitten",
-   "Elastischer Bund mit Kordelzug",
-   "100 % Polyester (recycelt)"
-  ],
-  "gefunden": "2026-12-24T17:44:15+00:00",
-  "geprueft": "2026-12-24T17:44:15+00:00",
-  "kategorie": "Fashion",
-  "preis": 2100,
-  "rabatt": 0.23525127458120898,
-  "rang": 12623,
-  "referenz": 2746,
-  "titel": "adidas Herren Club Tennis Climacool 3-Stripes Shorts, Dark Blue, M 7 inch"
  },
  "B0D25S4WXH": {
   "asin": "B0D25S4WXH",
@@ -1973,7 +1988,7 @@
    "Stoff mit gerippter Struktur"
   ],
   "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-25T11:07:18+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
   "kategorie": "Fashion",
   "preis": 545,
   "rabatt": 0.33859223300970875,
@@ -2066,22 +2081,22 @@
   "referenz": 1611,
   "titel": "Superfit Weiblich FUSSBETTPANTOFFEL Weiß/Rosa 1090"
  },
- "B0D9YSMYJW": {
-  "asin": "B0D9YSMYJW",
-  "bild_url": "https://m.media-amazon.com/images/I/81FkRxa+xAL.jpg",
+ "B0DBM4JK72": {
+  "asin": "B0DBM4JK72",
+  "bild_url": "https://m.media-amazon.com/images/I/81k+e+7QQdL.jpg",
   "bullets": [
-   "ATTRAKTIVES DESIGN: Diese Weihnachtsgeschenktaschen bieten vier verschiedene „Smiling Santa“-Motive, die eine…",
-   "UV-LACK-VEREDELUNG: Die UV-Lack-Veredelung verleiht den Motiven einen glänzenden und hochwertigen Look, der die…",
-   "HOCHWERTIGES PAPIER: Hergestellt aus qualitativ hochwertigem Papier, bieten diese XL-Weihnachtstaschen eine robuste…"
+   "Die leicht glänzenden, dünnen Herrensocken aus hochwertiger Fil d'Écosse Baumwolle in intensiven Farben schenken Ihnen…",
+   "Die Sohle ist besonders widerstandsfähig und langlebig, lästige Druckstellen werden durch die flache Zehennaht…",
+   "Diese luxuriösen hochwertigen Herrensocken komplementieren Ihr Outfit und sind für Anzugschuhe, Halbschuhe aber auch…"
   ],
-  "gefunden": "2026-12-25T17:24:27+00:00",
-  "geprueft": "2026-12-25T17:24:27+00:00",
-  "kategorie": "Bürobedarf & Schreibwaren",
-  "preis": 2417,
-  "rabatt": 0.42995283018867925,
-  "rang": 14805,
-  "referenz": 4240,
-  "titel": "HEKU 24er Set XL-Weihnachts-Geschenktaschen mit Smiling-Santa Motiv"
+  "gefunden": "2026-12-25T18:00:34+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
+  "kategorie": "Fashion",
+  "preis": 1013,
+  "rabatt": 0.22016936104695917,
+  "rang": 4874,
+  "referenz": 1299,
+  "titel": "FALKE Herren Tiago Socken Fil d´Écosse Baumwolle atmungsaktiv"
  },
  "B0DJ31GB94": {
   "asin": "B0DJ31GB94",
@@ -2262,7 +2277,7 @@
    "Zange mit arretierbaren Griffen und Zähnen für präzisen Halt"
   ],
   "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-25T11:07:18+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
   "kategorie": "Garten",
   "preis": 2400,
   "rabatt": 0.1578947368421053,
@@ -2364,7 +2379,7 @@
    "Mit schönen seitlichen Details"
   ],
   "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-25T11:07:18+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
   "kategorie": "Fashion",
   "preis": 1048,
   "rabatt": 0.26145172656800564,
@@ -2381,7 +2396,7 @@
    "„Der Morgen kommt“ Du hast nur noch ein Jahr zu leben und begleitest Gustave, Maelle und ihre Expeditionskollegen auf…"
   ],
   "gefunden": "2026-12-25T07:06:45+00:00",
-  "geprueft": "2026-12-25T16:27:22+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
   "kategorie": "Games",
   "preis": 2667,
   "rabatt": 0.11070356785595203,
@@ -2579,11 +2594,11 @@
    "Gesäßtaschen"
   ],
   "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-25T11:07:18+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
   "kategorie": "Fashion",
   "preis": 3960,
   "rabatt": 0.3006004945249029,
-  "rang": 8695,
+  "rang": 8696,
   "referenz": 5662,
   "titel": "G-STAR Herren Elwood 3D Regular Jeans"
  },
@@ -2705,6 +2720,21 @@
   "referenz": 4495,
   "titel": "PUMA Unisex Shuffle Downtown Sneaker, White-White-New Navy, 40 EU"
  },
+ "B0F637DVW8": {
+  "asin": "B0F637DVW8",
+  "bild_url": "https://m.media-amazon.com/images/I/81Q7OUovS9L.jpg",
+  "bullets": [
+   "PUMA Catch Suede Kids Sneaker Kinder"
+  ],
+  "gefunden": "2026-12-25T18:00:34+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
+  "kategorie": "Fashion",
+  "preis": 1590,
+  "rabatt": 0.10270880361173818,
+  "rang": 19137,
+  "referenz": 1772,
+  "titel": "PUMA Catch Suede Kids Sneaker Kinder"
+ },
  "B0F6VY9CKP": {
   "asin": "B0F6VY9CKP",
   "bild_url": "https://m.media-amazon.com/images/I/71oC+QQSlbL.jpg",
@@ -2810,7 +2840,7 @@
    "Verschluss: Schnürsenkel"
   ],
   "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-25T11:07:18+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
   "kategorie": "Fashion",
   "preis": 1976,
   "rabatt": 0.10018214936247727,
@@ -2918,6 +2948,23 @@
   "referenz": 2019,
   "titel": "Belts"
  },
+ "B0FDL82YPF": {
+  "asin": "B0FDL82YPF",
+  "bild_url": "https://m.media-amazon.com/images/I/71tlfWKmCsL.jpg",
+  "bullets": [
+   "IKONISCH & ZEITLOS: Die original Tommy Hilfiger Denim-Hose ist in lässigem Design gehalten. Der Klassiker im…",
+   "OPTIMALE PASSFORM: Die Straight Fit Denim Hose mit gerade geschnittenem Bein formt eine schöne Silhouette und sitzt…",
+   "PERFEKTER ALLROUNDER: Die minimalistische Jeanshose zeichnet sich durch den besonders hohen Tragekomfort aus und ist…"
+  ],
+  "gefunden": "2026-12-25T18:00:34+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
+  "kategorie": "Fashion",
+  "preis": 3498,
+  "rabatt": 0.10007718034473889,
+  "rang": 6185,
+  "referenz": 3887,
+  "titel": "Tommy Hilfiger Men's Regular Straight Dover GMD Mw0Mw42323 Khaki (Sandalwood) 38W / 32L -"
+ },
  "B0FFTDWMGT": {
   "asin": "B0FFTDWMGT",
   "bild_url": "https://m.media-amazon.com/images/I/81ZlseL3i2L.jpg",
@@ -2934,6 +2981,23 @@
   "rang": 12285,
   "referenz": 1889,
   "titel": "Mattel Jurassic World Distortus Rex Labor sensorisches Spielset"
+ },
+ "B0FG2W7MNC": {
+  "asin": "B0FG2W7MNC",
+  "bild_url": "https://m.media-amazon.com/images/I/71oh3S1cBfL.jpg",
+  "bullets": [
+   "Produkttyp: Shorts",
+   "Feste Baumwollschnur: 13 cm",
+   "Druck: Vollflächig bedruckt"
+  ],
+  "gefunden": "2026-12-25T18:00:34+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
+  "kategorie": "Fashion",
+  "preis": 595,
+  "rabatt": 0.1376811594202898,
+  "rang": 17589,
+  "referenz": 690,
+  "titel": "NAME IT Nmfvigga Capsl Dress F1 Noos"
  },
  "B0FH523L51": {
   "asin": "B0FH523L51",
@@ -2985,23 +3049,6 @@
   "rang": 17195,
   "referenz": 5500,
   "titel": "G-Star Men's Clean Regular Cargo, Size: 27/30, Color Gray"
- },
- "B0FK5SJXSB": {
-  "asin": "B0FK5SJXSB",
-  "bild_url": "https://m.media-amazon.com/images/I/713z-V4qn5L.jpg",
-  "bullets": [
-   "REGENERATION ÜBER NACHT: Verleiht der Haut nachts mehr Spannkraft und polstert sie auf; spendet intensiv Feuchtigkeit…",
-   "COLLANIGHT-8 TECHNOLOGIE: Die Night Power Bounce Creme sorgt für ein strafferes, elastischeres und glatteres Hautbild…",
-   "WIRKSTOFFE IM FOKUS: CollaNight-8 vereint 8 leistungsstarke Wirkstoffe, darunter Acetyl Hexapeptid 8, Moringa- und…"
-  ],
-  "gefunden": "2026-12-24T17:44:15+00:00",
-  "geprueft": "2026-12-24T17:44:15+00:00",
-  "kategorie": "Kosmetik",
-  "preis": 3194,
-  "rabatt": 0.34089971110193973,
-  "rang": 15008,
-  "referenz": 4846,
-  "titel": "Estée Lauder Revitalizing Supreme+ Night Power Bounce Cream, 30 ml"
  },
  "B0FKN6KY6C": {
   "asin": "B0FKN6KY6C",
@@ -3119,23 +3166,6 @@
   "rang": 13617,
   "referenz": 6000,
   "titel": "adidas Damen Vl Court Base Shoes, Grey One/Pearl Met./Light Brown, 43 1/3 EU"
- },
- "B0FT33PC1V": {
-  "asin": "B0FT33PC1V",
-  "bild_url": "https://m.media-amazon.com/images/I/61CsyK9jLhL.jpg",
-  "bullets": [
-   "Reguläre Passform",
-   "Schnürverschluss",
-   "Obermaterial aus Synthetik und Leder"
-  ],
-  "gefunden": "2026-12-24T17:44:15+00:00",
-  "geprueft": "2026-12-24T17:44:15+00:00",
-  "kategorie": "Fashion",
-  "preis": 3600,
-  "rabatt": 0.1982182628062361,
-  "rang": 15269,
-  "referenz": 4490,
-  "titel": "adidas Damen Vl Court Base Shoes, Grey One/Pearl Met./Light Brown, 37 1/3 EU"
  },
  "B0FT41C4HL": {
   "asin": "B0FT41C4HL",
@@ -3398,6 +3428,23 @@
   "referenz": 2395,
   "titel": "Under Armour Herren Launch 7'' Shorts Rot M"
  },
+ "B0G1TLGSNJ": {
+  "asin": "B0G1TLGSNJ",
+  "bild_url": "https://m.media-amazon.com/images/I/81sCJsDezFL.jpg",
+  "bullets": [
+   "LEVI'S KLASSISCHES DESIGN: Lässige Shirts wie unser Perfect T-Shirt wurden für Jeans gemacht, besonders ein so…",
+   "Modell ist 175 cm, Taille 27\", , , , Trägt Größe S",
+   "Wir nennen es perfekt, weil es das ist—und es wäre zu wortreich, vielseitig, ultra-bequem und riemenverzierbar zu sagen."
+  ],
+  "gefunden": "2026-12-25T18:00:34+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
+  "kategorie": "Fashion",
+  "preis": 1250,
+  "rabatt": 0.33616569304301647,
+  "rang": 1324,
+  "referenz": 1883,
+  "titel": "Perfect Tee Maja Ditsy Egret Print Jerse"
+ },
  "B0G2HSRH53": {
   "asin": "B0G2HSRH53",
   "bild_url": "https://m.media-amazon.com/images/I/81dxabSE9uL.jpg",
@@ -3626,7 +3673,7 @@
    "Kombination aus zarter Spitze und hochwertiger Mikrofaser"
   ],
   "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-25T11:07:18+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
   "kategorie": "Fashion",
   "preis": 1949,
   "rabatt": 0.2826647037173353,
@@ -3814,23 +3861,6 @@
   "referenz": 887,
   "titel": "Invasion U.S.A Blu-ray: Region B:"
  },
- "B0GVTJZGNV": {
-  "asin": "B0GVTJZGNV",
-  "bild_url": "https://m.media-amazon.com/images/I/71c8aMDgAJL.jpg",
-  "bullets": [
-   "Bootcut Jeanshose mit aufgesetzten Taschen auf der Vorder- und Rückseite. Stretch-Anteil sorgt für einen angenehmen…",
-   "Passform: TTSTELLA Bootcut Fit - hohe Bundhöhe, schmales Bein, ausgestellte Beinöffnung",
-   "mit pflegeleichter Baumwolle"
-  ],
-  "gefunden": "2026-12-24T17:44:15+00:00",
-  "geprueft": "2026-12-24T17:44:15+00:00",
-  "kategorie": "Fashion",
-  "preis": 3999,
-  "rabatt": 0.28576531523486337,
-  "rang": 2311,
-  "referenz": 5599,
-  "titel": "TOM TAILOR Women's 1053411 1 10104 - Clean Blue Black Denim 31W / 30L"
- },
  "B0GWMQKHGQ": {
   "asin": "B0GWMQKHGQ",
   "bild_url": "https://m.media-amazon.com/images/I/51xJHHrrGmL.jpg",
@@ -3891,7 +3921,7 @@
    "Jetzt auch 13 mal die 13 im Kartenset - Die Frage stellt sich mehr denn je: Stopp oder noch eine?"
   ],
   "gefunden": "2026-12-25T15:45:16+00:00",
-  "geprueft": "2026-12-25T15:45:16+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
   "kategorie": "Spielzeug",
   "preis": 899,
   "rabatt": 0.10010010010010006,
@@ -3942,7 +3972,7 @@
    "SCHNELL TROCKNEND & GUT ÜBERSTREICHBAR – Bereits nach ca. 15 Minuten oberflächlich angetrocknet. Ideal für zügiges…"
   ],
   "gefunden": "2026-12-25T09:12:16+00:00",
-  "geprueft": "2026-12-25T16:27:22+00:00",
+  "geprueft": "2026-12-25T18:00:34+00:00",
   "kategorie": "Baumarkt",
   "preis": 749,
   "rabatt": 0.13510392609699773,

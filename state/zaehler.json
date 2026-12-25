@@ -1,5 +1,5 @@
 {
- "cursor": 385,
+ "cursor": 1061,
  "datum": "2026-12-25",
  "knapp": {
   "B000JCF77K": {
@@ -32,16 +32,6 @@
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
-  "B00C7QOPZG": {
-   "geprueft": "2026-12-25T14:47:59+00:00",
-   "grund": "Senkung schon 262 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 545,
-   "rabatt": 0.45281124497991965,
-   "rang": 5975,
-   "referenz": 996,
-   "titel": "Rapid Tackerklammern Typ 13, 10mm Klammern"
-  },
   "B00ID4CWZ6": {
    "geprueft": "2026-12-25T12:53:26+00:00",
    "grund": "Senkung schon 271 h alt",
@@ -51,6 +41,16 @@
    "rang": 7976,
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
+  },
+  "B0791WFFNP": {
+   "geprueft": "2026-12-25T18:00:34+00:00",
+   "grund": "Senkung schon 338 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1242,
+   "rabatt": 0.5858619539846616,
+   "rang": 15161,
+   "referenz": 2999,
+   "titel": "Mozart: Cosi Fan Tutte (Royal Opera House, 2016) DVD:"
   },
   "B0BWDY98BF": {
    "geprueft": "2026-12-25T12:53:26+00:00",
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 14132,
- "tokens": 15566
+ "produkte": 14843,
+ "tokens": 16286
 }
