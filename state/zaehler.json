@@ -1,5 +1,5 @@
 {
- "cursor": 1597,
+ "cursor": 117,
  "datum": "2026-12-25",
  "knapp": {
   "B002UZS0NW": {
@@ -13,12 +13,12 @@
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
   "B005T3TAA4": {
-   "geprueft": "2026-12-25T04:58:01+00:00",
-   "grund": "Senkung schon 303 h alt",
+   "geprueft": "2026-12-25T12:53:26+00:00",
+   "grund": "Senkung schon 310 h alt",
    "kategorie": "Auto & Motorrad",
    "preis": 794,
    "rabatt": 0.6912908242612752,
-   "rang": 11555,
+   "rang": 11158,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
@@ -33,22 +33,22 @@
    "titel": "Rapid Tackerklammern Typ 13, 10mm Klammern"
   },
   "B00ID4CWZ6": {
-   "geprueft": "2026-12-25T04:58:01+00:00",
-   "grund": "Senkung schon 263 h alt",
+   "geprueft": "2026-12-25T12:53:26+00:00",
+   "grund": "Senkung schon 271 h alt",
    "kategorie": "Spielzeug",
    "preis": 3999,
    "rabatt": 0.5000625078134766,
-   "rang": 6982,
+   "rang": 7976,
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
   "B0BWDY98BF": {
-   "geprueft": "2026-12-25T04:58:01+00:00",
-   "grund": "Senkung schon 234 h alt",
+   "geprueft": "2026-12-25T12:53:26+00:00",
+   "grund": "Senkung schon 242 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 1912,
    "rabatt": 0.5096178507309567,
-   "rang": 3365,
+   "rang": 2601,
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
@@ -83,12 +83,12 @@
    "titel": "Zertifiziert und generalüberholt Ring Innenkamera Plus (Indoor…"
   },
   "B0FNN8YMC6": {
-   "geprueft": "2026-12-25T04:58:01+00:00",
-   "grund": "Senkung schon 268 h alt",
+   "geprueft": "2026-12-25T12:53:26+00:00",
+   "grund": "Senkung schon 276 h alt",
    "kategorie": "Games",
    "preis": 1999,
    "rabatt": 0.4738088970781784,
-   "rang": 1708,
+   "rang": 1440,
    "referenz": 3799,
    "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
   },
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 7879,
- "tokens": 9152
+ "produkte": 8827,
+ "tokens": 10207
 }
