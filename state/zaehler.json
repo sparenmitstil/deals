@@ -1,5 +1,5 @@
 {
- "cursor": 1604,
+ "cursor": 182,
  "datum": "2026-12-25",
  "knapp": {
   "B002UZS0NW": {
@@ -42,26 +42,6 @@
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
-  "B0BBWGGH24": {
-   "geprueft": "2026-12-25T07:06:45+00:00",
-   "grund": "Senkung schon 173 h alt",
-   "kategorie": "Computer & Zubehör",
-   "preis": 2227,
-   "rabatt": 0.4418546365914787,
-   "rang": 172,
-   "referenz": 3990,
-   "titel": "Flipper Silikonhülle für Flipper Zero, Schutz und Transport"
-  },
-  "B0BQ1J9C1P": {
-   "geprueft": "2026-12-25T07:06:45+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Spielzeug",
-   "preis": 200,
-   "rabatt": 0.4252873563218391,
-   "rang": 48,
-   "referenz": 348,
-   "titel": "Ultimate Guard Card Covers Toploading 35 pt Transparent (25er-Pack)"
-  },
   "B0BWDY98BF": {
    "geprueft": "2026-12-25T04:58:01+00:00",
    "grund": "Senkung schon 234 h alt",
@@ -72,6 +52,16 @@
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
+  "B0C597Z78Z": {
+   "geprueft": "2026-12-25T08:16:37+00:00",
+   "grund": "Senkung schon 224 h alt",
+   "kategorie": "Fashion",
+   "preis": 998,
+   "rabatt": 0.4464780920687743,
+   "rang": 2362,
+   "referenz": 1803,
+   "titel": "hummel Herren hmlAuthentic Shorts, Gelb, XL"
+  },
   "B0CVZBR892": {
    "geprueft": "2026-12-25T05:55:34+00:00",
    "grund": "Senkung schon 182 h alt",
@@ -81,16 +71,6 @@
    "rang": 13954,
    "referenz": 1699,
    "titel": "OKLAHOMA JOHN - Der Sherriff von Rio Rojo"
-  },
-  "B0D33VP3LS": {
-   "geprueft": "2026-12-25T07:06:45+00:00",
-   "grund": "Senkung schon 177 h alt",
-   "kategorie": "Baby",
-   "preis": 950,
-   "rabatt": 0.4117647058823529,
-   "rang": 2246,
-   "referenz": 1615,
-   "titel": "Splash About Happy Nappy Schwimmwindel, Playful Otters, 2-3 jahre"
   },
   "B0DD7QL449": {
    "geprueft": "2026-12-25T07:06:45+00:00",
@@ -142,6 +122,26 @@
    "referenz": 6000,
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
   },
+  "B0GGVBDPPY": {
+   "geprueft": "2026-12-25T08:16:37+00:00",
+   "grund": "Senkung schon 269 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 4999,
+   "rabatt": 0.5000500050005001,
+   "rang": 117,
+   "referenz": 9999,
+   "titel": "Ring Video-Türspion 2K (neueste Gen.), 60-90 mm Türstärke"
+  },
+  "B0H7XMNVV2": {
+   "geprueft": "2026-12-25T08:16:37+00:00",
+   "grund": "Senkung schon 348 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 5599,
+   "rabatt": 0.49279826071202104,
+   "rang": 270,
+   "referenz": 11039,
+   "titel": "WMF Bratpfannen-Set 24+ 28 cm, Edelstahlpfannen"
+  },
   "B0HFXB142J": {
    "geprueft": "2026-12-25T07:06:45+00:00",
    "grund": "Senkung schon 211 h alt",
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 3045,
- "tokens": 3510
+ "produkte": 4065,
+ "tokens": 4691
 }
