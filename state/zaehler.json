@@ -1,17 +1,7 @@
 {
- "cursor": 2173,
+ "cursor": 732,
  "datum": "2026-12-25",
  "knapp": {
-  "B0041KY5BK": {
-   "geprueft": "2026-12-25T04:58:01+00:00",
-   "grund": "Senkung schon 423 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 1690,
-   "rabatt": 0.10534674430915825,
-   "rang": 85,
-   "referenz": 1889,
-   "titel": "Gran Torino IT Import:"
-  },
   "B005T3TAA4": {
    "geprueft": "2026-12-25T04:58:01+00:00",
    "grund": "Senkung schon 303 h alt",
@@ -21,6 +11,16 @@
    "rang": 11555,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
+  },
+  "B00HZV9YE0": {
+   "geprueft": "2026-12-25T05:55:34+00:00",
+   "grund": "Senkung schon 524 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 519,
+   "rabatt": 0.2986486486486486,
+   "rang": 9,
+   "referenz": 740,
+   "titel": "Amazon Basics 8er-Pack wiederaufladbare AAA-NiMH-Akkus mit hoher…"
   },
   "B00ID4CWZ6": {
    "geprueft": "2026-12-25T04:58:01+00:00",
@@ -52,16 +52,6 @@
    "referenz": 999,
    "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
   },
-  "B0B89WNXGC": {
-   "geprueft": "2026-12-25T04:58:01+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Sport & Freizeit",
-   "preis": 1161,
-   "rabatt": 0.09999999999999998,
-   "rang": 2728,
-   "referenz": 1290,
-   "titel": "Junk Food NFL - Cleveland Browns - Team Helmet"
-  },
   "B0BWDY98BF": {
    "geprueft": "2026-12-25T04:58:01+00:00",
    "grund": "Senkung schon 234 h alt",
@@ -71,6 +61,36 @@
    "rang": 3365,
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
+  },
+  "B0CTCFWBQC": {
+   "geprueft": "2026-12-25T05:55:34+00:00",
+   "grund": "Senkung schon 795 h alt",
+   "kategorie": "Haustier",
+   "preis": 823,
+   "rabatt": 0.3135946622185154,
+   "rang": 9,
+   "referenz": 1199,
+   "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
+  },
+  "B0CVZBR892": {
+   "geprueft": "2026-12-25T05:55:34+00:00",
+   "grund": "Senkung schon 182 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 799,
+   "rabatt": 0.5297233666862861,
+   "rang": 13954,
+   "referenz": 1699,
+   "titel": "OKLAHOMA JOHN - Der Sherriff von Rio Rojo"
+  },
+  "B0D8TNYBSW": {
+   "geprueft": "2026-12-25T05:55:34+00:00",
+   "grund": "Senkung schon 194 h alt",
+   "kategorie": "Fashion",
+   "preis": 2400,
+   "rabatt": 0.2822966507177034,
+   "rang": 12197,
+   "referenz": 3344,
+   "titel": "New Era NFL Cincinnati Bengals Hoodie Herren & Damen Schwarz Gr. XXL"
   },
   "B0DC72VG9Q": {
    "geprueft": "2026-12-25T04:58:01+00:00",
@@ -82,45 +102,25 @@
    "referenz": 5199,
    "titel": "PHILIPS OneBlade Pro 360 Face & Body"
   },
-  "B0FCG1G68N": {
-   "geprueft": "2026-12-25T04:58:01+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 2035,
-   "rabatt": 0.09995577178239712,
-   "rang": 548,
-   "referenz": 2261,
-   "titel": "Xx Chino Std Ii Fawn Cotton Linen"
+  "B0FD44RDQV": {
+   "geprueft": "2026-12-25T05:55:34+00:00",
+   "grund": "Senkung schon 265 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3499,
+   "rabatt": 0.23918243096325287,
+   "rang": 10,
+   "referenz": 4599,
+   "titel": "Amazon Echo Dot Kids (5. Gen.), Sternenstaub"
   },
-  "B0FJRTF2C4": {
-   "geprueft": "2026-12-25T04:58:01+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 3708,
-   "rabatt": 0.09999999999999998,
-   "rang": 18572,
-   "referenz": 4120,
-   "titel": "G-STAR Women's Kate Boyfriend Chino Pants, Beige, 33 W/ 34 L"
-  },
-  "B0FM4LR17Q": {
-   "geprueft": "2026-12-25T04:58:01+00:00",
-   "grund": "Senkung schon 337 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 807,
-   "rabatt": 0.1921921921921922,
-   "rang": 89,
-   "referenz": 999,
-   "titel": "Das Kanu des Manitu"
-  },
-  "B0FM5BLQHD": {
-   "geprueft": "2026-12-25T04:58:01+00:00",
-   "grund": "Senkung schon 339 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 1122,
-   "rabatt": 0.1362586605080831,
-   "rang": 90,
-   "referenz": 1299,
-   "titel": "Das Kanu des Manitu Blu-ray:"
+  "B0FHJ8363M": {
+   "geprueft": "2026-12-25T05:55:34+00:00",
+   "grund": "Senkung schon 253 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 2299,
+   "rabatt": 0.4524886877828054,
+   "rang": 393,
+   "referenz": 4199,
+   "titel": "Zertifiziert und generalüberholt Ring Innenkamera Plus (Indoor…"
   },
   "B0FNN8YMC6": {
    "geprueft": "2026-12-25T04:58:01+00:00",
@@ -132,27 +132,27 @@
    "referenz": 3799,
    "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
   },
-  "B0G4MDN21C": {
-   "geprueft": "2026-12-25T04:58:01+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+  "B0GGTKLL4Y": {
+   "geprueft": "2026-12-25T05:55:34+00:00",
+   "grund": "Senkung schon 244 h alt",
    "kategorie": "Fashion",
-   "preis": 1017,
-   "rabatt": 0.09999999999999998,
-   "rang": 3932,
-   "referenz": 1130,
-   "titel": "Aigle Fleecejacke für Kinder, Mädchen und Jungen"
+   "preis": 2750,
+   "rabatt": 0.5416666666666667,
+   "rang": 9611,
+   "referenz": 6000,
+   "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
   },
-  "B0GFDCPFGR": {
-   "geprueft": "2026-12-25T04:58:01+00:00",
-   "grund": "Senkung schon 335 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 1123,
-   "rabatt": 0.13548883756735952,
-   "rang": 75,
-   "referenz": 1299,
-   "titel": "Predator: Badlands Blu-ray"
+  "B0GSH1YVSN": {
+   "geprueft": "2026-12-25T05:55:34+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 329,
+   "rabatt": 0.3406813627254509,
+   "rang": 97,
+   "referenz": 499,
+   "titel": "PLAYMOBIL | Christmas | Weihnachtskugel: Bäcker"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 2025,
+ "tokens": 2335
 }
