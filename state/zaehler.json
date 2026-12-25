@@ -1,7 +1,158 @@
 {
- "cursor": 1303,
+ "cursor": 2173,
  "datum": "2026-12-25",
- "knapp": {},
- "produkte": 0,
- "tokens": 0
+ "knapp": {
+  "B0041KY5BK": {
+   "geprueft": "2026-12-25T04:58:01+00:00",
+   "grund": "Senkung schon 423 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1690,
+   "rabatt": 0.10534674430915825,
+   "rang": 85,
+   "referenz": 1889,
+   "titel": "Gran Torino IT Import:"
+  },
+  "B005T3TAA4": {
+   "geprueft": "2026-12-25T04:58:01+00:00",
+   "grund": "Senkung schon 303 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 794,
+   "rabatt": 0.6912908242612752,
+   "rang": 11555,
+   "referenz": 2572,
+   "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
+  },
+  "B00ID4CWZ6": {
+   "geprueft": "2026-12-25T04:58:01+00:00",
+   "grund": "Senkung schon 263 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3999,
+   "rabatt": 0.5000625078134766,
+   "rang": 6982,
+   "referenz": 7999,
+   "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
+  },
+  "B019OMAFB8": {
+   "geprueft": "2026-12-25T04:58:01+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 229,
+   "rabatt": 0.3438395415472779,
+   "rang": 93,
+   "referenz": 349,
+   "titel": "ültje Cashews & Erdnüsse, Honig und Salz (1 x 200 g)"
+  },
+  "B09QZFLWXD": {
+   "geprueft": "2026-12-25T04:58:01+00:00",
+   "grund": "Senkung schon 466 h alt",
+   "kategorie": "Fashion",
+   "preis": 699,
+   "rabatt": 0.3003003003003003,
+   "rang": 2466,
+   "referenz": 999,
+   "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
+  },
+  "B0B89WNXGC": {
+   "geprueft": "2026-12-25T04:58:01+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Sport & Freizeit",
+   "preis": 1161,
+   "rabatt": 0.09999999999999998,
+   "rang": 2728,
+   "referenz": 1290,
+   "titel": "Junk Food NFL - Cleveland Browns - Team Helmet"
+  },
+  "B0BWDY98BF": {
+   "geprueft": "2026-12-25T04:58:01+00:00",
+   "grund": "Senkung schon 234 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1912,
+   "rabatt": 0.5096178507309567,
+   "rang": 3365,
+   "referenz": 3899,
+   "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
+  },
+  "B0DC72VG9Q": {
+   "geprueft": "2026-12-25T04:58:01+00:00",
+   "grund": "Senkung schon 361 h alt",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 4199,
+   "rabatt": 0.19234468166955188,
+   "rang": 65,
+   "referenz": 5199,
+   "titel": "PHILIPS OneBlade Pro 360 Face & Body"
+  },
+  "B0FCG1G68N": {
+   "geprueft": "2026-12-25T04:58:01+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 2035,
+   "rabatt": 0.09995577178239712,
+   "rang": 548,
+   "referenz": 2261,
+   "titel": "Xx Chino Std Ii Fawn Cotton Linen"
+  },
+  "B0FJRTF2C4": {
+   "geprueft": "2026-12-25T04:58:01+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 3708,
+   "rabatt": 0.09999999999999998,
+   "rang": 18572,
+   "referenz": 4120,
+   "titel": "G-STAR Women's Kate Boyfriend Chino Pants, Beige, 33 W/ 34 L"
+  },
+  "B0FM4LR17Q": {
+   "geprueft": "2026-12-25T04:58:01+00:00",
+   "grund": "Senkung schon 337 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 807,
+   "rabatt": 0.1921921921921922,
+   "rang": 89,
+   "referenz": 999,
+   "titel": "Das Kanu des Manitu"
+  },
+  "B0FM5BLQHD": {
+   "geprueft": "2026-12-25T04:58:01+00:00",
+   "grund": "Senkung schon 339 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1122,
+   "rabatt": 0.1362586605080831,
+   "rang": 90,
+   "referenz": 1299,
+   "titel": "Das Kanu des Manitu Blu-ray:"
+  },
+  "B0FNN8YMC6": {
+   "geprueft": "2026-12-25T04:58:01+00:00",
+   "grund": "Senkung schon 268 h alt",
+   "kategorie": "Games",
+   "preis": 1999,
+   "rabatt": 0.4738088970781784,
+   "rang": 1708,
+   "referenz": 3799,
+   "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
+  },
+  "B0G4MDN21C": {
+   "geprueft": "2026-12-25T04:58:01+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 1017,
+   "rabatt": 0.09999999999999998,
+   "rang": 3932,
+   "referenz": 1130,
+   "titel": "Aigle Fleecejacke für Kinder, Mädchen und Jungen"
+  },
+  "B0GFDCPFGR": {
+   "geprueft": "2026-12-25T04:58:01+00:00",
+   "grund": "Senkung schon 335 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1123,
+   "rabatt": 0.13548883756735952,
+   "rang": 75,
+   "referenz": 1299,
+   "titel": "Predator: Badlands Blu-ray"
+  }
+ },
+ "produkte": 1020,
+ "tokens": 1175
 }
