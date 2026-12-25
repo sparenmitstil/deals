@@ -1,7 +1,17 @@
 {
- "cursor": 732,
+ "cursor": 1604,
  "datum": "2026-12-25",
  "knapp": {
+  "B002UZS0NW": {
+   "geprueft": "2026-12-25T07:06:45+00:00",
+   "grund": "Senkung schon 308 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 999,
+   "rabatt": 0.5238322211630124,
+   "rang": 3918,
+   "referenz": 2098,
+   "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
+  },
   "B005T3TAA4": {
    "geprueft": "2026-12-25T04:58:01+00:00",
    "grund": "Senkung schon 303 h alt",
@@ -12,15 +22,15 @@
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
-  "B00HZV9YE0": {
-   "geprueft": "2026-12-25T05:55:34+00:00",
-   "grund": "Senkung schon 524 h alt",
-   "kategorie": "Elektronik & Foto",
-   "preis": 519,
-   "rabatt": 0.2986486486486486,
-   "rang": 9,
-   "referenz": 740,
-   "titel": "Amazon Basics 8er-Pack wiederaufladbare AAA-NiMH-Akkus mit hoher…"
+  "B00C7QOPZG": {
+   "geprueft": "2026-12-25T07:06:45+00:00",
+   "grund": "Senkung schon 254 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 545,
+   "rabatt": 0.45281124497991965,
+   "rang": 5975,
+   "referenz": 996,
+   "titel": "Rapid Tackerklammern Typ 13, 10mm Klammern"
   },
   "B00ID4CWZ6": {
    "geprueft": "2026-12-25T04:58:01+00:00",
@@ -32,25 +42,25 @@
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
-  "B019OMAFB8": {
-   "geprueft": "2026-12-25T04:58:01+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 229,
-   "rabatt": 0.3438395415472779,
-   "rang": 93,
-   "referenz": 349,
-   "titel": "ültje Cashews & Erdnüsse, Honig und Salz (1 x 200 g)"
+  "B0BBWGGH24": {
+   "geprueft": "2026-12-25T07:06:45+00:00",
+   "grund": "Senkung schon 173 h alt",
+   "kategorie": "Computer & Zubehör",
+   "preis": 2227,
+   "rabatt": 0.4418546365914787,
+   "rang": 172,
+   "referenz": 3990,
+   "titel": "Flipper Silikonhülle für Flipper Zero, Schutz und Transport"
   },
-  "B09QZFLWXD": {
-   "geprueft": "2026-12-25T04:58:01+00:00",
-   "grund": "Senkung schon 466 h alt",
-   "kategorie": "Fashion",
-   "preis": 699,
-   "rabatt": 0.3003003003003003,
-   "rang": 2466,
-   "referenz": 999,
-   "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
+  "B0BQ1J9C1P": {
+   "geprueft": "2026-12-25T07:06:45+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Spielzeug",
+   "preis": 200,
+   "rabatt": 0.4252873563218391,
+   "rang": 48,
+   "referenz": 348,
+   "titel": "Ultimate Guard Card Covers Toploading 35 pt Transparent (25er-Pack)"
   },
   "B0BWDY98BF": {
    "geprueft": "2026-12-25T04:58:01+00:00",
@@ -62,16 +72,6 @@
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
-  "B0CTCFWBQC": {
-   "geprueft": "2026-12-25T05:55:34+00:00",
-   "grund": "Senkung schon 795 h alt",
-   "kategorie": "Haustier",
-   "preis": 823,
-   "rabatt": 0.3135946622185154,
-   "rang": 9,
-   "referenz": 1199,
-   "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
-  },
   "B0CVZBR892": {
    "geprueft": "2026-12-25T05:55:34+00:00",
    "grund": "Senkung schon 182 h alt",
@@ -82,35 +82,25 @@
    "referenz": 1699,
    "titel": "OKLAHOMA JOHN - Der Sherriff von Rio Rojo"
   },
-  "B0D8TNYBSW": {
-   "geprueft": "2026-12-25T05:55:34+00:00",
-   "grund": "Senkung schon 194 h alt",
-   "kategorie": "Fashion",
-   "preis": 2400,
-   "rabatt": 0.2822966507177034,
-   "rang": 12197,
-   "referenz": 3344,
-   "titel": "New Era NFL Cincinnati Bengals Hoodie Herren & Damen Schwarz Gr. XXL"
+  "B0D33VP3LS": {
+   "geprueft": "2026-12-25T07:06:45+00:00",
+   "grund": "Senkung schon 177 h alt",
+   "kategorie": "Baby",
+   "preis": 950,
+   "rabatt": 0.4117647058823529,
+   "rang": 2246,
+   "referenz": 1615,
+   "titel": "Splash About Happy Nappy Schwimmwindel, Playful Otters, 2-3 jahre"
   },
-  "B0DC72VG9Q": {
-   "geprueft": "2026-12-25T04:58:01+00:00",
-   "grund": "Senkung schon 361 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 4199,
-   "rabatt": 0.19234468166955188,
-   "rang": 65,
-   "referenz": 5199,
-   "titel": "PHILIPS OneBlade Pro 360 Face & Body"
-  },
-  "B0FD44RDQV": {
-   "geprueft": "2026-12-25T05:55:34+00:00",
-   "grund": "Senkung schon 265 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 3499,
-   "rabatt": 0.23918243096325287,
-   "rang": 10,
-   "referenz": 4599,
-   "titel": "Amazon Echo Dot Kids (5. Gen.), Sternenstaub"
+  "B0DD7QL449": {
+   "geprueft": "2026-12-25T07:06:45+00:00",
+   "grund": "Senkung schon 204 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 1200,
+   "rabatt": 0.49979157982492706,
+   "rang": 19392,
+   "referenz": 2399,
+   "titel": "Fischer & Honsel Tischleuchte Rimini"
   },
   "B0FHJ8363M": {
    "geprueft": "2026-12-25T05:55:34+00:00",
@@ -132,6 +122,16 @@
    "referenz": 3799,
    "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
   },
+  "B0G512VSG6": {
+   "geprueft": "2026-12-25T07:06:45+00:00",
+   "grund": "Senkung schon 243 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 1952,
+   "rabatt": 0.4852320675105485,
+   "rang": 10855,
+   "referenz": 3792,
+   "titel": "BARSDAR Lange Blond Perücke mit Pony"
+  },
   "B0GGTKLL4Y": {
    "geprueft": "2026-12-25T05:55:34+00:00",
    "grund": "Senkung schon 244 h alt",
@@ -142,17 +142,17 @@
    "referenz": 6000,
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
   },
-  "B0GSH1YVSN": {
-   "geprueft": "2026-12-25T05:55:34+00:00",
-   "grund": "unter 5 €",
+  "B0HFXB142J": {
+   "geprueft": "2026-12-25T07:06:45+00:00",
+   "grund": "Senkung schon 211 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 329,
-   "rabatt": 0.3406813627254509,
-   "rang": 97,
-   "referenz": 499,
-   "titel": "PLAYMOBIL | Christmas | Weihnachtskugel: Bäcker"
+   "preis": 2250,
+   "rabatt": 0.48956442831215974,
+   "rang": 305,
+   "referenz": 4408,
+   "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 2025,
- "tokens": 2335
+ "produkte": 3045,
+ "tokens": 3510
 }
