@@ -1,5 +1,5 @@
 {
- "cursor": 733,
+ "cursor": 1597,
  "datum": "2026-12-25",
  "knapp": {
   "B002UZS0NW": {
@@ -51,16 +51,6 @@
    "rang": 3365,
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
-  },
-  "B0C597Z78Z": {
-   "geprueft": "2026-12-25T08:16:37+00:00",
-   "grund": "Senkung schon 224 h alt",
-   "kategorie": "Fashion",
-   "preis": 998,
-   "rabatt": 0.4464780920687743,
-   "rang": 2362,
-   "referenz": 1803,
-   "titel": "hummel Herren hmlAuthentic Shorts, Gelb, XL"
   },
   "B0CVZBR892": {
    "geprueft": "2026-12-25T05:55:34+00:00",
@@ -132,6 +122,16 @@
    "referenz": 9999,
    "titel": "Ring Video-Türspion 2K (neueste Gen.), 60-90 mm Türstärke"
   },
+  "B0GGVW3BX9": {
+   "geprueft": "2026-12-25T12:00:34+00:00",
+   "grund": "Senkung schon 275 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 4999,
+   "rabatt": 0.5000500050005001,
+   "rang": 120,
+   "referenz": 9999,
+   "titel": "Ring Video-Türspion 2K (neueste Gen.), 32,5-60 mm Türstärke"
+  },
   "B0H7XMNVV2": {
    "geprueft": "2026-12-25T08:16:37+00:00",
    "grund": "Senkung schon 348 h alt",
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 6981,
- "tokens": 8092
+ "produkte": 7879,
+ "tokens": 9152
 }

@@ -1,4 +1,38 @@
 {
+ "B0001GZBGQ": {
+  "asin": "B0001GZBGQ",
+  "bild_url": "https://m.media-amazon.com/images/I/51NKwieZCeL.jpg",
+  "bullets": [
+   "AKTIVER WEINKÜHLER MIT KÜHLAKKU | Die gefrorene Kühlmanschette des Vacu Vin Elegant kühlt Wein in ca. 15 Minuten und…",
+   "6 STUNDEN EINFRIEREN | Die Kühlmanschette mindestens 6 Stunden im Gefrierfach vorkühlen, dann ins Gehäuse einsetzen…",
+   "FLASCHENKÜHLER-MANSCHETTE FÜR 0,7 BIS 1 L | Der Weinflaschenkühler passt für die meisten Standard-Weinflaschen wie…"
+  ],
+  "gefunden": "2026-12-25T12:00:34+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
+  "kategorie": "Küche, Haushalt & Wohnen",
+  "preis": 2624,
+  "rabatt": 0.35827830765468327,
+  "rang": 17783,
+  "referenz": 4089,
+  "titel": "Vacu Vin Elegant Weinkühler-Manschette - Flaschenkühler Outdoor - Edelstahl"
+ },
+ "B0002E52S4": {
+  "asin": "B0002E52S4",
+  "bild_url": "https://m.media-amazon.com/images/I/71726wxoIML.jpg",
+  "bullets": [
+   "Planet Waves Adapters",
+   "Stecker: Doppelklinkenkupplung 6,3mm",
+   "Farbe: Schwarz"
+  ],
+  "gefunden": "2026-12-25T12:00:34+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
+  "kategorie": "Musikinstrumente & DJ-Equipment",
+  "preis": 1470,
+  "rabatt": 0.27941176470588236,
+  "rang": 9252,
+  "referenz": 2040,
+  "titel": "Planet Waves PW-P047T Coupler Adapter Doppelklinkenkupplung 6,3mm Schwarz"
+ },
  "B0007CR7C0": {
   "asin": "B0007CR7C0",
   "bild_url": "https://m.media-amazon.com/images/I/91mctjhKzsL.jpg",
@@ -114,6 +148,22 @@
   "referenz": 3245,
   "titel": "HUNTER Racing Hundegeschirr/Norwegergeschirr"
  },
+ "B0041KXYDA": {
+  "asin": "B0041KXYDA",
+  "bild_url": "https://m.media-amazon.com/images/I/71qVVBEZQeL.jpg",
+  "bullets": [
+   "Gattaca La porta dell'universo (Luxus-Edition) IT Import:",
+   "PHYSISCHE FOLIE"
+  ],
+  "gefunden": "2026-12-25T12:00:34+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 1036,
+  "rabatt": 0.3516896120150188,
+  "rang": 2787,
+  "referenz": 1598,
+  "titel": "Gattaca - La porta dell'universo (deluxe edition) IT Import:"
+ },
  "B0045YKTDA": {
   "asin": "B0045YKTDA",
   "bild_url": "https://m.media-amazon.com/images/I/71y5iHLj4yL.jpg",
@@ -130,6 +180,23 @@
   "rang": 6705,
   "referenz": 728,
   "titel": "Lavazza, A Modo Mio Espresso Delizioso"
+ },
+ "B008OWYU16": {
+  "asin": "B008OWYU16",
+  "bild_url": "https://m.media-amazon.com/images/I/61qUKuYPrgL.jpg",
+  "bullets": [
+   "Inmold-Technologie: Verschmolzene innere EPS & Außenschale machen den Helm langlebiger, besser belüftet & sicherer…",
+   "Belüftung & Kühlung: Mehrere Lüftungsöffnungen sorgen dafür, dass du dank optimaler Belüftung auch bei langen…",
+   "Ultra-plush Innenfutter: Das ultra-plush Innenfutter dieses O‘NEAL Helmes ist schweißabsorbierend. Es ist waschbar und…"
+  ],
+  "gefunden": "2026-12-25T12:00:34+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
+  "kategorie": "Sport & Freizeit",
+  "preis": 4544,
+  "rabatt": 0.14004542013626042,
+  "rang": 2149,
+  "referenz": 5284,
+  "titel": "O'NEAL Trailfinder Split Mountainbike-Helm, Erwachsene, Rot, L/XL"
  },
  "B00A7XPWYY": {
   "asin": "B00A7XPWYY",
@@ -310,13 +377,47 @@
    "Mit dem Spiel Activity Familiy Classic von Piatnik ist für actionreichen Spaß gesorgt! Diese Activity-Ausgabe ist eine…"
   ],
   "gefunden": "2026-12-24T12:06:29+00:00",
-  "geprueft": "2026-12-25T09:12:16+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
   "kategorie": "Spielzeug",
   "preis": 1299,
   "rabatt": 0.13342228152101399,
-  "rang": 31,
+  "rang": 34,
   "referenz": 1499,
   "titel": "Piatnik 6050 Activity - Family Classic Der Spieleklassiker als Familien Version Junior…"
+ },
+ "B00TTW46MI": {
+  "asin": "B00TTW46MI",
+  "bild_url": "https://m.media-amazon.com/images/I/51U0y7k8shL.jpg",
+  "bullets": [
+   "Eigenschaften: aus starkem PP Kunststoff, 4 O Ring Mechanik",
+   "Rückenbreite: 20mm",
+   "Format: DIN A4"
+  ],
+  "gefunden": "2026-12-25T12:00:34+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
+  "kategorie": "Bürobedarf & Schreibwaren",
+  "preis": 596,
+  "rabatt": 0.41048466864490607,
+  "rang": 18047,
+  "referenz": 1011,
+  "titel": "Exacompta 511999E Ringbuch OPAK DIN A4 aus Kunststoff mit 4 Ringen 20 mm breit 1 Stück…"
+ },
+ "B00U60BW7Y": {
+  "asin": "B00U60BW7Y",
+  "bild_url": "https://m.media-amazon.com/images/I/61sJ1BSORvL.jpg",
+  "bullets": [
+   "Ideal zum Mitnehmen der letzten Tasse Kaffee am Morgen - Hochwertiger Edelstahl-Isolier-Trinkbecher (200 ml) in…",
+   "Passend für alle gängigen Pad-Maschinen und Vollautomaten, Praktischer, schwappdichter Dreh-Trinkverschluss mit…",
+   "Keine verbrannten Finger dank hochwertigem, vakuumisoliertem Edelstahlkolben, Angenehmer Tragekomfort, Attraktive…"
+  ],
+  "gefunden": "2026-12-25T12:00:34+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
+  "kategorie": "Küche, Haushalt & Wohnen",
+  "preis": 899,
+  "rabatt": 0.32456799398948155,
+  "rang": 3292,
+  "referenz": 1331,
+  "titel": "Emsa Travel Cup 0,2 Liter, Doppelwandiger Edelstahl"
  },
  "B016B5Z70U": {
   "asin": "B016B5Z70U",
@@ -532,6 +633,23 @@
   "preis": 1200,
   "rabatt": 0.11111111111111116,
   "rang": 439,
+  "referenz": 1350,
+  "titel": "Amazon Essentials Herren Langarm Pullover mit Rundhalsausschnitt aus 100% Baumwolle…"
+ },
+ "B079RDW95G": {
+  "asin": "B079RDW95G",
+  "bild_url": "https://m.media-amazon.com/images/I/71r3PZvUXSL.jpg",
+  "bullets": [
+   "NORMALE PASSFORM: Tailliert mit lockerer Brustpartie.",
+   "BAUMWOLLGARN: Gestrickt aus einem 100%igen Baumwollgarn mit weichem Griff und natürlichem Stretch.",
+   "EVERYDAY SWEATER: Dieser Pullover mit Rundhalsausschnitt ist leicht genug, um ihn in Kombination zu tragen, und weich…"
+  ],
+  "gefunden": "2026-12-25T12:00:34+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
+  "kategorie": "Fashion",
+  "preis": 1200,
+  "rabatt": 0.11111111111111116,
+  "rang": 425,
   "referenz": 1350,
   "titel": "Amazon Essentials Herren Langarm Pullover mit Rundhalsausschnitt aus 100% Baumwolle…"
  },
@@ -861,7 +979,7 @@
    "PERSONALISIERTE LAVA-LAMPE: Wähle aus einer Reihe von Stickern und Accessoires, um die Lava-Lampe an die Dekoration…"
   ],
   "gefunden": "2026-12-25T05:55:34+00:00",
-  "geprueft": "2026-12-25T11:07:18+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
   "kategorie": "Beleuchtung",
   "preis": 1999,
   "rabatt": 0.5229116945107399,
@@ -885,23 +1003,6 @@
   "rang": 2149,
   "referenz": 6499,
   "titel": "Levi's Damen 724 High Rise Straight Jean, Blau (Blue Wave Dark), 33W / 32L"
- },
- "B07S8L8P8P": {
-  "asin": "B07S8L8P8P",
-  "bild_url": "https://m.media-amazon.com/images/I/61MPBx9vB8L.jpg",
-  "bullets": [
-   "Vielseitige Passform mit schmeichelhaftem, hohem Bund",
-   "Mit ultramodernem, geradem Bein",
-   "Aus Vintage-Stretch: Bequeme, niedrige Stretch-Jeans mit klassischer Anmut und bequemem Tragegefühl"
-  ],
-  "gefunden": "2026-12-24T11:16:37+00:00",
-  "geprueft": "2026-12-24T11:16:37+00:00",
-  "kategorie": "Fashion",
-  "preis": 4745,
-  "rabatt": 0.3004570249152293,
-  "rang": 1885,
-  "referenz": 6783,
-  "titel": "Levi's Damen 724 High Rise Straight Jean, Blue Wave Dark, 30W / 28L"
  },
  "B07SDH8KTR": {
   "asin": "B07SDH8KTR",
@@ -946,7 +1047,7 @@
    "🎉Vorinstallierter Haken: Das Paket enthält 24 Goldkugeln. Jedes kugelförmige Ornament ist zur einfachen Verwendung mit…"
   ],
   "gefunden": "2026-12-25T09:12:16+00:00",
-  "geprueft": "2026-12-25T11:07:18+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
   "kategorie": "Küche, Haushalt & Wohnen",
   "preis": 1999,
   "rabatt": 0.5176158301158301,
@@ -987,23 +1088,6 @@
   "rang": 12153,
   "referenz": 1623,
   "titel": "Amazon Essentials Damen Leichter Langarm-Pullover Mit V-Ausschnitt"
- },
- "B07XDNKRGF": {
-  "asin": "B07XDNKRGF",
-  "bild_url": "https://m.media-amazon.com/images/I/71CRgkw17hL.jpg",
-  "bullets": [
-   "Fällt eine Nummer größer aus als erwartet",
-   "AUTHENTISCHES DENIM-DESIGN: Die Classic Straight Jeans für Damen repräsentiert den authentischen Levi's Stil; Mit…",
-   "STRAIGHT FIT & MID RISE: Die Hose sitzt auf Taillenhöhe und hat einen geraden Beinverlauf vom Hüftbereich bis zum…"
-  ],
-  "gefunden": "2026-12-24T14:01:43+00:00",
-  "geprueft": "2026-12-24T20:46:01+00:00",
-  "kategorie": "Fashion",
-  "preis": 2484,
-  "rabatt": 0.14521679284239508,
-  "rang": 1871,
-  "referenz": 2906,
-  "titel": "Levi's Damen Jeanshose Classic Mid Rise, Straight Fit, Blau (Cave Wall), W29/L30"
  },
  "B07Y4MSZD3": {
   "asin": "B07Y4MSZD3",
@@ -1900,7 +1984,7 @@
    "G-Star Originals Label hinten"
   ],
   "gefunden": "2026-12-24T18:21:22+00:00",
-  "geprueft": "2026-12-25T04:58:01+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
   "kategorie": "Fashion",
   "preis": 2602,
   "rabatt": 0.5044753380308513,
@@ -2027,6 +2111,23 @@
   "referenz": 1921,
   "titel": "Unicorn Academy Einhorn Leaf - ca. 28 cm großes Einhorn von Ava zur beliebten…"
  },
+ "B0CRRWYJLT": {
+  "asin": "B0CRRWYJLT",
+  "bild_url": "https://m.media-amazon.com/images/I/71xnxiFF0IL.jpg",
+  "bullets": [
+   "WEICHER MICROFLEECE – Kuschelige Mütze für Babys aus angenehm leichtem, wärmendem Fleece",
+   "MIT OHRENKLAPPEN & BINDEBAND – Angeschnittene Ohrenklappen schützen zuverlässig vor Kälte und Wind. Die praktischen…",
+   "HAUTFREUNDLICHES INNENFUTTER – Weiches Baumwoll-Fleece innen sorgt für Komfort an kalten Tagen. Die Wintermütze ist…"
+  ],
+  "gefunden": "2026-12-25T12:00:34+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
+  "kategorie": "Fashion",
+  "preis": 799,
+  "rabatt": 0.3347210657785179,
+  "rang": 13385,
+  "referenz": 1201,
+  "titel": "Sterntaler Beanie Fleece – warme Unisex Babymütze mit Ohrenklappen & Bindeband"
+ },
  "B0CRZDT64H": {
   "asin": "B0CRZDT64H",
   "bild_url": "https://m.media-amazon.com/images/I/71yw-zNZ-xL.jpg",
@@ -2095,23 +2196,6 @@
   "referenz": 5498,
   "titel": "G-STAR Women's 3301 Skinny Jeans Schwarz (Faded Black Magnet D05175-A634-C239) 30W / 36L"
  },
- "B0CVSBKWV7": {
-  "asin": "B0CVSBKWV7",
-  "bild_url": "https://m.media-amazon.com/images/I/618vgxt65xL.jpg",
-  "bullets": [
-   "STYLISCHES MTB SCHUTZBLECH – Das Riesel Design Schlamm:PE Mudguard ist ein ultraleichtes, robustes Fahrrad Schutzblech…",
-   "FÜR ALLE LAUFRADGRÖSSEN – Das Mountainbike Schutzblech passt universell an 20, 24, 26, 27,5 und 29 Zoll Laufräder…",
-   "EINFACHE MONTAGE VORNE – Mit den mitgelieferten Kabelbindern befestigst du den Mudguard in Sekunden werkzeugfrei an…"
-  ],
-  "gefunden": "2026-12-25T04:58:01+00:00",
-  "geprueft": "2026-12-25T11:07:18+00:00",
-  "kategorie": "Sport & Freizeit",
-  "preis": 795,
-  "rabatt": 0.5329024676850764,
-  "rang": 14446,
-  "referenz": 1702,
-  "titel": "Riesel Design - MTB Schutzblech (20-29 Zoll) Mudguard für Mountainbikes"
- },
  "B0CW3DTTGS": {
   "asin": "B0CW3DTTGS",
   "bild_url": "https://m.media-amazon.com/images/I/71xKxnaUYKL.jpg",
@@ -2128,6 +2212,23 @@
   "rang": 1693,
   "referenz": 798,
   "titel": "Tobar SCRUNCHEMS Diddy Squishy Kitties Stress Squishball Toy"
+ },
+ "B0CZ9RSYG4": {
+  "asin": "B0CZ9RSYG4",
+  "bild_url": "https://m.media-amazon.com/images/I/91vP8RopOmL.jpg",
+  "bullets": [
+   "Angenehmes Tragegefühl – adidas AEROREADY wurde entwickelt, um den Schweiß deines Körpers zu regulieren, und sorgt so…",
+   "Entwickelt für eine Standardpassform – weder zu eng noch zu locker.",
+   "Der elastische Bund mit integrierten Kordeln ermöglicht eine individuelle Passform."
+  ],
+  "gefunden": "2026-12-25T12:00:34+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
+  "kategorie": "Fashion",
+  "preis": 1150,
+  "rabatt": 0.29447852760736193,
+  "rang": 4365,
+  "referenz": 1630,
+  "titel": "adidas Herren Squadra 25 Shorts, Team Green/White, M"
  },
  "B0CZF4KDJ7": {
   "asin": "B0CZF4KDJ7",
@@ -2567,6 +2668,23 @@
   "referenz": 5943,
   "titel": "GEOX JUNIOR J FLEXYPER PLUS BOY B ABX ANKLE BOOTS BLACK/MILITARY 34 EU"
  },
+ "B0DP9YBT5G": {
+  "asin": "B0DP9YBT5G",
+  "bild_url": "https://m.media-amazon.com/images/I/71hv2Da5m-L.jpg",
+  "bullets": [
+   "Hervorragende Dämpfungswirkung, die Schutz bietet und Stöße und Vibrationen absorbiert",
+   "Schnell und einfach anzubringen",
+   "Leichtes Schuhwerk"
+  ],
+  "gefunden": "2026-12-25T12:00:34+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
+  "kategorie": "Fashion",
+  "preis": 4995,
+  "rabatt": 0.375234521575985,
+  "rang": 15957,
+  "referenz": 7995,
+  "titel": "Geox JUNIOR J TREKKYUP GIRL B ABX ANKLE BOOTS GREY/PURPLE 37 EU"
+ },
  "B0DPB1T753": {
   "asin": "B0DPB1T753",
   "bild_url": "https://m.media-amazon.com/images/I/415hPhhK4YL.jpg",
@@ -2683,23 +2801,6 @@
   "referenz": 9440,
   "titel": "Braun Multigroom All-in-One Series 7, 18-in-1 Trimmer, AIO7585, Grau"
  },
- "B0DQYLJR63": {
-  "asin": "B0DQYLJR63",
-  "bild_url": "https://m.media-amazon.com/images/I/71UIL90DkJL.jpg",
-  "bullets": [
-   "Aus strapazierfähiger Baumwolle",
-   "Mit strapazierfähigem Baumwollfutter",
-   "Perfekter Halt dank verstellbarem Klettverschluss"
-  ],
-  "gefunden": "2026-12-25T09:12:16+00:00",
-  "geprueft": "2026-12-25T11:07:18+00:00",
-  "kategorie": "Fashion",
-  "preis": 1103,
-  "rabatt": 0.57495183044316,
-  "rang": 14325,
-  "referenz": 2595,
-  "titel": "Superfit Mädchen Bubble Hellgrün/Mehrfarbig 7530 Hausschuhe"
- },
  "B0DRCFPMF9": {
   "asin": "B0DRCFPMF9",
   "bild_url": "https://m.media-amazon.com/images/I/71FCKQFofAL.jpg",
@@ -2743,7 +2844,7 @@
    "„Der Morgen kommt“ Du hast nur noch ein Jahr zu leben und begleitest Gustave, Maelle und ihre Expeditionskollegen auf…"
   ],
   "gefunden": "2026-12-25T07:06:45+00:00",
-  "geprueft": "2026-12-25T09:12:16+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
   "kategorie": "Games",
   "preis": 2667,
   "rabatt": 0.11070356785595203,
@@ -2811,7 +2912,7 @@
    "SANFTE REINGUNG: Während milde Tenside auf pflanzlicher Basis die Haut angenehm säubern, bewahren hautfreundliche…"
   ],
   "gefunden": "2026-12-25T04:58:01+00:00",
-  "geprueft": "2026-12-25T04:58:01+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
   "kategorie": "Kosmetik",
   "preis": 1044,
   "rabatt": 0.5121495327102803,
@@ -3181,6 +3282,21 @@
   "referenz": 2196,
   "titel": "Puma Unisex Club II Indoor SD Sneaker, Black Gold-Gum, 38 EU"
  },
+ "B0FC719YBZ": {
+  "asin": "B0FC719YBZ",
+  "bild_url": "https://m.media-amazon.com/images/I/810hXVyZZUL.jpg",
+  "bullets": [
+   "Machine Wash"
+  ],
+  "gefunden": "2026-12-25T12:00:34+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
+  "kategorie": "Fashion",
+  "preis": 2093,
+  "rabatt": 0.2230883444691908,
+  "rang": 1728,
+  "referenz": 2694,
+  "titel": "Levis Hm Polo Wood Tipping Stripe Mulled"
+ },
  "B0FCG1FDJ9": {
   "asin": "B0FCG1FDJ9",
   "bild_url": "https://m.media-amazon.com/images/I/71B-wUAhCsL.jpg",
@@ -3282,23 +3398,6 @@
   "rang": 10835,
   "referenz": 2454,
   "titel": "Belts"
- },
- "B0FDL4L3VD": {
-  "asin": "B0FDL4L3VD",
-  "bild_url": "https://m.media-amazon.com/images/I/71KXIOXn4sL.jpg",
-  "bullets": [
-   "IKONISCH & ZEITLOS: Die original Tommy Hilfiger Denim-Hose ist in lässigem Design gehalten. Der Klassiker im…",
-   "OPTIMALE PASSFORM: Die Tapered Fit Denim Hose mit schmal geschnittenem Bein formt eine schöne Silhouette und sitzt…",
-   "PERFEKTER ALLROUNDER: Die minimalistische Jeanshose zeichnet sich durch den besonders hohen Tragekomfort aus und ist…"
-  ],
-  "gefunden": "2026-12-24T11:16:37+00:00",
-  "geprueft": "2026-12-24T11:16:37+00:00",
-  "kategorie": "Fashion",
-  "preis": 2060,
-  "rabatt": 0.1649777057154439,
-  "rang": 19964,
-  "referenz": 2467,
-  "titel": "Tommy Hilfiger Herren Jeans Hose Harlem Tapered Leg, Blau (BAZ Indigo), 34W/36L"
  },
  "B0FDL82YPF": {
   "asin": "B0FDL82YPF",
@@ -3450,6 +3549,23 @@
   "rang": 2321,
   "referenz": 4800,
   "titel": "Philips Sonicare For Kids, elektrische Schallzahnbürste mit App"
+ },
+ "B0FT2WZMFL": {
+  "asin": "B0FT2WZMFL",
+  "bild_url": "https://m.media-amazon.com/images/I/61CsyK9jLhL.jpg",
+  "bullets": [
+   "Reguläre Passform",
+   "Schnürverschluss",
+   "Obermaterial aus Synthetik und Leder"
+  ],
+  "gefunden": "2026-12-25T12:00:34+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
+  "kategorie": "Fashion",
+  "preis": 3600,
+  "rabatt": 0.4,
+  "rang": 13617,
+  "referenz": 6000,
+  "titel": "adidas Damen Vl Court Base Shoes, Grey One/Pearl Met./Light Brown, 43 1/3 EU"
  },
  "B0FT32MGDB": {
   "asin": "B0FT32MGDB",
@@ -3747,21 +3863,6 @@
   "rang": 18095,
   "referenz": 3723,
   "titel": "BOSS Trunk 5P Essential 10267407 01"
- },
- "B0FY6G8FWR": {
-  "asin": "B0FY6G8FWR",
-  "bild_url": "https://m.media-amazon.com/images/I/712X5toZ6TL.jpg",
-  "bullets": [
-   "95 Prozent Cotton 5 Prozent Elastane"
-  ],
-  "gefunden": "2026-12-24T11:16:37+00:00",
-  "geprueft": "2026-12-25T04:58:01+00:00",
-  "kategorie": "Fashion",
-  "preis": 3594,
-  "rabatt": 0.33444444444444443,
-  "rang": 2942,
-  "referenz": 5400,
-  "titel": "BOSS Passenger 10256683 01"
  },
  "B0FY6KC9RR": {
   "asin": "B0FY6KC9RR",
@@ -4107,11 +4208,11 @@
    "Dies ist ein original Tommy Hilfiger Produkt"
   ],
   "gefunden": "2026-12-24T20:46:01+00:00",
-  "geprueft": "2026-12-24T20:46:01+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
   "kategorie": "Fashion",
   "preis": 3890,
   "rabatt": 0.18992086630570593,
-  "rang": 13024,
+  "rang": 9276,
   "referenz": 4802,
   "titel": "Tommy Hilfiger Herren The Canyon X M Knit Runner FM0FM06067 Low Top, RWB, Größe 40"
  },
@@ -4284,23 +4385,6 @@
   "referenz": 999,
   "titel": "Kosmos Flip 7 Voll Fies Kartenspiel mit noch mehr Risiko"
  },
- "B0H2SD33YY": {
-  "asin": "B0H2SD33YY",
-  "bild_url": "https://m.media-amazon.com/images/I/81bQgroBl-L.jpg",
-  "bullets": [
-   "0.05 mm hautnah & komfortabel: Braun Series 9 Sport Premium-Elektrorasierer für eine präzise und sanfte Rasur, jeden Tag",
-   "Präzision selbst in schwierigen Bereichen: Die synchronisierte 4+1 Präzisions-Technologie kommt mit einem 40°…",
-   "Optimierte Effizienz, jeden Tag: Die SensoAdapt-Technologie analysiert deine Bartdichte mit 160x/Sek zur Anpassung der…"
-  ],
-  "gefunden": "2026-12-24T11:16:37+00:00",
-  "geprueft": "2026-12-25T04:58:01+00:00",
-  "kategorie": "Drogerie & Körperpflege",
-  "preis": 18400,
-  "rabatt": 0.23330138755781493,
-  "rang": 6807,
-  "referenz": 23999,
-  "titel": "Braun Rasierer Herren Elektrisch Series 9 Sport, 9110si, Schwarz"
- },
  "B0H9SR5JZ9": {
   "asin": "B0H9SR5JZ9",
   "bild_url": "https://m.media-amazon.com/images/I/61dH27YsRCL.jpg",
@@ -4310,7 +4394,7 @@
    "SCHNELL TROCKNEND & GUT ÜBERSTREICHBAR – Bereits nach ca. 15 Minuten oberflächlich angetrocknet. Ideal für zügiges…"
   ],
   "gefunden": "2026-12-25T09:12:16+00:00",
-  "geprueft": "2026-12-25T09:12:16+00:00",
+  "geprueft": "2026-12-25T12:00:34+00:00",
   "kategorie": "Baumarkt",
   "preis": 749,
   "rabatt": 0.13510392609699773,
