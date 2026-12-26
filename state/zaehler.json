@@ -1,5 +1,5 @@
 {
- "cursor": 1201,
+ "cursor": 1836,
  "datum": "2026-12-26",
  "knapp": {
   "B000JCF77K": {
@@ -23,12 +23,12 @@
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
   "B005T3TAA4": {
-   "geprueft": "2026-12-26T06:59:22+00:00",
-   "grund": "Senkung schon 329 h alt",
+   "geprueft": "2026-12-26T15:37:12+00:00",
+   "grund": "Senkung schon 337 h alt",
    "kategorie": "Auto & Motorrad",
    "preis": 794,
    "rabatt": 0.6912908242612752,
-   "rang": 11138,
+   "rang": 8766,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
@@ -73,22 +73,22 @@
    "titel": "Himalaya Skin Wellness Kurkuma Tabletten x 60 (30-Tage-Vorrat)"
   },
   "B0BWDY98BF": {
-   "geprueft": "2026-12-26T06:05:30+00:00",
-   "grund": "Senkung schon 259 h alt",
+   "geprueft": "2026-12-26T15:37:12+00:00",
+   "grund": "Senkung schon 269 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 1912,
    "rabatt": 0.5096178507309567,
-   "rang": 2764,
+   "rang": 2039,
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
   "B0CVZBR892": {
-   "geprueft": "2026-12-26T06:59:22+00:00",
-   "grund": "Senkung schon 207 h alt",
+   "geprueft": "2026-12-26T15:37:12+00:00",
+   "grund": "Senkung schon 216 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 799,
    "rabatt": 0.5297233666862861,
-   "rang": 17278,
+   "rang": 20427,
    "referenz": 1699,
    "titel": "OKLAHOMA JOHN - Der Sherriff von Rio Rojo"
   },
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 12552,
- "tokens": 13982
+ "produkte": 13300,
+ "tokens": 14739
 }
