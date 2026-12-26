@@ -1,10 +1,10 @@
 {
- "cursor": 647,
+ "cursor": 1121,
  "datum": "2026-12-26",
  "knapp": {
   "B000JCF77K": {
-   "geprueft": "2026-12-26T04:17:04+00:00",
-   "grund": "Senkung schon 254 h alt",
+   "geprueft": "2026-12-26T10:38:27+00:00",
+   "grund": "Senkung schon 260 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 1099,
    "rabatt": 0.46908212560386475,
@@ -43,8 +43,8 @@
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
   "B0791WFFNP": {
-   "geprueft": "2026-12-26T04:17:04+00:00",
-   "grund": "Senkung schon 348 h alt",
+   "geprueft": "2026-12-26T10:38:27+00:00",
+   "grund": "Senkung schon 354 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 1242,
    "rabatt": 0.5858619539846616,
@@ -63,8 +63,8 @@
    "titel": "Canal Toys - Style 4 Ever - DIY Lavalampe zum Selbermachen"
   },
   "B08VD5X3BB": {
-   "geprueft": "2026-12-26T04:17:04+00:00",
-   "grund": "Senkung schon 176 h alt",
+   "geprueft": "2026-12-26T10:38:27+00:00",
+   "grund": "Senkung schon 182 h alt",
    "kategorie": "Drogerie & Körperpflege",
    "preis": 527,
    "rabatt": 0.45726055612770344,
@@ -143,8 +143,8 @@
    "titel": "ARA Damen Boot Cambridge Cognac-2 37 EU"
   },
   "B0HFXB142J": {
-   "geprueft": "2026-12-26T04:17:04+00:00",
-   "grund": "Senkung schon 232 h alt",
+   "geprueft": "2026-12-26T10:38:27+00:00",
+   "grund": "Senkung schon 238 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 2250,
    "rabatt": 0.48956442831215974,
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 6932,
- "tokens": 8042
+ "produkte": 7530,
+ "tokens": 8800
 }
