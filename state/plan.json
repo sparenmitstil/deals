@@ -1,9 +1,33 @@
 {
  "datum": "2026-12-26",
- "deals": {},
+ "deals": {
+  "B077NHDXW5": {
+   "asin": "B077NHDXW5",
+   "bild_url": "https://m.media-amazon.com/images/I/61qMTUpYYgL.jpg",
+   "bullets": [
+    "Bequeme Lee-Jeans, Am Oberschenkel eng geschnitten und sich nach unten hin zu einer schmalen Fußweite verjüngend…",
+    "Modern geschnittene Jeans für den Alltag: Hergestellt aus langlebiger Baumwolle, Kalt maschinenwaschbar, Vor dem…",
+    "Lässige Jeans mit normal geschnittener Taille und einzigartigen Eigenschaften: 5 Hosentaschen, Reißverschluss…"
+   ],
+   "gefunden": "2026-12-26T06:05:30+00:00",
+   "geprueft": "2026-12-26T07:56:33+00:00",
+   "kategorie": "Fashion",
+   "preis": 2852,
+   "preis_eingeplant": 2852,
+   "push": true,
+   "rabatt": 0.682934963868816,
+   "rang": 7138,
+   "referenz": 8995,
+   "slot": "2026-12-26T09:00:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Lee%20Herren-Jeans%20Luke%2C%20Slim%20Fit%2C%20Tapered%20Leg%2C%20gerade%20%E2%88%9268%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*Lee Herren-Jeans Luke, Slim Fit, Tapered Leg*\n📦 Fashion\n\nVorher: ~89,95 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *28,52 €* (−68 %)\n\n• Bequeme Lee-Jeans, Am Oberschenkel eng geschnitten und sich nach unten hin zu einer schmalen Fußweite verjüngend…\n• Modern geschnittene Jeans für den Alltag: Hergestellt aus langlebiger Baumwolle, Kalt maschinenwaschbar, Vor dem…\n• Lässige Jeans mit normal geschnittener Taille und einzigartigen Eigenschaften: 5 Hosentaschen, Reißverschluss…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B077NHDXW5?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B077NHDXW5\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 26.12.2026, 08:56 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "Lee Herren-Jeans Luke, Slim Fit, Tapered Leg"
+  }
+ },
  "slots": [
   {
-   "asin": null,
+   "asin": "B077NHDXW5",
    "zeit": "2026-12-26T09:00:00+00:00"
   },
   {

@@ -1,5 +1,5 @@
 {
- "cursor": 2181,
+ "cursor": 837,
  "datum": "2026-12-26",
  "knapp": {
   "B000JCF77K": {
@@ -31,16 +31,6 @@
    "rang": 11138,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
-  },
-  "B00C7QOPZG": {
-   "geprueft": "2026-12-26T05:10:28+00:00",
-   "grund": "Senkung schon 277 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 545,
-   "rabatt": 0.45281124497991965,
-   "rang": 6101,
-   "referenz": 996,
-   "titel": "Rapid Tackerklammern Typ 13, 10mm Klammern"
   },
   "B00ID4CWZ6": {
    "geprueft": "2026-12-26T06:05:30+00:00",
@@ -132,6 +122,16 @@
    "referenz": 3799,
    "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
   },
+  "B0GGTKLL4Y": {
+   "geprueft": "2026-12-26T07:56:33+00:00",
+   "grund": "Senkung schon 271 h alt",
+   "kategorie": "Fashion",
+   "preis": 2750,
+   "rabatt": 0.5416666666666667,
+   "rang": 12901,
+   "referenz": 6000,
+   "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
+  },
   "B0GNSNXQMK": {
    "geprueft": "2026-12-26T06:59:22+00:00",
    "grund": "Senkung schon 229 h alt",
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 3795,
- "tokens": 4415
+ "produkte": 4780,
+ "tokens": 5558
 }
