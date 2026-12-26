@@ -1,5 +1,5 @@
 {
- "cursor": 620,
+ "cursor": 1415,
  "datum": "2026-12-26",
  "knapp": {
   "B000JCF77K": {
@@ -42,15 +42,15 @@
    "referenz": 996,
    "titel": "Rapid Tackerklammern Typ 13, 10mm Klammern"
   },
-  "B07886R8ZT": {
-   "geprueft": "2026-12-26T05:10:28+00:00",
-   "grund": "Senkung schon 205 h alt",
-   "kategorie": "Fashion",
-   "preis": 7000,
-   "rabatt": 0.3897122929380994,
-   "rang": 13635,
-   "referenz": 11470,
-   "titel": "New Balance 754 Niedrige Schnürstiefeletten"
+  "B00ID4CWZ6": {
+   "geprueft": "2026-12-26T06:05:30+00:00",
+   "grund": "Senkung schon 288 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3999,
+   "rabatt": 0.5000625078134766,
+   "rang": 7987,
+   "referenz": 7999,
+   "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
   "B0791WFFNP": {
    "geprueft": "2026-12-26T04:17:04+00:00",
@@ -82,6 +82,16 @@
    "referenz": 3990,
    "titel": "Flipper Silikonhülle für Flipper Zero, Schutz und Transport"
   },
+  "B0BWDY98BF": {
+   "geprueft": "2026-12-26T06:05:30+00:00",
+   "grund": "Senkung schon 259 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1912,
+   "rabatt": 0.5096178507309567,
+   "rang": 2764,
+   "referenz": 3899,
+   "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
+  },
   "B0C597Z78Z": {
    "geprueft": "2026-12-26T05:10:28+00:00",
    "grund": "Senkung schon 244 h alt",
@@ -102,16 +112,6 @@
    "referenz": 7343,
    "titel": "Graco SnackEase™ Hochstuhl, kompakt zusammenklappbar, Up & Away"
   },
-  "B0D33VP3LS": {
-   "geprueft": "2026-12-26T05:10:28+00:00",
-   "grund": "Senkung schon 199 h alt",
-   "kategorie": "Baby",
-   "preis": 950,
-   "rabatt": 0.4117647058823529,
-   "rang": 2549,
-   "referenz": 1615,
-   "titel": "Splash About Happy Nappy Schwimmwindel, Playful Otters, 2-3 jahre"
-  },
   "B0DD7QL449": {
    "geprueft": "2026-12-26T04:17:04+00:00",
    "grund": "Senkung schon 225 h alt",
@@ -122,16 +122,6 @@
    "referenz": 2399,
    "titel": "Fischer & Honsel Tischleuchte Rimini"
   },
-  "B0FGPDXKP6": {
-   "geprueft": "2026-12-26T04:17:04+00:00",
-   "grund": "Senkung schon 173 h alt",
-   "kategorie": "Elektronik & Foto",
-   "preis": 6999,
-   "rabatt": 0.44146516638735933,
-   "rang": 17275,
-   "referenz": 12531,
-   "titel": "JVC Nearphones HA-NP1T-GN im Earcuff-Design"
-  },
   "B0FHJ8363M": {
    "geprueft": "2026-12-26T04:17:04+00:00",
    "grund": "Senkung schon 275 h alt",
@@ -141,6 +131,16 @@
    "rang": 433,
    "referenz": 4199,
    "titel": "Zertifiziert und generalüberholt Ring Innenkamera Plus (Indoor…"
+  },
+  "B0FNN8YMC6": {
+   "geprueft": "2026-12-26T06:05:30+00:00",
+   "grund": "Senkung schon 293 h alt",
+   "kategorie": "Games",
+   "preis": 1999,
+   "rabatt": 0.4738088970781784,
+   "rang": 1792,
+   "referenz": 3799,
+   "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
   },
   "B0HFXB142J": {
    "geprueft": "2026-12-26T04:17:04+00:00",
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 1945,
- "tokens": 2255
+ "produkte": 2890,
+ "tokens": 3355
 }
