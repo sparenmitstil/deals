@@ -1,5 +1,5 @@
 {
- "cursor": 1274,
+ "cursor": 2048,
  "datum": "2026-12-26",
  "knapp": {
   "B000JCF77K": {
@@ -13,12 +13,12 @@
    "titel": "Ohnsorg - Theater: Willems Vermächtnis"
   },
   "B002UZS0NW": {
-   "geprueft": "2026-12-26T11:14:19+00:00",
-   "grund": "Senkung schon 336 h alt",
+   "geprueft": "2026-12-26T19:56:50+00:00",
+   "grund": "Senkung schon 345 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 999,
    "rabatt": 0.5238322211630124,
-   "rang": 3853,
+   "rang": 3857,
    "referenz": 2098,
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
@@ -103,22 +103,22 @@
    "titel": "OKLAHOMA JOHN - Der Sherriff von Rio Rojo"
   },
   "B0CXJB3JGX": {
-   "geprueft": "2026-12-26T11:14:19+00:00",
-   "grund": "Senkung schon 329 h alt",
+   "geprueft": "2026-12-26T19:56:50+00:00",
+   "grund": "Senkung schon 337 h alt",
    "kategorie": "Kosmetik",
    "preis": 699,
    "rabatt": 0.4623076923076923,
-   "rang": 18750,
+   "rang": 18741,
    "referenz": 1300,
    "titel": "Collistar Professioneller Augenstift"
   },
   "B0DD7QL449": {
-   "geprueft": "2026-12-26T11:14:19+00:00",
-   "grund": "Senkung schon 232 h alt",
+   "geprueft": "2026-12-26T19:56:50+00:00",
+   "grund": "Senkung schon 241 h alt",
    "kategorie": "Beleuchtung",
    "preis": 1200,
    "rabatt": 0.49979157982492706,
-   "rang": 16488,
+   "rang": 9115,
    "referenz": 2399,
    "titel": "Fischer & Honsel Tischleuchte Rimini"
   },
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 17530,
- "tokens": 19022
+ "produkte": 18418,
+ "tokens": 19917
 }
