@@ -1,7 +1,158 @@
 {
- "cursor": 1266,
+ "cursor": 2136,
  "datum": "2026-12-26",
- "knapp": {},
- "produkte": 0,
- "tokens": 0
+ "knapp": {
+  "B000JCF77K": {
+   "geprueft": "2026-12-26T04:17:04+00:00",
+   "grund": "Senkung schon 254 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1099,
+   "rabatt": 0.46908212560386475,
+   "rang": 14891,
+   "referenz": 2070,
+   "titel": "Ohnsorg - Theater: Willems Vermächtnis"
+  },
+  "B00HN86G46": {
+   "geprueft": "2026-12-26T04:17:04+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 169,
+   "rabatt": 0.321285140562249,
+   "rang": 63,
+   "referenz": 249,
+   "titel": "ültje Erdnüsse, geröstet, ohne Salz, Dose, 180g"
+  },
+  "B01LXJENOY": {
+   "geprueft": "2026-12-26T04:17:04+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 169,
+   "rabatt": 0.1507537688442211,
+   "rang": 93,
+   "referenz": 199,
+   "titel": "Zentis Marzipan-Brote 4x25 g, knackige dunkle Schokolade"
+  },
+  "B0791WFFNP": {
+   "geprueft": "2026-12-26T04:17:04+00:00",
+   "grund": "Senkung schon 348 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1242,
+   "rabatt": 0.5858619539846616,
+   "rang": 16246,
+   "referenz": 2999,
+   "titel": "Mozart: Cosi Fan Tutte (Royal Opera House, 2016) DVD:"
+  },
+  "B0887T8HRY": {
+   "geprueft": "2026-12-26T04:17:04+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 2872,
+   "rabatt": 0.09996866186148545,
+   "rang": 8737,
+   "referenz": 3191,
+   "titel": "Wrangler Authentics Herren Stretch-Cargo Lässige Hose"
+  },
+  "B08T7T326C": {
+   "geprueft": "2026-12-26T04:17:04+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 1017,
+   "rabatt": 0.09999999999999998,
+   "rang": 7510,
+   "referenz": 1130,
+   "titel": "Amazon Essentials Damen Leichte Rundhalsstrickjacke, Rosa, M"
+  },
+  "B08VD5X3BB": {
+   "geprueft": "2026-12-26T04:17:04+00:00",
+   "grund": "Senkung schon 176 h alt",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 527,
+   "rabatt": 0.45726055612770344,
+   "rang": 13438,
+   "referenz": 971,
+   "titel": "Himalaya Skin Wellness Kurkuma Tabletten x 60 (30-Tage-Vorrat)"
+  },
+  "B0DD7QL449": {
+   "geprueft": "2026-12-26T04:17:04+00:00",
+   "grund": "Senkung schon 225 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 1200,
+   "rabatt": 0.49979157982492706,
+   "rang": 16488,
+   "referenz": 2399,
+   "titel": "Fischer & Honsel Tischleuchte Rimini"
+  },
+  "B0DK5SQ87G": {
+   "geprueft": "2026-12-26T04:17:04+00:00",
+   "grund": "Senkung schon 171 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 990,
+   "rabatt": 0.34996717005909395,
+   "rang": 597,
+   "referenz": 1523,
+   "titel": "Tapo RVA301 Waschbares Wischmopptuch für Saugroboter (5 Stück)"
+  },
+  "B0F4KL77SD": {
+   "geprueft": "2026-12-26T04:17:04+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 2251,
+   "rabatt": 0.0999600159936026,
+   "rang": 2572,
+   "referenz": 2501,
+   "titel": "Tommy Hilfiger Men Pants Denton Essential TWILLMW0MW40262 Blue…"
+  },
+  "B0F6VXR93T": {
+   "geprueft": "2026-12-26T04:17:04+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 3852,
+   "rabatt": 0.09999999999999998,
+   "rang": 2059,
+   "referenz": 4280,
+   "titel": "BOSS Tempesto 10262290 01"
+  },
+  "B0FGPDXKP6": {
+   "geprueft": "2026-12-26T04:17:04+00:00",
+   "grund": "Senkung schon 173 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 6999,
+   "rabatt": 0.44146516638735933,
+   "rang": 17275,
+   "referenz": 12531,
+   "titel": "JVC Nearphones HA-NP1T-GN im Earcuff-Design"
+  },
+  "B0FHJ8363M": {
+   "geprueft": "2026-12-26T04:17:04+00:00",
+   "grund": "Senkung schon 275 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 2299,
+   "rabatt": 0.4524886877828054,
+   "rang": 433,
+   "referenz": 4199,
+   "titel": "Zertifiziert und generalüberholt Ring Innenkamera Plus (Indoor…"
+  },
+  "B0GF4CPR7D": {
+   "geprueft": "2026-12-26T04:17:04+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 20 %)",
+   "kategorie": "Fashion",
+   "preis": 12200,
+   "rabatt": 0.10002950722927118,
+   "rang": 15780,
+   "referenz": 13556,
+   "titel": "Calvin Klein Herren Ls Long Length Hooded Nylon Puff Lv04rh501g…"
+  },
+  "B0HFXB142J": {
+   "geprueft": "2026-12-26T04:17:04+00:00",
+   "grund": "Senkung schon 232 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 2250,
+   "rabatt": 0.48956442831215974,
+   "rang": 261,
+   "referenz": 4408,
+   "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
+  }
+ },
+ "produkte": 1020,
+ "tokens": 1175
 }
