@@ -1,5 +1,5 @@
 {
- "cursor": 2136,
+ "cursor": 620,
  "datum": "2026-12-26",
  "knapp": {
   "B000JCF77K": {
@@ -12,25 +12,45 @@
    "referenz": 2070,
    "titel": "Ohnsorg - Theater: Willems Vermächtnis"
   },
-  "B00HN86G46": {
-   "geprueft": "2026-12-26T04:17:04+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 169,
-   "rabatt": 0.321285140562249,
-   "rang": 63,
-   "referenz": 249,
-   "titel": "ültje Erdnüsse, geröstet, ohne Salz, Dose, 180g"
+  "B002OLYPAO": {
+   "geprueft": "2026-12-26T05:10:28+00:00",
+   "grund": "Senkung schon 179 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 8380,
+   "rabatt": 0.4486842105263158,
+   "rang": 19450,
+   "referenz": 15200,
+   "titel": "Samson Recording-Bundle SAC01850"
   },
-  "B01LXJENOY": {
-   "geprueft": "2026-12-26T04:17:04+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 169,
-   "rabatt": 0.1507537688442211,
-   "rang": 93,
-   "referenz": 199,
-   "titel": "Zentis Marzipan-Brote 4x25 g, knackige dunkle Schokolade"
+  "B002UZS0NW": {
+   "geprueft": "2026-12-26T05:10:28+00:00",
+   "grund": "Senkung schon 330 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 999,
+   "rabatt": 0.5238322211630124,
+   "rang": 3016,
+   "referenz": 2098,
+   "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
+  },
+  "B00C7QOPZG": {
+   "geprueft": "2026-12-26T05:10:28+00:00",
+   "grund": "Senkung schon 277 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 545,
+   "rabatt": 0.45281124497991965,
+   "rang": 6101,
+   "referenz": 996,
+   "titel": "Rapid Tackerklammern Typ 13, 10mm Klammern"
+  },
+  "B07886R8ZT": {
+   "geprueft": "2026-12-26T05:10:28+00:00",
+   "grund": "Senkung schon 205 h alt",
+   "kategorie": "Fashion",
+   "preis": 7000,
+   "rabatt": 0.3897122929380994,
+   "rang": 13635,
+   "referenz": 11470,
+   "titel": "New Balance 754 Niedrige Schnürstiefeletten"
   },
   "B0791WFFNP": {
    "geprueft": "2026-12-26T04:17:04+00:00",
@@ -42,26 +62,6 @@
    "referenz": 2999,
    "titel": "Mozart: Cosi Fan Tutte (Royal Opera House, 2016) DVD:"
   },
-  "B0887T8HRY": {
-   "geprueft": "2026-12-26T04:17:04+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 2872,
-   "rabatt": 0.09996866186148545,
-   "rang": 8737,
-   "referenz": 3191,
-   "titel": "Wrangler Authentics Herren Stretch-Cargo Lässige Hose"
-  },
-  "B08T7T326C": {
-   "geprueft": "2026-12-26T04:17:04+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 1017,
-   "rabatt": 0.09999999999999998,
-   "rang": 7510,
-   "referenz": 1130,
-   "titel": "Amazon Essentials Damen Leichte Rundhalsstrickjacke, Rosa, M"
-  },
   "B08VD5X3BB": {
    "geprueft": "2026-12-26T04:17:04+00:00",
    "grund": "Senkung schon 176 h alt",
@@ -72,6 +72,46 @@
    "referenz": 971,
    "titel": "Himalaya Skin Wellness Kurkuma Tabletten x 60 (30-Tage-Vorrat)"
   },
+  "B0BBWGGH24": {
+   "geprueft": "2026-12-26T05:10:28+00:00",
+   "grund": "Senkung schon 195 h alt",
+   "kategorie": "Computer & Zubehör",
+   "preis": 2227,
+   "rabatt": 0.4418546365914787,
+   "rang": 181,
+   "referenz": 3990,
+   "titel": "Flipper Silikonhülle für Flipper Zero, Schutz und Transport"
+  },
+  "B0C597Z78Z": {
+   "geprueft": "2026-12-26T05:10:28+00:00",
+   "grund": "Senkung schon 244 h alt",
+   "kategorie": "Fashion",
+   "preis": 998,
+   "rabatt": 0.4464780920687743,
+   "rang": 1991,
+   "referenz": 1803,
+   "titel": "hummel Herren hmlAuthentic Shorts, Gelb, XL"
+  },
+  "B0D183T5W2": {
+   "geprueft": "2026-12-26T05:10:28+00:00",
+   "grund": "Senkung schon 176 h alt",
+   "kategorie": "Baby",
+   "preis": 3995,
+   "rabatt": 0.45594443687865993,
+   "rang": 8714,
+   "referenz": 7343,
+   "titel": "Graco SnackEase™ Hochstuhl, kompakt zusammenklappbar, Up & Away"
+  },
+  "B0D33VP3LS": {
+   "geprueft": "2026-12-26T05:10:28+00:00",
+   "grund": "Senkung schon 199 h alt",
+   "kategorie": "Baby",
+   "preis": 950,
+   "rabatt": 0.4117647058823529,
+   "rang": 2549,
+   "referenz": 1615,
+   "titel": "Splash About Happy Nappy Schwimmwindel, Playful Otters, 2-3 jahre"
+  },
   "B0DD7QL449": {
    "geprueft": "2026-12-26T04:17:04+00:00",
    "grund": "Senkung schon 225 h alt",
@@ -81,36 +121,6 @@
    "rang": 16488,
    "referenz": 2399,
    "titel": "Fischer & Honsel Tischleuchte Rimini"
-  },
-  "B0DK5SQ87G": {
-   "geprueft": "2026-12-26T04:17:04+00:00",
-   "grund": "Senkung schon 171 h alt",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 990,
-   "rabatt": 0.34996717005909395,
-   "rang": 597,
-   "referenz": 1523,
-   "titel": "Tapo RVA301 Waschbares Wischmopptuch für Saugroboter (5 Stück)"
-  },
-  "B0F4KL77SD": {
-   "geprueft": "2026-12-26T04:17:04+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 2251,
-   "rabatt": 0.0999600159936026,
-   "rang": 2572,
-   "referenz": 2501,
-   "titel": "Tommy Hilfiger Men Pants Denton Essential TWILLMW0MW40262 Blue…"
-  },
-  "B0F6VXR93T": {
-   "geprueft": "2026-12-26T04:17:04+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 3852,
-   "rabatt": 0.09999999999999998,
-   "rang": 2059,
-   "referenz": 4280,
-   "titel": "BOSS Tempesto 10262290 01"
   },
   "B0FGPDXKP6": {
    "geprueft": "2026-12-26T04:17:04+00:00",
@@ -132,16 +142,6 @@
    "referenz": 4199,
    "titel": "Zertifiziert und generalüberholt Ring Innenkamera Plus (Indoor…"
   },
-  "B0GF4CPR7D": {
-   "geprueft": "2026-12-26T04:17:04+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 20 %)",
-   "kategorie": "Fashion",
-   "preis": 12200,
-   "rabatt": 0.10002950722927118,
-   "rang": 15780,
-   "referenz": 13556,
-   "titel": "Calvin Klein Herren Ls Long Length Hooded Nylon Puff Lv04rh501g…"
-  },
   "B0HFXB142J": {
    "geprueft": "2026-12-26T04:17:04+00:00",
    "grund": "Senkung schon 232 h alt",
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 1945,
+ "tokens": 2255
 }
