@@ -50,6 +50,21 @@
   "referenz": 2040,
   "titel": "Planet Waves PW-P047T Coupler Adapter Doppelklinkenkupplung 6,3mm Schwarz"
  },
+ "B0007CR7C0": {
+  "asin": "B0007CR7C0",
+  "bild_url": "https://m.media-amazon.com/images/I/91mctjhKzsL.jpg",
+  "bullets": [
+   "FSK 0"
+  ],
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 799,
+  "rabatt": 0.2859696157283289,
+  "rang": 5497,
+  "referenz": 1119,
+  "titel": "Barbie - Fairytopia"
+ },
  "B000NDCUXO": {
   "asin": "B000NDCUXO",
   "bild_url": "https://m.media-amazon.com/images/I/41HzKQiQ2QL.jpg",
@@ -66,21 +81,6 @@
   "rang": 7575,
   "referenz": 898,
   "titel": "Bosch Accessories Professional Schalungs- und Installationsbohrer (Ø 10 mm)"
- },
- "B000O77RPK": {
-  "asin": "B000O77RPK",
-  "bild_url": "https://m.media-amazon.com/images/I/613LnAq7tEL.jpg",
-  "bullets": [
-   "FSK 12"
-  ],
-  "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-26T10:38:27+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 799,
-  "rabatt": 0.14909478168264112,
-  "rang": 642,
-  "referenz": 939,
-  "titel": "Prestige - Die Meister der Magie"
  },
  "B000OF5TSY": {
   "asin": "B000OF5TSY",
@@ -133,6 +133,23 @@
   "referenz": 4492,
   "titel": "walther design Bilderrahmen stahl 70 x 100 cm New Lifestyle Kunststoffrahmen KV100D"
  },
+ "B002SYZEXY": {
+  "asin": "B002SYZEXY",
+  "bild_url": "https://m.media-amazon.com/images/I/61YNBC5IlfL.jpg",
+  "bullets": [
+   "GEPOLSTERTER TRAGEKOMFORT: Weiche Fleece-Polsterung an Brust, Hals und Schultern sorgt für ein angenehmes Tragegefühl…",
+   "FLEXIBEL EINSTELLBAR: Der verstellbare Bauchriemen garantiert einen sicheren, individuell anpassbaren Sitz.",
+   "IDEAL FÜR SPORTLICHE AKTIVITÄTEN: Perfekt geeignet für Jogging- oder Fahrradtouren mit dem Hund."
+  ],
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
+  "kategorie": "Haustier",
+  "preis": 1950,
+  "rabatt": 0.399075500770416,
+  "rang": 3740,
+  "referenz": 3245,
+  "titel": "HUNTER Racing Hundegeschirr/Norwegergeschirr"
+ },
  "B003IAYWRG": {
   "asin": "B003IAYWRG",
   "bild_url": "https://m.media-amazon.com/images/I/81WQgNs7CJL.jpg",
@@ -171,7 +188,7 @@
    "PHYSISCHE FOLIE"
   ],
   "gefunden": "2026-12-25T12:00:34+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 1036,
   "rabatt": 0.3516896120150188,
@@ -339,11 +356,11 @@
    "Aufregend bittersüß-herb und gleichzeitig frisch"
   ],
   "gefunden": "2026-12-26T04:17:04+00:00",
-  "geprueft": "2026-12-26T04:17:04+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Lebensmittel & Getränke",
   "preis": 1996,
   "rabatt": 0.33994708994709,
-  "rang": 4622,
+  "rang": 4352,
   "referenz": 3024,
   "titel": "San Pellegrino Sanbittèr Alkoholfreier Aperitif, Glasflasche, 24er Pack (24 x 98ml)"
  },
@@ -398,23 +415,6 @@
   "referenz": 3150,
   "titel": "Clinique Beyond Perfecting™ Foundation + Concealer"
  },
- "B00TKMOQNQ": {
-  "asin": "B00TKMOQNQ",
-  "bild_url": "https://m.media-amazon.com/images/I/51Y96RQRIKL.jpg",
-  "bullets": [
-   "ROBUST UND WIDERSTANDSFÄHIG: Gefertigt aus hochwertigem Material für Langlebigkeit und Zuverlässigkeit im Alltag.",
-   "MAXIMALER TRAGEKOMFORT: Ergonomisches Design und weiche Polsterung garantieren Komfort für Ihren Hund – perfekt für…",
-   "STYLISH UND MODERN: Attraktives Design mit ansprechenden Farbkombinationen, die Funktionalität und Stil verbinden."
-  ],
-  "gefunden": "2026-12-26T09:22:11+00:00",
-  "geprueft": "2026-12-26T10:38:27+00:00",
-  "kategorie": "Haustier",
-  "preis": 1750,
-  "rabatt": 0.5038276155372838,
-  "rang": 1162,
-  "referenz": 3527,
-  "titel": "HUNTER Verstellbare Führleine NEOPREN"
- },
  "B00TTW46MI": {
   "asin": "B00TTW46MI",
   "bild_url": "https://m.media-amazon.com/images/I/51U0y7k8shL.jpg",
@@ -465,19 +465,6 @@
   "rang": 332,
   "referenz": 2167,
   "titel": "Milka Feine Kugeln Alpenmilch, Ideal für die Festtage, 900 g"
- },
- "B01AG9XJXO": {
-  "asin": "B01AG9XJXO",
-  "bild_url": "https://m.media-amazon.com/images/I/71cwbU1UL-L.jpg",
-  "bullets": [],
-  "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-26T07:56:33+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 1799,
-  "rabatt": 0.37251482385769097,
-  "rang": 14914,
-  "referenz": 2867,
-  "titel": "Küstenwache - Staffel 17 7 DVDs:"
  },
  "B01F40KY2Y": {
   "asin": "B01F40KY2Y",
@@ -645,23 +632,6 @@
   "referenz": 1305,
   "titel": "1aTTack.de Netzwerkkabel flach Cat6 15 m Schwarz – LAN Flachkabel RJ45"
  },
- "B079RDW95G": {
-  "asin": "B079RDW95G",
-  "bild_url": "https://m.media-amazon.com/images/I/71r3PZvUXSL.jpg",
-  "bullets": [
-   "NORMALE PASSFORM: Tailliert mit lockerer Brustpartie.",
-   "BAUMWOLLGARN: Gestrickt aus einem 100%igen Baumwollgarn mit weichem Griff und natürlichem Stretch.",
-   "EVERYDAY SWEATER: Dieser Pullover mit Rundhalsausschnitt ist leicht genug, um ihn in Kombination zu tragen, und weich…"
-  ],
-  "gefunden": "2026-12-25T12:00:34+00:00",
-  "geprueft": "2026-12-25T12:00:34+00:00",
-  "kategorie": "Fashion",
-  "preis": 1200,
-  "rabatt": 0.11111111111111116,
-  "rang": 425,
-  "referenz": 1350,
-  "titel": "Amazon Essentials Herren Langarm Pullover mit Rundhalsausschnitt aus 100% Baumwolle…"
- },
  "B07BC2X4ZG": {
   "asin": "B07BC2X4ZG",
   "bild_url": "https://m.media-amazon.com/images/I/81dqo6W-aRL.jpg",
@@ -678,23 +648,6 @@
   "rang": 1928,
   "referenz": 2597,
   "titel": "Haikyu!! - Staffel 2 - Vol.3 - DVD:"
- },
- "B07BC2XJYK": {
-  "asin": "B07BC2XJYK",
-  "bild_url": "https://m.media-amazon.com/images/I/819sMvMVb4L.jpg",
-  "bullets": [
-   "Deutsch, Japanisch",
-   "DVD",
-   "Susumu Mitsunaka"
-  ],
-  "gefunden": "2026-12-26T04:17:04+00:00",
-  "geprueft": "2026-12-26T04:17:04+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 1465,
-  "rabatt": 0.43588756257219874,
-  "rang": 1928,
-  "referenz": 2597,
-  "titel": "Haikyu!! - Staffel 2 - Vol.1 - DVD:"
  },
  "B07CJRP511": {
   "asin": "B07CJRP511",
@@ -722,13 +675,30 @@
    "MAXIMALER VORRAT – MAXIMALER GENUSS: Praktische Großpackung mit 21 x 37 g; Hervorragend für süße Pausen im Büro, für…"
   ],
   "gefunden": "2026-12-25T14:47:59+00:00",
-  "geprueft": "2026-12-26T08:46:03+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Lebensmittel & Getränke",
   "preis": 862,
   "rabatt": 0.24978241949521318,
-  "rang": 59,
+  "rang": 67,
   "referenz": 1149,
   "titel": "Milka Tender Milch, 37 g (21er-Pack)"
+ },
+ "B07GBQ1XQF": {
+  "asin": "B07GBQ1XQF",
+  "bild_url": "https://m.media-amazon.com/images/I/710W9iXmhGL.jpg",
+  "bullets": [
+   "Zähneputzen alleine reicht nicht aus, um Zähne und Zahnfleisch langfristig gesund zu halten; Angesammelte Essenreste…",
+   "Effektive Plaque Entfernung – die Waterpik Mundduschen entfernen klinisch nachgewiesen bis zu 99,9 Prozent des Plaques…",
+   "Effektiver als Zahnseide – diese Munddusche ist 50 Prozent effektiver als herkömmliche Zahnseide und hinterlässt ein…"
+  ],
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
+  "kategorie": "Drogerie & Körperpflege",
+  "preis": 5999,
+  "rabatt": 0.21055402026582448,
+  "rang": 344,
+  "referenz": 7599,
+  "titel": "Waterpik Ultra Pro Munddusche, Mehrfach Testsieger 2026, 10 Druckstufen"
  },
  "B07GZYZ65C": {
   "asin": "B07GZYZ65C",
@@ -746,6 +716,23 @@
   "rang": 14836,
   "referenz": 3607,
   "titel": "Lee, Harren - Jeans, Extreme Motion Straight Taper Jean, Jaxson"
+ },
+ "B07HB1XFQW": {
+  "asin": "B07HB1XFQW",
+  "bild_url": "https://m.media-amazon.com/images/I/61szTnoZobL.jpg",
+  "bullets": [
+   "2.4G wireless Technology",
+   "Built in rechargeable battery",
+   "Highest quality retro Controller available, Designed with attention and care"
+  ],
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
+  "kategorie": "Games",
+  "preis": 2499,
+  "rabatt": 0.16672224074691566,
+  "rang": 798,
+  "referenz": 2999,
+  "titel": "8Bitdo M30 2.4G Wireless Gamepad for the Original for Sega Mega Drive/Genesis"
  },
  "B07JHGF8Q6": {
   "asin": "B07JHGF8Q6",
@@ -781,6 +768,23 @@
   "referenz": 909,
   "titel": "Amazon Essentials Damen Slim Fit T-Shirt aus Baumwoll-Modal-Mischung mit 3/4-Ärmeln und…"
  },
+ "B07JW44MJG": {
+  "asin": "B07JW44MJG",
+  "bild_url": "https://m.media-amazon.com/images/I/51Y0trYnD1L.jpg",
+  "bullets": [
+   "Bequeme Lee-Jeans, Am Oberschenkel normal geschnitten mit geradem Beinverlauf, Coole und zeitgemäße Jeans für jede…",
+   "Modern geschnittene Jeans für den Alltag: Hergestellt aus langlebiger Baumwolle, Kalt maschinenwaschbar, Vor dem…",
+   "Lässige Jeans mit normal geschnittener Taille und einzigartigen Eigenschaften: 5 Hosentaschen, Reißverschluss…"
+  ],
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
+  "kategorie": "Fashion",
+  "preis": 2768,
+  "rabatt": 0.20459770114942533,
+  "rang": 114,
+  "referenz": 3480,
+  "titel": "LEE - Jeans Herren - Regular Straight Fit - Extreme Motion - Maddox"
+ },
  "B07JZNYCNM": {
   "asin": "B07JZNYCNM",
   "bild_url": "https://m.media-amazon.com/images/I/81IjvRSgSKL.jpg",
@@ -790,7 +794,7 @@
    "17,8 cm BADEHOSE: Badeshorts, die auf Leistung und ganztägigen Komfort in der Sonne ausgelegt sind"
   ],
   "gefunden": "2026-12-25T15:45:16+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 820,
   "rabatt": 0.28007023705004386,
@@ -1022,7 +1026,7 @@
    "Standard Passform"
   ],
   "gefunden": "2026-12-26T05:10:28+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 999,
   "rabatt": 0.24603773584905664,
@@ -1090,7 +1094,7 @@
    "DRAINAGE-ÖFFNUNGEN: Das Design mit Drainage-Öffnungen ermöglicht eine schnelle Ableitung des Wassers und sorgt für ein…"
   ],
   "gefunden": "2026-12-26T05:10:28+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 1124,
   "rabatt": 0.1907847372210223,
@@ -1113,6 +1117,23 @@
   "rabatt": 0.24766627771295213,
   "rang": 4814,
   "referenz": 3428,
+  "titel": "LEE - Jeans Herren - Slim Straight Fit - Extreme Motion - Aristocrat"
+ },
+ "B082VH7J74": {
+  "asin": "B082VH7J74",
+  "bild_url": "https://m.media-amazon.com/images/I/519RBzXL1IL.jpg",
+  "bullets": [
+   "Bequeme Lee-Jeans, Am Oberschenkel eng geschnitten mit geradem Beinverlauf, Coole und zeitgemäße Jeans für jede…",
+   "Modern geschnittene Jeans für den Alltag: Hergestellt aus langlebiger Baumwolle, Kalt maschinenwaschbar, Vor dem…",
+   "Lässige Jeans mit normal geschnittener Taille und einzigartigen Eigenschaften: 5 Hosentaschen, Reißverschluss…"
+  ],
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
+  "kategorie": "Fashion",
+  "preis": 2579,
+  "rabatt": 0.3171829494307652,
+  "rang": 2740,
+  "referenz": 3777,
   "titel": "LEE - Jeans Herren - Slim Straight Fit - Extreme Motion - Aristocrat"
  },
  "B083XLH8XY": {
@@ -1174,12 +1195,12 @@
    "Streaming auf joyn.de (mehr als sieben Millionen Nutzer monatlich) am 09.04.2020, Ausstrahlung auf ZDF ab II. Quartal…",
    "\"EXIT\", der norwegische \"Wolf of Wall Street\". (Filmtopp.se)"
   ],
-  "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 1499,
   "rabatt": 0.4001600640256102,
-  "rang": 15564,
+  "rang": 18891,
   "referenz": 2499,
   "titel": "Exit - Staffel 1"
  },
@@ -1309,11 +1330,11 @@
    "Takashi Watanabe"
   ],
   "gefunden": "2026-12-25T15:45:16+00:00",
-  "geprueft": "2026-12-25T15:45:16+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 1610,
   "rabatt": 0.3616177636796194,
-  "rang": 18156,
+  "rang": 8556,
   "referenz": 2522,
   "titel": "Shakugan no Shana - Staffel 1 - Vol.5 - Blu-ray: Steeledition"
  },
@@ -1360,7 +1381,7 @@
    "PULLOVER MIT TRICHTERHALS: Ein modernes, unverzichtbares Accessoire für kühles Wetter. Perfekt für einen eleganten und…"
   ],
   "gefunden": "2026-12-26T05:10:28+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 1472,
   "rabatt": 0.10024449877750607,
@@ -1397,23 +1418,6 @@
   "rang": 140,
   "referenz": 1371,
   "titel": "Nur Die 2er Pack Goodbye Laufmaschen 20 DEN Strumpfhose verhindert Laufmaschen…"
- },
- "B092CHFNCW": {
-  "asin": "B092CHFNCW",
-  "bild_url": "https://m.media-amazon.com/images/I/715Yhq43XLL.jpg",
-  "bullets": [
-   "Deutsch, Japanisch",
-   "BRD",
-   "Kenji Nagasaki"
-  ],
-  "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-26T10:38:27+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 1465,
-  "rabatt": 0.13313609467455623,
-  "rang": 6361,
-  "referenz": 1690,
-  "titel": "My Hero Academia - Staffel 4 - Vol.3 - Blu-ray:"
  },
  "B096PHTPWW": {
   "asin": "B096PHTPWW",
@@ -1481,23 +1485,6 @@
   "referenz": 1129,
   "titel": "Amazon Essentials Damen Slim-Fit Kurzarm-T-Shirt mit V-Ausschnitt"
  },
- "B09H7J9G8K": {
-  "asin": "B09H7J9G8K",
-  "bild_url": "https://m.media-amazon.com/images/I/71fIvcZR1ZL.jpg",
-  "bullets": [
-   "Das roba Waschlappenset ‚Lil Planet‘ sorgt mit seinem hautfreundlichen, schadstofffreien, wasseraufnehmenden…",
-   "Es werden ausschließlich atmungsaktive Materialien verarbeitet. Bei der Produktion werden reinste, nachhaltige und…",
-   "Auch nach vielen Wäschen behalten die Bio-Baby-Produkte ihre Form und ihre superweiche Haptik. Dank spezieller…"
-  ],
-  "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-26T10:38:27+00:00",
-  "kategorie": "Baby",
-  "preis": 1000,
-  "rabatt": 0.14456800684345594,
-  "rang": 14301,
-  "referenz": 1169,
-  "titel": "roba organic 5er Set Waschlappen 'Lil Planet‘ frosty green"
- },
  "B09KMD3T8D": {
   "asin": "B09KMD3T8D",
   "bild_url": "https://m.media-amazon.com/images/I/61sjhNBliJL.jpg",
@@ -1558,7 +1545,7 @@
    "Lässigen unterhalb der Taille sitzende Jeans mit einzigartigen Eigenschaften: 5 Hosentaschen, Reißverschluss…"
   ],
   "gefunden": "2026-12-26T05:10:28+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 2947,
   "rabatt": 0.20135501355013552,
@@ -1709,11 +1696,11 @@
    "Extra hoher Kragen mit Kordelzug"
   ],
   "gefunden": "2026-12-25T15:45:16+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Haustier",
   "preis": 1689,
   "rabatt": 0.3186768858410649,
-  "rang": 658,
+  "rang": 510,
   "referenz": 2479,
   "titel": "TRIXIE Regenmantel Vimy für Hunde rot M - Bauchumfang: 48 - 73 cm"
  },
@@ -1775,7 +1762,7 @@
    "LÄSSIGER STYLE: Minimalistisches Design macht das Oberteil vielseitig kombinierbar – passt zu Jeans, Shorts, Leggings…"
   ],
   "gefunden": "2026-12-26T05:10:28+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 749,
   "rabatt": 0.3184713375796179,
@@ -1826,7 +1813,7 @@
    "Angenehm weich gepolsterter Fersenriemen"
   ],
   "gefunden": "2026-12-26T05:10:28+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 2990,
   "rabatt": 0.36315228966986157,
@@ -1922,7 +1909,7 @@
    "In großer Farbvielfalt von klassisch bis modisch sind diese Fingerhandschuhe ideal für kühle"
   ],
   "gefunden": "2026-12-25T16:27:22+00:00",
-  "geprueft": "2026-12-26T08:46:03+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 649,
   "rabatt": 0.5003849114703618,
@@ -1973,7 +1960,7 @@
    "Höchste Flexibilität: Im Gegensatz zu herkömmlichen AUX-Kabeln sind die Leitungen des KabelDirekt-Klinkenkabels…"
   ],
   "gefunden": "2026-12-26T05:10:28+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Elektronik & Foto",
   "preis": 699,
   "rabatt": 0.37700534759358284,
@@ -1989,8 +1976,8 @@
    "5 Taschen – inkl. Münztasche",
    "Gerade geschnittenes Bein"
   ],
-  "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-26T04:17:04+00:00",
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 2075,
   "rabatt": 0.26704344754503706,
@@ -2083,6 +2070,23 @@
   "referenz": 995,
   "titel": "Bestway Filterkartusche Gr. IV 14,2 x 25,4 cm"
  },
+ "B0CJCH1NPD": {
+  "asin": "B0CJCH1NPD",
+  "bild_url": "https://m.media-amazon.com/images/I/41b+48Gb79L.jpg",
+  "bullets": [
+   "ULTIMATIVE PLATZSPARENDE VORTEILE: Das innovative zusammenklappbare Design benötigt bis zu 50% weniger Platz für…",
+   "EXTREME GESCHWINDIGKEIT UND EFFIZIENZ: Bis zu 50% schnellere Drehbewegung mit Turbo-Taste",
+   "EINFACHE BEDIENUNG: Integrierte Abflussschlitze am Deckel für eine Salatschleuder, die einfacher als je zuvor ist"
+  ],
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
+  "kategorie": "Küche, Haushalt & Wohnen",
+  "preis": 1599,
+  "rabatt": 0.20010005002501252,
+  "rang": 2671,
+  "referenz": 1999,
+  "titel": "Emsa Bludrop Isolier-Trinkflasche, 0,7 Liter"
+ },
  "B0CKJ79VSR": {
   "asin": "B0CKJ79VSR",
   "bild_url": "https://m.media-amazon.com/images/I/71TEpZMRWYL.jpg",
@@ -2126,11 +2130,11 @@
    "Belastbar bis 3500 W: Ausgelegt für 16 A Nennstrom bei 230 V Nennspannung und eine maximale Belastbarkeit von 3500 W…"
   ],
   "gefunden": "2026-12-25T15:45:16+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Baumarkt",
   "preis": 2971,
   "rabatt": 0.3538494997825141,
-  "rang": 4679,
+  "rang": 4845,
   "referenz": 4598,
   "titel": "InLine Verlängerungskabel Schutzkontakt Winkelstecker, 20m, schwarz"
  },
@@ -2160,7 +2164,7 @@
    "HAUTFREUNDLICHES INNENFUTTER – Weiches Baumwoll-Fleece innen sorgt für Komfort an kalten Tagen. Die Wintermütze ist…"
   ],
   "gefunden": "2026-12-25T12:00:34+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 799,
   "rabatt": 0.3347210657785179,
@@ -2236,6 +2240,22 @@
   "referenz": 2823,
   "titel": "Amazon Essentials Damen Hohe Stiefel mit Hohem Absatz"
  },
+ "B0CW1RCPX2": {
+  "asin": "B0CW1RCPX2",
+  "bild_url": "https://m.media-amazon.com/images/I/51JgCQzeIYL.jpg",
+  "bullets": [
+   "Herren-Stiefel",
+   "Herausnehmbare Einlegesohle Rieker Soft"
+  ],
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
+  "kategorie": "Fashion",
+  "preis": 3709,
+  "rabatt": 0.12109004739336493,
+  "rang": 17628,
+  "referenz": 4220,
+  "titel": "Rieker Herren Schnürstiefel F4521-46 grau Gr. 41"
+ },
  "B0CW3DTTGS": {
   "asin": "B0CW3DTTGS",
   "bild_url": "https://m.media-amazon.com/images/I/71xKxnaUYKL.jpg",
@@ -2245,7 +2265,7 @@
    "Scrunchem Diddy Kittens, an adorably cute feline squishy 3-pack of sparkly enjoyment, comes in 4 differet colours…"
   ],
   "gefunden": "2026-12-26T05:10:28+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Spielzeug",
   "preis": 504,
   "rabatt": 0.368421052631579,
@@ -2338,6 +2358,23 @@
   "referenz": 1799,
   "titel": "adidas Unisex Kinder Essentials Shirt, Dark Blue/White, 9-10 Years"
  },
+ "B0CZPF19FL": {
+  "asin": "B0CZPF19FL",
+  "bild_url": "https://m.media-amazon.com/images/I/61raweNNDpL.jpg",
+  "bullets": [
+   "Regulär geschnitten",
+   "Elastischer Bund mit Kordelzug",
+   "100 % Polyester (recycelt)"
+  ],
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
+  "kategorie": "Fashion",
+  "preis": 2100,
+  "rabatt": 0.4,
+  "rang": 14399,
+  "referenz": 3500,
+  "titel": "adidas Herren Club Tennis Climacool 3-Stripes Shorts, Dark Blue, XXL 7 inch"
+ },
  "B0CZPNLWFL": {
   "asin": "B0CZPNLWFL",
   "bild_url": "https://m.media-amazon.com/images/I/81nATEqUvLL.jpg",
@@ -2364,7 +2401,7 @@
    "Geruchsregulierende Technologie"
   ],
   "gefunden": "2026-12-26T09:22:11+00:00",
-  "geprueft": "2026-12-26T10:38:27+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 1497,
   "rabatt": 0.501,
@@ -2389,23 +2426,6 @@
   "referenz": 1126,
   "titel": "Chicco, Spielmatte 2in1, Elektronisches Paneel"
  },
- "B0D25TSCFY": {
-  "asin": "B0D25TSCFY",
-  "bild_url": "https://m.media-amazon.com/images/I/61r9Qg6jdQL.jpg",
-  "bullets": [
-   "REGULAR FIT: Klassisches Herren T Shirt mit geradem Schnitt und bequemer Passform – tragbar im Alltag bei der Arbeit…",
-   "RUNDHALS: Ausgestattet mit Ripp Rundhalsausschnitt und kurzen Ärmeln – zeitloses Design das sich leicht kombinieren…",
-   "BEQUEM UND PFLEGELEICHT: Angenehmer Stoff mit weicher Haptik – strapazierfähig atmungsaktiv und einfach zu waschen"
-  ],
-  "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-25T11:07:18+00:00",
-  "kategorie": "Fashion",
-  "preis": 541,
-  "rabatt": 0.1586314152410575,
-  "rang": 551,
-  "referenz": 643,
-  "titel": "Build Your Brand Herren T-Shirt Round Neck"
- },
  "B0D2FD59FK": {
   "asin": "B0D2FD59FK",
   "bild_url": "https://m.media-amazon.com/images/I/71ELBQtA7JL.jpg",
@@ -2422,23 +2442,6 @@
   "referenz": 1129,
   "titel": "Sally Hansen Miracle Gel Modern Pearl Gel Nagellack ohne UV-Lampe, Seas The Day 14,7ml"
  },
- "B0D2NPQ4ZL": {
-  "asin": "B0D2NPQ4ZL",
-  "bild_url": "https://m.media-amazon.com/images/I/61MqfLWMsGL.jpg",
-  "bullets": [
-   "Fällt klein aus. Größe größer, wenn zwischen den Größen.",
-   "Zwischensohlen-Racing-Streifen für einen sportlichen Look",
-   "Leicht zu reinigen und schnell zu trocknen"
-  ],
-  "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-26T10:38:27+00:00",
-  "kategorie": "Fashion",
-  "preis": 1554,
-  "rabatt": 0.11199999999999999,
-  "rang": 334,
-  "referenz": 1750,
-  "titel": "Crocs Crocband Zehentrenner, Schwarz/Schiefergrau, Unisex, EU 39-40"
- },
  "B0D2NTB2F8": {
   "asin": "B0D2NTB2F8",
   "bild_url": "https://m.media-amazon.com/images/I/612wfjmjyML.jpg",
@@ -2448,7 +2451,7 @@
    "Leicht zu reinigen und schnell zu trocknen"
   ],
   "gefunden": "2026-12-25T15:45:16+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 1568,
   "rabatt": 0.24976076555023918,
@@ -2470,21 +2473,6 @@
   "rang": 1000,
   "referenz": 776,
   "titel": "Name IT Unisex Nbnkab Noos Leggings, Elderberry, 50 EU"
- },
- "B0D5VDPQ2X": {
-  "asin": "B0D5VDPQ2X",
-  "bild_url": "https://m.media-amazon.com/images/I/81BZXUbTBSL.jpg",
-  "bullets": [
-   "Stoff mit gerippter Struktur"
-  ],
-  "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-26T04:17:04+00:00",
-  "kategorie": "Fashion",
-  "preis": 545,
-  "rabatt": 0.33859223300970875,
-  "rang": 1000,
-  "referenz": 824,
-  "titel": "Name IT Unisex Nbnkab Noos Leggings, Elderberry, 62 EU"
  },
  "B0D673WHHR": {
   "asin": "B0D673WHHR",
@@ -2648,13 +2636,30 @@
    "Die erhöhten Kanten der Symmetry Series Clear für MagSafe Hülle von OtterBox schützt die Kamera und das Display Ihres…"
   ],
   "gefunden": "2026-12-26T05:10:28+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Elektronik & Foto",
   "preis": 1279,
   "rabatt": 0.3601800900450225,
   "rang": 4944,
   "referenz": 1999,
   "titel": "OtterBox Symmetry Clear MagSafe Hülle für iPhone 16, Rosa"
+ },
+ "B0DJMRPQFC": {
+  "asin": "B0DJMRPQFC",
+  "bild_url": "https://m.media-amazon.com/images/I/71nZkA-nJPL.jpg",
+  "bullets": [
+   "PLASMA ORIGINAL SCHWARZES DARTBOARD-LICHT: Professionelle 360-Grad-Beleuchtung beseitigt Schatten für optimale Sicht…",
+   "ROBUSTES ALUMINIUM-DESIGN: Die leichte, aber langlebige Konstruktion wird sicher an der Wand befestigt und sorgt für…",
+   "DYNAMISCHE LED-BELEUCHTUNG: Genieße helle, gleichmäßige Beleuchtung mit minimaler Seitenblendung, die klare…"
+  ],
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
+  "kategorie": "Sport & Freizeit",
+  "preis": 7195,
+  "rabatt": 0.20011117287381874,
+  "rang": 1565,
+  "referenz": 8995,
+  "titel": "WINMAU Plasma Dartboard-Lichtpaket - Schwarzes 360-Grad-Licht mit schwarzer…"
  },
  "B0DJYDMM38": {
   "asin": "B0DJYDMM38",
@@ -2741,6 +2746,23 @@
   "referenz": 11395,
   "titel": "Rockridge Short Puffer Duffel Bag"
  },
+ "B0DNNXPCTL": {
+  "asin": "B0DNNXPCTL",
+  "bild_url": "https://m.media-amazon.com/images/I/61+HPFkIUkL.jpg",
+  "bullets": [
+   "Es fällt eine Nummer größer aus als erwartet",
+   "LEVI'S KLASSISCHES DESIGN: Die perfekte Skinny Jeans.",
+   "Modell ist: 180 cm, Taillenumfang 28, Trägt Größe 28"
+  ],
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
+  "kategorie": "Fashion",
+  "preis": 2760,
+  "rabatt": 0.18439716312056742,
+  "rang": 7699,
+  "referenz": 3384,
+  "titel": "Levi's Damen Classic Skinny, Soft Black Lse, 27W / 32L"
+ },
  "B0DP9YBT5G": {
   "asin": "B0DP9YBT5G",
   "bild_url": "https://m.media-amazon.com/images/I/71hv2Da5m-L.jpg",
@@ -2757,23 +2779,6 @@
   "rang": 15957,
   "referenz": 7995,
   "titel": "Geox JUNIOR J TREKKYUP GIRL B ABX ANKLE BOOTS GREY/PURPLE 37 EU"
- },
- "B0DPG544H5": {
-  "asin": "B0DPG544H5",
-  "bild_url": "https://m.media-amazon.com/images/I/614TWMRldjL.jpg",
-  "bullets": [
-   "Die Utensilienköpfe können zur kompakten Aufbewahrung eingefahren werden",
-   "Beständige Konstruktion aus Edelstahl und Nylon",
-   "Zange mit arretierbaren Griffen und Zähnen für präzisen Halt"
-  ],
-  "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-26T04:17:04+00:00",
-  "kategorie": "Garten",
-  "preis": 2400,
-  "rabatt": 0.1578947368421053,
-  "rang": 13501,
-  "referenz": 2850,
-  "titel": "Joseph Joseph GrillOut 2-teiliges Edelstahl BBQ-Utensilien-Set"
  },
  "B0DPJ18MGT": {
   "asin": "B0DPJ18MGT",
@@ -2801,7 +2806,7 @@
    "Grenzenlose Vielseitigkeit: Erhalte perfekte Konturen und eine saubere Rasur mit dem Präzisionsscherkopf. Der…"
   ],
   "gefunden": "2026-12-25T15:45:16+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Drogerie & Körperpflege",
   "preis": 7999,
   "rabatt": 0.1526483050847458,
@@ -2825,23 +2830,6 @@
   "rang": 4955,
   "referenz": 2688,
   "titel": "Wrangler - Jeans Herren - Original Regular Bootcut Fit - 13Mwz"
- },
- "B0DRCJPJHS": {
-  "asin": "B0DRCJPJHS",
-  "bild_url": "https://m.media-amazon.com/images/I/61Nzyr5V5KL.jpg",
-  "bullets": [
-   "Eleganter und zugleich komfortabler Tai Slip",
-   "Angenehmes Tragegefühl",
-   "Mit schönen seitlichen Details"
-  ],
-  "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-26T10:38:27+00:00",
-  "kategorie": "Fashion",
-  "preis": 1048,
-  "rabatt": 0.26145172656800564,
-  "rang": 11090,
-  "referenz": 1419,
-  "titel": "Triumph - Amourette - Tai Slip (44 Ice)"
  },
  "B0DSJNG2QD": {
   "asin": "B0DSJNG2QD",
@@ -2869,7 +2857,7 @@
    "Speziell für extra dicke Buntstifte: Optimal abgestimmt für Grippy Buntstifte und andere dicke Farbstifte, sorgt er…"
   ],
   "gefunden": "2026-12-25T14:47:59+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Spielzeug",
   "preis": 541,
   "rabatt": 0.34740651387213506,
@@ -2894,20 +2882,22 @@
   "referenz": 6500,
   "titel": "G-STAR 3301 Skinny Jeans"
  },
- "B0DYKYHG3Q": {
-  "asin": "B0DYKYHG3Q",
-  "bild_url": "https://m.media-amazon.com/images/I/61NbnoYUZrL.jpg",
+ "B0DX7DW89R": {
+  "asin": "B0DX7DW89R",
+  "bild_url": "https://m.media-amazon.com/images/I/811mjWu7uXL.jpg",
   "bullets": [
-   "Weiche Decksohle"
+   "Eintauchen in die Welt der Chemie: Mit diesem Experimentierset schlüpfen Kinder in die Rolle eines echten Chemikers…",
+   "Komplettes Labor-Set: Enthält alles, was kleine Forscher brauchen: Reagenzgläser, Pipetten, Spritzen, Spatel und…",
+   "Lehrreiche Experimente: Die anschauliche Anleitung erklärt Schritt für Schritt, wie chemische Reaktionen ablaufen und…"
   ],
-  "gefunden": "2026-12-25T14:47:59+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
-  "kategorie": "Fashion",
-  "preis": 3569,
-  "rabatt": 0.20565323837079907,
-  "rang": 7117,
-  "referenz": 4493,
-  "titel": "Rieker 45955-54"
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
+  "kategorie": "Spielzeug",
+  "preis": 2019,
+  "rabatt": 0.13198624247635427,
+  "rang": 12160,
+  "referenz": 2326,
+  "titel": "Clementoni Galileo Lab Mein Chemie-Labor"
  },
  "B0DYWG1CS8": {
   "asin": "B0DYWG1CS8",
@@ -3000,30 +2990,13 @@
    "Original Kinofassung"
   ],
   "gefunden": "2026-12-26T05:10:28+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 699,
   "rabatt": 0.3265895953757225,
-  "rang": 6701,
+  "rang": 6984,
   "referenz": 1038,
   "titel": "Gunsmoke - Mündungsfeuer (in HD neu abgetastet) Blu-ray:"
- },
- "B0F4X77YK6": {
-  "asin": "B0F4X77YK6",
-  "bild_url": "https://m.media-amazon.com/images/I/71AdMPRMGVL.jpg",
-  "bullets": [
-   "Hosenschlitz mit Knopfverschluss",
-   "3D-Design mit vorgeformten Knien",
-   "Gesäßtaschen"
-  ],
-  "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-26T10:38:27+00:00",
-  "kategorie": "Fashion",
-  "preis": 3960,
-  "rabatt": 0.3006004945249029,
-  "rang": 9564,
-  "referenz": 5662,
-  "titel": "G-STAR Herren Elwood 3D Regular Jeans"
  },
  "B0F4X8YCXH": {
   "asin": "B0F4X8YCXH",
@@ -3205,23 +3178,6 @@
   "referenz": 2126,
   "titel": "VAUDE Cassons Stirnband – Leichtes Kopfband Damen weit für Gym und Wandern"
  },
- "B0FB92B91Y": {
-  "asin": "B0FB92B91Y",
-  "bild_url": "https://m.media-amazon.com/images/I/51nKUZMiRNL.jpg",
-  "bullets": [
-   "Breite: Regular",
-   "Zehentyp: Abgerundet",
-   "Verschluss: Schnürsenkel"
-  ],
-  "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-26T10:38:27+00:00",
-  "kategorie": "Fashion",
-  "preis": 1976,
-  "rabatt": 0.10018214936247727,
-  "rang": 16011,
-  "referenz": 2196,
-  "titel": "Puma Unisex Club II Indoor SD Sneaker, Black Gold-Gum, 38 EU"
- },
  "B0FBRKF3WH": {
   "asin": "B0FBRKF3WH",
   "bild_url": "https://m.media-amazon.com/images/I/817yoQHTxSL.jpg",
@@ -3261,11 +3217,11 @@
    "Machine Wash"
   ],
   "gefunden": "2026-12-25T12:00:34+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 2093,
   "rabatt": 0.2230883444691908,
-  "rang": 1733,
+  "rang": 1638,
   "referenz": 2694,
   "titel": "Levis Hm Polo Wood Tipping Stripe Mulled"
  },
@@ -3414,11 +3370,11 @@
    "Drücken und planschen! Der Inkubator kann durch Drücken in der Gehäuseecke versinken und wieder auftauchen. Der…"
   ],
   "gefunden": "2026-12-26T05:10:28+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Spielzeug",
   "preis": 1599,
   "rabatt": 0.15352038115404976,
-  "rang": 12297,
+  "rang": 14045,
   "referenz": 1889,
   "titel": "Mattel Jurassic World Distortus Rex Labor sensorisches Spielset"
  },
@@ -3652,7 +3608,7 @@
    "Obermaterial aus Synthetik und Leder"
   ],
   "gefunden": "2026-12-25T12:00:34+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 3600,
   "rabatt": 0.4,
@@ -3737,11 +3693,11 @@
    "Single Jersey"
   ],
   "gefunden": "2026-12-26T05:10:28+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 1410,
   "rabatt": 0.10019144862795148,
-  "rang": 9053,
+  "rang": 6470,
   "referenz": 1567,
   "titel": "adidas Damen Adi365 Running Climacool Shirt, White/Black/Equipment Green, S"
  },
@@ -3877,6 +3833,23 @@
   "referenz": 3385,
   "titel": "Under Armour Herren Tech Polo Shirt Blau L"
  },
+ "B0FY3FV8LG": {
+  "asin": "B0FY3FV8LG",
+  "bild_url": "https://m.media-amazon.com/images/I/61L+TtjFKeL.jpg",
+  "bullets": [
+   "Im praktischen 5er-Pack erhältlich, verpackt in einem Karton",
+   "Sichtbarer Bund mit aufgedrucktem Logo-Schriftzug in normaler Bundhöhe",
+   "Gemustertes Design mit elastischem Bund für einen angenehmen Tragekomfort"
+  ],
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
+  "kategorie": "Fashion",
+  "preis": 2967,
+  "rabatt": 0.20306204673650285,
+  "rang": 15174,
+  "referenz": 3723,
+  "titel": "BOSS Trunk 5P Essential 10267407 01"
+ },
  "B0FY3N6K2G": {
   "asin": "B0FY3N6K2G",
   "bild_url": "https://m.media-amazon.com/images/I/61Zl97HqxiL.jpg",
@@ -3886,11 +3859,11 @@
    "Die Hülle der Frē Series für MagSafe ist gegenüber Schmutz und Staub abgedichtet und verfügt über eine integrierte…"
   ],
   "gefunden": "2026-12-26T05:10:28+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Elektronik & Foto",
   "preis": 4539,
   "rabatt": 0.36285794497473334,
-  "rang": 17348,
+  "rang": 18718,
   "referenz": 7124,
   "titel": "OtterBox FRĒ MagSafe Hülle für iPhone 17, Schwarz"
  },
@@ -3958,6 +3931,23 @@
   "referenz": 1634,
   "titel": "Rennsport - Deluxe Edition (Download-Code in der Box) - PC (englische Version)"
  },
+ "B0FYQSQRT9": {
+  "asin": "B0FYQSQRT9",
+  "bild_url": "https://m.media-amazon.com/images/I/51vCp4NzqKL.jpg",
+  "bullets": [
+   "Aus leichtem, bequemem und strapazierfähigem Webstoff",
+   "Innenslip aus Mesh für eine optimale Atmungsaktivität und Unterstützung",
+   "Das Material leitet Schweiß ab und trocknet sehr schnell"
+  ],
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
+  "kategorie": "Fashion",
+  "preis": 1997,
+  "rabatt": 0.1661795407098121,
+  "rang": 5724,
+  "referenz": 2395,
+  "titel": "Under Armour Herren Launch 7'' Shorts Rot M"
+ },
  "B0G1LJL6H9": {
   "asin": "B0G1LJL6H9",
   "bild_url": "https://m.media-amazon.com/images/I/51ACRtAvaQL.jpg",
@@ -4001,7 +3991,7 @@
    "Wir nennen es perfekt, weil es das ist—und es wäre zu wortreich, vielseitig, ultra-bequem und riemenverzierbar zu sagen."
   ],
   "gefunden": "2026-12-25T18:00:34+00:00",
-  "geprueft": "2026-12-26T04:17:04+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 1250,
   "rabatt": 0.33616569304301647,
@@ -4154,7 +4144,7 @@
    "BUNDHÖHE: Wir haben diese 501 '90er Jeans mit klassischer mittlerer Bundhöhe und lockerem, geradem Schnitt mit genau…"
   ],
   "gefunden": "2026-12-26T04:17:04+00:00",
-  "geprueft": "2026-12-26T04:17:04+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 4217,
   "rabatt": 0.10008536064874096,
@@ -4203,11 +4193,11 @@
    "Ganzkörper: klinisch nachgewiesene Wirksamkeit. Mit 3 Einstellungen und speziellen Aufsätzen erzielst du optimale…"
   ],
   "gefunden": "2026-12-25T15:45:16+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Drogerie & Körperpflege",
   "preis": 35999,
   "rabatt": 0.2550646663217796,
-  "rang": 656,
+  "rang": 631,
   "referenz": 48325,
   "titel": "Braun IPL Geräte Haarentfernung Silk·expert Pro 5, PL5321, Weiß/Gold"
  },
@@ -4253,8 +4243,8 @@
    "Flach auslaufende Cup-Ränder",
    "Kombination aus zarter Spitze und hochwertiger Mikrofaser"
   ],
-  "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-26T04:17:04+00:00",
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 1949,
   "rabatt": 0.2826647037173353,
@@ -4320,11 +4310,11 @@
    "PRÄZISIONSRAD & VERRIEGELUNG: Wähle aus 40 Längen in 0,5-mm-Schritten für jede Länge mit maximaler Kontrolle, um…"
   ],
   "gefunden": "2026-12-25T15:45:16+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Drogerie & Körperpflege",
   "preis": 4185,
   "rabatt": 0.35506241331484045,
-  "rang": 14166,
+  "rang": 15291,
   "referenz": 6489,
   "titel": "King C. Gillette Elektrischer Bartschneider Herren PRO, Schwarz"
  },
@@ -4354,7 +4344,7 @@
    "✍Ein-Tasten-Öffnung: Diese Trinkflasche sport verfügt über ein einhändiges, leicht zu öffnendes Design, um Haltbarkeit…"
   ],
   "gefunden": "2026-12-26T04:17:04+00:00",
-  "geprueft": "2026-12-26T04:17:04+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Sport & Freizeit",
   "preis": 790,
   "rabatt": 0.10022779043280183,
@@ -4401,7 +4391,7 @@
    "Dies ist ein original Tommy Hilfiger Produkt"
   ],
   "gefunden": "2026-12-26T05:10:28+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 3890,
   "rabatt": 0.18992086630570593,
@@ -4418,11 +4408,11 @@
    "Die erhöhten Kanten hingegen schützen die Kamera und das Display Ihres Smartphones vor schweren Stürzen und Kratzern."
   ],
   "gefunden": "2026-12-26T05:10:28+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Elektronik & Foto",
   "preis": 2749,
   "rabatt": 0.3889753278506335,
-  "rang": 12649,
+  "rang": 15467,
   "referenz": 4499,
   "titel": "OtterBox Commuter Hülle mit Magneten für Samsung Galaxy S26 Ultra, Grau"
  },
@@ -4442,6 +4432,23 @@
   "rang": 13409,
   "referenz": 3356,
   "titel": "Levi's Men's Original Housemark 1/4 Zip Sweatshirt"
+ },
+ "B0GJFN9NLQ": {
+  "asin": "B0GJFN9NLQ",
+  "bild_url": "https://m.media-amazon.com/images/I/812x4OnvojL.jpg",
+  "bullets": [
+   "Herren-Poloshirt für den täglichen Einsatz – angenehmer Sitz, der sich den Bewegungen des Körpers anpasst",
+   "Vielseitiges Design, das sich problemlos mit verschiedenen Outfits kombinieren lässt",
+   "Praktischer Schnitt für den Alltag, der Bewegungsfreiheit und Tragekomfort miteinander verbindet"
+  ],
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
+  "kategorie": "Fashion",
+  "preis": 3143,
+  "rabatt": 0.36440849342770476,
+  "rang": 3532,
+  "referenz": 4945,
+  "titel": "BOSS Men Pio 1 10277278 01 Medium Pink 667 XS"
  },
  "B0GNSJB1HD": {
   "asin": "B0GNSJB1HD",
@@ -4482,7 +4489,7 @@
    "Loose Fit"
   ],
   "gefunden": "2026-12-26T04:17:04+00:00",
-  "geprueft": "2026-12-26T04:17:04+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
   "preis": 6376,
   "rabatt": 0.4203636363636364,
@@ -4507,22 +4514,22 @@
   "referenz": 5993,
   "titel": "QS Damen Outdoor-Jacke – Loose Fit, gepolstert, Kapuze"
  },
- "B0GXWPF12Z": {
-  "asin": "B0GXWPF12Z",
-  "bild_url": "https://m.media-amazon.com/images/I/81E1tfjzQwL.jpg",
+ "B0GYFS7TNV": {
+  "asin": "B0GYFS7TNV",
+  "bild_url": "https://m.media-amazon.com/images/I/71oAX7TlQnL.jpg",
   "bullets": [
-   "LEICHTE POLSTERUNG – Diese Damen Outdoor-Jacke mit Light Down-Optik bietet dank Wattierung angenehme Wärme bei…",
-   "LOOSE FIT SCHNITT – Die halblange Jacke mit überschnittenen Schultern und verlängertem Rückenteil ermöglicht lässige…",
-   "FUNKTIONALE KAPUZE – Die fixierte Kapuze mit Tunnelzug schützt zuverlässig vor Wind und Wetter. Der Rundhalsausschnitt…"
+   "Upper made with waterproof Premium Timberland leather",
+   "Padded collar",
+   "eBOTL fabric lining containing at least 50% recycled PET plastic"
   ],
-  "gefunden": "2026-12-25T11:07:18+00:00",
-  "geprueft": "2026-12-25T11:07:18+00:00",
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Fashion",
-  "preis": 3843,
-  "rabatt": 0.28820151879977773,
-  "rang": 7958,
-  "referenz": 5399,
-  "titel": "QS Damen Outdoor-Jacke – Loose Fit, gepolstert, Kapuze"
+  "preis": 8559,
+  "rabatt": 0.12743398919359772,
+  "rang": 581,
+  "referenz": 9809,
+  "titel": "Timberland AUBURN FALLS 6 INCH LACE UP WATERPROOF BOOT BLACK NUBUCK"
  },
  "B0GYS7YS7B": {
   "asin": "B0GYS7YS7B",
@@ -4624,6 +4631,23 @@
   "referenz": 23999,
   "titel": "Braun Rasierer Herren Elektrisch Series 9 Sport, 9110si, Schwarz"
  },
+ "B0HCP5LRPY": {
+  "asin": "B0HCP5LRPY",
+  "bild_url": "https://m.media-amazon.com/images/I/61mVPmNtw6L.jpg",
+  "bullets": [
+   "Schönes Kugelschreiber Gelstifte Set Hochwertig im Minions Design und idealer Offizieller Minions Fanartikel oder…",
+   "RADIERBARE KUGELSCHREIBER – Enthält 4 Gelstifte in 4 Farben (Schwarz, Rot, Blau, Grün) mit löschbarer Tinte…",
+   "ORIGINELLES DESIGN – Die Gelstifte im Minions-Design werden in einer Kartonbox mit Sichtfenster präsentiert – perfekt…"
+  ],
+  "gefunden": "2026-12-26T11:14:19+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
+  "kategorie": "Bürobedarf & Schreibwaren",
+  "preis": 701,
+  "rabatt": 0.22111111111111115,
+  "rang": 5314,
+  "referenz": 900,
+  "titel": "Grupo Erik Minions Kugelschreiber Set Stifte"
+ },
  "B0HCVJFDM2": {
   "asin": "B0HCVJFDM2",
   "bild_url": "https://m.media-amazon.com/images/I/71jk+-c1u5L.jpg",
@@ -4684,11 +4708,11 @@
    "Perfekt für: die Feuchtigkeitspflege der Lippen und einen außergewöhnlichen Glanz mit fünf viralen…"
   ],
   "gefunden": "2026-12-25T15:45:16+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Kosmetik",
   "preis": 2000,
   "rabatt": 0.2844364937388193,
-  "rang": 3582,
+  "rang": 3581,
   "referenz": 2795,
   "titel": "KIKO Milano Twist 'N Twinkle Holiday The Fabulous 5 Mini Lip Gift Set"
  },
@@ -4701,11 +4725,11 @@
    "Nr. 1 MINI LIP VOLUME PLUMPING EFFECT LIP CREAM 01 Eine pflegende Creme, die Feuchtigkeit spendet, sofort einen…"
   ],
   "gefunden": "2026-12-25T15:45:16+00:00",
-  "geprueft": "2026-12-26T05:10:28+00:00",
+  "geprueft": "2026-12-26T11:14:19+00:00",
   "kategorie": "Kosmetik",
   "preis": 1450,
   "rabatt": 0.15204678362573099,
-  "rang": 8609,
+  "rang": 8689,
   "referenz": 1710,
   "titel": "KIKO Milano Twist 'N Twinkle Holiday My Pocket Allies Skincare Gift Set"
  },
