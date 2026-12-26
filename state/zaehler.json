@@ -1,14 +1,14 @@
 {
- "cursor": 246,
+ "cursor": 1274,
  "datum": "2026-12-26",
  "knapp": {
   "B000JCF77K": {
-   "geprueft": "2026-12-26T10:38:27+00:00",
-   "grund": "Senkung schon 260 h alt",
+   "geprueft": "2026-12-26T19:12:09+00:00",
+   "grund": "Senkung schon 269 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 1099,
    "rabatt": 0.46908212560386475,
-   "rang": 14891,
+   "rang": 18335,
    "referenz": 2070,
    "titel": "Ohnsorg - Theater: Willems Vermächtnis"
   },
@@ -43,12 +43,12 @@
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
   "B0791WFFNP": {
-   "geprueft": "2026-12-26T10:38:27+00:00",
-   "grund": "Senkung schon 354 h alt",
+   "geprueft": "2026-12-26T19:12:09+00:00",
+   "grund": "Senkung schon 363 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 1242,
    "rabatt": 0.5858619539846616,
-   "rang": 16246,
+   "rang": 19545,
    "referenz": 2999,
    "titel": "Mozart: Cosi Fan Tutte (Royal Opera House, 2016) DVD:"
   },
@@ -63,14 +63,24 @@
    "titel": "Canal Toys - Style 4 Ever - DIY Lavalampe zum Selbermachen"
   },
   "B08VD5X3BB": {
-   "geprueft": "2026-12-26T10:38:27+00:00",
-   "grund": "Senkung schon 182 h alt",
+   "geprueft": "2026-12-26T19:12:09+00:00",
+   "grund": "Senkung schon 191 h alt",
    "kategorie": "Drogerie & Körperpflege",
    "preis": 527,
    "rabatt": 0.45726055612770344,
-   "rang": 13438,
+   "rang": 16071,
    "referenz": 971,
    "titel": "Himalaya Skin Wellness Kurkuma Tabletten x 60 (30-Tage-Vorrat)"
+  },
+  "B09ZHYZKVQ": {
+   "geprueft": "2026-12-26T19:12:09+00:00",
+   "grund": "Senkung schon 183 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 805,
+   "rabatt": 0.47351209941137995,
+   "rang": 16994,
+   "referenz": 1529,
+   "titel": "HABA Kullerbü Geländewagen mit Anhänger – Spielzeugauto ab 2"
   },
   "B0BWDY98BF": {
    "geprueft": "2026-12-26T15:37:12+00:00",
@@ -101,16 +111,6 @@
    "rang": 18750,
    "referenz": 1300,
    "titel": "Collistar Professioneller Augenstift"
-  },
-  "B0D183T5W2": {
-   "geprueft": "2026-12-26T11:14:19+00:00",
-   "grund": "Senkung schon 182 h alt",
-   "kategorie": "Baby",
-   "preis": 3995,
-   "rabatt": 0.45594443687865993,
-   "rang": 8714,
-   "referenz": 7343,
-   "titel": "Graco SnackEase™ Hochstuhl, kompakt zusammenklappbar, Up & Away"
   },
   "B0DD7QL449": {
    "geprueft": "2026-12-26T11:14:19+00:00",
@@ -143,16 +143,16 @@
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
   },
   "B0HFXB142J": {
-   "geprueft": "2026-12-26T10:38:27+00:00",
-   "grund": "Senkung schon 238 h alt",
+   "geprueft": "2026-12-26T19:12:09+00:00",
+   "grund": "Senkung schon 247 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 2250,
    "rabatt": 0.48956442831215974,
-   "rang": 261,
+   "rang": 271,
    "referenz": 4408,
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 16402,
- "tokens": 17882
+ "produkte": 17530,
+ "tokens": 19022
 }
