@@ -1,5 +1,5 @@
 {
- "cursor": 1839,
+ "cursor": 125,
  "datum": "2026-12-27",
  "knapp": {
   "B000NDCUVQ": {
@@ -53,8 +53,8 @@
    "titel": "Mozart: Cosi Fan Tutte (Royal Opera House, 2016) DVD:"
   },
   "B07S2R4KKJ": {
-   "geprueft": "2026-12-27T05:46:25+00:00",
-   "grund": "Senkung schon 205 h alt",
+   "geprueft": "2026-12-27T11:59:29+00:00",
+   "grund": "Senkung schon 211 h alt",
    "kategorie": "Beleuchtung",
    "preis": 1999,
    "rabatt": 0.5229116945107399,
@@ -123,8 +123,8 @@
    "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
   },
   "B0GGTKLL4Y": {
-   "geprueft": "2026-12-27T05:46:25+00:00",
-   "grund": "Senkung schon 292 h alt",
+   "geprueft": "2026-12-27T11:59:29+00:00",
+   "grund": "Senkung schon 299 h alt",
    "kategorie": "Fashion",
    "preis": 2750,
    "rabatt": 0.5416666666666667,
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 7441,
- "tokens": 8813
+ "produkte": 8153,
+ "tokens": 9536
 }
