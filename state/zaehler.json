@@ -1,7 +1,17 @@
 {
- "cursor": 1876,
+ "cursor": 452,
  "datum": "2026-12-27",
  "knapp": {
+  "B000NDCUVQ": {
+   "geprueft": "2026-12-27T07:30:15+00:00",
+   "grund": "Senkung schon 170 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 839,
+   "rabatt": 0.49151515151515146,
+   "rang": 4437,
+   "referenz": 1650,
+   "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
+  },
   "B002UZS0NW": {
    "geprueft": "2026-12-27T06:24:03+00:00",
    "grund": "Senkung schon 356 h alt",
@@ -22,6 +32,16 @@
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
+  "B00ID4CWZ6": {
+   "geprueft": "2026-12-27T07:30:15+00:00",
+   "grund": "Senkung schon 314 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3999,
+   "rabatt": 0.5000625078134766,
+   "rang": 10576,
+   "referenz": 7999,
+   "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
+  },
   "B0791WFFNP": {
    "geprueft": "2026-12-27T05:46:25+00:00",
    "grund": "Senkung schon 373 h alt",
@@ -31,16 +51,6 @@
    "rang": 21013,
    "referenz": 2999,
    "titel": "Mozart: Cosi Fan Tutte (Royal Opera House, 2016) DVD:"
-  },
-  "B07BC2XJYK": {
-   "geprueft": "2026-12-27T06:24:03+00:00",
-   "grund": "Senkung schon 190 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 1465,
-   "rabatt": 0.43588756257219874,
-   "rang": 853,
-   "referenz": 2597,
-   "titel": "Haikyu!! - Staffel 2 - Vol.1 - DVD:"
   },
   "B07S2R4KKJ": {
    "geprueft": "2026-12-27T05:46:25+00:00",
@@ -112,25 +122,15 @@
    "referenz": 2399,
    "titel": "Fischer & Honsel Tischleuchte Rimini"
   },
-  "B0FGPDXKP6": {
-   "geprueft": "2026-12-27T06:24:03+00:00",
-   "grund": "Senkung schon 199 h alt",
-   "kategorie": "Elektronik & Foto",
-   "preis": 6999,
-   "rabatt": 0.44146516638735933,
-   "rang": 15103,
-   "referenz": 12531,
-   "titel": "JVC Nearphones HA-NP1T-GN im Earcuff-Design"
-  },
-  "B0FHJ8363M": {
-   "geprueft": "2026-12-27T05:46:25+00:00",
-   "grund": "Senkung schon 301 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 2299,
-   "rabatt": 0.4524886877828054,
-   "rang": 367,
-   "referenz": 4199,
-   "titel": "Zertifiziert und generalüberholt Ring Innenkamera Plus (Indoor…"
+  "B0FNN8YMC6": {
+   "geprueft": "2026-12-27T07:30:15+00:00",
+   "grund": "Senkung schon 318 h alt",
+   "kategorie": "Games",
+   "preis": 1999,
+   "rabatt": 0.4738088970781784,
+   "rang": 1575,
+   "referenz": 3799,
+   "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
   },
   "B0GGTKLL4Y": {
    "geprueft": "2026-12-27T05:46:25+00:00",
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 2530,
- "tokens": 2995
+ "produkte": 3550,
+ "tokens": 4170
 }
