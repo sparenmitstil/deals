@@ -1,5 +1,5 @@
 {
- "cursor": 1439,
+ "cursor": 2297,
  "datum": "2026-12-27",
  "knapp": {
   "B000NDCUVQ": {
@@ -72,16 +72,6 @@
    "referenz": 1799,
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
-  "B09ZHYZKVQ": {
-   "geprueft": "2026-12-27T05:46:25+00:00",
-   "grund": "Senkung schon 194 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 805,
-   "rabatt": 0.47351209941137995,
-   "rang": 19700,
-   "referenz": 1529,
-   "titel": "HABA Kullerbü Geländewagen mit Anhänger – Spielzeugauto ab 2"
-  },
   "B0BTQ138SL": {
    "geprueft": "2026-12-27T04:52:47+00:00",
    "grund": "Senkung schon 179 h alt",
@@ -142,6 +132,16 @@
    "referenz": 6000,
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
   },
+  "B0H794F1XC": {
+   "geprueft": "2026-12-27T09:20:31+00:00",
+   "grund": "Senkung schon 205 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 10999,
+   "rabatt": 0.4977625570776256,
+   "rang": 18983,
+   "referenz": 21900,
+   "titel": "Severin Filterkaffeemaschine, Glaskanne"
+  },
   "B0HFXB142J": {
    "geprueft": "2026-12-27T06:24:03+00:00",
    "grund": "Senkung schon 258 h alt",
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 4555,
- "tokens": 5336
+ "produkte": 5434,
+ "tokens": 6377
 }
