@@ -1,5 +1,5 @@
 {
- "cursor": 2239,
+ "cursor": 737,
  "datum": "2026-12-27",
  "knapp": {
   "B000NDCUVQ": {
@@ -63,8 +63,8 @@
    "titel": "Canal Toys - Style 4 Ever - DIY Lavalampe zum Selbermachen"
   },
   "B084DG1H6G": {
-   "geprueft": "2026-12-27T08:27:55+00:00",
-   "grund": "Senkung schon 183 h alt",
+   "geprueft": "2026-12-27T16:39:42+00:00",
+   "grund": "Senkung schon 191 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 799,
    "rabatt": 0.5558643690939411,
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 12884,
- "tokens": 14317
+ "produkte": 13692,
+ "tokens": 15135
 }
