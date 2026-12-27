@@ -1,5 +1,5 @@
 {
- "cursor": 1566,
+ "cursor": 2151,
  "datum": "2026-12-27",
  "knapp": {
   "B000NDCUVQ": {
@@ -23,12 +23,12 @@
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
   "B005T3TAA4": {
-   "geprueft": "2026-12-27T11:23:20+00:00",
-   "grund": "Senkung schon 357 h alt",
+   "geprueft": "2026-12-27T19:59:43+00:00",
+   "grund": "Senkung schon 366 h alt",
    "kategorie": "Auto & Motorrad",
    "preis": 794,
    "rabatt": 0.6912908242612752,
-   "rang": 8158,
+   "rang": 8159,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
@@ -83,8 +83,8 @@
    "titel": "Briloner Leuchten - LED Deckenlampe rahmenlos"
   },
   "B0BWDY98BF": {
-   "geprueft": "2026-12-27T11:23:20+00:00",
-   "grund": "Senkung schon 289 h alt",
+   "geprueft": "2026-12-27T19:59:43+00:00",
+   "grund": "Senkung schon 297 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 1912,
    "rabatt": 0.5096178507309567,
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 16931,
- "tokens": 18414
+ "produkte": 17622,
+ "tokens": 19112
 }
