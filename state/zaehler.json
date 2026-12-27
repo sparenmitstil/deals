@@ -1,14 +1,14 @@
 {
- "cursor": 1055,
+ "cursor": 2039,
  "datum": "2026-12-27",
  "knapp": {
   "B000NDCUVQ": {
-   "geprueft": "2026-12-27T07:30:15+00:00",
-   "grund": "Senkung schon 170 h alt",
+   "geprueft": "2026-12-27T13:48:24+00:00",
+   "grund": "Senkung schon 176 h alt",
    "kategorie": "Baumarkt",
    "preis": 839,
    "rabatt": 0.49151515151515146,
-   "rang": 4437,
+   "rang": 4544,
    "referenz": 1650,
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
   },
@@ -33,8 +33,8 @@
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
   "B00ID4CWZ6": {
-   "geprueft": "2026-12-27T07:30:15+00:00",
-   "grund": "Senkung schon 314 h alt",
+   "geprueft": "2026-12-27T13:48:24+00:00",
+   "grund": "Senkung schon 320 h alt",
    "kategorie": "Spielzeug",
    "preis": 3999,
    "rabatt": 0.5000625078134766,
@@ -113,12 +113,12 @@
    "titel": "Fischer & Honsel Tischleuchte Rimini"
   },
   "B0FNN8YMC6": {
-   "geprueft": "2026-12-27T07:30:15+00:00",
-   "grund": "Senkung schon 318 h alt",
+   "geprueft": "2026-12-27T13:48:24+00:00",
+   "grund": "Senkung schon 325 h alt",
    "kategorie": "Games",
    "preis": 1999,
    "rabatt": 0.4738088970781784,
-   "rang": 1575,
+   "rang": 1708,
    "referenz": 3799,
    "titel": "Call of Duty: Black Ops 7 - Xbox Series X und Xbox One (Exklusive…"
   },
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 9202,
- "tokens": 10594
+ "produkte": 10313,
+ "tokens": 11714
 }
