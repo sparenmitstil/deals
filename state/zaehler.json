@@ -1,5 +1,5 @@
 {
- "cursor": 1235,
+ "cursor": 1839,
  "datum": "2026-12-27",
  "knapp": {
   "B000NDCUVQ": {
@@ -23,12 +23,12 @@
    "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
   "B005T3TAA4": {
-   "geprueft": "2026-12-27T04:52:47+00:00",
-   "grund": "Senkung schon 350 h alt",
+   "geprueft": "2026-12-27T11:23:20+00:00",
+   "grund": "Senkung schon 357 h alt",
    "kategorie": "Auto & Motorrad",
    "preis": 794,
    "rabatt": 0.6912908242612752,
-   "rang": 8774,
+   "rang": 8158,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
@@ -73,22 +73,22 @@
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
   "B0BTQ138SL": {
-   "geprueft": "2026-12-27T04:52:47+00:00",
-   "grund": "Senkung schon 179 h alt",
+   "geprueft": "2026-12-27T11:23:20+00:00",
+   "grund": "Senkung schon 186 h alt",
    "kategorie": "Games",
    "preis": 999,
    "rabatt": 0.47586568730325285,
-   "rang": 13600,
+   "rang": 14553,
    "referenz": 1906,
    "titel": "Freaks and Geeks Freaks and Geeks Harry Potter Hogwarts Legacy Logo…"
   },
   "B0BWDY98BF": {
-   "geprueft": "2026-12-27T04:52:47+00:00",
-   "grund": "Senkung schon 282 h alt",
+   "geprueft": "2026-12-27T11:23:20+00:00",
+   "grund": "Senkung schon 289 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 1912,
    "rabatt": 0.5096178507309567,
-   "rang": 2039,
+   "rang": 3907,
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 6710,
- "tokens": 7974
+ "produkte": 7441,
+ "tokens": 8813
 }
