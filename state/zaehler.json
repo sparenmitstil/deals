@@ -1,7 +1,17 @@
 {
- "cursor": 653,
+ "cursor": 1432,
  "datum": "2026-12-27",
  "knapp": {
+  "B001ILAFY6": {
+   "geprueft": "2026-12-27T05:46:25+00:00",
+   "grund": "Senkung schon 227 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 649,
+   "rabatt": 0.15604681404421328,
+   "rang": 5455,
+   "referenz": 769,
+   "titel": "BGS 7232 | Kraft-Steckschlüssel-Einsatz Sechskant, tief | SW 32 mm"
+  },
   "B005T3TAA4": {
    "geprueft": "2026-12-27T04:52:47+00:00",
    "grund": "Senkung schon 350 h alt",
@@ -12,15 +22,55 @@
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
-  "B09HG2JYMG": {
-   "geprueft": "2026-12-27T04:52:47+00:00",
-   "grund": "Senkung schon 388 h alt",
+  "B01N6B5TPL": {
+   "geprueft": "2026-12-27T05:46:25+00:00",
+   "grund": "Senkung schon 189 h alt",
    "kategorie": "DVD & Blu-ray",
-   "preis": 874,
-   "rabatt": 0.12512512512512508,
-   "rang": 12,
-   "referenz": 999,
-   "titel": "Kevin - Allein zu Haus/ Kevin - Allein in New York,2 Blu-ray"
+   "preis": 799,
+   "rabatt": 0.40239341810022433,
+   "rang": 2202,
+   "referenz": 1337,
+   "titel": "Underworld: Blood Wars (DVD)"
+  },
+  "B0791WFFNP": {
+   "geprueft": "2026-12-27T05:46:25+00:00",
+   "grund": "Senkung schon 373 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1242,
+   "rabatt": 0.5858619539846616,
+   "rang": 21013,
+   "referenz": 2999,
+   "titel": "Mozart: Cosi Fan Tutte (Royal Opera House, 2016) DVD:"
+  },
+  "B07S2R4KKJ": {
+   "geprueft": "2026-12-27T05:46:25+00:00",
+   "grund": "Senkung schon 205 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 1999,
+   "rabatt": 0.5229116945107399,
+   "rang": 10197,
+   "referenz": 4190,
+   "titel": "Canal Toys - Style 4 Ever - DIY Lavalampe zum Selbermachen"
+  },
+  "B08VD5X3BB": {
+   "geprueft": "2026-12-27T05:46:25+00:00",
+   "grund": "Senkung schon 201 h alt",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 527,
+   "rabatt": 0.45726055612770344,
+   "rang": 16059,
+   "referenz": 971,
+   "titel": "Himalaya Skin Wellness Kurkuma Tabletten x 60 (30-Tage-Vorrat)"
+  },
+  "B09ZHYZKVQ": {
+   "geprueft": "2026-12-27T05:46:25+00:00",
+   "grund": "Senkung schon 194 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 805,
+   "rabatt": 0.47351209941137995,
+   "rang": 19700,
+   "referenz": 1529,
+   "titel": "HABA Kullerbü Geländewagen mit Anhänger – Spielzeugauto ab 2"
   },
   "B0BTQ138SL": {
    "geprueft": "2026-12-27T04:52:47+00:00",
@@ -62,26 +112,6 @@
    "referenz": 1390,
    "titel": "Collistar Professionale Matita Occhi Augenstift"
   },
-  "B0F79RKMYS": {
-   "geprueft": "2026-12-27T04:52:47+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 3423,
-   "rabatt": 0.09992111490928213,
-   "rang": 15004,
-   "referenz": 3803,
-   "titel": "G-STAR Damen 3301 Flare Jeans, Blau (Worn in Midnight…"
-  },
-  "B0FCMKRP1K": {
-   "geprueft": "2026-12-27T04:52:47+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 1431,
-   "rabatt": 0.09999999999999998,
-   "rang": 3019,
-   "referenz": 1590,
-   "titel": "Sloggi Zero Feel 2.0 Bralette Light Blue"
-  },
   "B0FD44RDQV": {
    "geprueft": "2026-12-27T04:52:47+00:00",
    "grund": "Senkung schon 312 h alt",
@@ -91,6 +121,16 @@
    "rang": 10,
    "referenz": 4599,
    "titel": "Amazon Echo Dot Kids (5. Gen.), Sternenstaub"
+  },
+  "B0FHJ8363M": {
+   "geprueft": "2026-12-27T05:46:25+00:00",
+   "grund": "Senkung schon 301 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 2299,
+   "rabatt": 0.4524886877828054,
+   "rang": 367,
+   "referenz": 4199,
+   "titel": "Zertifiziert und generalüberholt Ring Innenkamera Plus (Indoor…"
   },
   "B0FKTJBW59": {
    "geprueft": "2026-12-27T04:52:47+00:00",
@@ -102,57 +142,17 @@
    "referenz": 1390,
    "titel": "Bayer Chic 2000 Puppenschlafsack | Puppenkleidung | Sternchen Türkis"
   },
-  "B0G35GM31R": {
-   "geprueft": "2026-12-27T04:52:47+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+  "B0GGTKLL4Y": {
+   "geprueft": "2026-12-27T05:46:25+00:00",
+   "grund": "Senkung schon 292 h alt",
    "kategorie": "Fashion",
-   "preis": 3061,
-   "rabatt": 0.09997059688326959,
-   "rang": 124,
-   "referenz": 3401,
-   "titel": "502 Taper As Night Falls"
-  },
-  "B0G35K2FLG": {
-   "geprueft": "2026-12-27T04:52:47+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 3907,
-   "rabatt": 0.09997696383321819,
-   "rang": 2282,
-   "referenz": 4341,
-   "titel": "Ribcage Wide Leg H223 You're Excused"
-  },
-  "B0GF4CPR7D": {
-   "geprueft": "2026-12-27T04:52:47+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 20 %)",
-   "kategorie": "Fashion",
-   "preis": 10980,
-   "rabatt": 0.09999999999999998,
-   "rang": 10580,
-   "referenz": 12200,
-   "titel": "Calvin Klein Herren Ls Long Length Hooded Nylon Puff Lv04rh501g…"
-  },
-  "B0GF9WXKWJ": {
-   "geprueft": "2026-12-27T04:52:47+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 2630,
-   "rabatt": 0.0999315537303217,
-   "rang": 2780,
-   "referenz": 2922,
-   "titel": "Tommy Hilfiger Jungen Baumwoll-Zopf-Pullover Kb0Kb09753 andere…"
-  },
-  "B0GFDCPFGR": {
-   "geprueft": "2026-12-27T04:52:47+00:00",
-   "grund": "Senkung schon 383 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 1123,
-   "rabatt": 0.13548883756735952,
-   "rang": 100,
-   "referenz": 1299,
-   "titel": "Predator: Badlands Blu-ray"
+   "preis": 2750,
+   "rabatt": 0.5416666666666667,
+   "rang": 13566,
+   "referenz": 6000,
+   "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 1945,
+ "tokens": 2255
 }
