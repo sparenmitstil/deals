@@ -1,5 +1,5 @@
 {
- "cursor": 125,
+ "cursor": 1055,
  "datum": "2026-12-27",
  "knapp": {
   "B000NDCUVQ": {
@@ -13,8 +13,8 @@
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
   },
   "B002UZS0NW": {
-   "geprueft": "2026-12-27T06:24:03+00:00",
-   "grund": "Senkung schon 356 h alt",
+   "geprueft": "2026-12-27T12:51:50+00:00",
+   "grund": "Senkung schon 362 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 999,
    "rabatt": 0.5238322211630124,
@@ -143,16 +143,16 @@
    "titel": "Severin Filterkaffeemaschine, Glaskanne"
   },
   "B0HFXB142J": {
-   "geprueft": "2026-12-27T06:24:03+00:00",
-   "grund": "Senkung schon 258 h alt",
+   "geprueft": "2026-12-27T12:51:50+00:00",
+   "grund": "Senkung schon 264 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 2250,
    "rabatt": 0.48956442831215974,
-   "rang": 269,
+   "rang": 328,
    "referenz": 4408,
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 8153,
- "tokens": 9536
+ "produkte": 9202,
+ "tokens": 10594
 }
