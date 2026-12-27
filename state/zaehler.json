@@ -1,16 +1,16 @@
 {
- "cursor": 1432,
+ "cursor": 1876,
  "datum": "2026-12-27",
  "knapp": {
-  "B001ILAFY6": {
-   "geprueft": "2026-12-27T05:46:25+00:00",
-   "grund": "Senkung schon 227 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 649,
-   "rabatt": 0.15604681404421328,
-   "rang": 5455,
-   "referenz": 769,
-   "titel": "BGS 7232 | Kraft-Steckschlüssel-Einsatz Sechskant, tief | SW 32 mm"
+  "B002UZS0NW": {
+   "geprueft": "2026-12-27T06:24:03+00:00",
+   "grund": "Senkung schon 356 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 999,
+   "rabatt": 0.5238322211630124,
+   "rang": 3632,
+   "referenz": 2098,
+   "titel": "KREUL 17030 - Triton Acrylic Liquid Gold 750 ml"
   },
   "B005T3TAA4": {
    "geprueft": "2026-12-27T04:52:47+00:00",
@@ -22,16 +22,6 @@
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
-  "B01N6B5TPL": {
-   "geprueft": "2026-12-27T05:46:25+00:00",
-   "grund": "Senkung schon 189 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 799,
-   "rabatt": 0.40239341810022433,
-   "rang": 2202,
-   "referenz": 1337,
-   "titel": "Underworld: Blood Wars (DVD)"
-  },
   "B0791WFFNP": {
    "geprueft": "2026-12-27T05:46:25+00:00",
    "grund": "Senkung schon 373 h alt",
@@ -41,6 +31,16 @@
    "rang": 21013,
    "referenz": 2999,
    "titel": "Mozart: Cosi Fan Tutte (Royal Opera House, 2016) DVD:"
+  },
+  "B07BC2XJYK": {
+   "geprueft": "2026-12-27T06:24:03+00:00",
+   "grund": "Senkung schon 190 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1465,
+   "rabatt": 0.43588756257219874,
+   "rang": 853,
+   "referenz": 2597,
+   "titel": "Haikyu!! - Staffel 2 - Vol.1 - DVD:"
   },
   "B07S2R4KKJ": {
    "geprueft": "2026-12-27T05:46:25+00:00",
@@ -92,16 +92,6 @@
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
-  "B0CTCFWBQC": {
-   "geprueft": "2026-12-27T04:52:47+00:00",
-   "grund": "Senkung schon 842 h alt",
-   "kategorie": "Haustier",
-   "preis": 823,
-   "rabatt": 0.3135946622185154,
-   "rang": 9,
-   "referenz": 1199,
-   "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
-  },
   "B0CXJCWL9S": {
    "geprueft": "2026-12-27T04:52:47+00:00",
    "grund": "Senkung schon 206 h alt",
@@ -112,15 +102,25 @@
    "referenz": 1390,
    "titel": "Collistar Professionale Matita Occhi Augenstift"
   },
-  "B0FD44RDQV": {
-   "geprueft": "2026-12-27T04:52:47+00:00",
-   "grund": "Senkung schon 312 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 3499,
-   "rabatt": 0.23918243096325287,
-   "rang": 10,
-   "referenz": 4599,
-   "titel": "Amazon Echo Dot Kids (5. Gen.), Sternenstaub"
+  "B0DD7QL449": {
+   "geprueft": "2026-12-27T06:24:03+00:00",
+   "grund": "Senkung schon 251 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 1200,
+   "rabatt": 0.49979157982492706,
+   "rang": 9129,
+   "referenz": 2399,
+   "titel": "Fischer & Honsel Tischleuchte Rimini"
+  },
+  "B0FGPDXKP6": {
+   "geprueft": "2026-12-27T06:24:03+00:00",
+   "grund": "Senkung schon 199 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 6999,
+   "rabatt": 0.44146516638735933,
+   "rang": 15103,
+   "referenz": 12531,
+   "titel": "JVC Nearphones HA-NP1T-GN im Earcuff-Design"
   },
   "B0FHJ8363M": {
    "geprueft": "2026-12-27T05:46:25+00:00",
@@ -132,16 +132,6 @@
    "referenz": 4199,
    "titel": "Zertifiziert und generalüberholt Ring Innenkamera Plus (Indoor…"
   },
-  "B0FKTJBW59": {
-   "geprueft": "2026-12-27T04:52:47+00:00",
-   "grund": "Senkung schon 188 h alt",
-   "kategorie": "Baby",
-   "preis": 799,
-   "rabatt": 0.4251798561151079,
-   "rang": 9648,
-   "referenz": 1390,
-   "titel": "Bayer Chic 2000 Puppenschlafsack | Puppenkleidung | Sternchen Türkis"
-  },
   "B0GGTKLL4Y": {
    "geprueft": "2026-12-27T05:46:25+00:00",
    "grund": "Senkung schon 292 h alt",
@@ -151,8 +141,18 @@
    "rang": 13566,
    "referenz": 6000,
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
+  },
+  "B0HFXB142J": {
+   "geprueft": "2026-12-27T06:24:03+00:00",
+   "grund": "Senkung schon 258 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 2250,
+   "rabatt": 0.48956442831215974,
+   "rang": 269,
+   "referenz": 4408,
+   "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 1945,
- "tokens": 2255
+ "produkte": 2530,
+ "tokens": 2995
 }
