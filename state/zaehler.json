@@ -1,5 +1,5 @@
 {
- "cursor": 1406,
+ "cursor": 2239,
  "datum": "2026-12-27",
  "knapp": {
   "B000NDCUVQ": {
@@ -103,12 +103,12 @@
    "titel": "Collistar Professionale Matita Occhi Augenstift"
   },
   "B0DD7QL449": {
-   "geprueft": "2026-12-27T06:24:03+00:00",
-   "grund": "Senkung schon 251 h alt",
+   "geprueft": "2026-12-27T15:58:31+00:00",
+   "grund": "Senkung schon 261 h alt",
    "kategorie": "Beleuchtung",
    "preis": 1200,
    "rabatt": 0.49979157982492706,
-   "rang": 9129,
+   "rang": 14444,
    "referenz": 2399,
    "titel": "Fischer & Honsel Tischleuchte Rimini"
   },
@@ -133,12 +133,12 @@
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
   },
   "B0H794F1XC": {
-   "geprueft": "2026-12-27T09:20:31+00:00",
-   "grund": "Senkung schon 205 h alt",
+   "geprueft": "2026-12-27T15:58:31+00:00",
+   "grund": "Senkung schon 211 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 10999,
    "rabatt": 0.4977625570776256,
-   "rang": 18983,
+   "rang": 18979,
    "referenz": 21900,
    "titel": "Severin Filterkaffeemaschine, Glaskanne"
   },
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 12033,
- "tokens": 13454
+ "produkte": 12884,
+ "tokens": 14317
 }
