@@ -1,5 +1,5 @@
 {
- "cursor": 1416,
+ "cursor": 2196,
  "datum": "2026-12-27",
  "knapp": {
   "B000NDCUVQ": {
@@ -72,15 +72,15 @@
    "referenz": 1799,
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
-  "B0BTQ138SL": {
-   "geprueft": "2026-12-27T11:23:20+00:00",
-   "grund": "Senkung schon 186 h alt",
-   "kategorie": "Games",
-   "preis": 999,
-   "rabatt": 0.47586568730325285,
-   "rang": 14553,
-   "referenz": 1906,
-   "titel": "Freaks and Geeks Freaks and Geeks Harry Potter Hogwarts Legacy Logo…"
+  "B09N3SBPWP": {
+   "geprueft": "2026-12-27T17:56:35+00:00",
+   "grund": "Senkung schon 222 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 1690,
+   "rabatt": 0.5164520743919885,
+   "rang": 19448,
+   "referenz": 3495,
+   "titel": "Briloner Leuchten - LED Deckenlampe rahmenlos"
   },
   "B0BWDY98BF": {
    "geprueft": "2026-12-27T11:23:20+00:00",
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 14382,
- "tokens": 15836
+ "produkte": 15191,
+ "tokens": 16655
 }
