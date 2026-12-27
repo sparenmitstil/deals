@@ -1,5 +1,5 @@
 {
- "cursor": 2151,
+ "cursor": 523,
  "datum": "2026-12-27",
  "knapp": {
   "B000NDCUVQ": {
@@ -53,12 +53,12 @@
    "titel": "Mozart: Cosi Fan Tutte (Royal Opera House, 2016) DVD:"
   },
   "B07S2R4KKJ": {
-   "geprueft": "2026-12-27T11:59:29+00:00",
-   "grund": "Senkung schon 211 h alt",
+   "geprueft": "2026-12-27T20:38:44+00:00",
+   "grund": "Senkung schon 220 h alt",
    "kategorie": "Beleuchtung",
    "preis": 1999,
    "rabatt": 0.5229116945107399,
-   "rang": 10197,
+   "rang": 14265,
    "referenz": 4190,
    "titel": "Canal Toys - Style 4 Ever - DIY Lavalampe zum Selbermachen"
   },
@@ -113,12 +113,12 @@
    "titel": "Fischer & Honsel Tischleuchte Rimini"
   },
   "B0GGTKLL4Y": {
-   "geprueft": "2026-12-27T11:59:29+00:00",
-   "grund": "Senkung schon 299 h alt",
+   "geprueft": "2026-12-27T20:38:44+00:00",
+   "grund": "Senkung schon 307 h alt",
    "kategorie": "Fashion",
    "preis": 2750,
    "rabatt": 0.5416666666666667,
-   "rang": 13566,
+   "rang": 11774,
    "referenz": 6000,
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
   },
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 17622,
- "tokens": 19112
+ "produkte": 18395,
+ "tokens": 19890
 }
