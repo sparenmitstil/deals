@@ -1,5 +1,5 @@
 {
- "cursor": 452,
+ "cursor": 1439,
  "datum": "2026-12-27",
  "knapp": {
   "B000NDCUVQ": {
@@ -62,15 +62,15 @@
    "referenz": 4190,
    "titel": "Canal Toys - Style 4 Ever - DIY Lavalampe zum Selbermachen"
   },
-  "B08VD5X3BB": {
-   "geprueft": "2026-12-27T05:46:25+00:00",
-   "grund": "Senkung schon 201 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 527,
-   "rabatt": 0.45726055612770344,
-   "rang": 16059,
-   "referenz": 971,
-   "titel": "Himalaya Skin Wellness Kurkuma Tabletten x 60 (30-Tage-Vorrat)"
+  "B084DG1H6G": {
+   "geprueft": "2026-12-27T08:27:55+00:00",
+   "grund": "Senkung schon 183 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 799,
+   "rabatt": 0.5558643690939411,
+   "rang": 4121,
+   "referenz": 1799,
+   "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
   "B09ZHYZKVQ": {
    "geprueft": "2026-12-27T05:46:25+00:00",
@@ -153,6 +153,6 @@
    "titel": "Stanley 1913 Flip Straw Trinkflasche 0.7L - Sorbet Garden"
   }
  },
- "produkte": 3550,
- "tokens": 4170
+ "produkte": 4555,
+ "tokens": 5336
 }
