@@ -1,5 +1,5 @@
 {
- "cursor": 1394,
+ "cursor": 0,
  "datum": "2026-12-28",
  "knapp": {
   "B000NDCUVQ": {
@@ -153,6 +153,6 @@
    "titel": "Severin Filterkaffeemaschine, Glaskanne"
   }
  },
- "produkte": 6120,
- "tokens": 7068
+ "produkte": 7059,
+ "tokens": 8168
 }
