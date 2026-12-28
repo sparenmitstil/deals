@@ -1,5 +1,5 @@
 {
- "cursor": 1660,
+ "cursor": 424,
  "datum": "2026-12-28",
  "knapp": {
   "B000NDCUVQ": {
@@ -103,12 +103,12 @@
    "titel": "Briloner Leuchten - LED Deckenlampe rahmenlos"
   },
   "B0BTQ138SL": {
-   "geprueft": "2026-12-28T06:41:54+00:00",
-   "grund": "Senkung schon 205 h alt",
+   "geprueft": "2026-12-28T16:54:46+00:00",
+   "grund": "Senkung schon 215 h alt",
    "kategorie": "Games",
    "preis": 999,
    "rabatt": 0.47586568730325285,
-   "rang": 14575,
+   "rang": 15478,
    "referenz": 1906,
    "titel": "Freaks and Geeks Freaks and Geeks Harry Potter Hogwarts Legacy Logo…"
   },
@@ -153,6 +153,6 @@
    "titel": "Severin Filterkaffeemaschine, Glaskanne"
   }
  },
- "produkte": 11427,
- "tokens": 12830
+ "produkte": 12597,
+ "tokens": 14011
 }
