@@ -1,5 +1,5 @@
 {
- "cursor": 841,
+ "cursor": 1725,
  "datum": "2026-12-28",
  "knapp": {
   "B000NDCUVQ": {
@@ -31,16 +31,6 @@
    "rang": 9665,
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
-  },
-  "B07BC2XJYK": {
-   "geprueft": "2026-12-28T04:31:56+00:00",
-   "grund": "Senkung schon 212 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 1465,
-   "rabatt": 0.43588756257219874,
-   "rang": 1786,
-   "referenz": 2597,
-   "titel": "Haikyu!! - Staffel 2 - Vol.1 - DVD:"
   },
   "B07ND8BD3K": {
    "geprueft": "2026-12-28T05:43:04+00:00",
@@ -91,6 +81,16 @@
    "rang": 11324,
    "referenz": 4592,
    "titel": "W WIDMANN MILANO Party Fashion - 80er Jahre Trainingsanzug"
+  },
+  "B09N3SBPWP": {
+   "geprueft": "2026-12-28T08:10:54+00:00",
+   "grund": "Senkung schon 236 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 1690,
+   "rabatt": 0.5164520743919885,
+   "rang": 21002,
+   "referenz": 3495,
+   "titel": "Briloner Leuchten - LED Deckenlampe rahmenlos"
   },
   "B0BTQ138SL": {
    "geprueft": "2026-12-28T06:41:54+00:00",
@@ -153,6 +153,6 @@
    "titel": "Severin Filterkaffeemaschine, Glaskanne"
   }
  },
- "produkte": 3060,
- "tokens": 3525
+ "produkte": 4080,
+ "tokens": 4706
 }

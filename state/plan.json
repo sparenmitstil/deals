@@ -1,13 +1,60 @@
 {
  "datum": "2026-12-28",
- "deals": {},
+ "deals": {
+  "B01MTNEF5Y": {
+   "asin": "B01MTNEF5Y",
+   "bild_url": "https://m.media-amazon.com/images/I/51qDjMKks+L.jpg",
+   "bullets": [
+    "Vollständig verstellbares 9Forty Profil",
+    "Team-Logo der Charlotte Hornets auf der Vorderseite aufgestickt",
+    "Aufgestickte New-Era-Flagge auf der linken Seite"
+   ],
+   "gefunden": "2026-12-28T05:43:04+00:00",
+   "geprueft": "2026-12-28T08:10:54+00:00",
+   "kategorie": "Sport & Freizeit",
+   "preis": 1400,
+   "preis_eingeplant": 1400,
+   "push": true,
+   "rabatt": 0.5473650177820886,
+   "rang": 2049,
+   "referenz": 3093,
+   "slot": "2026-12-28T09:00:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20New%20Era%20NBA%20The%20League%209Forty%20Verstellbare%20Basecap%20Charlotte%20Hornets%2C%20gerade%20%E2%88%9254%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*New Era NBA The League 9Forty Verstellbare Basecap Charlotte Hornets*\n📦 Sport & Freizeit\n\nVorher: ~30,93 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *14,00 €* (−54 %)\n\n• Vollständig verstellbares 9Forty Profil\n• Team-Logo der Charlotte Hornets auf der Vorderseite aufgestickt\n• Aufgestickte New-Era-Flagge auf der linken Seite\n\n👉 Zum Angebot: https://www.amazon.de/dp/B01MTNEF5Y?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B01MTNEF5Y\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 28.12.2026, 09:10 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "New Era NBA The League 9Forty Verstellbare Basecap Charlotte Hornets"
+  },
+  "B0DSWH86JL": {
+   "asin": "B0DSWH86JL",
+   "bild_url": "https://m.media-amazon.com/images/I/71mA5PsOKTL.jpg",
+   "bullets": [
+    "Polokragen",
+    "Knopfverschluss",
+    "Rippdesign an Kragen und Ärmelsäumen"
+   ],
+   "gefunden": "2026-12-28T05:43:04+00:00",
+   "geprueft": "2026-12-28T08:10:54+00:00",
+   "kategorie": "Fashion",
+   "preis": 3497,
+   "preis_eingeplant": 3497,
+   "push": true,
+   "rabatt": 0.5000714796283059,
+   "rang": 18096,
+   "referenz": 6995,
+   "slot": "2026-12-28T09:25:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%208719965012981%20Dunda%20Overdyed%20Slim%20Polo%2C%20gerade%20%E2%88%9250%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*8719965012981 Dunda Overdyed Slim Polo*\n📦 Fashion\n\nVorher: ~69,95 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *34,97 €* (−50 %)\n\n• Polokragen\n• Knopfverschluss\n• Rippdesign an Kragen und Ärmelsäumen\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0DSWH86JL?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0DSWH86JL\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 28.12.2026, 09:10 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "8719965012981 Dunda Overdyed Slim Polo"
+  }
+ },
  "slots": [
   {
-   "asin": null,
+   "asin": "B01MTNEF5Y",
    "zeit": "2026-12-28T09:00:00+00:00"
   },
   {
-   "asin": null,
+   "asin": "B0DSWH86JL",
    "zeit": "2026-12-28T09:25:00+00:00"
   },
   {
