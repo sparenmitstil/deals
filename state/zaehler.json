@@ -1,7 +1,17 @@
 {
- "cursor": 1393,
+ "cursor": 2263,
  "datum": "2026-12-28",
  "knapp": {
+  "B000NDCUVQ": {
+   "geprueft": "2026-12-28T05:43:04+00:00",
+   "grund": "Senkung schon 192 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 839,
+   "rabatt": 0.49151515151515146,
+   "rang": 4544,
+   "referenz": 1650,
+   "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
+  },
   "B001ILAFY6": {
    "geprueft": "2026-12-28T04:31:56+00:00",
    "grund": "Senkung schon 250 h alt",
@@ -22,15 +32,15 @@
    "referenz": 2199,
    "titel": "animonda Vom Feinsten Katzenfutter nass Adult Vielfalt (32 x 100 g)"
   },
-  "B00GQV4GFW": {
-   "geprueft": "2026-12-28T04:31:56+00:00",
-   "grund": "Senkung schon 438 h alt",
-   "kategorie": "Computer & Zubehör",
-   "preis": 599,
-   "rabatt": 0.14306151645207443,
-   "rang": 32,
-   "referenz": 699,
-   "titel": "DIGITUS LAN Kabel Cat 6A – 7 m – S/FTP Geschirmt – Schwarz"
+  "B00ID4CWZ6": {
+   "geprueft": "2026-12-28T05:43:04+00:00",
+   "grund": "Senkung schon 336 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3999,
+   "rabatt": 0.5000625078134766,
+   "rang": 9665,
+   "referenz": 7999,
+   "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
   "B07BC2XJYK": {
    "geprueft": "2026-12-28T04:31:56+00:00",
@@ -41,6 +51,16 @@
    "rang": 1786,
    "referenz": 2597,
    "titel": "Haikyu!! - Staffel 2 - Vol.1 - DVD:"
+  },
+  "B07ND8BD3K": {
+   "geprueft": "2026-12-28T05:43:04+00:00",
+   "grund": "Senkung schon 172 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 3304,
+   "rabatt": 0.5562122229684352,
+   "rang": 6181,
+   "referenz": 7445,
+   "titel": "Severin Kaffeemaschine mit Glaskanne"
   },
   "B07S2R4KKJ": {
    "geprueft": "2026-12-28T04:31:56+00:00",
@@ -62,45 +82,35 @@
    "referenz": 971,
    "titel": "Himalaya Skin Wellness Kurkuma Tabletten x 60 (30-Tage-Vorrat)"
   },
-  "B0DHSGF8FD": {
-   "geprueft": "2026-12-28T04:31:56+00:00",
-   "grund": "Senkung schon 426 h alt",
+  "B096B1GZBD": {
+   "geprueft": "2026-12-28T05:43:04+00:00",
+   "grund": "Senkung schon 175 h alt",
    "kategorie": "Spielzeug",
-   "preis": 1499,
-   "rabatt": 0.11771630370806352,
-   "rang": 53,
-   "referenz": 1699,
-   "titel": "LEGO Creator 3in1 Wilde Tiere: Rosa Flamingo 31170"
+   "preis": 1640,
+   "rabatt": 0.6428571428571428,
+   "rang": 11324,
+   "referenz": 4592,
+   "titel": "W WIDMANN MILANO Party Fashion - 80er Jahre Trainingsanzug"
   },
-  "B0DM6LHJCM": {
-   "geprueft": "2026-12-28T04:31:56+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+  "B09QZFLWXD": {
+   "geprueft": "2026-12-28T05:43:04+00:00",
+   "grund": "Senkung schon 538 h alt",
    "kategorie": "Fashion",
-   "preis": 3159,
-   "rabatt": 0.09999999999999998,
-   "rang": 10612,
-   "referenz": 3510,
-   "titel": "Reebok Classic Nylon"
+   "preis": 699,
+   "rabatt": 0.3003003003003003,
+   "rang": 1676,
+   "referenz": 999,
+   "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
   },
-  "B0DX8B9K9S": {
-   "geprueft": "2026-12-28T04:31:56+00:00",
-   "grund": "Senkung schon 336 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 6499,
-   "rabatt": 0.13335111348179762,
-   "rang": 142,
-   "referenz": 7499,
-   "titel": "Ring Außenkamera Plus 2K (neueste Gen.), Power-over-Ethernet"
-  },
-  "B0F7RT8L4J": {
-   "geprueft": "2026-12-28T04:31:56+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 1647,
-   "rabatt": 0.09999999999999998,
-   "rang": 2641,
-   "referenz": 1830,
-   "titel": "Onlemily Hw Straight Ank Dnm Mae009 Noos"
+  "B0CFVRYV9L": {
+   "geprueft": "2026-12-28T05:43:04+00:00",
+   "grund": "Senkung schon 253 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 999,
+   "rabatt": 0.16680567139282731,
+   "rang": 16641,
+   "referenz": 1199,
+   "titel": "Day Zero - limitiertes Mediabook Cover A - DVD + BD:"
   },
   "B0FHJ8363M": {
    "geprueft": "2026-12-28T04:31:56+00:00",
@@ -111,16 +121,6 @@
    "rang": 454,
    "referenz": 4199,
    "titel": "Zertifiziert und generalüberholt Ring Innenkamera Plus (Indoor…"
-  },
-  "B0FJFRF6SM": {
-   "geprueft": "2026-12-28T04:31:56+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Garten",
-   "preis": 399,
-   "rabatt": 0.11725663716814161,
-   "rang": 43,
-   "referenz": 452,
-   "titel": "TFA Dostmann Digitales Mini Luftfeuchtigkeitsmesser Innen"
   },
   "B0G66CT7Y4": {
    "geprueft": "2026-12-28T04:31:56+00:00",
@@ -153,6 +153,6 @@
    "titel": "Severin Filterkaffeemaschine, Glaskanne"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 2040,
+ "tokens": 2350
 }
