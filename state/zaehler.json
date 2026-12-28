@@ -1,5 +1,5 @@
 {
- "cursor": 678,
+ "cursor": 1660,
  "datum": "2026-12-28",
  "knapp": {
   "B000NDCUVQ": {
@@ -13,12 +13,12 @@
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
   },
   "B005T3TAA4": {
-   "geprueft": "2026-12-28T06:41:54+00:00",
-   "grund": "Senkung schon 376 h alt",
+   "geprueft": "2026-12-28T15:52:56+00:00",
+   "grund": "Senkung schon 385 h alt",
    "kategorie": "Auto & Motorrad",
    "preis": 794,
    "rabatt": 0.6912908242612752,
-   "rang": 8540,
+   "rang": 8060,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
@@ -31,6 +31,16 @@
    "rang": 10761,
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
+  },
+  "B00KZ1WWQE": {
+   "geprueft": "2026-12-28T15:52:56+00:00",
+   "grund": "Senkung schon 370 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 799,
+   "rabatt": 0.5322014051522248,
+   "rang": 8965,
+   "referenz": 1708,
+   "titel": "W WIDMANN MILANO Party Fashion - Pailletten Weste"
   },
   "B07ND8BD3K": {
    "geprueft": "2026-12-28T14:56:36+00:00",
@@ -53,12 +63,12 @@
    "titel": "Canal Toys - Style 4 Ever - DIY Lavalampe zum Selbermachen"
   },
   "B084DG1H6G": {
-   "geprueft": "2026-12-28T06:41:54+00:00",
-   "grund": "Senkung schon 205 h alt",
+   "geprueft": "2026-12-28T15:52:56+00:00",
+   "grund": "Senkung schon 214 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 799,
    "rabatt": 0.5558643690939411,
-   "rang": 4528,
+   "rang": 7735,
    "referenz": 1799,
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
@@ -103,24 +113,14 @@
    "titel": "Freaks and Geeks Freaks and Geeks Harry Potter Hogwarts Legacy Logo…"
   },
   "B0BWDY98BF": {
-   "geprueft": "2026-12-28T06:41:54+00:00",
-   "grund": "Senkung schon 308 h alt",
+   "geprueft": "2026-12-28T15:52:56+00:00",
+   "grund": "Senkung schon 317 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 1912,
    "rabatt": 0.5096178507309567,
-   "rang": 3910,
+   "rang": 2655,
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
-  },
-  "B0FHJ8363M": {
-   "geprueft": "2026-12-28T13:49:54+00:00",
-   "grund": "Senkung schon 333 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 2299,
-   "rabatt": 0.4524886877828054,
-   "rang": 454,
-   "referenz": 4199,
-   "titel": "Zertifiziert und generalüberholt Ring Innenkamera Plus (Indoor…"
   },
   "B0GGTKLL4Y": {
    "geprueft": "2026-12-28T13:49:54+00:00",
@@ -153,6 +153,6 @@
    "titel": "Severin Filterkaffeemaschine, Glaskanne"
   }
  },
- "produkte": 10319,
- "tokens": 11711
+ "produkte": 11427,
+ "tokens": 12830
 }
