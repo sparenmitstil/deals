@@ -1,5 +1,5 @@
 {
- "cursor": 2263,
+ "cursor": 841,
  "datum": "2026-12-28",
  "knapp": {
   "B000NDCUVQ": {
@@ -12,25 +12,15 @@
    "referenz": 1650,
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
   },
-  "B001ILAFY6": {
-   "geprueft": "2026-12-28T04:31:56+00:00",
-   "grund": "Senkung schon 250 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 649,
-   "rabatt": 0.15604681404421328,
-   "rang": 4483,
-   "referenz": 769,
-   "titel": "BGS 7232 | Kraft-Steckschlüssel-Einsatz Sechskant, tief | SW 32 mm"
-  },
-  "B00352M8SW": {
-   "geprueft": "2026-12-28T04:31:56+00:00",
-   "grund": "Senkung schon 300 h alt",
-   "kategorie": "Haustier",
-   "preis": 1719,
-   "rabatt": 0.21828103683492495,
-   "rang": 39,
-   "referenz": 2199,
-   "titel": "animonda Vom Feinsten Katzenfutter nass Adult Vielfalt (32 x 100 g)"
+  "B005T3TAA4": {
+   "geprueft": "2026-12-28T06:41:54+00:00",
+   "grund": "Senkung schon 376 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 794,
+   "rabatt": 0.6912908242612752,
+   "rang": 8540,
+   "referenz": 2572,
+   "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
   "B00ID4CWZ6": {
    "geprueft": "2026-12-28T05:43:04+00:00",
@@ -72,6 +62,16 @@
    "referenz": 4190,
    "titel": "Canal Toys - Style 4 Ever - DIY Lavalampe zum Selbermachen"
   },
+  "B084DG1H6G": {
+   "geprueft": "2026-12-28T06:41:54+00:00",
+   "grund": "Senkung schon 205 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 799,
+   "rabatt": 0.5558643690939411,
+   "rang": 4528,
+   "referenz": 1799,
+   "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
+  },
   "B08VD5X3BB": {
    "geprueft": "2026-12-28T04:31:56+00:00",
    "grund": "Senkung schon 224 h alt",
@@ -92,25 +92,25 @@
    "referenz": 4592,
    "titel": "W WIDMANN MILANO Party Fashion - 80er Jahre Trainingsanzug"
   },
-  "B09QZFLWXD": {
-   "geprueft": "2026-12-28T05:43:04+00:00",
-   "grund": "Senkung schon 538 h alt",
-   "kategorie": "Fashion",
-   "preis": 699,
-   "rabatt": 0.3003003003003003,
-   "rang": 1676,
-   "referenz": 999,
-   "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
-  },
-  "B0CFVRYV9L": {
-   "geprueft": "2026-12-28T05:43:04+00:00",
-   "grund": "Senkung schon 253 h alt",
-   "kategorie": "DVD & Blu-ray",
+  "B0BTQ138SL": {
+   "geprueft": "2026-12-28T06:41:54+00:00",
+   "grund": "Senkung schon 205 h alt",
+   "kategorie": "Games",
    "preis": 999,
-   "rabatt": 0.16680567139282731,
-   "rang": 16641,
-   "referenz": 1199,
-   "titel": "Day Zero - limitiertes Mediabook Cover A - DVD + BD:"
+   "rabatt": 0.47586568730325285,
+   "rang": 14575,
+   "referenz": 1906,
+   "titel": "Freaks and Geeks Freaks and Geeks Harry Potter Hogwarts Legacy Logo…"
+  },
+  "B0BWDY98BF": {
+   "geprueft": "2026-12-28T06:41:54+00:00",
+   "grund": "Senkung schon 308 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1912,
+   "rabatt": 0.5096178507309567,
+   "rang": 3910,
+   "referenz": 3899,
+   "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
   "B0FHJ8363M": {
    "geprueft": "2026-12-28T04:31:56+00:00",
@@ -122,16 +122,6 @@
    "referenz": 4199,
    "titel": "Zertifiziert und generalüberholt Ring Innenkamera Plus (Indoor…"
   },
-  "B0G66CT7Y4": {
-   "geprueft": "2026-12-28T04:31:56+00:00",
-   "grund": "Senkung schon 175 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 1299,
-   "rabatt": 0.3572488866897575,
-   "rang": 17035,
-   "referenz": 2021,
-   "titel": "Janod, Schmuckatelier, 4 Schmuck aus Holz Klein Katzen, Ab 4 Jahren"
-  },
   "B0GGTKLL4Y": {
    "geprueft": "2026-12-28T04:31:56+00:00",
    "grund": "Senkung schon 315 h alt",
@@ -141,6 +131,16 @@
    "rang": 12186,
    "referenz": 6000,
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
+  },
+  "B0GY4G9763": {
+   "geprueft": "2026-12-28T06:41:54+00:00",
+   "grund": "Senkung schon 389 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 799,
+   "rabatt": 0.6523063533507398,
+   "rang": 18090,
+   "referenz": 2298,
+   "titel": "NICI Kuscheltier Bär Capiccino 25cm - 63227"
   },
   "B0H794F1XC": {
    "geprueft": "2026-12-28T04:31:56+00:00",
@@ -153,6 +153,6 @@
    "titel": "Severin Filterkaffeemaschine, Glaskanne"
   }
  },
- "produkte": 2040,
- "tokens": 2350
+ "produkte": 3060,
+ "tokens": 3525
 }
