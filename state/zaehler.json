@@ -1,5 +1,5 @@
 {
- "cursor": 291,
+ "cursor": 1424,
  "datum": "2026-12-28",
  "knapp": {
   "B000NDCUVQ": {
@@ -72,16 +72,6 @@
    "referenz": 1799,
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
-  "B08VD5X3BB": {
-   "geprueft": "2026-12-28T13:49:54+00:00",
-   "grund": "Senkung schon 233 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 527,
-   "rabatt": 0.45726055612770344,
-   "rang": 7961,
-   "referenz": 971,
-   "titel": "Himalaya Skin Wellness Kurkuma Tabletten x 60 (30-Tage-Vorrat)"
-  },
   "B096B1GZBD": {
    "geprueft": "2026-12-28T14:56:36+00:00",
    "grund": "Senkung schon 184 h alt",
@@ -132,6 +122,16 @@
    "referenz": 6000,
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
   },
+  "B0GWML5DMT": {
+   "geprueft": "2026-12-28T19:51:25+00:00",
+   "grund": "Senkung schon 198 h alt",
+   "kategorie": "Fashion",
+   "preis": 5490,
+   "rabatt": 0.5776923076923077,
+   "rang": 16246,
+   "referenz": 13000,
+   "titel": "G-Star Raw C.V. Contor Barrel Wide Jeans"
+  },
   "B0GY4G9763": {
    "geprueft": "2026-12-28T06:41:54+00:00",
    "grund": "Senkung schon 389 h alt",
@@ -153,6 +153,6 @@
    "titel": "Severin Filterkaffeemaschine, Glaskanne"
   }
  },
- "produkte": 14856,
- "tokens": 16290
+ "produkte": 16026,
+ "tokens": 17469
 }
