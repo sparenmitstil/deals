@@ -1,5 +1,5 @@
 {
- "cursor": 979,
+ "cursor": 1938,
  "datum": "2026-12-28",
  "knapp": {
   "B000NDCUVQ": {
@@ -43,12 +43,12 @@
    "titel": "Severin Kaffeemaschine mit Glaskanne"
   },
   "B07S2R4KKJ": {
-   "geprueft": "2026-12-28T04:31:56+00:00",
-   "grund": "Senkung schon 228 h alt",
+   "geprueft": "2026-12-28T13:49:54+00:00",
+   "grund": "Senkung schon 237 h alt",
    "kategorie": "Beleuchtung",
    "preis": 1999,
    "rabatt": 0.5229116945107399,
-   "rang": 14276,
+   "rang": 13127,
    "referenz": 4190,
    "titel": "Canal Toys - Style 4 Ever - DIY Lavalampe zum Selbermachen"
   },
@@ -63,12 +63,12 @@
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
   "B08VD5X3BB": {
-   "geprueft": "2026-12-28T04:31:56+00:00",
-   "grund": "Senkung schon 224 h alt",
+   "geprueft": "2026-12-28T13:49:54+00:00",
+   "grund": "Senkung schon 233 h alt",
    "kategorie": "Drogerie & Körperpflege",
    "preis": 527,
    "rabatt": 0.45726055612770344,
-   "rang": 10298,
+   "rang": 7961,
    "referenz": 971,
    "titel": "Himalaya Skin Wellness Kurkuma Tabletten x 60 (30-Tage-Vorrat)"
   },
@@ -113,8 +113,8 @@
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
   "B0FHJ8363M": {
-   "geprueft": "2026-12-28T04:31:56+00:00",
-   "grund": "Senkung schon 324 h alt",
+   "geprueft": "2026-12-28T13:49:54+00:00",
+   "grund": "Senkung schon 333 h alt",
    "kategorie": "Baumarkt",
    "preis": 2299,
    "rabatt": 0.4524886877828054,
@@ -123,12 +123,12 @@
    "titel": "Zertifiziert und generalüberholt Ring Innenkamera Plus (Indoor…"
   },
   "B0GGTKLL4Y": {
-   "geprueft": "2026-12-28T04:31:56+00:00",
-   "grund": "Senkung schon 315 h alt",
+   "geprueft": "2026-12-28T13:49:54+00:00",
+   "grund": "Senkung schon 324 h alt",
    "kategorie": "Fashion",
    "preis": 2750,
    "rabatt": 0.5416666666666667,
-   "rang": 12186,
+   "rang": 10795,
    "referenz": 6000,
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
   },
@@ -153,6 +153,6 @@
    "titel": "Severin Filterkaffeemaschine, Glaskanne"
   }
  },
- "produkte": 8079,
- "tokens": 9350
+ "produkte": 9149,
+ "tokens": 10529
 }
