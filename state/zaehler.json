@@ -1,5 +1,5 @@
 {
- "cursor": 2041,
+ "cursor": 867,
  "datum": "2026-12-29",
  "knapp": {
   "B000NDCUVQ": {
@@ -143,16 +143,16 @@
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
   },
   "B0GWML5DMT": {
-   "geprueft": "2026-12-29T11:47:54+00:00",
-   "grund": "Senkung schon 214 h alt",
+   "geprueft": "2026-12-29T19:53:18+00:00",
+   "grund": "Senkung schon 222 h alt",
    "kategorie": "Fashion",
    "preis": 5490,
    "rabatt": 0.5776923076923077,
-   "rang": 11517,
+   "rang": 11521,
    "referenz": 13000,
    "titel": "G-Star Raw C.V. Contor Barrel Wide Jeans"
   }
  },
- "produkte": 14715,
- "tokens": 16153
+ "produkte": 15885,
+ "tokens": 17331
 }
