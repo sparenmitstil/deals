@@ -1,5 +1,5 @@
 {
- "cursor": 929,
+ "cursor": 1797,
  "datum": "2026-12-29",
  "knapp": {
   "B000NDCUVQ": {
@@ -112,16 +112,6 @@
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
-  "B0DYWG1CS8": {
-   "geprueft": "2026-12-29T07:57:37+00:00",
-   "grund": "Senkung schon 170 h alt",
-   "kategorie": "Fashion",
-   "preis": 559,
-   "rabatt": 0.4201244813278008,
-   "rang": 11307,
-   "referenz": 964,
-   "titel": "JAKO Unisex Tube Stutzen Dynamic, rot, L (Senior)"
-  },
   "B0F4D6D1B8": {
    "geprueft": "2026-12-29T05:01:38+00:00",
    "grund": "Senkung schon 181 h alt",
@@ -151,8 +141,18 @@
    "rang": 11224,
    "referenz": 6000,
    "titel": "FALKE Herren Warm 3/4 Funktionsunterhose Funktionswäsche"
+  },
+  "B0GWML5DMT": {
+   "geprueft": "2026-12-29T11:47:54+00:00",
+   "grund": "Senkung schon 214 h alt",
+   "kategorie": "Fashion",
+   "preis": 5490,
+   "rabatt": 0.5776923076923077,
+   "rang": 11517,
+   "referenz": 13000,
+   "titel": "G-Star Raw C.V. Contor Barrel Wide Jeans"
   }
  },
- "produkte": 6078,
- "tokens": 7031
+ "produkte": 6977,
+ "tokens": 8091
 }
