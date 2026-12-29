@@ -1,5 +1,5 @@
 {
- "cursor": 484,
+ "cursor": 1459,
  "datum": "2026-12-29",
  "knapp": {
   "B000NDCUVQ": {
@@ -53,12 +53,12 @@
    "titel": "Severin Kaffeemaschine mit Glaskanne"
   },
   "B07S2R4KKJ": {
-   "geprueft": "2026-12-29T05:01:38+00:00",
-   "grund": "Senkung schon 252 h alt",
+   "geprueft": "2026-12-29T14:00:17+00:00",
+   "grund": "Senkung schon 261 h alt",
    "kategorie": "Beleuchtung",
    "preis": 1999,
    "rabatt": 0.5229116945107399,
-   "rang": 11157,
+   "rang": 10959,
    "referenz": 4190,
    "titel": "Canal Toys - Style 4 Ever - DIY Lavalampe zum Selbermachen"
   },
@@ -72,13 +72,23 @@
    "referenz": 1799,
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
+  "B08JH4WGPN": {
+   "geprueft": "2026-12-29T14:00:17+00:00",
+   "grund": "Senkung schon 212 h alt",
+   "kategorie": "Fashion",
+   "preis": 995,
+   "rabatt": 0.4538968166849616,
+   "rang": 13248,
+   "referenz": 1822,
+   "titel": "Schiesser Jungen 2 PACK Unterhemd Feinripp Multipack"
+  },
   "B08VD5X3BB": {
-   "geprueft": "2026-12-29T05:01:38+00:00",
-   "grund": "Senkung schon 248 h alt",
+   "geprueft": "2026-12-29T14:00:17+00:00",
+   "grund": "Senkung schon 257 h alt",
    "kategorie": "Drogerie & Körperpflege",
    "preis": 527,
    "rabatt": 0.45726055612770344,
-   "rang": 7960,
+   "rang": 7848,
    "referenz": 971,
    "titel": "Himalaya Skin Wellness Kurkuma Tabletten x 60 (30-Tage-Vorrat)"
   },
@@ -112,16 +122,6 @@
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
-  "B0F4D6D1B8": {
-   "geprueft": "2026-12-29T05:01:38+00:00",
-   "grund": "Senkung schon 181 h alt",
-   "kategorie": "Garten",
-   "preis": 995,
-   "rabatt": 0.4238563983786914,
-   "rang": 2292,
-   "referenz": 1727,
-   "titel": "Kirchhoff Wasserleitung für Gartenbewässerung 25 mm x 5 m"
-  },
   "B0FKTJBW59": {
    "geprueft": "2026-12-29T07:57:37+00:00",
    "grund": "Senkung schon 239 h alt",
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Contor Barrel Wide Jeans"
   }
  },
- "produkte": 7997,
- "tokens": 9273
+ "produkte": 9067,
+ "tokens": 10455
 }
