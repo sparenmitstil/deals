@@ -1,5 +1,5 @@
 {
- "cursor": 867,
+ "cursor": 1896,
  "datum": "2026-12-29",
  "knapp": {
   "B000NDCUVQ": {
@@ -122,15 +122,15 @@
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
-  "B0FKTJBW59": {
-   "geprueft": "2026-12-29T15:52:15+00:00",
-   "grund": "Senkung schon 247 h alt",
-   "kategorie": "Baby",
-   "preis": 799,
-   "rabatt": 0.4251798561151079,
-   "rang": 9359,
-   "referenz": 1390,
-   "titel": "Bayer Chic 2000 Puppenschlafsack | Puppenkleidung | Sternchen Türkis"
+  "B0F1X8D7V7": {
+   "geprueft": "2026-12-29T20:47:38+00:00",
+   "grund": "Senkung schon 175 h alt",
+   "kategorie": "Fashion",
+   "preis": 1250,
+   "rabatt": 0.4817578772802653,
+   "rang": 10372,
+   "referenz": 2412,
+   "titel": "adidas Unisex Kinder Adilette Estrap 2.0 Children Sandal"
   },
   "B0GGTKLL4Y": {
    "geprueft": "2026-12-29T05:01:38+00:00",
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Contor Barrel Wide Jeans"
   }
  },
- "produkte": 15885,
- "tokens": 17331
+ "produkte": 16957,
+ "tokens": 18408
 }
