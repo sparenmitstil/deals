@@ -1,5 +1,5 @@
 {
- "cursor": 82,
+ "cursor": 1132,
  "datum": "2026-12-29",
  "knapp": {
   "B000NDCUVQ": {
@@ -13,12 +13,12 @@
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
   },
   "B005T3TAA4": {
-   "geprueft": "2026-12-29T07:57:37+00:00",
-   "grund": "Senkung schon 401 h alt",
+   "geprueft": "2026-12-29T15:52:15+00:00",
+   "grund": "Senkung schon 409 h alt",
    "kategorie": "Auto & Motorrad",
    "preis": 794,
    "rabatt": 0.6912908242612752,
-   "rang": 8416,
+   "rang": 7377,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
@@ -63,12 +63,12 @@
    "titel": "Canal Toys - Style 4 Ever - DIY Lavalampe zum Selbermachen"
   },
   "B084DG1H6G": {
-   "geprueft": "2026-12-29T07:57:37+00:00",
-   "grund": "Senkung schon 230 h alt",
+   "geprueft": "2026-12-29T15:52:15+00:00",
+   "grund": "Senkung schon 238 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 799,
    "rabatt": 0.5558643690939411,
-   "rang": 8202,
+   "rang": 14045,
    "referenz": 1799,
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
@@ -113,8 +113,8 @@
    "titel": "Freaks and Geeks Freaks and Geeks Harry Potter Hogwarts Legacy Logo…"
   },
   "B0BWDY98BF": {
-   "geprueft": "2026-12-29T07:57:37+00:00",
-   "grund": "Senkung schon 333 h alt",
+   "geprueft": "2026-12-29T15:52:15+00:00",
+   "grund": "Senkung schon 341 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 1912,
    "rabatt": 0.5096178507309567,
@@ -123,12 +123,12 @@
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
   "B0FKTJBW59": {
-   "geprueft": "2026-12-29T07:57:37+00:00",
-   "grund": "Senkung schon 239 h alt",
+   "geprueft": "2026-12-29T15:52:15+00:00",
+   "grund": "Senkung schon 247 h alt",
    "kategorie": "Baby",
    "preis": 799,
    "rabatt": 0.4251798561151079,
-   "rang": 9662,
+   "rang": 9359,
    "referenz": 1390,
    "titel": "Bayer Chic 2000 Puppenschlafsack | Puppenkleidung | Sternchen Türkis"
   },
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Contor Barrel Wide Jeans"
   }
  },
- "produkte": 10115,
- "tokens": 11511
+ "produkte": 11285,
+ "tokens": 12692
 }
