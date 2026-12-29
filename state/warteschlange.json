@@ -21,7 +21,7 @@
   "bild_url": "https://m.media-amazon.com/images/I/71kCQ5EU0GL.jpg",
   "bullets": [],
   "gefunden": "2026-12-29T07:57:37+00:00",
-  "geprueft": "2026-12-29T12:57:10+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 553,
   "rabatt": 0.26168224299065423,
@@ -36,30 +36,13 @@
    "Netzteil"
   ],
   "gefunden": "2026-12-29T07:57:37+00:00",
-  "geprueft": "2026-12-29T12:57:10+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 849,
   "rabatt": 0.1501501501501501,
   "rang": 100,
   "referenz": 999,
   "titel": "Schöne Bescherung Blu-ray:"
- },
- "B000NDCUXO": {
-  "asin": "B000NDCUXO",
-  "bild_url": "https://m.media-amazon.com/images/I/41HzKQiQ2QL.jpg",
-  "bullets": [
-   "Professionelles Bearbeiten von Holz, Gipsplatten, Leichtbaustoffen, Isolationen und Sandwichmaterial mit Stahl…",
-   "Durchmesser x Gesamtlänge: 10 x 600 mm",
-   "Für alle Bohrmaschinen mit Rundschaftbohreraufnahme"
-  ],
-  "gefunden": "2026-12-28T14:56:36+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
-  "kategorie": "Baumarkt",
-  "preis": 799,
-  "rabatt": 0.11024498886414258,
-  "rang": 14344,
-  "referenz": 898,
-  "titel": "Bosch Accessories Professional Schalungs- und Installationsbohrer (Ø 10 mm)"
  },
  "B000OF5TSY": {
   "asin": "B000OF5TSY",
@@ -121,11 +104,11 @@
    "PFLEGELEICHT UND WETTERFEST: Unempfindliches Gewebe lässt sich leicht reinigen und trotzt jeder Witterung."
   ],
   "gefunden": "2026-12-28T14:56:36+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Haustier",
   "preis": 1050,
   "rabatt": 0.22680412371134018,
-  "rang": 5214,
+  "rang": 5340,
   "referenz": 1358,
   "titel": "HUNTER Verstellbare Führleine"
  },
@@ -138,11 +121,11 @@
    "PP-Schaft garantiert lange Lebensdauer"
   ],
   "gefunden": "2026-12-28T18:52:24+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Bürobedarf & Schreibwaren",
   "preis": 722,
   "rabatt": 0.3860544217687075,
-  "rang": 7392,
+  "rang": 8574,
   "referenz": 1176,
   "titel": "STAEDTLER 364-23 Textsurfer classic Textmarker"
  },
@@ -229,6 +212,23 @@
   "referenz": 617,
   "titel": "Copic Sketch Marker | G43 (Pistachio) | Profi-Alkoholmarker"
  },
+ "B009HP8B8M": {
+  "asin": "B009HP8B8M",
+  "bild_url": "https://m.media-amazon.com/images/I/71G5dCyeJHL.jpg",
+  "bullets": [
+   "VIER KÖSTLICHE SORTEN IN EINER DOSE: Milka Naps Mix vereint die Sorten Alpenmilch – Erdbeere, Haselnuss und Crème au…",
+   "ZART UND VIELFÄLTIG: Die Täfelchen bieten eine harmonische Kombination aus cremiger Alpenmilch-Schokolade und den…",
+   "MAXIMALER VORRAT – MAXIMALER GENUSS: Großpackung mit 1 x 1 kg; Optimal für Büros, Stände oder als Vorrat für viele…"
+  ],
+  "gefunden": "2026-12-29T14:53:33+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
+  "kategorie": "Lebensmittel & Getränke",
+  "preis": 1711,
+  "rabatt": 0.15797244094488194,
+  "rang": 85,
+  "referenz": 2032,
+  "titel": "Milka Naps Mix, 1 kg"
+ },
  "B00BLE7FI4": {
   "asin": "B00BLE7FI4",
   "bild_url": "https://m.media-amazon.com/images/I/61QBDerK9aL.jpg",
@@ -283,7 +283,7 @@
    "GEEIGNET FÜR AUTOBATTERIEN UND KÜHLSYSTEME: Kann in Fahrzeugbatterien und Kühlsystemen verwendet werden, wenn…"
   ],
   "gefunden": "2026-12-29T09:54:57+00:00",
-  "geprueft": "2026-12-29T12:57:10+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Auto & Motorrad",
   "preis": 537,
   "rabatt": 0.10200668896321075,
@@ -315,11 +315,11 @@
    "Angenehm breitere Träger"
   ],
   "gefunden": "2026-12-28T14:56:36+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 2498,
   "rabatt": 0.17774851876234365,
-  "rang": 18356,
+  "rang": 19183,
   "referenz": 3038,
   "titel": "Triumph Damen BH Delicate Doreen N, ohne Bügel"
  },
@@ -400,11 +400,11 @@
    "Eng anliegend vom Oberschenkel bis zum Saum"
   ],
   "gefunden": "2026-12-29T06:28:52+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 1644,
   "rabatt": 0.10016420361247946,
-  "rang": 4752,
+  "rang": 4990,
   "referenz": 1827,
   "titel": "G-STAR RAW Herren Revend Skinny Jeans"
  },
@@ -432,11 +432,11 @@
    "Lässige Jeans mit normal geschnittener Taille und einzigartigen Eigenschaften: 5 Hosentaschen, Reißverschluss…"
   ],
   "gefunden": "2026-12-29T06:28:52+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 2310,
   "rabatt": 0.1001168679392287,
-  "rang": 6733,
+  "rang": 5492,
   "referenz": 2567,
   "titel": "Lee Herren-Jeans Luke, Slim Fit, Tapered Leg"
  },
@@ -534,11 +534,11 @@
    "Training"
   ],
   "gefunden": "2026-12-28T18:52:24+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 899,
   "rabatt": 0.28022417934347477,
-  "rang": 14393,
+  "rang": 8491,
   "referenz": 1249,
   "titel": "Joma Herren Sweatshirt Langarm - 6XS - 3XL - Winner"
  },
@@ -585,11 +585,11 @@
    "Universal Pictures"
   ],
   "gefunden": "2026-12-28T14:56:36+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 849,
   "rabatt": 0.1501501501501501,
-  "rang": 5754,
+  "rang": 4161,
   "referenz": 999,
   "titel": "Shrek - Der tollkühne Held"
  },
@@ -700,7 +700,7 @@
    "Zwei aufgesetzte Taschen am Gesäß"
   ],
   "gefunden": "2026-12-29T07:57:37+00:00",
-  "geprueft": "2026-12-29T07:57:37+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 2958,
   "rabatt": 0.10009126863401274,
@@ -804,6 +804,23 @@
   "referenz": 999,
   "titel": "Mortal Kombat Legends: Scorpion's Revenge Blu-ray:"
  },
+ "B085CDKHNJ": {
+  "asin": "B085CDKHNJ",
+  "bild_url": "https://m.media-amazon.com/images/I/51y7iA0DbKL.jpg",
+  "bullets": [
+   "3-FACH VERSTELLBAR & FLEXIBEL: Individuell anpassbare Hundeleine für kurze Führung in der Stadt oder mehr…",
+   "ROBUST & REISSFEST: Strapazierfähiges Polyester-Gurtband ist leicht, formstabil und hält auch stärkerer Zugbelastung…",
+   "LEICHT & PFLEGELEICHT: Weiches, flexibles Material liegt angenehm in der Hand, ist schnelltrocknend und wetterfest…"
+  ],
+  "gefunden": "2026-12-29T14:53:33+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
+  "kategorie": "Haustier",
+  "preis": 799,
+  "rabatt": 0.5003126954346466,
+  "rang": 7059,
+  "referenz": 1599,
+  "titel": "HUNTER London Verstellbare Führleine"
+ },
  "B086GW7WYV": {
   "asin": "B086GW7WYV",
   "bild_url": "https://m.media-amazon.com/images/I/81X41ujRBgL.jpg",
@@ -820,6 +837,19 @@
   "rang": 344,
   "referenz": 1799,
   "titel": "PUSTEFIX Nachfüllkanister I 2 x 2,5 l Seifenblasenflüssigkeit I Bunte Bubbles Made in…"
+ },
+ "B086PMKTJ7": {
+  "asin": "B086PMKTJ7",
+  "bild_url": "https://m.media-amazon.com/images/I/618LQ62FQ0L.jpg",
+  "bullets": [],
+  "gefunden": "2026-12-29T14:53:33+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 594,
+  "rabatt": 0.15021459227467815,
+  "rang": 4974,
+  "referenz": 699,
+  "titel": "Peppa Pig - Gerald Giraffe ist schon groß und andere Geschichten"
  },
  "B08763FLQ7": {
   "asin": "B08763FLQ7",
@@ -858,11 +888,11 @@
    "Sohle färbt nicht ab - ideal für drinnen & draußen"
   ],
   "gefunden": "2026-12-28T14:56:36+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 1124,
   "rabatt": 0.4522417153996101,
-  "rang": 2783,
+  "rang": 2869,
   "referenz": 2052,
   "titel": "Superfit Jungen Fussbettpantoffel Pantoffeln, BLAU 8020, 24 EU"
  },
@@ -1067,11 +1097,11 @@
   "bild_url": "https://m.media-amazon.com/images/I/81Ndio2mXVL.jpg",
   "bullets": [],
   "gefunden": "2026-12-29T06:28:52+00:00",
-  "geprueft": "2026-12-29T14:00:17+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 1460,
   "rabatt": 0.4274509803921569,
-  "rang": 267,
+  "rang": 310,
   "referenz": 2550,
   "titel": "No country for old men Blu-ray: FR Import:"
  },
@@ -1084,7 +1114,7 @@
    "Kinderleichter Einstieg dank Klettverschluss"
   ],
   "gefunden": "2026-12-29T09:54:57+00:00",
-  "geprueft": "2026-12-29T11:47:54+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 1395,
   "rabatt": 0.1425937307928703,
@@ -1152,11 +1182,11 @@
    "Logo-Label am Band"
   ],
   "gefunden": "2026-12-28T14:56:36+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 500,
   "rabatt": 0.1007194244604317,
-  "rang": 13323,
+  "rang": 6555,
   "referenz": 556,
   "titel": "Champion Damen Shock Absorber Sn109 Active D+ Classic Trainings-BH"
  },
@@ -1220,7 +1250,7 @@
    "Sicher und sanft: Wenn Sie zu viel Druck ausüben, pulsiert das Handstück leicht und erinnert Sie daran, den Druck zu…"
   ],
   "gefunden": "2026-12-28T15:52:56+00:00",
-  "geprueft": "2026-12-29T14:00:17+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Drogerie & Körperpflege",
   "preis": 15999,
   "rabatt": 0.39839813491765064,
@@ -1305,11 +1335,11 @@
    "Feuchtigkeitsabsorbierendes AEROREADY"
   ],
   "gefunden": "2026-12-28T14:56:36+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 549,
   "rabatt": 0.4504504504504504,
-  "rang": 10905,
+  "rang": 10742,
   "referenz": 999,
   "titel": "adidas Unisex Kinder Adi 23 Knee Socks, White/Team Royal Blue, 5-6 Years"
  },
@@ -1380,6 +1410,23 @@
   "rang": 631,
   "referenz": 3750,
   "titel": "adidas Unisex Kinder Vl Court 3.0 Shoes, Bliss Lilac / Cloud White / Grey Two, 40 EU"
+ },
+ "B0C68JW9RV": {
+  "asin": "B0C68JW9RV",
+  "bild_url": "https://m.media-amazon.com/images/I/71U8KKcn7pL.jpg",
+  "bullets": [
+   "Slim Fit-Jeans",
+   "Slim Fit",
+   "Low Rise"
+  ],
+  "gefunden": "2026-12-29T14:53:33+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
+  "kategorie": "Fashion",
+  "preis": 1916,
+  "rabatt": 0.3718032786885246,
+  "rang": 23085,
+  "referenz": 3050,
+  "titel": "JACK & JONES JJIGLENN JJFELIX AM 446 NOOS"
  },
  "B0CB14ST8P": {
   "asin": "B0CB14ST8P",
@@ -1543,11 +1590,11 @@
    "Gesäßtaschen"
   ],
   "gefunden": "2026-12-29T06:28:52+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 3671,
   "rabatt": 0.10002451581269922,
-  "rang": 2046,
+  "rang": 1912,
   "referenz": 4079,
   "titel": "G-STAR Women's Judee Loose Low Waist Jeans Mehrfarben (Vintage Arctic Tundra…"
  },
@@ -1611,7 +1658,7 @@
    "Anwendungsbereiche: Die Creme lässt sich in die tägliche Hautpflegeroutine integrieren, dient als Basis vor dem…"
   ],
   "gefunden": "2026-12-29T07:57:37+00:00",
-  "geprueft": "2026-12-29T14:00:17+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Kosmetik",
   "preis": 999,
   "rabatt": 0.41200706297822254,
@@ -1779,11 +1826,11 @@
    "Perfekt für alle Böden: Sohle färbt nicht ab"
   ],
   "gefunden": "2026-12-29T06:28:52+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 1082,
   "rabatt": 0.3283674736188703,
-  "rang": 13921,
+  "rang": 13071,
   "referenz": 1611,
   "titel": "Superfit Weiblich FUSSBETTPANTOFFEL Weiß/Rosa 1090"
  },
@@ -1803,6 +1850,23 @@
   "rang": 2645,
   "referenz": 1299,
   "titel": "FALKE Herren Tiago Socken Fil d´Écosse Baumwolle atmungsaktiv"
+ },
+ "B0DC747NJD": {
+  "asin": "B0DC747NJD",
+  "bild_url": "https://m.media-amazon.com/images/I/81SBWcBUZdL.jpg",
+  "bullets": [
+   "Gesticktes Logo",
+   "Bequemes Plüsch-Innenleben",
+   "Sweatshirt mit Rundhalsausschnitt"
+  ],
+  "gefunden": "2026-12-29T14:53:33+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
+  "kategorie": "Fashion",
+  "preis": 1399,
+  "rabatt": 0.5626758361988121,
+  "rang": 18681,
+  "referenz": 3199,
+  "titel": "Joma Herren Sweatshirt, 6XS - 3XL - Kälteschutz, Weiches Fleece-Futter - Cairo II"
  },
  "B0DHVRQNLX": {
   "asin": "B0DHVRQNLX",
@@ -1837,6 +1901,23 @@
   "rang": 13573,
   "referenz": 9600,
   "titel": "adidas Herren Terrex Anylander Climawarm+ Hiking Traxion Mid Shoes"
+ },
+ "B0DHZKXCJP": {
+  "asin": "B0DHZKXCJP",
+  "bild_url": "https://m.media-amazon.com/images/I/71WDG3Y59GL.jpg",
+  "bullets": [
+   "Regulär geschnitten",
+   "Elastische Schnürsenkel; Klettverschlussriemen oben",
+   "Obermaterial aus Textil"
+  ],
+  "gefunden": "2026-12-29T14:53:33+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
+  "kategorie": "Fashion",
+  "preis": 1750,
+  "rabatt": 0.3734335839598998,
+  "rang": 11931,
+  "referenz": 2793,
+  "titel": "adidas Unisex Kinder Runfalcon 5 Kids Shoes, Powder Plum/Aurora Plum/Lucid Red, 30 EU"
  },
  "B0DJ7SS521": {
   "asin": "B0DJ7SS521",
@@ -1881,11 +1962,11 @@
    "G-Star Label aus lederähnlichem Papiermaterial hinten"
   ],
   "gefunden": "2026-12-28T14:56:36+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 3949,
   "rabatt": 0.10004557885141296,
-  "rang": 1912,
+  "rang": 2140,
   "referenz": 4388,
   "titel": "G-STAR Herren Mosa Straight Jeans, Blau (Worn in Indigo gd D23692-D552-H284), 31W / 32L"
  },
@@ -2049,11 +2130,11 @@
    "Original Kinofassung"
   ],
   "gefunden": "2026-12-28T14:56:36+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 999,
   "rabatt": 0.3814241486068112,
-  "rang": 9837,
+  "rang": 15159,
   "referenz": 1615,
   "titel": "Gunsmoke - Mündungsfeuer (Limited Mediabook) Blu-ray:"
  },
@@ -2066,11 +2147,11 @@
    "Frontdruck und klassischer Stil – lässt sich mit verschiedenen Kleidungsstücken der Garderobe kombinieren"
   ],
   "gefunden": "2026-12-29T06:28:52+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 600,
   "rabatt": 0.21052631578947367,
-  "rang": 2770,
+  "rang": 2722,
   "referenz": 760,
   "titel": "JACK & JONES Boy T-Shirt Logo T-Shirt Junior"
  },
@@ -2123,23 +2204,6 @@
   "rang": 3906,
   "referenz": 1123,
   "titel": "adidas Unisex Milano Sleeve Knee Socks, Team Royal Blue/White, XXS"
- },
- "B0F6336BYV": {
-  "asin": "B0F6336BYV",
-  "bild_url": "https://m.media-amazon.com/images/I/414t+8fUALL.jpg",
-  "bullets": [
-   "Damen Ballerina im femininen und sportlichen Design",
-   "Leichte Konstruktion für angenehmen Tragekomfort",
-   "Flexible Laufsohle für bequemes Gehen im Alltag"
-  ],
-  "gefunden": "2026-12-28T14:56:36+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
-  "kategorie": "Fashion",
-  "preis": 1034,
-  "rabatt": 0.10008703220191473,
-  "rang": 19677,
-  "referenz": 1149,
-  "titel": "Puma Damen Ballerina Catch Soleil Ballerinas 404642 04 Jasmine/Puma White"
  },
  "B0F7HKTH4H": {
   "asin": "B0F7HKTH4H",
@@ -2277,6 +2341,23 @@
   "referenz": 3805,
   "titel": "Levi's Damen 501 Jeans for Women Jeans, Fine Marks, 29W / 32L"
  },
+ "B0FCG1FDJ9": {
+  "asin": "B0FCG1FDJ9",
+  "bild_url": "https://m.media-amazon.com/images/I/71B-wUAhCsL.jpg",
+  "bullets": [
+   "Mit extrahohem Bund, um deine Taille zu betonen",
+   "Ausgestellte Beinform im Vintage-Look",
+   "Figurbetont am Gesäß mit schmalem und ultrabequemem Schnitt am Oberschenkel und Knie"
+  ],
+  "gefunden": "2026-12-29T14:53:33+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
+  "kategorie": "Fashion",
+  "preis": 3620,
+  "rabatt": 0.10329452563784991,
+  "rang": 14833,
+  "referenz": 4037,
+  "titel": "Ribcage Bells So Nice"
+ },
  "B0FDFHZTX1": {
   "asin": "B0FDFHZTX1",
   "bild_url": "https://m.media-amazon.com/images/I/71rGxr+McsL.jpg",
@@ -2286,11 +2367,11 @@
    "PREMIUM DESIGN: Der schlichte Style der Oberteile legt den Grundstein für jedes Outfit. Außerdem eignen sich die…"
   ],
   "gefunden": "2026-12-29T06:28:52+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 2247,
   "rabatt": 0.1829090909090909,
-  "rang": 8631,
+  "rang": 9384,
   "referenz": 2750,
   "titel": "Tommy Jeans Herren 3er Pack T-Shirts Kurzarm aus Baumwolle"
  },
@@ -2337,11 +2418,11 @@
    "STYLISCH: Das original Tommy Hilfiger Sweatshirt ist in lässigem Design gehalten. Das komfortable Loungewear Oberteil…"
   ],
   "gefunden": "2026-12-28T18:52:24+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 1901,
   "rabatt": 0.27108895705521474,
-  "rang": 13733,
+  "rang": 10415,
   "referenz": 2608,
   "titel": "Tommy Hilfiger Jungen Sweatshirt Varsity mit Rundhalsausschnitt"
  },
@@ -2403,11 +2484,11 @@
    "flexible Laufsohle"
   ],
   "gefunden": "2026-12-29T06:28:52+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 1613,
   "rabatt": 0.4080733944954128,
-  "rang": 14032,
+  "rang": 11291,
   "referenz": 2725,
   "titel": "Superfit Jungen BILL TÜRKIS 8400"
  },
@@ -2437,11 +2518,11 @@
    "Leicht elastischer Baumwollmix"
   ],
   "gefunden": "2026-12-28T18:52:24+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 2311,
   "rabatt": 0.14280415430267057,
-  "rang": 8056,
+  "rang": 10854,
   "referenz": 2696,
   "titel": "MUSTANG Herren Style Tramper Straight Jeans Mittelblau 31W / 30L"
  },
@@ -2503,11 +2584,11 @@
    "KLASSISCHE PASSFORM: Der Regular Fit bietet viel Bewegungsfreiheit und bleibt formstabil bei Spaziergängen oder beim…"
   ],
   "gefunden": "2026-12-29T06:28:52+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 1194,
   "rabatt": 0.1002260738507913,
-  "rang": 14164,
+  "rang": 12549,
   "referenz": 1327,
   "titel": "camel active Herren Regular Fit Chino Hose"
  },
@@ -2680,6 +2761,23 @@
   "rang": 3703,
   "referenz": 2799,
   "titel": "Yakuza Kiwami 3 & Dark Ties (Switch 2)"
+ },
+ "B0FSRDL4KD": {
+  "asin": "B0FSRDL4KD",
+  "bild_url": "https://m.media-amazon.com/images/I/71gzrLFyhDL.jpg",
+  "bullets": [
+   "Schmal geschnittene Jeans mit konischem Bein und niedrigerem Bund",
+   "Recycelte Baumwolle mit Stretchanteil",
+   "Recycelte Baumwolle mit Stretchanteil"
+  ],
+  "gefunden": "2026-12-29T14:53:33+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
+  "kategorie": "Fashion",
+  "preis": 1085,
+  "rabatt": 0.10033167495854067,
+  "rang": 15280,
+  "referenz": 1206,
+  "titel": "Mustang Herren Style Oregon Slim Jeans Mittelgrau 28W / 32L"
  },
  "B0FT42VMD5": {
   "asin": "B0FT42VMD5",
@@ -2918,11 +3016,11 @@
    "95 Prozent Cotton 5 Prozent Elastane"
   ],
   "gefunden": "2026-12-28T14:56:36+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 3594,
   "rabatt": 0.33444444444444443,
-  "rang": 2938,
+  "rang": 3373,
   "referenz": 5400,
   "titel": "BOSS Passenger 10256683 01"
  },
@@ -3052,11 +3150,11 @@
    "Only & Sons, Jeans, Erwachsener, Normal geschnitten"
   ],
   "gefunden": "2026-12-29T06:28:52+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Fashion",
   "preis": 1365,
   "rabatt": 0.10019775873434411,
-  "rang": 6218,
+  "rang": 3966,
   "referenz": 1517,
   "titel": "Only & Sons Onsweft Reg 9407 Ey Box Jeans Mu"
  },
@@ -3222,11 +3320,11 @@
    "Hygienisch: Öffnen per Pedal, ohne die Hände zu benutzen"
   ],
   "gefunden": "2026-12-29T06:28:52+00:00",
-  "geprueft": "2026-12-29T06:28:52+00:00",
+  "geprueft": "2026-12-29T14:53:33+00:00",
   "kategorie": "Küche, Haushalt & Wohnen",
   "preis": 1599,
   "rabatt": 0.3175416133162612,
-  "rang": 1545,
+  "rang": 1597,
   "referenz": 2343,
   "titel": "Spirella Treteimer Adelar 3 L Stahl mit Soft-Close-Deckel, Bordeaux matt"
  },

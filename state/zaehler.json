@@ -1,14 +1,14 @@
 {
- "cursor": 1459,
+ "cursor": 82,
  "datum": "2026-12-29",
  "knapp": {
   "B000NDCUVQ": {
-   "geprueft": "2026-12-29T06:28:52+00:00",
-   "grund": "Senkung schon 217 h alt",
+   "geprueft": "2026-12-29T14:53:33+00:00",
+   "grund": "Senkung schon 225 h alt",
    "kategorie": "Baumarkt",
    "preis": 839,
    "rabatt": 0.49151515151515146,
-   "rang": 4369,
+   "rang": 4612,
    "referenz": 1650,
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
   },
@@ -23,12 +23,12 @@
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
   "B00ID4CWZ6": {
-   "geprueft": "2026-12-29T06:28:52+00:00",
-   "grund": "Senkung schon 361 h alt",
+   "geprueft": "2026-12-29T14:53:33+00:00",
+   "grund": "Senkung schon 369 h alt",
    "kategorie": "Spielzeug",
    "preis": 3999,
    "rabatt": 0.5000625078134766,
-   "rang": 10522,
+   "rang": 14126,
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
@@ -43,12 +43,12 @@
    "titel": "W WIDMANN MILANO Party Fashion - Pailletten Weste"
   },
   "B07ND8BD3K": {
-   "geprueft": "2026-12-29T06:28:52+00:00",
-   "grund": "Senkung schon 197 h alt",
+   "geprueft": "2026-12-29T14:53:33+00:00",
+   "grund": "Senkung schon 205 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 3304,
    "rabatt": 0.5562122229684352,
-   "rang": 6104,
+   "rang": 5297,
    "referenz": 7445,
    "titel": "Severin Kaffeemaschine mit Glaskanne"
   },
@@ -93,12 +93,12 @@
    "titel": "Himalaya Skin Wellness Kurkuma Tabletten x 60 (30-Tage-Vorrat)"
   },
   "B096B1GZBD": {
-   "geprueft": "2026-12-29T06:28:52+00:00",
-   "grund": "Senkung schon 200 h alt",
+   "geprueft": "2026-12-29T14:53:33+00:00",
+   "grund": "Senkung schon 208 h alt",
    "kategorie": "Spielzeug",
    "preis": 1640,
    "rabatt": 0.6428571428571428,
-   "rang": 11885,
+   "rang": 11801,
    "referenz": 4592,
    "titel": "W WIDMANN MILANO Party Fashion - 80er Jahre Trainingsanzug"
   },
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Contor Barrel Wide Jeans"
   }
  },
- "produkte": 9067,
- "tokens": 10455
+ "produkte": 10115,
+ "tokens": 11511
 }
