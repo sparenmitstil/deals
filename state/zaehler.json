@@ -1,5 +1,5 @@
 {
- "cursor": 1235,
+ "cursor": 2111,
  "datum": "2026-12-30",
  "knapp": {
   "B000NDCUVQ": {
@@ -12,6 +12,16 @@
    "referenz": 1650,
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
   },
+  "B005T3TAA4": {
+   "geprueft": "2026-12-30T06:38:45+00:00",
+   "grund": "Senkung schon 424 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 794,
+   "rabatt": 0.6912908242612752,
+   "rang": 7652,
+   "referenz": 2572,
+   "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
+  },
   "B00ID4CWZ6": {
    "geprueft": "2026-12-30T05:38:21+00:00",
    "grund": "Senkung schon 384 h alt",
@@ -21,16 +31,6 @@
    "rang": 13179,
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
-  },
-  "B00V7XP662": {
-   "geprueft": "2026-12-30T05:38:21+00:00",
-   "grund": "Senkung schon 678 h alt",
-   "kategorie": "Haustier",
-   "preis": 1779,
-   "rabatt": 0.37557037557037554,
-   "rang": 42,
-   "referenz": 2849,
-   "titel": "Ever Clean Katzenstreu Multiple Cat, 10 l, Einheitsgröße, EEVC017"
   },
   "B00WOFBCHO": {
    "geprueft": "2026-12-30T04:39:42+00:00",
@@ -61,6 +61,16 @@
    "rang": 5300,
    "referenz": 7445,
    "titel": "Severin Kaffeemaschine mit Glaskanne"
+  },
+  "B084DG1H6G": {
+   "geprueft": "2026-12-30T06:38:45+00:00",
+   "grund": "Senkung schon 253 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 799,
+   "rabatt": 0.5558643690939411,
+   "rang": 14048,
+   "referenz": 1799,
+   "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
   "B08JH4WGPN": {
    "geprueft": "2026-12-30T04:39:42+00:00",
@@ -102,57 +112,47 @@
    "referenz": 1999,
    "titel": "Rubik’s Phantom 3x3 Zauberwürfel, der Klassische 3x3 Cube mit…"
   },
-  "B09QZFLWXD": {
-   "geprueft": "2026-12-30T05:38:21+00:00",
-   "grund": "Senkung schon 586 h alt",
+  "B0BT54BXH7": {
+   "geprueft": "2026-12-30T06:38:45+00:00",
+   "grund": "Senkung schon 206 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1391,
+   "rabatt": 0.4196912807676262,
+   "rang": 4414,
+   "referenz": 2397,
+   "titel": "Tokyo Ghoul: Root A - Staffel 2 - Gesamtausgabe - DVD: Limited Edition"
+  },
+  "B0F1XNH8PM": {
+   "geprueft": "2026-12-30T06:38:45+00:00",
+   "grund": "Senkung schon 181 h alt",
    "kategorie": "Fashion",
-   "preis": 699,
-   "rabatt": 0.3003003003003003,
-   "rang": 1296,
-   "referenz": 999,
-   "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
+   "preis": 1250,
+   "rabatt": 0.498997995991984,
+   "rang": 11707,
+   "referenz": 2495,
+   "titel": "adidas Unisex Kinder Adilette Estrap 2.0 Children Sandal"
   },
-  "B0B6WRJ8J9": {
-   "geprueft": "2026-12-30T04:39:42+00:00",
-   "grund": "Senkung schon 180 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 1096,
-   "rabatt": 0.31371321227301185,
-   "rang": 16472,
-   "referenz": 1597,
-   "titel": "PAW PATROL, Aqua Pups - Basis Fahrzeug Spielzeugauto im…"
+  "B0FKTJBW59": {
+   "geprueft": "2026-12-30T06:38:45+00:00",
+   "grund": "Senkung schon 262 h alt",
+   "kategorie": "Baby",
+   "preis": 799,
+   "rabatt": 0.4251798561151079,
+   "rang": 9366,
+   "referenz": 1390,
+   "titel": "Bayer Chic 2000 Puppenschlafsack | Puppenkleidung | Sternchen Türkis"
   },
-  "B0CTCFWBQC": {
-   "geprueft": "2026-12-30T04:39:42+00:00",
-   "grund": "Senkung schon 914 h alt",
-   "kategorie": "Haustier",
-   "preis": 823,
-   "rabatt": 0.3135946622185154,
-   "rang": 8,
-   "referenz": 1199,
-   "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
-  },
-  "B0D6YPK36H": {
-   "geprueft": "2026-12-30T04:39:42+00:00",
-   "grund": "Senkung schon 173 h alt",
-   "kategorie": "Kosmetik",
-   "preis": 4990,
-   "rabatt": 0.3311888486798016,
-   "rang": 2941,
-   "referenz": 7461,
-   "titel": "BaByliss Haartrockner Pro Power – Leistungsstarker 2300W Föhn, Schwarz"
-  },
-  "B0G66CT7Y4": {
-   "geprueft": "2026-12-30T04:39:42+00:00",
-   "grund": "Senkung schon 224 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 1299,
-   "rabatt": 0.3572488866897575,
-   "rang": 9763,
-   "referenz": 2021,
-   "titel": "Janod, Schmuckatelier, 4 Schmuck aus Holz Klein Katzen, Ab 4 Jahren"
+  "B0GWML5DMT": {
+   "geprueft": "2026-12-30T06:38:45+00:00",
+   "grund": "Senkung schon 233 h alt",
+   "kategorie": "Fashion",
+   "preis": 5490,
+   "rabatt": 0.5776923076923077,
+   "rang": 12529,
+   "referenz": 13000,
+   "titel": "G-Star Raw C.V. Contor Barrel Wide Jeans"
   }
  },
- "produkte": 1939,
- "tokens": 2350
+ "produkte": 2959,
+ "tokens": 3525
 }
