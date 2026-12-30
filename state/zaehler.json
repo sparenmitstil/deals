@@ -1,5 +1,5 @@
 {
- "cursor": 507,
+ "cursor": 1490,
  "datum": "2026-12-30",
  "knapp": {
   "B000NDCUVQ": {
@@ -11,16 +11,6 @@
    "rang": 4614,
    "referenz": 1650,
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
-  },
-  "B000PE8GHK": {
-   "geprueft": "2026-12-30T07:52:55+00:00",
-   "grund": "Senkung schon 171 h alt",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 879,
-   "rabatt": 0.4440227703984819,
-   "rang": 13983,
-   "referenz": 1581,
-   "titel": "FRANKEN Magnetband, 100 cm x 15 mm, beschriftbar"
   },
   "B005T3TAA4": {
    "geprueft": "2026-12-30T06:38:45+00:00",
@@ -142,6 +132,16 @@
    "referenz": 2495,
    "titel": "adidas Unisex Kinder Adilette Estrap 2.0 Children Sandal"
   },
+  "B0F8VQG3GF": {
+   "geprueft": "2026-12-30T08:55:52+00:00",
+   "grund": "Senkung schon 205 h alt",
+   "kategorie": "Fashion",
+   "preis": 1097,
+   "rabatt": 0.605253688377114,
+   "rang": 20047,
+   "referenz": 2779,
+   "titel": "Under Armour Herren ARMR Slide Lite Sandals Weiß 41"
+  },
   "B0GWML5DMT": {
    "geprueft": "2026-12-30T06:38:45+00:00",
    "grund": "Senkung schon 233 h alt",
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Contor Barrel Wide Jeans"
   }
  },
- "produkte": 3979,
- "tokens": 4703
+ "produkte": 4999,
+ "tokens": 5885
 }
