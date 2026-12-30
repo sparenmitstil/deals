@@ -1,6 +1,52 @@
 {
  "datum": "2026-12-30",
  "deals": {
+  "B000094G2Z": {
+   "asin": "B000094G2Z",
+   "bild_url": "https://m.media-amazon.com/images/I/619iEFcBI2L.jpg",
+   "bullets": [
+    "Optimierter Wassergeschmack: Durch die zuverlässige Reduktion von Kalk, Chlor und anderen geschmacksstörenden Stoffen…",
+    "Die Classic Filter schützen Ihre Haushaltsgeräte vor Verkalkungen / Durch das Reduzieren des Kalks im Leitungswasser…",
+    "Qualität & Design aus Deutschland: Weltweit vertrauen Kunden der Qualität von BRITA / Als deutsches…"
+   ],
+   "gefunden": "2026-12-30T16:29:12+00:00",
+   "geprueft": "2026-12-30T19:24:35+00:00",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 909,
+   "preis_eingeplant": 909,
+   "push": true,
+   "rabatt": 0.38993288590604025,
+   "rang": 7777,
+   "referenz": 1490,
+   "slot": "2026-12-30T20:00:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20BRITA%20Filterkartuschen%20Classic%203er%20Pack%2C%20gerade%20%E2%88%9238%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*BRITA Filterkartuschen Classic 3er Pack*\n📦 Küche, Haushalt & Wohnen\n\nVorher: ~14,90 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *9,09 €* (−38 %)\n\n• Optimierter Wassergeschmack: Durch die zuverlässige Reduktion von Kalk, Chlor und anderen geschmacksstörenden Stoffen…\n• Die Classic Filter schützen Ihre Haushaltsgeräte vor Verkalkungen / Durch das Reduzieren des Kalks im Leitungswasser…\n• Qualität & Design aus Deutschland: Weltweit vertrauen Kunden der Qualität von BRITA / Als deutsches…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B000094G2Z?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B000094G2Z\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 30.12.2026, 20:24 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "BRITA Filterkartuschen Classic 3er Pack"
+  },
+  "B001QL1P1K": {
+   "asin": "B001QL1P1K",
+   "bild_url": "https://m.media-amazon.com/images/I/81KyiP6VsrL.jpg",
+   "bullets": [
+    "Samtweiche Keilspitze",
+    "INKJET SAFE - alle Farben verwischen Inkjet-Ausdrucke und handgeschriebene Texte nicht",
+    "PP-Schaft garantiert lange Lebensdauer"
+   ],
+   "gefunden": "2026-12-30T05:38:21+00:00",
+   "geprueft": "2026-12-30T19:24:35+00:00",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 722,
+   "preis_eingeplant": 722,
+   "push": true,
+   "rabatt": 0.3860544217687075,
+   "rang": 4501,
+   "referenz": 1176,
+   "slot": "2026-12-30T20:30:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20STAEDTLER%20364-23%20Textsurfer%20classic%20Textmarker%2C%20gerade%20%E2%88%9238%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*STAEDTLER 364-23 Textsurfer classic Textmarker*\n📦 Bürobedarf & Schreibwaren\n\nVorher: ~11,76 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *7,22 €* (−38 %)\n\n• Samtweiche Keilspitze\n• INKJET SAFE - alle Farben verwischen Inkjet-Ausdrucke und handgeschriebene Texte nicht\n• PP-Schaft garantiert lange Lebensdauer\n\n👉 Zum Angebot: https://www.amazon.de/dp/B001QL1P1K?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B001QL1P1K\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 30.12.2026, 20:24 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "STAEDTLER 364-23 Textsurfer classic Textmarker"
+  },
   "B002Y5N736": {
    "asin": "B002Y5N736",
    "bild_url": "https://m.media-amazon.com/images/I/41iGtNDAJZL.jpg",
@@ -130,7 +176,7 @@
     "WITTERUNGSBESTÄNDIG: Ideal für jedes Wetter – Wasser und Schmutz perlen einfach ab."
    ],
    "gefunden": "2026-12-30T15:33:05+00:00",
-   "geprueft": "2026-12-30T18:22:24+00:00",
+   "geprueft": "2026-12-30T19:24:35+00:00",
    "kategorie": "Haustier",
    "preis": 1250,
    "preis_eingeplant": 1250,
@@ -141,7 +187,8 @@
    "slot": "2026-12-30T19:30:00+00:00",
    "status": "offen",
    "teilen": "https://wa.me/?text=Schau%20mal%3A%20HUNTER%20Convenience%20Comfort%20Hundehalsband%2C%20gerade%20%E2%88%9239%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*HUNTER Convenience Comfort Hundehalsband*\n📦 Haustier\n\nVorher: ~20,77 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *12,50 €* (−39 %)\n\n• WEICHER TRAGEKOMFORT: Die gepolsterte Innenseite aus Neopren schmiegt sich angenehm an den Hals und sorgt für hohen…\n• ROBUST UND REISSFEST: Das innovative Material ist extrem strapazierfähig und hält auch sportlichen Einsätzen…\n• WITTERUNGSBESTÄNDIG: Ideal für jedes Wetter – Wasser und Schmutz perlen einfach ab.\n\n👉 Zum Angebot: https://www.amazon.de/dp/B01N3CI9S3?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B01N3CI9S3\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 30.12.2026, 19:22 Uhr, kann sich inzwischen geändert haben._",
+   "text": "#Anzeige · Amazon-Deal\n\n*HUNTER Convenience Comfort Hundehalsband*\n📦 Haustier\n\nVorher: ~20,77 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *12,50 €* (−39 %)\n\n• WEICHER TRAGEKOMFORT: Die gepolsterte Innenseite aus Neopren schmiegt sich angenehm an den Hals und sorgt für hohen…\n• ROBUST UND REISSFEST: Das innovative Material ist extrem strapazierfähig und hält auch sportlichen Einsätzen…\n• WITTERUNGSBESTÄNDIG: Ideal für jedes Wetter – Wasser und Schmutz perlen einfach ab.\n\n👉 Zum Angebot: https://www.amazon.de/dp/B01N3CI9S3?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B01N3CI9S3\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 30.12.2026, 20:24 Uhr, kann sich inzwischen geändert haben._",
+   "tg": true,
    "titel": "HUNTER Convenience Comfort Hundehalsband"
   },
   "B07BC2X4ZK": {
@@ -189,6 +236,7 @@
    "status": "offen",
    "teilen": "https://wa.me/?text=Schau%20mal%3A%20Lucide%20SCOTT%20-%20Wandleuchte%20-%201xE27%20-%20Wei%C3%9F%2C%20gerade%20%E2%88%9240%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
    "text": "#Anzeige · Amazon-Deal\n\n*Lucide SCOTT - Wandleuchte - 1xE27 - Weiß*\n📦 Beleuchtung\n\nVorher: ~25,01 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *14,95 €* (−40 %)\n\n• Geeignet für die Verwendung mit einer LED-Lichtquelle\n• Einfach auf ein Dimmer an zu schliessen (nicht mitgeliefert)\n• Aus Metall gefertigt\n\n👉 Zum Angebot: https://www.amazon.de/dp/B07FK5WZ7X?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B07FK5WZ7X\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 30.12.2026, 19:22 Uhr, kann sich inzwischen geändert haben._",
+   "tg": true,
    "titel": "Lucide SCOTT - Wandleuchte - 1xE27 - Weiß"
   },
   "B07GRD7HV2": {
@@ -644,11 +692,11 @@
    "zeit": "2026-12-30T19:30:00+00:00"
   },
   {
-   "asin": null,
+   "asin": "B000094G2Z",
    "zeit": "2026-12-30T20:00:00+00:00"
   },
   {
-   "asin": null,
+   "asin": "B001QL1P1K",
    "zeit": "2026-12-30T20:30:00+00:00"
   }
  ]
