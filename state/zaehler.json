@@ -1,5 +1,5 @@
 {
- "cursor": 416,
+ "cursor": 1453,
  "datum": "2026-12-30",
  "knapp": {
   "B000NDCUVQ": {
@@ -12,15 +12,15 @@
    "referenz": 1650,
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
   },
-  "B000PE8GHK": {
-   "geprueft": "2026-12-30T15:33:05+00:00",
-   "grund": "Senkung schon 178 h alt",
-   "kategorie": "Bürobedarf & Schreibwaren",
-   "preis": 879,
-   "rabatt": 0.4440227703984819,
-   "rang": 23095,
-   "referenz": 1581,
-   "titel": "FRANKEN Magnetband, 100 cm x 15 mm, beschriftbar"
+  "B0031JZMXW": {
+   "geprueft": "2026-12-30T16:29:12+00:00",
+   "grund": "Senkung schon 177 h alt",
+   "kategorie": "Fashion",
+   "preis": 1495,
+   "rabatt": 0.4612612612612612,
+   "rang": 13050,
+   "referenz": 2775,
+   "titel": "DUNLOP Wellie Shoe, Gartenschuhe für Damen & Herren, Schwarz, Größe 44"
   },
   "B005T3TAA4": {
    "geprueft": "2026-12-30T15:33:05+00:00",
@@ -82,15 +82,15 @@
    "referenz": 971,
    "titel": "Himalaya Skin Wellness Kurkuma Tabletten x 60 (30-Tage-Vorrat)"
   },
-  "B09NNKRZ97": {
-   "geprueft": "2026-12-30T04:39:42+00:00",
-   "grund": "Senkung schon 180 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 1089,
-   "rabatt": 0.45522761380690346,
-   "rang": 2464,
-   "referenz": 1999,
-   "titel": "Rubik’s Phantom 3x3 Zauberwürfel, der Klassische 3x3 Cube mit…"
+  "B0B24TSGPJ": {
+   "geprueft": "2026-12-30T16:29:12+00:00",
+   "grund": "Senkung schon 168 h alt",
+   "kategorie": "Fashion",
+   "preis": 795,
+   "rabatt": 0.45585215605749485,
+   "rang": 3752,
+   "referenz": 1461,
+   "titel": "Conte elegant NUANCE 40 DEN matte Feinstrumpfhose mit Seideneffekt"
   },
   "B0BTQ138SL": {
    "geprueft": "2026-12-30T15:33:05+00:00",
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Contor Barrel Wide Jeans"
   }
  },
- "produkte": 11975,
- "tokens": 13485
+ "produkte": 13065,
+ "tokens": 14586
 }
