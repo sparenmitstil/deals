@@ -1,14 +1,14 @@
 {
- "cursor": 2430,
+ "cursor": 977,
  "datum": "2026-12-30",
  "knapp": {
   "B000NDCUVQ": {
-   "geprueft": "2026-12-30T05:38:21+00:00",
-   "grund": "Senkung schon 240 h alt",
+   "geprueft": "2026-12-30T13:43:23+00:00",
+   "grund": "Senkung schon 248 h alt",
    "kategorie": "Baumarkt",
    "preis": 839,
    "rabatt": 0.49151515151515146,
-   "rang": 4614,
+   "rang": 4695,
    "referenz": 1650,
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
   },
@@ -23,12 +23,12 @@
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
   "B00ID4CWZ6": {
-   "geprueft": "2026-12-30T05:38:21+00:00",
-   "grund": "Senkung schon 384 h alt",
+   "geprueft": "2026-12-30T13:43:23+00:00",
+   "grund": "Senkung schon 392 h alt",
    "kategorie": "Spielzeug",
    "preis": 3999,
    "rabatt": 0.5000625078134766,
-   "rang": 13179,
+   "rang": 16824,
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
@@ -72,16 +72,6 @@
    "referenz": 971,
    "titel": "Himalaya Skin Wellness Kurkuma Tabletten x 60 (30-Tage-Vorrat)"
   },
-  "B096B1GZBD": {
-   "geprueft": "2026-12-30T05:38:21+00:00",
-   "grund": "Senkung schon 223 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 1640,
-   "rabatt": 0.6428571428571428,
-   "rang": 8550,
-   "referenz": 4592,
-   "titel": "W WIDMANN MILANO Party Fashion - 80er Jahre Trainingsanzug"
-  },
   "B09NNKRZ97": {
    "geprueft": "2026-12-30T04:39:42+00:00",
    "grund": "Senkung schon 180 h alt",
@@ -122,6 +112,16 @@
    "referenz": 1399,
    "titel": "Bambino Mio Wiederverwendbares Schwimmhöschen (9–12 kg)"
   },
+  "B0CTCFWBQC": {
+   "geprueft": "2026-12-30T13:43:23+00:00",
+   "grund": "Senkung schon 923 h alt",
+   "kategorie": "Haustier",
+   "preis": 823,
+   "rabatt": 0.3135946622185154,
+   "rang": 7,
+   "referenz": 1199,
+   "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
+  },
   "B0F1XNH8PM": {
    "geprueft": "2026-12-30T06:38:45+00:00",
    "grund": "Senkung schon 181 h alt",
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Contor Barrel Wide Jeans"
   }
  },
- "produkte": 8626,
- "tokens": 10105
+ "produkte": 9796,
+ "tokens": 11286
 }
