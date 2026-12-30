@@ -1,9 +1,33 @@
 {
  "datum": "2026-12-30",
- "deals": {},
+ "deals": {
+  "B0DC747NJD": {
+   "asin": "B0DC747NJD",
+   "bild_url": "https://m.media-amazon.com/images/I/81SBWcBUZdL.jpg",
+   "bullets": [
+    "Gesticktes Logo",
+    "Bequemes Plüsch-Innenleben",
+    "Sweatshirt mit Rundhalsausschnitt"
+   ],
+   "gefunden": "2026-12-29T14:53:33+00:00",
+   "geprueft": "2026-12-30T07:52:55+00:00",
+   "kategorie": "Fashion",
+   "preis": 1399,
+   "preis_eingeplant": 1399,
+   "push": true,
+   "rabatt": 0.5626758361988121,
+   "rang": 18671,
+   "referenz": 3199,
+   "slot": "2026-12-30T09:00:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Joma%20Herren%20Sweatshirt%2C%206XS%20-%203XL%20-%20K%C3%A4lteschutz%2C%20Weiches%20Fleece-Futter%20-%20Cairo%20II%2C%20gerade%20%E2%88%9256%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*Joma Herren Sweatshirt, 6XS - 3XL - Kälteschutz, Weiches Fleece-Futter - Cairo II*\n📦 Fashion\n\nVorher: ~31,99 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *13,99 €* (−56 %)\n\n• Gesticktes Logo\n• Bequemes Plüsch-Innenleben\n• Sweatshirt mit Rundhalsausschnitt\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0DC747NJD?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0DC747NJD\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 30.12.2026, 08:52 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "Joma Herren Sweatshirt, 6XS - 3XL - Kälteschutz, Weiches Fleece-Futter - Cairo II"
+  }
+ },
  "slots": [
   {
-   "asin": null,
+   "asin": "B0DC747NJD",
    "zeit": "2026-12-30T09:00:00+00:00"
   },
   {

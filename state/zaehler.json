@@ -1,5 +1,5 @@
 {
- "cursor": 2111,
+ "cursor": 507,
  "datum": "2026-12-30",
  "knapp": {
   "B000NDCUVQ": {
@@ -11,6 +11,16 @@
    "rang": 4614,
    "referenz": 1650,
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
+  },
+  "B000PE8GHK": {
+   "geprueft": "2026-12-30T07:52:55+00:00",
+   "grund": "Senkung schon 171 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 879,
+   "rabatt": 0.4440227703984819,
+   "rang": 13983,
+   "referenz": 1581,
+   "titel": "FRANKEN Magnetband, 100 cm x 15 mm, beschriftbar"
   },
   "B005T3TAA4": {
    "geprueft": "2026-12-30T06:38:45+00:00",
@@ -31,26 +41,6 @@
    "rang": 13179,
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
-  },
-  "B00WOFBCHO": {
-   "geprueft": "2026-12-30T04:39:42+00:00",
-   "grund": "Senkung schon 177 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 799,
-   "rabatt": 0.4416491963661775,
-   "rang": 6015,
-   "referenz": 1431,
-   "titel": "Ravensburger - Avengers Mini-Memory-Spiel"
-  },
-  "B077G82CX4": {
-   "geprueft": "2026-12-30T04:39:42+00:00",
-   "grund": "Senkung schon 200 h alt",
-   "kategorie": "Computer & Zubehör",
-   "preis": 795,
-   "rabatt": 0.3908045977011494,
-   "rang": 2672,
-   "referenz": 1305,
-   "titel": "1aTTack.de Netzwerkkabel flach Cat6 15 m Schwarz – LAN Flachkabel RJ45"
   },
   "B07ND8BD3K": {
    "geprueft": "2026-12-30T05:38:21+00:00",
@@ -112,15 +102,35 @@
    "referenz": 1999,
    "titel": "Rubik’s Phantom 3x3 Zauberwürfel, der Klassische 3x3 Cube mit…"
   },
-  "B0BT54BXH7": {
-   "geprueft": "2026-12-30T06:38:45+00:00",
-   "grund": "Senkung schon 206 h alt",
+  "B0BTQ138SL": {
+   "geprueft": "2026-12-30T07:52:55+00:00",
+   "grund": "Senkung schon 254 h alt",
+   "kategorie": "Games",
+   "preis": 999,
+   "rabatt": 0.47586568730325285,
+   "rang": 16125,
+   "referenz": 1906,
+   "titel": "Freaks and Geeks Freaks and Geeks Harry Potter Hogwarts Legacy Logo…"
+  },
+  "B0BWDY98BF": {
+   "geprueft": "2026-12-30T07:52:55+00:00",
+   "grund": "Senkung schon 357 h alt",
    "kategorie": "DVD & Blu-ray",
-   "preis": 1391,
-   "rabatt": 0.4196912807676262,
-   "rang": 4414,
-   "referenz": 2397,
-   "titel": "Tokyo Ghoul: Root A - Staffel 2 - Gesamtausgabe - DVD: Limited Edition"
+   "preis": 1912,
+   "rabatt": 0.5096178507309567,
+   "rang": 2996,
+   "referenz": 3899,
+   "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
+  },
+  "B0CNT88NCX": {
+   "geprueft": "2026-12-30T07:52:55+00:00",
+   "grund": "Senkung schon 186 h alt",
+   "kategorie": "Baby",
+   "preis": 700,
+   "rabatt": 0.4996426018584703,
+   "rang": 331,
+   "referenz": 1399,
+   "titel": "Bambino Mio Wiederverwendbares Schwimmhöschen (9–12 kg)"
   },
   "B0F1XNH8PM": {
    "geprueft": "2026-12-30T06:38:45+00:00",
@@ -131,16 +141,6 @@
    "rang": 11707,
    "referenz": 2495,
    "titel": "adidas Unisex Kinder Adilette Estrap 2.0 Children Sandal"
-  },
-  "B0FKTJBW59": {
-   "geprueft": "2026-12-30T06:38:45+00:00",
-   "grund": "Senkung schon 262 h alt",
-   "kategorie": "Baby",
-   "preis": 799,
-   "rabatt": 0.4251798561151079,
-   "rang": 9366,
-   "referenz": 1390,
-   "titel": "Bayer Chic 2000 Puppenschlafsack | Puppenkleidung | Sternchen Türkis"
   },
   "B0GWML5DMT": {
    "geprueft": "2026-12-30T06:38:45+00:00",
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Contor Barrel Wide Jeans"
   }
  },
- "produkte": 2959,
- "tokens": 3525
+ "produkte": 3979,
+ "tokens": 4703
 }
