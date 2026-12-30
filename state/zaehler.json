@@ -1,5 +1,5 @@
 {
- "cursor": 1929,
+ "cursor": 416,
  "datum": "2026-12-30",
  "knapp": {
   "B000NDCUVQ": {
@@ -12,13 +12,23 @@
    "referenz": 1650,
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
   },
+  "B000PE8GHK": {
+   "geprueft": "2026-12-30T15:33:05+00:00",
+   "grund": "Senkung schon 178 h alt",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 879,
+   "rabatt": 0.4440227703984819,
+   "rang": 23095,
+   "referenz": 1581,
+   "titel": "FRANKEN Magnetband, 100 cm x 15 mm, beschriftbar"
+  },
   "B005T3TAA4": {
-   "geprueft": "2026-12-30T06:38:45+00:00",
-   "grund": "Senkung schon 424 h alt",
+   "geprueft": "2026-12-30T15:33:05+00:00",
+   "grund": "Senkung schon 433 h alt",
    "kategorie": "Auto & Motorrad",
    "preis": 794,
    "rabatt": 0.6912908242612752,
-   "rang": 7652,
+   "rang": 7589,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
@@ -83,8 +93,8 @@
    "titel": "Rubik’s Phantom 3x3 Zauberwürfel, der Klassische 3x3 Cube mit…"
   },
   "B0BTQ138SL": {
-   "geprueft": "2026-12-30T07:52:55+00:00",
-   "grund": "Senkung schon 254 h alt",
+   "geprueft": "2026-12-30T15:33:05+00:00",
+   "grund": "Senkung schon 262 h alt",
    "kategorie": "Games",
    "preis": 999,
    "rabatt": 0.47586568730325285,
@@ -93,22 +103,22 @@
    "titel": "Freaks and Geeks Freaks and Geeks Harry Potter Hogwarts Legacy Logo…"
   },
   "B0BWDY98BF": {
-   "geprueft": "2026-12-30T07:52:55+00:00",
-   "grund": "Senkung schon 357 h alt",
+   "geprueft": "2026-12-30T15:33:05+00:00",
+   "grund": "Senkung schon 365 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 1912,
    "rabatt": 0.5096178507309567,
-   "rang": 2996,
+   "rang": 5031,
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
   "B0CNT88NCX": {
-   "geprueft": "2026-12-30T07:52:55+00:00",
-   "grund": "Senkung schon 186 h alt",
+   "geprueft": "2026-12-30T15:33:05+00:00",
+   "grund": "Senkung schon 194 h alt",
    "kategorie": "Baby",
    "preis": 700,
    "rabatt": 0.4996426018584703,
-   "rang": 331,
+   "rang": 391,
    "referenz": 1399,
    "titel": "Bambino Mio Wiederverwendbares Schwimmhöschen (9–12 kg)"
   },
@@ -132,16 +142,6 @@
    "referenz": 2779,
    "titel": "Under Armour Herren ARMR Slide Lite Sandals Weiß 41"
   },
-  "B0FKTJBW59": {
-   "geprueft": "2026-12-30T14:37:44+00:00",
-   "grund": "Senkung schon 270 h alt",
-   "kategorie": "Baby",
-   "preis": 799,
-   "rabatt": 0.4251798561151079,
-   "rang": 12747,
-   "referenz": 1390,
-   "titel": "Bayer Chic 2000 Puppenschlafsack | Puppenkleidung | Sternchen Türkis"
-  },
   "B0GWML5DMT": {
    "geprueft": "2026-12-30T14:37:44+00:00",
    "grund": "Senkung schon 241 h alt",
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Contor Barrel Wide Jeans"
   }
  },
- "produkte": 10865,
- "tokens": 12365
+ "produkte": 11975,
+ "tokens": 13485
 }

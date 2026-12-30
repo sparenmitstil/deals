@@ -57,11 +57,11 @@
    "Made in Germany"
   ],
   "gefunden": "2026-12-30T07:52:55+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Fashion",
   "preis": 4495,
   "rabatt": 0.3756077232949021,
-  "rang": 10908,
+  "rang": 10786,
   "referenz": 7199,
   "titel": "Birkenstock Classic Arizona Birko-Flor 151183"
  },
@@ -129,23 +129,6 @@
   "referenz": 941,
   "titel": "Julie & Julia Blu-ray: IT Import:"
  },
- "B004W7D37O": {
-  "asin": "B004W7D37O",
-  "bild_url": "https://m.media-amazon.com/images/I/51xNEP176HL.jpg",
-  "bullets": [
-   "Krautschneider zum Schneiden von kleineren Mengen Rot-, Weißkohl, Salat und co., z.B. für Krautsalat oder Sandwiches…",
-   "Schnelles und sparsames Schneiden in eine Richtung, Kein Verstopfen der Klinge dank sauber abgetrenntem Schnittgut…",
-   "Hochwertige Verarbeitung durch robuste, rostfreie Edelstahlklinge, inklusive Ausstecher für Schadstellen"
-  ],
-  "gefunden": "2026-12-30T12:27:27+00:00",
-  "geprueft": "2026-12-30T14:37:44+00:00",
-  "kategorie": "Küche, Haushalt & Wohnen",
-  "preis": 618,
-  "rabatt": 0.39883268482490275,
-  "rang": 7095,
-  "referenz": 1028,
-  "titel": "Westmark Krautschneider, Universal, Edelstahlklinge und hochwertiger Kunststoff-Griff"
- },
  "B006JKCGKC": {
   "asin": "B006JKCGKC",
   "bild_url": "https://m.media-amazon.com/images/I/71OXW+O9S3L.jpg",
@@ -180,6 +163,19 @@
   "referenz": 12884,
   "titel": "Faber-Castell - Füller Ambition Cocos, Feder EF"
  },
+ "B00BLE7FI4": {
+  "asin": "B00BLE7FI4",
+  "bild_url": "https://m.media-amazon.com/images/I/61QBDerK9aL.jpg",
+  "bullets": [],
+  "gefunden": "2026-12-30T15:33:05+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 849,
+  "rabatt": 0.1501501501501501,
+  "rang": 1848,
+  "referenz": 999,
+  "titel": "König der Fischer (Blu-ray)"
+ },
  "B00EPAB834": {
   "asin": "B00EPAB834",
   "bild_url": "https://m.media-amazon.com/images/I/71SmX9IbvYL.jpg",
@@ -189,11 +185,11 @@
    "Digital Remastered und erstmalig als hochwertige limitierte Sammleredition im Leder-Look mit umfangreichem neuen…"
   ],
   "gefunden": "2026-12-30T07:52:55+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 1999,
   "rabatt": 0.3334444814938313,
-  "rang": 3504,
+  "rang": 3269,
   "referenz": 2999,
   "titel": "500 Nations - Die Geschichte der Indianer - Limitierte Sammleredition"
  },
@@ -370,11 +366,11 @@
    "Lauflänge: 420m/100g"
   ],
   "gefunden": "2026-12-29T20:47:38+00:00",
-  "geprueft": "2026-12-30T14:37:44+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Küche, Haushalt & Wohnen",
   "preis": 650,
   "rabatt": 0.3987049028677151,
-  "rang": 8316,
+  "rang": 9059,
   "referenz": 1081,
   "titel": "Pro Lana Sockenwolle Uni 4-fach 427 - grün"
  },
@@ -387,13 +383,30 @@
    "EINFACHE INSTALLATION: Wandhalterung mit verstellbarem Wandabstand, inklusive aller Befestigungselemente wie…"
   ],
   "gefunden": "2026-12-29T16:52:07+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Küche, Haushalt & Wohnen",
   "preis": 1889,
   "rabatt": 0.3794349540078844,
-  "rang": 16610,
+  "rang": 16721,
   "referenz": 3044,
   "titel": "Amazon Basics Ausziehbare Gardinenstange mit Kugelendstücken"
+ },
+ "B01N3CI9S3": {
+  "asin": "B01N3CI9S3",
+  "bild_url": "https://m.media-amazon.com/images/I/519mfgpY8ML.jpg",
+  "bullets": [
+   "WEICHER TRAGEKOMFORT: Die gepolsterte Innenseite aus Neopren schmiegt sich angenehm an den Hals und sorgt für hohen…",
+   "ROBUST UND REISSFEST: Das innovative Material ist extrem strapazierfähig und hält auch sportlichen Einsätzen…",
+   "WITTERUNGSBESTÄNDIG: Ideal für jedes Wetter – Wasser und Schmutz perlen einfach ab."
+  ],
+  "gefunden": "2026-12-30T15:33:05+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
+  "kategorie": "Haustier",
+  "preis": 1250,
+  "rabatt": 0.398170438131921,
+  "rang": 3879,
+  "referenz": 2077,
+  "titel": "HUNTER Convenience Comfort Hundehalsband"
  },
  "B01N653EZB": {
   "asin": "B01N653EZB",
@@ -419,7 +432,7 @@
    "BADESHIRT: Das kurzärmelige Shirt ist für sportliche Aktivitäten ausgelegt und trägt sich den ganzen Tag bequem…"
   ],
   "gefunden": "2026-12-29T20:47:38+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Fashion",
   "preis": 563,
   "rabatt": 0.4023354564755839,
@@ -537,11 +550,11 @@
    "Schnell trocknendes Material"
   ],
   "gefunden": "2026-12-29T20:47:38+00:00",
-  "geprueft": "2026-12-30T06:38:45+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Fashion",
   "preis": 1098,
   "rabatt": 0.20434782608695656,
-  "rang": 5290,
+  "rang": 4722,
   "referenz": 1380,
   "titel": "Playshoes UV-Schutz Badeanzug Mädchen Schwimmanzug Badebekleidung, Flamingo, 110/116"
  },
@@ -571,11 +584,11 @@
    "Robuste, quadratische Oberplatte für Ihre Lautsprecher."
   ],
   "gefunden": "2026-12-29T16:52:07+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Musikinstrumente & DJ-Equipment",
   "preis": 3010,
   "rabatt": 0.30227167362076957,
-  "rang": 10979,
+  "rang": 3959,
   "referenz": 4314,
   "titel": "Stagg Table Top Monitor Speaker Stands (Pair)"
  },
@@ -622,11 +635,11 @@
    "Wrangler-Jeans für Männer aus Baumwolle: bequem zu tragen und als Kaltwäsche maschinenwaschbar, Auf links waschen und…"
   ],
   "gefunden": "2026-12-29T16:52:07+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Fashion",
   "preis": 3770,
   "rabatt": 0.23991935483870963,
-  "rang": 3071,
+  "rang": 3160,
   "referenz": 4960,
   "titel": "WRANGLER - Jeans Herren - Regular Fit - Red Kabel - Darkstone"
  },
@@ -673,7 +686,7 @@
    "INDIVIDUELLE REZEPTUR: Anhand speziell durch den Röstmeister in Bremen erstellten Röstprofilen und Rezepturen ergibt…"
   ],
   "gefunden": "2026-12-30T12:27:27+00:00",
-  "geprueft": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Lebensmittel & Getränke",
   "preis": 1299,
   "rabatt": 0.18761726078799246,
@@ -873,11 +886,11 @@
    "Brustweite bei Größe M ca. 54 cm|Rückenlänge bei Größe M ca. 71 cm"
   ],
   "gefunden": "2026-12-30T06:38:45+00:00",
-  "geprueft": "2026-12-30T06:38:45+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Fashion",
   "preis": 771,
   "rabatt": 0.19012605042016806,
-  "rang": 5838,
+  "rang": 7790,
   "referenz": 952,
   "titel": "TOM TAILOR Herren Basic Poloshirt 1016502, 20000 - White, XXL"
  },
@@ -903,26 +916,13 @@
    "Schützt die Hüftknochen durch eine zusätzliche Abdeckung"
   ],
   "gefunden": "2026-12-30T09:51:57+00:00",
-  "geprueft": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Sport & Freizeit",
   "preis": 6595,
   "rabatt": 0.20446320868516288,
   "rang": 94,
   "referenz": 8290,
   "titel": "Alpina PROSHIELD JUNIOR Rückenprotektor, Black, 164"
- },
- "B086PMKTJ7": {
-  "asin": "B086PMKTJ7",
-  "bild_url": "https://m.media-amazon.com/images/I/618LQ62FQ0L.jpg",
-  "bullets": [],
-  "gefunden": "2026-12-29T14:53:33+00:00",
-  "geprueft": "2026-12-30T13:43:23+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 594,
-  "rabatt": 0.15021459227467815,
-  "rang": 3064,
-  "referenz": 699,
-  "titel": "Peppa Pig - Gerald Giraffe ist schon groß und andere Geschichten"
  },
  "B08763FLQ7": {
   "asin": "B08763FLQ7",
@@ -983,23 +983,6 @@
   "rang": 3453,
   "referenz": 888,
   "titel": "The Rising of the Shield Hero - Staffel 1 - Vol.3 - Blu-ray:"
- },
- "B08NF5JL3F": {
-  "asin": "B08NF5JL3F",
-  "bild_url": "https://m.media-amazon.com/images/I/61sJ12WGNDS.jpg",
-  "bullets": [
-   "WELLA color fresh mask chocolat touch, 150 ml",
-   "WELLA color fresh mask chocolat touch, 150 ml",
-   "WELLA color fresh mask chocolat touch, 150 ml"
-  ],
-  "gefunden": "2026-12-30T09:51:57+00:00",
-  "geprueft": "2026-12-30T14:37:44+00:00",
-  "kategorie": "Kosmetik",
-  "preis": 989,
-  "rabatt": 0.4106078665077473,
-  "rang": 14856,
-  "referenz": 1678,
-  "titel": "WELLA color fresh mask chocolat touch , 150 ml"
  },
  "B08R66CL4Q": {
   "asin": "B08R66CL4Q",
@@ -1129,7 +1112,7 @@
    "MODE FÜR DIE KALTE JAHRESZEIT: Diese Jacke aus Polarfleece wurde für Outdoor-Aktivitäten entwickelt. Sie begleitet…"
   ],
   "gefunden": "2026-12-29T20:47:38+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Fashion",
   "preis": 1560,
   "rabatt": 0.2571428571428571,
@@ -1259,7 +1242,7 @@
    "Matt: Die Oberfläche sorgt für eine dezente, blendfreie Lichtwirkung"
   ],
   "gefunden": "2026-12-30T07:52:55+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Beleuchtung",
   "preis": 3992,
   "rabatt": 0.38575165410063084,
@@ -1327,7 +1310,7 @@
    "Sicher und sanft: Wenn Sie zu viel Druck ausüben, pulsiert das Handstück leicht und erinnert Sie daran, den Druck zu…"
   ],
   "gefunden": "2026-12-30T06:38:45+00:00",
-  "geprueft": "2026-12-30T14:37:44+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Drogerie & Körperpflege",
   "preis": 15999,
   "rabatt": 0.39839813491765064,
@@ -1514,7 +1497,7 @@
    "Hohe Transparenz: Das ultraklare Glas erhält die ursprüngliche Bildqualität, Farben und Touch-Empfindlichkeit des…"
   ],
   "gefunden": "2026-12-30T12:27:27+00:00",
-  "geprueft": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Computer & Zubehör",
   "preis": 1035,
   "rabatt": 0.15441176470588236,
@@ -1522,22 +1505,22 @@
   "referenz": 1224,
   "titel": "NEW'C Schutzfolie für iPad A16 2025/iPad 10. Gen 2022 für Panzerglas"
  },
- "B0C68JW9RV": {
-  "asin": "B0C68JW9RV",
-  "bild_url": "https://m.media-amazon.com/images/I/71U8KKcn7pL.jpg",
+ "B0C541L3Y9": {
+  "asin": "B0C541L3Y9",
+  "bild_url": "https://m.media-amazon.com/images/I/612LYr8wB0L.jpg",
   "bullets": [
-   "Slim Fit-Jeans",
-   "Slim Fit",
-   "Low Rise"
+   "Regulär geschnitten",
+   "Schnürverschluss",
+   "Obermaterial aus Wildleder"
   ],
-  "gefunden": "2026-12-29T14:53:33+00:00",
-  "geprueft": "2026-12-30T09:51:57+00:00",
+  "gefunden": "2026-12-30T15:33:05+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Fashion",
-  "preis": 1916,
-  "rabatt": 0.3718032786885246,
-  "rang": 14977,
-  "referenz": 3050,
-  "titel": "JACK & JONES JJIGLENN JJFELIX AM 446 NOOS"
+  "preis": 2560,
+  "rabatt": 0.205955334987593,
+  "rang": 369,
+  "referenz": 3224,
+  "titel": "adidas Unisex Kinder Vl Court 3.0 Shoes, Bliss Lilac / Cloud White / Grey Two, 38 2/3 EU"
  },
  "B0CBSPNLT1": {
   "asin": "B0CBSPNLT1",
@@ -1573,6 +1556,23 @@
   "referenz": 6412,
   "titel": "Philips AVENT Natural Response Glas-Geschenkset für Neugeborene"
  },
+ "B0CG78T2DS": {
+  "asin": "B0CG78T2DS",
+  "bild_url": "https://m.media-amazon.com/images/I/71KE3s-jPKL.jpg",
+  "bullets": [
+   "Langärmeliges Strickkleid in Midi-Länge",
+   "Loose Fit",
+   "Schlitze am unteren Saum"
+  ],
+  "gefunden": "2026-12-30T15:33:05+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
+  "kategorie": "Fashion",
+  "preis": 2245,
+  "rabatt": 0.24916387959866215,
+  "rang": 3175,
+  "referenz": 2990,
+  "titel": "Viril Crew Neck L/S Midi Dress - Noos"
+ },
  "B0CJ5TKQB7": {
   "asin": "B0CJ5TKQB7",
   "bild_url": "https://m.media-amazon.com/images/I/714h9eepQyL.jpg",
@@ -1589,6 +1589,23 @@
   "rang": 3522,
   "referenz": 6486,
   "titel": "GLORIOUS Model O 2 PRO Kabellose Gaming-Maus, 57 g, 26K DPI (Schwarz)"
+ },
+ "B0CKRZGGTH": {
+  "asin": "B0CKRZGGTH",
+  "bild_url": "https://m.media-amazon.com/images/I/71k6pF-d5PL.jpg",
+  "bullets": [
+   "Schnürsenkel",
+   "Obermaterial aus Wildleder",
+   "Weiches Tragegefühl"
+  ],
+  "gefunden": "2026-12-30T15:33:05+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
+  "kategorie": "Fashion",
+  "preis": 3127,
+  "rabatt": 0.26093122193334906,
+  "rang": 12740,
+  "referenz": 4231,
+  "titel": "adidas Herren Advantage 2.0 Shoes, Bronze strata/Bright red/Bronze strata, 38 EU"
  },
  "B0CL87VD33": {
   "asin": "B0CL87VD33",
@@ -1640,6 +1657,23 @@
   "rang": 9156,
   "referenz": 895,
   "titel": "sonero USB 2.0 Kabel C auf B Stecker Druckerkabel 480 MB/s space grey 0,50m"
+ },
+ "B0CQ7DVHMZ": {
+  "asin": "B0CQ7DVHMZ",
+  "bild_url": "https://m.media-amazon.com/images/I/81vl7DPR6CL.jpg",
+  "bullets": [
+   "Neuverfilmung der klassischen Stephen-King-Geschichte",
+   "Aufwendig produzierter Horrorfilm von Hit-Regisseur Kurt Wimmer (POINT BREAK, TOTAL RECALL)",
+   "Von den Produzenten von HAPPY DEATH DAY"
+  ],
+  "gefunden": "2026-12-30T15:33:05+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 799,
+  "rabatt": 0.2910381543921916,
+  "rang": 10255,
+  "referenz": 1127,
+  "titel": "Kinder des Zorns (Stephen King)"
  },
  "B0CRRN8NBP": {
   "asin": "B0CRRN8NBP",
@@ -1769,11 +1803,11 @@
    "NACHTMODUS: Abends ziehen Sie das Paneel aus der Mattentasche und befestigen Sie es am Kinderbettchen; Wenn Sie auf…"
   ],
   "gefunden": "2026-12-30T06:38:45+00:00",
-  "geprueft": "2026-12-30T06:38:45+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Spielzeug",
   "preis": 1013,
   "rabatt": 0.10035523978685612,
-  "rang": 7627,
+  "rang": 4753,
   "referenz": 1126,
   "titel": "Chicco, Spielmatte 2in1, Elektronisches Paneel"
  },
@@ -1820,13 +1854,30 @@
    "Mit Gürtelschlaufen & Logo-Badge hinten am Bund"
   ],
   "gefunden": "2026-12-30T07:52:55+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Fashion",
   "preis": 3140,
   "rabatt": 0.3841929790154932,
   "rang": 1831,
   "referenz": 5099,
   "titel": "TOM TAILOR TTJOSH Regular Slim Jeans, Used Dark Stone Blue Denim, 30/30"
+ },
+ "B0D8HZ3F8X": {
+  "asin": "B0D8HZ3F8X",
+  "bild_url": "https://m.media-amazon.com/images/I/719kliWQUvL.jpg",
+  "bullets": [
+   "304 Edelstahl: Die Pressmuttern werden aus hochfestem 304 Edelstahl (18-8) hergestellt und bieten eine gute…",
+   "Vielfältige Verwendungsmöglichkeiten: Unsere Blindniete werden in der Regel für verschiedene Metallplatten, Pipelines…",
+   "Größe und Menge: 10 Stück 1/2-13 UNC Nietmuttern. Die Größe des Bohrlochs beträgt 17,2 mm/0,67 Zoll, die Gesamtlänge…"
+  ],
+  "gefunden": "2026-12-30T15:33:05+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
+  "kategorie": "Baumarkt",
+  "preis": 1443,
+  "rabatt": 0.10093457943925233,
+  "rang": 2093,
+  "referenz": 1605,
+  "titel": "Vifmy 1/2\"-13 UNC Nietmuttern, 10 Stück, Flachkopf-Gewindeeinsatzmuttern aus Edelstahl 304"
  },
  "B0D8TLP2MS": {
   "asin": "B0D8TLP2MS",
@@ -1905,47 +1956,13 @@
    "Schmale Passform: Das Case aus Polycarbonat wird durch flexible Seitenwände ergänzt, die eine optimale Stoßdämpfung…"
   ],
   "gefunden": "2026-12-30T07:52:55+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Elektronik & Foto",
   "preis": 2399,
   "rabatt": 0.27391041162227603,
-  "rang": 14159,
+  "rang": 15914,
   "referenz": 3304,
   "titel": "Beats iPhone 16 Plus Case - MagSafe"
- },
- "B0DGV4J8LB": {
-  "asin": "B0DGV4J8LB",
-  "bild_url": "https://m.media-amazon.com/images/I/619ojy1NZWL.jpg",
-  "bullets": [
-   "𝟑 𝐋𝐢𝐜𝐡𝐭𝐪𝐮𝐞𝐥𝐥𝐞𝐧: Die Oclip Pro Taschenlampe mit Flutlicht, fokussiertes Licht und Rotlicht,ermöglicht eine flexible…",
-   "𝟓 𝐇𝐞𝐥𝐥𝐢𝐠𝐤𝐞𝐢𝐭 𝐮𝐧𝐝 𝐒𝐢𝐜𝐡𝐞𝐫𝐡𝐞𝐢𝐭𝐬𝐥𝐞𝐮𝐜𝐡𝐭𝐦𝐨𝐝𝐢: Die verschiedenen Helligkeitsstufen der drei Lampen machen sie für fast jede…",
-   "𝐄𝐢𝐧𝐟𝐚𝐜𝐡𝐞 𝐮𝐧𝐝 𝐊𝐨𝐦𝐩𝐚𝐤𝐭𝐞: Die Taschenlampe mit 57mm Länge und 53g Gewicht ist für die alltägliche Beleuchtung.Der Clip…"
-  ],
-  "gefunden": "2026-12-30T14:37:44+00:00",
-  "geprueft": "2026-12-30T14:37:44+00:00",
-  "kategorie": "Baumarkt",
-  "preis": 1999,
-  "rabatt": 0.40452785224903187,
-  "rang": 468,
-  "referenz": 3357,
-  "titel": "OLIGHT Oclip Pro Mini EDC Taschenlampe mit Wiederaufladbare(Orange)"
- },
- "B0DHZKXCJP": {
-  "asin": "B0DHZKXCJP",
-  "bild_url": "https://m.media-amazon.com/images/I/71WDG3Y59GL.jpg",
-  "bullets": [
-   "Regulär geschnitten",
-   "Elastische Schnürsenkel; Klettverschlussriemen oben",
-   "Obermaterial aus Textil"
-  ],
-  "gefunden": "2026-12-29T14:53:33+00:00",
-  "geprueft": "2026-12-29T14:53:33+00:00",
-  "kategorie": "Fashion",
-  "preis": 1750,
-  "rabatt": 0.3734335839598998,
-  "rang": 11931,
-  "referenz": 2793,
-  "titel": "adidas Unisex Kinder Runfalcon 5 Kids Shoes, Powder Plum/Aurora Plum/Lucid Red, 30 EU"
  },
  "B0DJYB5LW5": {
   "asin": "B0DJYB5LW5",
@@ -2098,6 +2115,23 @@
   "referenz": 999,
   "titel": "L.O.L. Surprise! Eye Spy Serie Pets"
  },
+ "B0F1XDW26P": {
+  "asin": "B0F1XDW26P",
+  "bild_url": "https://m.media-amazon.com/images/I/610iM3mFinL.jpg",
+  "bullets": [
+   "Reguläre Passform",
+   "Schnürsenkel",
+   "Synthetik-Obermaterial"
+  ],
+  "gefunden": "2026-12-30T15:33:05+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
+  "kategorie": "Fashion",
+  "preis": 3490,
+  "rabatt": 0.169047619047619,
+  "rang": 1799,
+  "referenz": 4200,
+  "titel": "adidas Unisex Hoops Mid Classic Shoes, Core Black/FTWR White/Orbit Grey, 40 EU"
+ },
  "B0F2B6T6LR": {
   "asin": "B0F2B6T6LR",
   "bild_url": "https://m.media-amazon.com/images/I/61AyAsrGRHL.jpg",
@@ -2148,6 +2182,23 @@
   "rang": 2172,
   "referenz": 2797,
   "titel": "Under Armour Damen Tech HiRise Legging Grau L"
+ },
+ "B0F382K2PD": {
+  "asin": "B0F382K2PD",
+  "bild_url": "https://m.media-amazon.com/images/I/719m2WtcwnL.jpg",
+  "bullets": [
+   "Regulär geschnitten",
+   "Reißverschluss bis zur Brust; kurzer Kragen",
+   "Hauptmaterial: 100% Polyester(71% Recycelt)"
+  ],
+  "gefunden": "2026-12-30T15:33:05+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
+  "kategorie": "Fashion",
+  "preis": 2699,
+  "rabatt": 0.18187329493785998,
+  "rang": 15545,
+  "referenz": 3299,
+  "titel": "adidas Herren Terrex Multi Climacool Half Zip Long Sleeve Shirt, Shadow Olive, XL"
  },
  "B0F43JPCVF": {
   "asin": "B0F43JPCVF",
@@ -2239,11 +2290,11 @@
    "teamLIGA26 Training 1/4 Zip Top"
   ],
   "gefunden": "2026-12-30T07:52:55+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Fashion",
   "preis": 1312,
   "rabatt": 0.10013717421124824,
-  "rang": 3197,
+  "rang": 4435,
   "referenz": 1458,
   "titel": "Puma teamLIGA26 Training 1/4 Zip Top"
  },
@@ -2264,6 +2315,23 @@
   "referenz": 2699,
   "titel": "Star Wars Outlaws - Gold Edition (inkl. Season Pass) - Nintendo Switch 2 - Key Card:"
  },
+ "B0F7PQF9WV": {
+  "asin": "B0F7PQF9WV",
+  "bild_url": "https://m.media-amazon.com/images/I/712DE4ORVrL.jpg",
+  "bullets": [
+   "𝟑 𝐋𝐢𝐜𝐡𝐭𝐪𝐮𝐞𝐥𝐥𝐞𝐧: Die Oclip Pro Taschenlampe mit Flutlicht, fokussiertes Licht und Rotlicht,ermöglicht eine flexible…",
+   "𝟓 𝐇𝐞𝐥𝐥𝐢𝐠𝐤𝐞𝐢𝐭 𝐮𝐧𝐝 𝐒𝐢𝐜𝐡𝐞𝐫𝐡𝐞𝐢𝐭𝐬𝐥𝐞𝐮𝐜𝐡𝐭𝐦𝐨𝐝𝐢: Die verschiedenen Helligkeitsstufen der drei Lampen machen sie für fast jede…",
+   "𝐄𝐢𝐧𝐟𝐚𝐜𝐡𝐞 𝐮𝐧𝐝 𝐊𝐨𝐦𝐩𝐚𝐤𝐭𝐞: Die Taschenlampe mit 57mm Länge und 53g Gewicht ist für die alltägliche Beleuchtung.Der Clip…"
+  ],
+  "gefunden": "2026-12-30T15:33:05+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
+  "kategorie": "Baumarkt",
+  "preis": 1999,
+  "rabatt": 0.3958899969779389,
+  "rang": 468,
+  "referenz": 3309,
+  "titel": "OLIGHT Oclip Pro Mini EDC Taschenlampe mit Wiederaufladbare(Ancient Script)"
+ },
  "B0F7SC1CSZ": {
   "asin": "B0F7SC1CSZ",
   "bild_url": "https://m.media-amazon.com/images/I/61NhtsNilGL.jpg",
@@ -2273,11 +2341,11 @@
    "SUPERWEICHES MODAL: Weiche Modalmischung Dieser leichte Stoff fühlt sich luxuriös auf der Haut an, während der…"
   ],
   "gefunden": "2026-12-30T07:52:55+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Fashion",
   "preis": 871,
   "rabatt": 0.141871921182266,
-  "rang": 19724,
+  "rang": 16542,
   "referenz": 1015,
   "titel": "Amazon Essentials Herren Superweiches"
  },
@@ -2298,39 +2366,22 @@
   "referenz": 1116,
   "titel": "Belkin Gaming Inspire Kinderkopfhörer mit Kabel"
  },
- "B0F9P7JHHM": {
-  "asin": "B0F9P7JHHM",
-  "bild_url": "https://m.media-amazon.com/images/I/813LTqXnzjL.jpg",
+ "B0FC2T4HYS": {
+  "asin": "B0FC2T4HYS",
+  "bild_url": "https://m.media-amazon.com/images/I/51yJQpkyRwL.jpg",
   "bullets": [
-   "Und abschließendem Klettverschluss; die Pro Traxion Technologie unterstützt deinen Fuß bei jeder Bewegung",
-   "Und garantiert hervorragende Traktion auf sämtlichen Böden; senseTouch Upper ist ein es, widerstandsfähiges",
-   "Obermaterial; diese geprägte Struktur verleiht dir volle Kontrolle über den Ball; die Fast"
+   "BESTENS FÜR DEN ALLTAG GEEIGNET: Entwickelt für täglichen Komfort mit vielseitigem Stil, ideal für den täglichen…",
+   "IKONISCHES HERITAGE-DESIGN: Eine Markenikone, ursprünglich 1983 als Laufschuh eingeführt, kombiniert klassischen…",
+   "REGULÄRE PASSFORM: Silhouette mit regulärer Passform für angenehmen Alltagskomfort."
   ],
-  "gefunden": "2026-12-29T16:52:07+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "gefunden": "2026-12-30T15:33:05+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Fashion",
-  "preis": 1399,
-  "rabatt": 0.3796008869179601,
-  "rang": 12471,
-  "referenz": 2255,
-  "titel": "Jako - J-SFG Course EV"
- },
- "B0FCG1FDJ9": {
-  "asin": "B0FCG1FDJ9",
-  "bild_url": "https://m.media-amazon.com/images/I/71B-wUAhCsL.jpg",
-  "bullets": [
-   "Mit extrahohem Bund, um deine Taille zu betonen",
-   "Ausgestellte Beinform im Vintage-Look",
-   "Figurbetont am Gesäß mit schmalem und ultrabequemem Schnitt am Oberschenkel und Knie"
-  ],
-  "gefunden": "2026-12-29T14:53:33+00:00",
-  "geprueft": "2026-12-29T14:53:33+00:00",
-  "kategorie": "Fashion",
-  "preis": 3620,
-  "rabatt": 0.10329452563784991,
-  "rang": 14833,
-  "referenz": 4037,
-  "titel": "Ribcage Bells So Nice"
+  "preis": 3705,
+  "rabatt": 0.3595505617977528,
+  "rang": 809,
+  "referenz": 5785,
+  "titel": "Reebok Classic Leather"
  },
  "B0FCG4C2QK": {
   "asin": "B0FCG4C2QK",
@@ -2415,23 +2466,6 @@
   "rang": 436,
   "referenz": 2707,
   "titel": "Tommy Hilfiger Herren Poloshirt Kurzarm 1985 Regular Fit, Orange (Orange Flash), XS"
- },
- "B0FDGGVTD2": {
-  "asin": "B0FDGGVTD2",
-  "bild_url": "https://m.media-amazon.com/images/I/71Eb3j7EklL.jpg",
-  "bullets": [
-   "IKONISCH & ZEITLOS: Die original Tommy Hilfiger Hose ist in lässigem Design gehalten. Der Klassiker mit zwei…",
-   "STYLISCH: Das original Tommy Hilfiger Sweatshirt ist in lässigem Design gehalten. Das komfortable Loungewear Oberteil…",
-   "FÜR JEDEN ANLASS: Die klassische Herrenhose zeichnet sich durch den besonders hohen Tragekomfort aus und ist für den…"
-  ],
-  "gefunden": "2026-12-30T06:38:45+00:00",
-  "geprueft": "2026-12-30T06:38:45+00:00",
-  "kategorie": "Fashion",
-  "preis": 2160,
-  "rabatt": 0.14994096812278634,
-  "rang": 17112,
-  "referenz": 2541,
-  "titel": "Tommy Hilfiger Herren Hose Denton Chino Straight Fit, Grün (Dark Artichoke), 34W/34L"
  },
  "B0FDGL6135": {
   "asin": "B0FDGL6135",
@@ -2654,23 +2688,6 @@
   "referenz": 1460,
   "titel": "Amazon Essentials Damen Modal-Unterhemd"
  },
- "B0FSRDL4KD": {
-  "asin": "B0FSRDL4KD",
-  "bild_url": "https://m.media-amazon.com/images/I/71gzrLFyhDL.jpg",
-  "bullets": [
-   "Schmal geschnittene Jeans mit konischem Bein und niedrigerem Bund",
-   "Recycelte Baumwolle mit Stretchanteil",
-   "Recycelte Baumwolle mit Stretchanteil"
-  ],
-  "gefunden": "2026-12-29T14:53:33+00:00",
-  "geprueft": "2026-12-30T13:43:23+00:00",
-  "kategorie": "Fashion",
-  "preis": 1085,
-  "rabatt": 0.10033167495854067,
-  "rang": 16739,
-  "referenz": 1206,
-  "titel": "Mustang Herren Style Oregon Slim Jeans Mittelgrau 28W / 32L"
- },
  "B0FT425ZD7": {
   "asin": "B0FT425ZD7",
   "bild_url": "https://m.media-amazon.com/images/I/61KGirg+8lL.jpg",
@@ -2680,11 +2697,11 @@
    "Synthetik-Obermaterial"
   ],
   "gefunden": "2026-12-30T07:52:55+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Fashion",
   "preis": 2503,
   "rabatt": 0.3343085106382979,
-  "rang": 11716,
+  "rang": 10240,
   "referenz": 3760,
   "titel": "adidas Herren Technochaos 2000 Shoes, Grey six/Grey six/Iron met., 49 1/3 EU"
  },
@@ -2697,7 +2714,7 @@
    "BADEMODE FÜR STRAND UND POOL: Die arena Fundamentals Logo Herren Badehose eignet sich sowohl für das Meer als auch für…"
   ],
   "gefunden": "2026-12-29T20:47:38+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Fashion",
   "preis": 807,
   "rabatt": 0.10033444816053516,
@@ -2918,11 +2935,11 @@
    "Knopfleiste mit 3 Knöpfen"
   ],
   "gefunden": "2026-12-29T20:47:38+00:00",
-  "geprueft": "2026-12-30T06:38:45+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Fashion",
   "preis": 2297,
   "rabatt": 0.32141802067946823,
-  "rang": 4297,
+  "rang": 5338,
   "referenz": 3385,
   "titel": "Under Armour Herren Tech Polo Shirt Blau L"
  },
@@ -2973,12 +2990,29 @@
   "referenz": 1896,
   "titel": "Rennsport (Download-Code in der Box) - PC (englische Version)"
  },
+ "B0G1LDQ5K7": {
+  "asin": "B0G1LDQ5K7",
+  "bild_url": "https://m.media-amazon.com/images/I/51ACRtAvaQL.jpg",
+  "bullets": [
+   "Der besonders leichte HeatGear Stoff bietet ausgezeichnete Abdeckung ohne Zusatzgewicht",
+   "Mesh-Einsätze unter den Armen und am Rücken für strategische Belüftung",
+   "Das Material leitet Schweiß ab und trocknet sehr schnell"
+  ],
+  "gefunden": "2026-12-30T15:33:05+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
+  "kategorie": "Fashion",
+  "preis": 1797,
+  "rabatt": 0.14306151645207443,
+  "rang": 100,
+  "referenz": 2097,
+  "titel": "Under Armour Herren HeatGear Compression Shirt Blau XL"
+ },
  "B0G33B571J": {
   "asin": "B0G33B571J",
   "bild_url": "https://m.media-amazon.com/images/I/81DklWYOg0L.jpg",
   "bullets": [],
   "gefunden": "2026-12-29T20:47:38+00:00",
-  "geprueft": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 3999,
   "rabatt": 0.10436730123180293,
@@ -3012,11 +3046,11 @@
    "PASSFORM: Teil von unseren charakteristisch ‘Lot 700’ Passformen, diese Jeans sind Entworfen um zu schmeicheln—den…"
   ],
   "gefunden": "2026-12-30T07:52:55+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Fashion",
   "preis": 4978,
   "rabatt": 0.17005668556185394,
-  "rang": 824,
+  "rang": 545,
   "referenz": 5998,
   "titel": "721 High Rise Skinny True Blue Dark"
  },
@@ -3046,11 +3080,11 @@
    "Made zu flatter Ihre figure und celebrate Ihre form"
   ],
   "gefunden": "2026-12-30T07:52:55+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Fashion",
   "preis": 2193,
   "rabatt": 0.10012310217480513,
-  "rang": 1547,
+  "rang": 1453,
   "referenz": 2437,
   "titel": "312 Shaping Slim Cool Satisfaction"
  },
@@ -3363,11 +3397,11 @@
    "Maßgeschneidertes Zubehör: Original Samsung Armbänder sind passgenau auf die Samsung Galaxy Watch9 und ihre…"
   ],
   "gefunden": "2026-12-30T07:52:55+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Elektronik & Foto",
   "preis": 943,
   "rabatt": 0.10019083969465647,
-  "rang": 3557,
+  "rang": 2893,
   "referenz": 1048,
   "titel": "Samsung Sport Band (S/M) ET-SNL34 für die Galaxy Watch9, Olive"
  },
@@ -3380,7 +3414,7 @@
    "Flexibel genug für ordentliches Verstauen, mit Inklusive Kabelorganizer."
   ],
   "gefunden": "2026-12-30T07:52:55+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T15:33:05+00:00",
   "kategorie": "Computer & Zubehör",
   "preis": 1209,
   "rabatt": 0.3565726450239489,
