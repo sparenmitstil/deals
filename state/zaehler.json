@@ -1,5 +1,5 @@
 {
- "cursor": 1793,
+ "cursor": 2430,
  "datum": "2026-12-30",
  "knapp": {
   "B000NDCUVQ": {
@@ -32,6 +32,16 @@
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
+  "B076G7Q5PR": {
+   "geprueft": "2026-12-30T12:27:27+00:00",
+   "grund": "Senkung schon 285 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 3101,
+   "rabatt": 0.4873532815341379,
+   "rang": 17936,
+   "referenz": 6049,
+   "titel": "Högert Technik - Organizer mit Polycarbonat-Abdeckung mit Bechern"
+  },
   "B07ND8BD3K": {
    "geprueft": "2026-12-30T05:38:21+00:00",
    "grund": "Senkung schon 220 h alt",
@@ -51,16 +61,6 @@
    "rang": 14048,
    "referenz": 1799,
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
-  },
-  "B08JH4WGPN": {
-   "geprueft": "2026-12-30T04:39:42+00:00",
-   "grund": "Senkung schon 227 h alt",
-   "kategorie": "Fashion",
-   "preis": 995,
-   "rabatt": 0.4538968166849616,
-   "rang": 13236,
-   "referenz": 1822,
-   "titel": "Schiesser Jungen 2 PACK Unterhemd Feinripp Multipack"
   },
   "B08VD5X3BB": {
    "geprueft": "2026-12-30T04:39:42+00:00",
@@ -153,6 +153,6 @@
    "titel": "G-Star Raw C.V. Contor Barrel Wide Jeans"
   }
  },
- "produkte": 7878,
- "tokens": 9245
+ "produkte": 8626,
+ "tokens": 10105
 }

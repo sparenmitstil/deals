@@ -57,11 +57,11 @@
    "Dank der 5000 mm Wassersäule und der verschweißten Nähte ist die schicke Kinder-Hose wind- und wasserdicht. Selbst bei…"
   ],
   "gefunden": "2026-12-30T04:39:42+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Fashion",
   "preis": 1799,
   "rabatt": 0.4001333777925975,
-  "rang": 10035,
+  "rang": 7229,
   "referenz": 2999,
   "titel": "Playshoes Matschhose Regenlatzhose Regenhose Kinder Rot 128"
  },
@@ -74,11 +74,11 @@
    "Diskret unter der Kleidung"
   ],
   "gefunden": "2026-12-29T14:00:17+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Baby",
   "preis": 1285,
   "rabatt": 0.25722543352601157,
-  "rang": 11888,
+  "rang": 10427,
   "referenz": 1730,
   "titel": "Medela Breast Shells - BPA-Free, Made from Soft Silicone"
  },
@@ -108,11 +108,11 @@
    "Mit Timothy Dalton und Zelah Clarke"
   ],
   "gefunden": "2026-12-29T14:00:17+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 1299,
   "rabatt": 0.13342228152101399,
-  "rang": 6275,
+  "rang": 9976,
   "referenz": 1499,
   "titel": "Jane Eyre (1983) - Charlotte Bronte (2 DVDs)"
  },
@@ -157,7 +157,7 @@
    "Dieser Artikel hat Deutsche Sprache und Untertitel."
   ],
   "gefunden": "2026-12-29T16:52:07+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 1081,
   "rabatt": 0.32352941176470584,
@@ -174,7 +174,7 @@
    "EINZIGARTIGES DESIGN: Die handgefertigten Schweizer Kreuze machen die SWISS-Führleine zu einem echten Hingucker. Jedes…"
   ],
   "gefunden": "2026-12-30T06:38:45+00:00",
-  "geprueft": "2026-12-30T06:38:45+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Haustier",
   "preis": 6054,
   "rabatt": 0.43515581265161407,
@@ -213,6 +213,23 @@
   "rang": 2320,
   "referenz": 941,
   "titel": "Julie & Julia Blu-ray: IT Import:"
+ },
+ "B004W7D37O": {
+  "asin": "B004W7D37O",
+  "bild_url": "https://m.media-amazon.com/images/I/51xNEP176HL.jpg",
+  "bullets": [
+   "Krautschneider zum Schneiden von kleineren Mengen Rot-, Weißkohl, Salat und co., z.B. für Krautsalat oder Sandwiches…",
+   "Schnelles und sparsames Schneiden in eine Richtung, Kein Verstopfen der Klinge dank sauber abgetrenntem Schnittgut…",
+   "Hochwertige Verarbeitung durch robuste, rostfreie Edelstahlklinge, inklusive Ausstecher für Schadstellen"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Küche, Haushalt & Wohnen",
+  "preis": 618,
+  "rabatt": 0.39883268482490275,
+  "rang": 7095,
+  "referenz": 1028,
+  "titel": "Westmark Krautschneider, Universal, Edelstahlklinge und hochwertiger Kunststoff-Griff"
  },
  "B006JKCGKC": {
   "asin": "B006JKCGKC",
@@ -295,6 +312,40 @@
   "referenz": 3320,
   "titel": "Triumph Damen BH Delicate Doreen N, ohne Bügel"
  },
+ "B00ZZLQSAK": {
+  "asin": "B00ZZLQSAK",
+  "bild_url": "https://m.media-amazon.com/images/I/61HCGhPur2L.jpg",
+  "bullets": [
+   "winddicht",
+   "PU-Beschichtung",
+   "Festes Warmfutter"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Fashion",
+  "preis": 2290,
+  "rabatt": 0.39641539272535586,
+  "rang": 8135,
+  "referenz": 3794,
+  "titel": "Spirale Winterstiefel Simon orange/blau 33"
+ },
+ "B015C4S3U2": {
+  "asin": "B015C4S3U2",
+  "bild_url": "https://m.media-amazon.com/images/I/814LFbolJ8L.jpg",
+  "bullets": [
+   "10 m x 50 mm Klebeband",
+   "Für den Innen und Außenbereich",
+   "Haftung auf Holz, Beton, Stein, Kunststoff"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Baumarkt",
+  "preis": 1649,
+  "rabatt": 0.20222544750846638,
+  "rang": 8271,
+  "referenz": 2067,
+  "titel": "UHU 48145 Repair All Kraftband, 10 m x 50 mm (Kraftband | 6er Pack)"
+ },
  "B01CSTQ95U": {
   "asin": "B01CSTQ95U",
   "bild_url": "https://m.media-amazon.com/images/I/41r8RmZfWgL.jpg",
@@ -346,6 +397,23 @@
   "referenz": 2794,
   "titel": "Deconovo Thermovorhang Kälteschutz Schlaufen Blickdicht Gardinen Hellgrau"
  },
+ "B01LRRZWQG": {
+  "asin": "B01LRRZWQG",
+  "bild_url": "https://m.media-amazon.com/images/I/61mhpXAx4vL.jpg",
+  "bullets": [
+   "Beißring-Schnuller massiert das Zahnfleisch von Babys ab 3 Monaten.",
+   "Der ideale Schnuller, um in der frühen Phase des Zahnens Linderung zu verschaffen, wenn das Baby noch nicht in der…",
+   "Ergonomisch: angepasst an die Größe des Mundes und der Hände eines Babys."
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Baby",
+  "preis": 681,
+  "rabatt": 0.3859332732191163,
+  "rang": 11051,
+  "referenz": 1109,
+  "titel": "Bebeconfort Ergonomischer Beißring-Schnuller Massiert das Zahnfleisch für die Ersten Zähne"
+ },
  "B01MYNHD8L": {
   "asin": "B01MYNHD8L",
   "bild_url": "https://m.media-amazon.com/images/I/618Ow3zkcEL.jpg",
@@ -355,7 +423,7 @@
    "Lauflänge: 420m/100g"
   ],
   "gefunden": "2026-12-29T20:47:38+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Küche, Haushalt & Wohnen",
   "preis": 650,
   "rabatt": 0.3987049028677151,
@@ -421,11 +489,11 @@
    "UNTERHOSEN OHNE ETIKETT: Ein lässiges Slipdesign, das sowohl Komfort als auch Funktionalität für den täglichen…"
   ],
   "gefunden": "2026-12-30T04:39:42+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Fashion",
   "preis": 1067,
   "rabatt": 0.12253289473684215,
-  "rang": 5536,
+  "rang": 4889,
   "referenz": 1216,
   "titel": "Amazon Essentials Herren Atmungsaktive Slips Aus Baumwolle Ohne Etikett"
  },
@@ -455,11 +523,11 @@
    "Produziert von Studio Toei (ONE PIECE, DRAGON BALL, SAILOR MOON)"
   ],
   "gefunden": "2026-12-29T17:47:20+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 1880,
   "rabatt": 0.3731243747915972,
-  "rang": 16310,
+  "rang": 34241,
   "referenz": 2999,
   "titel": "Digimon Adventure tri. Chapter 3 - Confession"
  },
@@ -488,7 +556,7 @@
    "Stabile Verbindung: U/FTP PiMF Schirmung mit einzeln foliengeschirmten Adernpaaren reduziert Störungen und sorgt für…"
   ],
   "gefunden": "2026-12-29T17:47:20+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Computer & Zubehör",
   "preis": 700,
   "rabatt": 0.31170108161258603,
@@ -547,23 +615,6 @@
   "referenz": 4314,
   "titel": "Stagg Table Top Monitor Speaker Stands (Pair)"
  },
- "B07BC2X4ZK": {
-  "asin": "B07BC2X4ZK",
-  "bild_url": "https://m.media-amazon.com/images/I/71IZSnTy5HL.jpg",
-  "bullets": [
-   "Deutsch, Japanisch",
-   "DVD",
-   "Susumu Mitsunaka"
-  ],
-  "gefunden": "2026-12-30T07:52:55+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 1465,
-  "rabatt": 0.43588756257219874,
-  "rang": 2247,
-  "referenz": 2597,
-  "titel": "Haikyu!! - Staffel 2 - Vol.2 - DVD:"
- },
  "B07F1TPSPR": {
   "asin": "B07F1TPSPR",
   "bild_url": "https://m.media-amazon.com/images/I/714DSW+dE9L.jpg",
@@ -607,11 +658,11 @@
    "Egal ob auf dem Schulhof oder im Gartenduell, mit den idealen Joola Colorato Tischtennisbällen hat man immer die Nase…"
   ],
   "gefunden": "2026-12-29T14:00:17+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Sport & Freizeit",
   "preis": 690,
   "rabatt": 0.3727272727272727,
-  "rang": 10928,
+  "rang": 7260,
   "referenz": 1100,
   "titel": "Joola 42150 Tischtennis Ballset Colorato mit 12 Bunten Bällen Tischtennisbälle"
  },
@@ -666,6 +717,23 @@
   "referenz": 999,
   "titel": "Shrek - Der tollkühne Held"
  },
+ "B07HBM5B41": {
+  "asin": "B07HBM5B41",
+  "bild_url": "https://m.media-amazon.com/images/I/71a+6LsVVfL.jpg",
+  "bullets": [
+   "Ideal für Kaffeevollautomaten: Die Kaffeebohnen eignen sich für die Zubereitung im Vollautomaten oder gemahlen für den…",
+   "MITTLERE RÖSTUNG: Für einen ausgewogenen harmonischen Geschmack wurde ein sanftes Röstprofil gewählt, welches perfekt…",
+   "INDIVIDUELLE REZEPTUR: Anhand speziell durch den Röstmeister in Bremen erstellten Röstprofilen und Rezepturen ergibt…"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Lebensmittel & Getränke",
+  "preis": 1299,
+  "rabatt": 0.18761726078799246,
+  "rang": 89,
+  "referenz": 1599,
+  "titel": "Melitta Barista Caffè Crema, Kaffeebohnen, Stärke 3/5, 1KG"
+ },
  "B07JJH13W7": {
   "asin": "B07JJH13W7",
   "bild_url": "https://m.media-amazon.com/images/I/61tDhhxsoEL.jpg",
@@ -696,23 +764,6 @@
   "referenz": 6601,
   "titel": "Sorel KIDS FLURRY Schneestiefel für Unisex Baby"
  },
- "B07KN1PZRK": {
-  "asin": "B07KN1PZRK",
-  "bild_url": "https://m.media-amazon.com/images/I/91LSCgKFUFL.jpg",
-  "bullets": [
-   "Unschlagbarer Montagehelfer: Die Dose aus robustem Kunststoff beinhaltet die vielseitig einsetzbaren DuoPower…",
-   "Ein Dübel für alle Baustoffe: Der enthaltene DuoPower Dübel ist der erste Dübel, der selbst entscheidet, ob er…",
-   "Absolut leistungsstark: Durch die kompakte und kurze Form ist deutlich weniger Bohraufwand erforderlich, beim…"
-  ],
-  "gefunden": "2026-12-29T11:47:54+00:00",
-  "geprueft": "2026-12-30T06:38:45+00:00",
-  "kategorie": "Baumarkt",
-  "preis": 711,
-  "rabatt": 0.28828828828828834,
-  "rang": 4,
-  "referenz": 999,
-  "titel": "fischer DuoPower 10 x 50, handliche Runddose mit 55 Universaldübeln"
- },
  "B07L2RH55N": {
   "asin": "B07L2RH55N",
   "bild_url": "https://m.media-amazon.com/images/I/71Ui2RN3FjL.jpg",
@@ -722,11 +773,11 @@
    "Hundemantel Wasserdicht Winddicht: Diese hunde wintermantel besteht aus wasserdichtem, winddichtem Polyester, um Ihren…"
   ],
   "gefunden": "2026-12-29T16:52:07+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Haustier",
   "preis": 1601,
   "rabatt": 0.10005621135469367,
-  "rang": 3251,
+  "rang": 3209,
   "referenz": 1779,
   "titel": "ASENKU Hundemantel XS – wasserdichte Hundejacke Winter für kleine Hunde"
  },
@@ -790,13 +841,30 @@
    "Material: Das im Koffer verwendete ABS bietet Langlebigkeit, Schutz vor Beschädigungen und ein elegantes Aussehen. Es…"
   ],
   "gefunden": "2026-12-29T20:47:38+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Fashion",
   "preis": 3700,
   "rabatt": 0.15909090909090906,
-  "rang": 8213,
+  "rang": 9184,
   "referenz": 4400,
   "titel": "WITTCHEN Reisekoffer Groß Rollkoffer Trolley Großer Koffer Check-In Gepäck Hartschale…"
+ },
+ "B07VBNLH67": {
+  "asin": "B07VBNLH67",
+  "bild_url": "https://m.media-amazon.com/images/I/71dlOEnQgXL.jpg",
+  "bullets": [
+   "Damensneakersocken mit Plüschsohle verstärkt, elegant, knöchelfrei und aus weichem Material ohne Motiv und für Schuhe…",
+   "Blickdichte, einfarbige Kurzsocken zur Arbeit, beim Laufen, zum Sport oder für die Freizeit; Damensocken drücken nicht…",
+   "FALKE Cool Kick Strümpfe sind tief, niedrig und nicht gemustert; Passform und Farbe bleiben erhalten auch nach…"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Fashion",
+  "preis": 650,
+  "rabatt": 0.28806133625410735,
+  "rang": 10742,
+  "referenz": 913,
+  "titel": "FALKE Damen Sneakersocken Cool Kick Sneaker W SN weich atmungsaktiv schnelltrocknend…"
  },
  "B07WKMTRQC": {
   "asin": "B07WKMTRQC",
@@ -871,7 +939,7 @@
    "Schützt die Hüftknochen durch eine zusätzliche Abdeckung"
   ],
   "gefunden": "2026-12-30T09:51:57+00:00",
-  "geprueft": "2026-12-30T09:51:57+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Sport & Freizeit",
   "preis": 6595,
   "rabatt": 0.20446320868516288,
@@ -931,7 +999,7 @@
    "WEICH & HAUTFREUNDLICH: Das OEKO-TEX zertifizierte Universalgarn punktet mit seiner anschmiegsamen Haptik und seiner…"
   ],
   "gefunden": "2026-12-30T06:38:45+00:00",
-  "geprueft": "2026-12-30T06:38:45+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Küche, Haushalt & Wohnen",
   "preis": 808,
   "rabatt": 0.4341736694677871,
@@ -953,6 +1021,23 @@
   "rang": 2788,
   "referenz": 2052,
   "titel": "Superfit Jungen Fussbettpantoffel Pantoffeln, BLAU 8020, 24 EU"
+ },
+ "B08JDTP2ZB": {
+  "asin": "B08JDTP2ZB",
+  "bild_url": "https://m.media-amazon.com/images/I/8119Nud1BPL.jpg",
+  "bullets": [
+   "Fesselnde und hochspannende Geschichte über Schwedens größten Justizskandal, mit Shooting-Star Alba August (THE RAIN…",
+   "Vom Oscar nominierten Regisseur Mikael Håfström (EVIL) nach dem Buch \"Der Fall Thomas Quick: Die Erschaffung eines…",
+   "Der Thriller war für Schwedens renommiertesten Filmpreis in 7 Kategorieren nominiert"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 742,
+  "rabatt": 0.4287913779830639,
+  "rang": 11106,
+  "referenz": 1299,
+  "titel": "Quick: Die Erschaffung eines Serienkillers"
  },
  "B08KG46VW5": {
   "asin": "B08KG46VW5",
@@ -995,7 +1080,7 @@
    "WELLA color fresh mask chocolat touch, 150 ml"
   ],
   "gefunden": "2026-12-30T09:51:57+00:00",
-  "geprueft": "2026-12-30T09:51:57+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Kosmetik",
   "preis": 989,
   "rabatt": 0.4106078665077473,
@@ -1105,6 +1190,23 @@
   "referenz": 5869,
   "titel": "GLORIOUS GMMK 2 (65%) Mech Tastatur, Glorious Fox in Rosa - UK QWERTY"
  },
+ "B096KRPW3Y": {
+  "asin": "B096KRPW3Y",
+  "bild_url": "https://m.media-amazon.com/images/I/816oNL-DSML.jpg",
+  "bullets": [
+   "Unglaublich leicht und angenehm zu tragen",
+   "Gefertigt mit unseren innovativen Croslite-Komponenten, die jetzt zu 25 prozent bio-zirkuläre Materialien enthalten…",
+   "Leicht, wasserfreundlich und schwimmfähig"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Fashion",
+  "preis": 1049,
+  "rabatt": 0.10034305317324188,
+  "rang": 1171,
+  "referenz": 1166,
+  "titel": "Crocs Unisex Kinder Classic Clog T Clog, Lavender, 19/20 EU"
+ },
  "B096YJV5XR": {
   "asin": "B096YJV5XR",
   "bild_url": "https://m.media-amazon.com/images/I/61mYzzR1wZL.jpg",
@@ -1171,35 +1273,35 @@
   "referenz": 4717,
   "titel": "Revolution X Pro Controller"
  },
+ "B09H2FG8SP": {
+  "asin": "B09H2FG8SP",
+  "bild_url": "https://m.media-amazon.com/images/I/61RMh-9umtL.jpg",
+  "bullets": [
+   "Schöne, farbenfrohe Zeichenmappe aus strapazierfähigem, dickem Papier mit buntem, modernem Design und Innendruck",
+   "Robuste und langlebige Einschlagmappe aus hochwertigem Plastik mit Gummiband und 3 praktischen Einschlaglaschen",
+   "Unser stabile Gummizugmappe bietet Platz für Ihre Zeichnungen, Dokumente, Akten, Bilder, Papiere und Schulmaterialien"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Bürobedarf & Schreibwaren",
+  "preis": 548,
+  "rabatt": 0.10016420361247946,
+  "rang": 570,
+  "referenz": 609,
+  "titel": "HERMA Sammelmappen A4 Türkis Transluzent Set"
+ },
  "B09J799R82": {
   "asin": "B09J799R82",
   "bild_url": "https://m.media-amazon.com/images/I/71967+I1+gL.jpg",
   "bullets": [],
   "gefunden": "2026-12-30T04:39:42+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 933,
   "rabatt": 0.21332209106239464,
   "rang": 4035,
   "referenz": 1186,
   "titel": "Candyman"
- },
- "B09LQJDJLN": {
-  "asin": "B09LQJDJLN",
-  "bild_url": "https://m.media-amazon.com/images/I/71ncURofzIL.jpg",
-  "bullets": [
-   "3MP HD-Kamera und 110°-Weitwinkelansicht – Behalten Sie Ihr Haustier jederzeit im Blick: Die integrierte 3MP-HD-Kamera…",
-   "Dualband-WLAN und App-Steuerung – Verbinden Sie den Katzenfutterautomaten mit Ihrem 2,4-GHz- oder 5-GHz-WLAN und…",
-   "Bewegungserkennung und Echtzeit-Benachrichtigungen – Sobald der Bewegungssensor eine Aktivität erkennt, zeichnet die…"
-  ],
-  "gefunden": "2026-12-30T11:44:33+00:00",
-  "geprueft": "2026-12-30T11:44:33+00:00",
-  "kategorie": "Haustier",
-  "preis": 3609,
-  "rabatt": 0.43828793774319064,
-  "rang": 13708,
-  "referenz": 6425,
-  "titel": "Faroro 4L Futterautomat Katze mit 3MP HD-Kamera"
  },
  "B09M3VVPCQ": {
   "asin": "B09M3VVPCQ",
@@ -1227,11 +1329,11 @@
    "Das Familienunternehmen FALKE, gegründet 1895, basiert auf festen Werten: Bedingungslose Qualität, höchste…"
   ],
   "gefunden": "2026-12-30T04:39:42+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Fashion",
   "preis": 1350,
   "rabatt": 0.24958310172317955,
-  "rang": 1851,
+  "rang": 1681,
   "referenz": 1799,
   "titel": "FALKE Damen Wandersocken TK2 Explore Crest W So Wolle Funktionsmaterial antiblasen dick…"
  },
@@ -1312,7 +1414,7 @@
    "FUNKTIONELLES DESIGN: Diese Boxershorts für Herren bieten ein funktionelles Design für den Alltag und kombinieren…"
   ],
   "gefunden": "2026-12-30T04:39:42+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Fashion",
   "preis": 1395,
   "rabatt": 0.25080558539205156,
@@ -1346,13 +1448,30 @@
    "Die mittelstarke Polsterung an den Belastungszonen der Thermosocken mit Bergsilhouetten Motiv bieten Ihnen einen hohen…"
   ],
   "gefunden": "2026-12-29T17:47:20+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Fashion",
   "preis": 1350,
   "rabatt": 0.32466233116558274,
-  "rang": 3266,
+  "rang": 3287,
   "referenz": 1999,
   "titel": "FALKE Herren Wandersocken TK2 Explore Crest M So Wolle Funktionsmaterial antiblasen dick…"
+ },
+ "B0BN86KZYS": {
+  "asin": "B0BN86KZYS",
+  "bild_url": "https://m.media-amazon.com/images/I/61B+w1X+qlL.jpg",
+  "bullets": [
+   "712 SLIM WELT POCKET",
+   "Slim Fit Jeans, in der Sie rund um die Uhr einfach ideal aussehen",
+   "Sie sitzt ideal, verlängert optisch das Bein und betont Ihre Silhouette"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Fashion",
+  "preis": 5947,
+  "rabatt": 0.4050025012506253,
+  "rang": 6929,
+  "referenz": 9995,
+  "titel": "Levi's Damen 712™ Slim Jeans"
  },
  "B0BQHNN723": {
   "asin": "B0BQHNN723",
@@ -1380,13 +1499,30 @@
    "Schützt sicher vor heißem Sand und spitzen Steinen"
   ],
   "gefunden": "2026-12-29T17:47:20+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Fashion",
   "preis": 952,
   "rabatt": 0.37450722733245734,
-  "rang": 11613,
+  "rang": 7520,
   "referenz": 1522,
   "titel": "Playshoes Barfuß-Schuhe Unisex Kinder Wassersportschuh, Schmetterlinge, 22/23 EU"
+ },
+ "B0BS51F7H7": {
+  "asin": "B0BS51F7H7",
+  "bild_url": "https://m.media-amazon.com/images/I/819na8M1YBL.jpg",
+  "bullets": [
+   "Nach der Buch-Sensation von Mariana Leky - über 800.000 verkaufte Exemplare",
+   "Besetzt mit einem Top-Cast, u.a. Corinna Harfouch und Luna Wedler, skurril und liebenswert bis in die kleinste…",
+   "Außergewöhnliches, deutsches Kino voller Leichtigkeit und Tiefgang über das wichtigste Thema des Lebens: Die Liebe!"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 849,
+  "rabatt": 0.1501501501501501,
+  "rang": 9120,
+  "referenz": 999,
+  "titel": "Was man von hier aus sehen kann"
  },
  "B0BS9MV8Z2": {
   "asin": "B0BS9MV8Z2",
@@ -1455,6 +1591,23 @@
   "rang": 19023,
   "referenz": 1868,
   "titel": "G-STAR Strace Straight Jeans"
+ },
+ "B0C3RDJFVF": {
+  "asin": "B0C3RDJFVF",
+  "bild_url": "https://m.media-amazon.com/images/I/61dVSF4rEyL.jpg",
+  "bullets": [
+   "Kompatibilität – bitte Modell prüfen: Diese Schutzfolie ist kompatibel mit Apple iPad (A16) 11. Generation 11 Zoll…",
+   "2 Stück Panzerglas: Das Set enthält 2 hochwertige Schutzfolien aus gehärtetem Glas sowie das notwendige Zubehör für…",
+   "Hohe Transparenz: Das ultraklare Glas erhält die ursprüngliche Bildqualität, Farben und Touch-Empfindlichkeit des…"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Computer & Zubehör",
+  "preis": 1035,
+  "rabatt": 0.15441176470588236,
+  "rang": 94,
+  "referenz": 1224,
+  "titel": "NEW'C Schutzfolie für iPad A16 2025/iPad 10. Gen 2022 für Panzerglas"
  },
  "B0C68JW9RV": {
   "asin": "B0C68JW9RV",
@@ -1609,23 +1762,6 @@
   "referenz": 1023,
   "titel": "Alyvisun 4 Stück Silikon Reiseflaschen 100ml"
  },
- "B0CQ7DVHMZ": {
-  "asin": "B0CQ7DVHMZ",
-  "bild_url": "https://m.media-amazon.com/images/I/81vl7DPR6CL.jpg",
-  "bullets": [
-   "Neuverfilmung der klassischen Stephen-King-Geschichte",
-   "Aufwendig produzierter Horrorfilm von Hit-Regisseur Kurt Wimmer (POINT BREAK, TOTAL RECALL)",
-   "Von den Produzenten von HAPPY DEATH DAY"
-  ],
-  "gefunden": "2026-12-29T11:47:54+00:00",
-  "geprueft": "2026-12-30T07:52:55+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 799,
-  "rabatt": 0.2910381543921916,
-  "rang": 6419,
-  "referenz": 1127,
-  "titel": "Kinder des Zorns (Stephen King)"
- },
  "B0CSPSLPVF": {
   "asin": "B0CSPSLPVF",
   "bild_url": "https://m.media-amazon.com/images/I/41-uoWPGYoL.jpg",
@@ -1676,6 +1812,23 @@
   "rang": 1550,
   "referenz": 1193,
   "titel": "FALKE Unisex Kinder Strumpfhose Family K Ti nachhaltige Baumwolle dick einfarbig 1 Stück"
+ },
+ "B0CYM1KYW6": {
+  "asin": "B0CYM1KYW6",
+  "bild_url": "https://m.media-amazon.com/images/I/51ZFLjpIgcL.jpg",
+  "bullets": [
+   "Natürliches Anlegen: Unsere Silikonsauger sind der mütterlichen Brust nachempfunden, sie reduzieren ein Verschlucken…",
+   "Anti-Kolik: Der Tommee Tippee Natural Start-Sauger hat ein innovatives Anti-Kolikventil, ein Verschlucken von Luft und…",
+   "Im eigenen Tempo: Der weiche Silikonsauger verhält sich wie die mütterliche Brust und erlaubt es deinem Baby bequem…"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Baby",
+  "preis": 1900,
+  "rabatt": 0.15480427046263345,
+  "rang": 11261,
+  "referenz": 2248,
+  "titel": "Tommee Tippee - Natural Start-Set für Neugeborene"
  },
  "B0D15YLX3Z": {
   "asin": "B0D15YLX3Z",
@@ -1812,6 +1965,23 @@
   "rang": 14195,
   "referenz": 23947,
   "titel": "POC Ventral Air MIPS – Aerodynamischer Rennradhelm mit MIPS"
+ },
+ "B0DBM4JK72": {
+  "asin": "B0DBM4JK72",
+  "bild_url": "https://m.media-amazon.com/images/I/81k+e+7QQdL.jpg",
+  "bullets": [
+   "Die leicht glänzenden, dünnen Herrensocken aus hochwertiger Fil d'Écosse Baumwolle in intensiven Farben schenken Ihnen…",
+   "Die Sohle ist besonders widerstandsfähig, lästige Druckstellen werden durch die flache Zehennaht vermieden und das…",
+   "Diese luxuriösen hochwertigen Herrensocken komplementieren Ihr Outfit und sind für Anzugschuhe, Halbschuhe aber auch…"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Fashion",
+  "preis": 1013,
+  "rabatt": 0.22016936104695917,
+  "rang": 3074,
+  "referenz": 1299,
+  "titel": "FALKE Herren Tiago Socken Fil d´Écosse Baumwolle atmungsaktiv"
  },
  "B0DGHH6MQC": {
   "asin": "B0DGHH6MQC",
@@ -2079,6 +2249,23 @@
   "referenz": 1015,
   "titel": "Amazon Essentials Herren Superweiches"
  },
+ "B0F8WV94WB": {
+  "asin": "B0F8WV94WB",
+  "bild_url": "https://m.media-amazon.com/images/I/618VYsz9Y5L.jpg",
+  "bullets": [
+   "FÜR KINDER ENTWICKELT: Dieses Gaming Headset ist kompatibel mit der Nintendo Switch 2. Er ist ideal für das Gaming…",
+   "KABEL MIT ZWEI ANSCHLÜSSEN: Dieses Headset mit Kabel hat eine 3,5-mm-Klinkenaudioverbindung und einen…",
+   "INTEGRIERTES BOOM-MIKROFON UND GEHÖRSCHUTZ: Das Headset hat ein einstellbares Boom-Mikrofon, damit Ihr Kind auf seinem…"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Games",
+  "preis": 1004,
+  "rabatt": 0.10035842293906805,
+  "rang": 5348,
+  "referenz": 1116,
+  "titel": "Belkin Gaming Inspire Kinderkopfhörer mit Kabel"
+ },
  "B0F9P7JHHM": {
   "asin": "B0F9P7JHHM",
   "bild_url": "https://m.media-amazon.com/images/I/813LTqXnzjL.jpg",
@@ -2112,23 +2299,6 @@
   "rang": 673,
   "referenz": 5785,
   "titel": "Reebok Classic Leather"
- },
- "B0FCFY6CWM": {
-  "asin": "B0FCFY6CWM",
-  "bild_url": "https://m.media-amazon.com/images/I/71gOcPlEJEL.jpg",
-  "bullets": [
-   "LEVI'S KLASSISCHES DESIGN: Schließe deine Augen. Denke an Jeans. Jetzt öffne sie. Es waren 501 Originals, oder? Mit…",
-   "Bis heute sind sie nie aus der Mode gekommen. Und das werden sie auch nie.",
-   "Die originale Blue Jeans"
-  ],
-  "gefunden": "2026-12-29T11:47:54+00:00",
-  "geprueft": "2026-12-29T19:53:18+00:00",
-  "kategorie": "Fashion",
-  "preis": 3110,
-  "rabatt": 0.18265440210249673,
-  "rang": 943,
-  "referenz": 3805,
-  "titel": "Levi's Damen 501 Jeans for Women Jeans, Fine Marks, 29W / 32L"
  },
  "B0FCG1FDJ9": {
   "asin": "B0FCG1FDJ9",
@@ -2173,7 +2343,7 @@
    "PREMIUM DESIGN: Das Oberteil mit zeitlosem Design liegt angenehm auf der Haut und zeichnet sich durch seinen hohen…"
   ],
   "gefunden": "2026-12-29T17:47:20+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Fashion",
   "preis": 2230,
   "rabatt": 0.10008071025020182,
@@ -2350,23 +2520,6 @@
   "referenz": 2399,
   "titel": "Playshoes Badeanzug Mädchen Schwimmanzug Marine Ringel 158/164"
  },
- "B0FKMZJLTF": {
-  "asin": "B0FKMZJLTF",
-  "bild_url": "https://m.media-amazon.com/images/I/81jkRv5d8UL.jpg",
-  "bullets": [
-   "Badespaß für kleine Wasserratten: Der Kinder-Badeanzug ist der ideale Begleiter für Schwimmbad, Strand und Planschbecken",
-   "Badeanzug mit schmalen, überkreuzten Doppelträgern für den besonderen Look",
-   "Pflegehinweise: Einfach bei 30°C in der Waschmaschine waschen am besten ohne Weichspüler"
-  ],
-  "gefunden": "2026-12-29T11:47:54+00:00",
-  "geprueft": "2026-12-30T11:44:33+00:00",
-  "kategorie": "Fashion",
-  "preis": 1699,
-  "rabatt": 0.3707407407407407,
-  "rang": 1923,
-  "referenz": 2700,
-  "titel": "Playshoes Badeanzug Mädchen Schwimmanzug Grau Allover Leo 134/140"
- },
  "B0FLD8N1D2": {
   "asin": "B0FLD8N1D2",
   "bild_url": "https://m.media-amazon.com/images/I/71aDEadC2OL.jpg",
@@ -2383,6 +2536,23 @@
   "rang": 12850,
   "referenz": 3799,
   "titel": "OtterBox Defender Pro MagSafe Hülle für iPhone Air, Schwarz"
+ },
+ "B0FLDPDZJP": {
+  "asin": "B0FLDPDZJP",
+  "bild_url": "https://m.media-amazon.com/images/I/61llM45pYmL.jpg",
+  "bullets": [
+   "3 Tage kalt mit Eis: Bleib länger erfrischt, egal wohin dich der Tag verschlägt. Die IceFlow Bottle hält deine…",
+   "Nachhaltigkeit bei Stanley: Wir bei Stanley glauben, dass wir durch Erfindungsgeist und Originalität ein…",
+   "Auslaufsicher: Die IceFlow Bottle Twist Flip ist auslaufsicher und perfekt für den To-Go-Lifestyle. Der Deckel lässt…"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Küche, Haushalt & Wohnen",
+  "preis": 2000,
+  "rabatt": 0.30819785541335176,
+  "rang": 609,
+  "referenz": 2891,
+  "titel": "STANLEY 1913 IceFlow Bottle Twist Flip 0.47L"
  },
  "B0FNS4JV8Q": {
   "asin": "B0FNS4JV8Q",
@@ -2478,7 +2648,7 @@
    "3er-Pack"
   ],
   "gefunden": "2026-12-30T04:39:42+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Fashion",
   "preis": 699,
   "rabatt": 0.36742081447963804,
@@ -2646,11 +2816,11 @@
    "100 Prozent Cotton"
   ],
   "gefunden": "2026-12-29T17:47:20+00:00",
-  "geprueft": "2026-12-30T04:39:42+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "Fashion",
   "preis": 1515,
   "rabatt": 0.24776564051638528,
-  "rang": 5786,
+  "rang": 4190,
   "referenz": 2014,
   "titel": "BOSS Tales 10242631 02"
  },
@@ -2703,29 +2873,12 @@
   "referenz": 2097,
   "titel": "Under Armour Herren HeatGear Compression Shirt Blau XL"
  },
- "B0G278PGKK": {
-  "asin": "B0G278PGKK",
-  "bild_url": "https://m.media-amazon.com/images/I/51s1-g34WlL.jpg",
-  "bullets": [
-   "FLOATRIDE FUEL: Reaktionsfreudige Dämpfung für tägliche Läufe.",
-   "INSITE-EINLEGESOHLE: Weicher Einstiegskomfort und dauerhafte Unterstützung.",
-   "TÄGLICHES TRAINING: Für regelmäßige Kilometer entwickelt."
-  ],
-  "gefunden": "2026-12-29T11:47:54+00:00",
-  "geprueft": "2026-12-29T19:53:18+00:00",
-  "kategorie": "Fashion",
-  "preis": 2600,
-  "rabatt": 0.33333333333333337,
-  "rang": 24761,
-  "referenz": 3900,
-  "titel": "Reebok Energen Tech Plus 3 Damen Laufschuhe, Leichte Running Sneaker für Damen & Herren"
- },
  "B0G33B571J": {
   "asin": "B0G33B571J",
   "bild_url": "https://m.media-amazon.com/images/I/81DklWYOg0L.jpg",
   "bullets": [],
   "gefunden": "2026-12-29T20:47:38+00:00",
-  "geprueft": "2026-12-30T09:51:57+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 3999,
   "rabatt": 0.10436730123180293,
@@ -2749,23 +2902,6 @@
   "rang": 824,
   "referenz": 5998,
   "titel": "721 High Rise Skinny True Blue Dark"
- },
- "B0G356ZSCK": {
-  "asin": "B0G356ZSCK",
-  "bild_url": "https://m.media-amazon.com/images/I/41gN7o9jmYL.jpg",
-  "bullets": [
-   "LEVI'S KLASSISCHES DESIGN: Denk an diese moderne Slim-Passform mit Bewegungsfreiheit als nicht-so-dünne Skinny.",
-   "Modell ist: 185 cm, Taillenumfang 30, Trägt Größe 30",
-   "PASSFORM: Wenn du den Stil willst, aber nicht das enge Gefühl, ist dies eine großartige Alternative. Mit einer…"
-  ],
-  "gefunden": "2026-12-29T11:47:54+00:00",
-  "geprueft": "2026-12-30T06:38:45+00:00",
-  "kategorie": "Fashion",
-  "preis": 3113,
-  "rabatt": 0.10002891008962123,
-  "rang": 81,
-  "referenz": 3459,
-  "titel": "Levi's Herren 511 Slim Jeans, Everyday Authentic ADV, 28W / 32L"
  },
  "B0G3571BJ6": {
   "asin": "B0G3571BJ6",
@@ -2798,6 +2934,23 @@
   "rang": 2719,
   "referenz": 2136,
   "titel": "Only & Sons Onsweft Reg 9407 Ey Box Jeans Mu"
+ },
+ "B0G4WLZ8MV": {
+  "asin": "B0G4WLZ8MV",
+  "bild_url": "https://m.media-amazon.com/images/I/81PxXYLeJgL.jpg",
+  "bullets": [
+   "LEVI'S KLASSISCHES DESIGN: Wir fanden dieses Levi's-Kleidungsstück in einem Vintage-Laden und liebten es so sehr, dass…",
+   "Modell ist 185 cm, Taille 30\", , , , Trägt Größe M",
+   "PASSFORM: Mit superweichem 100% BAUMWOLLE Jersey und einer entspannten Passform ist dieses Red Tab Vintage T-Shirt das…"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Fashion",
+  "preis": 1540,
+  "rabatt": 0.14206128133704732,
+  "rang": 9952,
+  "referenz": 1795,
+  "titel": "Red Tab Vintage Tee Garment Dye Winter P"
  },
  "B0G58NZ4RC": {
   "asin": "B0G58NZ4RC",
@@ -3016,22 +3169,22 @@
   "referenz": 798,
   "titel": "Invasion U.S.A Blu-ray: Region B:"
  },
- "B0GZVJZF8P": {
-  "asin": "B0GZVJZF8P",
-  "bild_url": "https://m.media-amazon.com/images/I/61ryg5P+ddL.jpg",
+ "B0H12K4JB8": {
+  "asin": "B0H12K4JB8",
+  "bild_url": "https://m.media-amazon.com/images/I/61UZtJd8gPL.jpg",
   "bullets": [
-   "Glücksbärchi Vielfalt – seit vielen Jahren verzaubern die süßen Care Bears bereits Groß und Klein. Jedes Bärchi hat…",
-   "Grünes Glücksbärchi – das Glücksbärchi hat eine tolle grüne Farbe und hat als besondere Charakteristik ein grünes…",
-   "Ideales Geschenk – das Glücksbärchi eignet sich wunderbar als Geschenk zum Geburtstag, Ostern, Weihnachten oder als…"
+   "Helle Leistung: Mit 20 Watt sorgt der Lichtstab Fotografie für ausreichend Helligkeit als Key-, Fill- oder…",
+   "Vielseitige Montageoptionen: Der lichtstab fotografie bietet mehrere Befestigungsmöglichkeiten wie Magnet…",
+   "Inklusive Diffusorkappe & Barndoors: Die Diffusorkappe des lichtstab fotografie sorgt für weicheres Licht und die…"
   ],
-  "gefunden": "2026-12-30T10:49:36+00:00",
-  "geprueft": "2026-12-30T10:49:36+00:00",
-  "kategorie": "Spielzeug",
-  "preis": 1206,
-  "rabatt": 0.44037122969837583,
-  "rang": 2422,
-  "referenz": 2155,
-  "titel": "Simba Glücksbärchi Kuscheltier 23cm"
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Elektronik & Foto",
+  "preis": 3999,
+  "rabatt": 0.20004000800160027,
+  "rang": 18666,
+  "referenz": 4999,
+  "titel": "Rollei LUMIS Glow 20 W RGB Lichtstab Fotografie"
  },
  "B0H2D38NBC": {
   "asin": "B0H2D38NBC",
@@ -3109,5 +3262,22 @@
   "rang": 35,
   "referenz": 3135,
   "titel": "Obsession - Du sollst mich lieben (4K-UHD+Blu-ray)"
+ },
+ "B0HCVJFDM2": {
+  "asin": "B0HCVJFDM2",
+  "bild_url": "https://m.media-amazon.com/images/I/71jk+-c1u5L.jpg",
+  "bullets": [
+   "Lockenstab mit 16 mm Durchmesser: Für besonders definierte und lang anhaltende Locken. Schmaler Durchmesser: Für…",
+   "Regulieren Sie die Temperaturstufe, um die gewünschte Lockenform zu erzielen und das Risiko einer Überhitzung des…",
+   "Schnelles Aufheizen mit LED-Bereitschaftsanzeige. Sofort einsatzbereit: Die LED-Anzeige blinkt während der…"
+  ],
+  "gefunden": "2026-12-30T12:27:27+00:00",
+  "geprueft": "2026-12-30T12:27:27+00:00",
+  "kategorie": "Kosmetik",
+  "preis": 928,
+  "rabatt": 0.37718120805369126,
+  "rang": 18703,
+  "referenz": 1490,
+  "titel": "Cecotec Lockenstab 16 mm SurfCare 1600 CurlClip Olive Schnellaufheizung"
  }
 }
