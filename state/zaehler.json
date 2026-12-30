@@ -1,26 +1,36 @@
 {
- "cursor": 466,
+ "cursor": 1235,
  "datum": "2026-12-30",
  "knapp": {
-  "B000VVWEHK": {
-   "geprueft": "2026-12-30T04:39:42+00:00",
-   "grund": "Senkung schon 778 h alt",
-   "kategorie": "Baby",
-   "preis": 695,
-   "rabatt": 0.13016270337922398,
-   "rang": 17,
-   "referenz": 799,
-   "titel": "Julius Zöllner Jersey Spannbettlaken für Baby- & Kinderbett"
+  "B000NDCUVQ": {
+   "geprueft": "2026-12-30T05:38:21+00:00",
+   "grund": "Senkung schon 240 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 839,
+   "rabatt": 0.49151515151515146,
+   "rang": 4614,
+   "referenz": 1650,
+   "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
   },
-  "B009HP8B8M": {
-   "geprueft": "2026-12-30T04:39:42+00:00",
-   "grund": "Senkung schon 178 h alt",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 1711,
-   "rabatt": 0.15797244094488194,
-   "rang": 85,
-   "referenz": 2032,
-   "titel": "Milka Naps Mix, 1 kg"
+  "B00ID4CWZ6": {
+   "geprueft": "2026-12-30T05:38:21+00:00",
+   "grund": "Senkung schon 384 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3999,
+   "rabatt": 0.5000625078134766,
+   "rang": 13179,
+   "referenz": 7999,
+   "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
+  },
+  "B00V7XP662": {
+   "geprueft": "2026-12-30T05:38:21+00:00",
+   "grund": "Senkung schon 678 h alt",
+   "kategorie": "Haustier",
+   "preis": 1779,
+   "rabatt": 0.37557037557037554,
+   "rang": 42,
+   "referenz": 2849,
+   "titel": "Ever Clean Katzenstreu Multiple Cat, 10 l, Einheitsgröße, EEVC017"
   },
   "B00WOFBCHO": {
    "geprueft": "2026-12-30T04:39:42+00:00",
@@ -42,6 +52,16 @@
    "referenz": 1305,
    "titel": "1aTTack.de Netzwerkkabel flach Cat6 15 m Schwarz – LAN Flachkabel RJ45"
   },
+  "B07ND8BD3K": {
+   "geprueft": "2026-12-30T05:38:21+00:00",
+   "grund": "Senkung schon 220 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 3304,
+   "rabatt": 0.5562122229684352,
+   "rang": 5300,
+   "referenz": 7445,
+   "titel": "Severin Kaffeemaschine mit Glaskanne"
+  },
   "B08JH4WGPN": {
    "geprueft": "2026-12-30T04:39:42+00:00",
    "grund": "Senkung schon 227 h alt",
@@ -62,25 +82,15 @@
    "referenz": 971,
    "titel": "Himalaya Skin Wellness Kurkuma Tabletten x 60 (30-Tage-Vorrat)"
   },
-  "B092CHFNCW": {
-   "geprueft": "2026-12-30T04:39:42+00:00",
-   "grund": "Senkung schon 196 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 1465,
-   "rabatt": 0.13313609467455623,
-   "rang": 5670,
-   "referenz": 1690,
-   "titel": "My Hero Academia - Staffel 4 - Vol.3 - Blu-ray:"
-  },
-  "B09HG2JYMG": {
-   "geprueft": "2026-12-30T04:39:42+00:00",
-   "grund": "Senkung schon 460 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 874,
-   "rabatt": 0.12512512512512508,
-   "rang": 16,
-   "referenz": 999,
-   "titel": "Kevin - Allein zu Haus/ Kevin - Allein in New York,2 Blu-ray"
+  "B096B1GZBD": {
+   "geprueft": "2026-12-30T05:38:21+00:00",
+   "grund": "Senkung schon 223 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 1640,
+   "rabatt": 0.6428571428571428,
+   "rang": 8550,
+   "referenz": 4592,
+   "titel": "W WIDMANN MILANO Party Fashion - 80er Jahre Trainingsanzug"
   },
   "B09NNKRZ97": {
    "geprueft": "2026-12-30T04:39:42+00:00",
@@ -91,6 +101,16 @@
    "rang": 2464,
    "referenz": 1999,
    "titel": "Rubik’s Phantom 3x3 Zauberwürfel, der Klassische 3x3 Cube mit…"
+  },
+  "B09QZFLWXD": {
+   "geprueft": "2026-12-30T05:38:21+00:00",
+   "grund": "Senkung schon 586 h alt",
+   "kategorie": "Fashion",
+   "preis": 699,
+   "rabatt": 0.3003003003003003,
+   "rang": 1296,
+   "referenz": 999,
+   "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
   },
   "B0B6WRJ8J9": {
    "geprueft": "2026-12-30T04:39:42+00:00",
@@ -112,16 +132,6 @@
    "referenz": 1199,
    "titel": "by Amazon weißes Ultra-Klumpstreu für Katzen 10L"
   },
-  "B0CZF4KDJ7": {
-   "geprueft": "2026-12-30T04:39:42+00:00",
-   "grund": "Senkung schon 187 h alt",
-   "kategorie": "Elektronik & Foto",
-   "preis": 1249,
-   "rabatt": 0.2516476932294788,
-   "rang": 4500,
-   "referenz": 1669,
-   "titel": "Samsung USB-C-Ladegerät, 25 W, ultraschnell"
-  },
   "B0D6YPK36H": {
    "geprueft": "2026-12-30T04:39:42+00:00",
    "grund": "Senkung schon 173 h alt",
@@ -131,16 +141,6 @@
    "rang": 2941,
    "referenz": 7461,
    "titel": "BaByliss Haartrockner Pro Power – Leistungsstarker 2300W Föhn, Schwarz"
-  },
-  "B0FM5BLQHD": {
-   "geprueft": "2026-12-30T04:39:42+00:00",
-   "grund": "Senkung schon 459 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 1122,
-   "rabatt": 0.1362586605080831,
-   "rang": 94,
-   "referenz": 1299,
-   "titel": "Das Kanu des Manitu Blu-ray:"
   },
   "B0G66CT7Y4": {
    "geprueft": "2026-12-30T04:39:42+00:00",
@@ -153,6 +153,6 @@
    "titel": "Janod, Schmuckatelier, 4 Schmuck aus Holz Klein Katzen, Ab 4 Jahren"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 1939,
+ "tokens": 2350
 }
