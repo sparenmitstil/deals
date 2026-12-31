@@ -1,5 +1,5 @@
 {
- "cursor": 952,
+ "cursor": 1953,
  "datum": "2026-12-31",
  "knapp": {
   "B000NDCUVQ": {
@@ -63,12 +63,12 @@
    "titel": "Smartwares Solar-Wandleuchte, 35 Lumen"
   },
   "B07ND8BD3K": {
-   "geprueft": "2026-12-31T05:55:25+00:00",
-   "grund": "Senkung schon 244 h alt",
+   "geprueft": "2026-12-31T14:00:08+00:00",
+   "grund": "Senkung schon 252 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 3304,
    "rabatt": 0.5562122229684352,
-   "rang": 6695,
+   "rang": 6757,
    "referenz": 7445,
    "titel": "Severin Kaffeemaschine mit Glaskanne"
   },
@@ -153,6 +153,6 @@
    "titel": "HUNTER Neopren Vario Plus Hundehalsung"
   }
  },
- "produkte": 8637,
- "tokens": 10069
+ "produkte": 9757,
+ "tokens": 11250
 }
