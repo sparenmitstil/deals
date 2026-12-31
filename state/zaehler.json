@@ -1,5 +1,5 @@
 {
- "cursor": 2350,
+ "cursor": 727,
  "datum": "2026-12-31",
  "knapp": {
   "B000NDCUVQ": {
@@ -12,25 +12,15 @@
    "referenz": 1650,
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
   },
-  "B00352M8SW": {
-   "geprueft": "2026-12-31T04:57:46+00:00",
-   "grund": "Senkung schon 372 h alt",
-   "kategorie": "Haustier",
-   "preis": 1719,
-   "rabatt": 0.21828103683492495,
-   "rang": 38,
-   "referenz": 2199,
-   "titel": "animonda Vom Feinsten Katzenfutter nass Adult Vielfalt (32 x 100 g)"
-  },
-  "B009HP8B8M": {
-   "geprueft": "2026-12-31T05:55:25+00:00",
-   "grund": "Senkung schon 203 h alt",
-   "kategorie": "Lebensmittel & Getränke",
-   "preis": 1711,
-   "rabatt": 0.15797244094488194,
-   "rang": 78,
-   "referenz": 2032,
-   "titel": "Milka Naps Mix, 1 kg"
+  "B005T3TAA4": {
+   "geprueft": "2026-12-31T07:10:12+00:00",
+   "grund": "Senkung schon 449 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 794,
+   "rabatt": 0.6912908242612752,
+   "rang": 7828,
+   "referenz": 2572,
+   "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
   "B00DF1F718": {
    "geprueft": "2026-12-31T05:55:25+00:00",
@@ -52,6 +42,16 @@
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
+  "B017GYE1Z2": {
+   "geprueft": "2026-12-31T07:10:12+00:00",
+   "grund": "Senkung schon 379 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 999,
+   "rabatt": 0.6002400960384153,
+   "rang": 17034,
+   "referenz": 2499,
+   "titel": "Smartwares Solar-Wandleuchte, 35 Lumen"
+  },
   "B07ND8BD3K": {
    "geprueft": "2026-12-31T05:55:25+00:00",
    "grund": "Senkung schon 244 h alt",
@@ -61,6 +61,16 @@
    "rang": 6695,
    "referenz": 7445,
    "titel": "Severin Kaffeemaschine mit Glaskanne"
+  },
+  "B07RN8PBTJ": {
+   "geprueft": "2026-12-31T07:10:12+00:00",
+   "grund": "Senkung schon 179 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 2445,
+   "rabatt": 0.47912228376651045,
+   "rang": 4016,
+   "referenz": 4694,
+   "titel": "Deco Company Aluminium-Jalousie zum Klemmen, Schiefer, 95 x 220 cm"
   },
   "B084DG1H6G": {
    "geprueft": "2026-12-31T05:55:25+00:00",
@@ -72,55 +82,45 @@
    "referenz": 1799,
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
-  "B09QZFLWXD": {
-   "geprueft": "2026-12-31T05:55:25+00:00",
-   "grund": "Senkung schon 611 h alt",
+  "B08JH5JK34": {
+   "geprueft": "2026-12-31T07:10:12+00:00",
+   "grund": "Senkung schon 203 h alt",
    "kategorie": "Fashion",
-   "preis": 699,
-   "rabatt": 0.3003003003003003,
-   "rang": 1132,
-   "referenz": 999,
-   "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
+   "preis": 995,
+   "rabatt": 0.4410112359550562,
+   "rang": 12192,
+   "referenz": 1780,
+   "titel": "Schiesser Mädchen 2 Pack Unterhemd Unterwäsche Feinripp"
   },
-  "B0BGVQS1JX": {
-   "geprueft": "2026-12-31T05:55:25+00:00",
-   "grund": "Senkung schon 224 h alt",
-   "kategorie": "Fashion",
-   "preis": 1997,
-   "rabatt": 0.2562383612662942,
-   "rang": 18944,
-   "referenz": 2685,
-   "titel": "Under Armour Jungen UA Rival Fleece Joggers Blau M"
+  "B0BT54BXH7": {
+   "geprueft": "2026-12-31T07:10:12+00:00",
+   "grund": "Senkung schon 230 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1391,
+   "rabatt": 0.4196912807676262,
+   "rang": 7060,
+   "referenz": 2397,
+   "titel": "Tokyo Ghoul: Root A - Staffel 2 - Gesamtausgabe - DVD: Limited Edition"
   },
-  "B0CD2HF2CF": {
-   "geprueft": "2026-12-31T05:55:25+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 20 %)",
-   "kategorie": "Elektronik & Foto",
-   "preis": 46500,
-   "rabatt": 0.13893672573745908,
-   "rang": 810,
-   "referenz": 54003,
-   "titel": "Panasonic TX-65MXW834, 65 Zoll 4K Ultra HD LED Smart 2023 TV"
+  "B0BWDY98BF": {
+   "geprueft": "2026-12-31T07:10:12+00:00",
+   "grund": "Senkung schon 380 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1912,
+   "rabatt": 0.5096178507309567,
+   "rang": 4861,
+   "referenz": 3899,
+   "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
-  "B0CDXPPHNX": {
-   "geprueft": "2026-12-31T05:55:25+00:00",
-   "grund": "Senkung schon 201 h alt",
-   "kategorie": "Garten",
-   "preis": 599,
-   "rabatt": 0.3979899497487437,
-   "rang": 12854,
-   "referenz": 995,
-   "titel": "Bestway Filterkartusche Gr. IV 14,2 x 25,4 cm"
-  },
-  "B0DCPBWR1K": {
-   "geprueft": "2026-12-31T04:57:46+00:00",
-   "grund": "Senkung schon 198 h alt",
-   "kategorie": "Computer & Zubehör",
-   "preis": 890,
-   "rabatt": 0.363831308077198,
-   "rang": 18801,
+  "B0CNT88NCX": {
+   "geprueft": "2026-12-31T07:10:12+00:00",
+   "grund": "Senkung schon 210 h alt",
+   "kategorie": "Baby",
+   "preis": 700,
+   "rabatt": 0.4996426018584703,
+   "rang": 393,
    "referenz": 1399,
-   "titel": "GLORIOUS GPBT Gradient (Orange - Rot) - Amerikanische QWERTY-Belegung"
+   "titel": "Bambino Mio Wiederverwendbares Schwimmhöschen (9–12 kg)"
   },
   "B0DD69PZF2": {
    "geprueft": "2026-12-31T04:57:46+00:00",
@@ -132,27 +132,27 @@
    "referenz": 2099,
    "titel": "HUNTER Neopren Vario Plus Hundehalsung"
   },
-  "B0FH54K12W": {
-   "geprueft": "2026-12-31T04:57:46+00:00",
-   "grund": "Senkung schon 173 h alt",
+  "B0DYWG1CS8": {
+   "geprueft": "2026-12-31T07:10:12+00:00",
+   "grund": "Senkung schon 218 h alt",
    "kategorie": "Fashion",
-   "preis": 2630,
-   "rabatt": 0.14499349804941486,
-   "rang": 16885,
-   "referenz": 3076,
-   "titel": "Superfit Jungen Cooper SCHWARZ/HELLGRAU 10"
+   "preis": 559,
+   "rabatt": 0.4201244813278008,
+   "rang": 8788,
+   "referenz": 964,
+   "titel": "JAKO Unisex Tube Stutzen Dynamic, rot, L (Senior)"
   },
-  "B0H2SD33YY": {
-   "geprueft": "2026-12-31T05:55:25+00:00",
-   "grund": "Senkung schon 183 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 18400,
-   "rabatt": 0.23330138755781493,
-   "rang": 1092,
-   "referenz": 23999,
-   "titel": "Braun Rasierer Herren Elektrisch Series 9 Sport, 9110si, Schwarz"
+  "B0FKTJBW59": {
+   "geprueft": "2026-12-31T07:10:12+00:00",
+   "grund": "Senkung schon 287 h alt",
+   "kategorie": "Baby",
+   "preis": 799,
+   "rabatt": 0.4251798561151079,
+   "rang": 12223,
+   "referenz": 1390,
+   "titel": "Bayer Chic 2000 Puppenschlafsack | Puppenkleidung | Sternchen Türkis"
   }
  },
- "produkte": 2025,
- "tokens": 2335
+ "produkte": 3045,
+ "tokens": 3510
 }
