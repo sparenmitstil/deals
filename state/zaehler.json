@@ -1,5 +1,5 @@
 {
- "cursor": 727,
+ "cursor": 1603,
  "datum": "2026-12-31",
  "knapp": {
   "B000NDCUVQ": {
@@ -11,6 +11,16 @@
    "rang": 4692,
    "referenz": 1650,
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
+  },
+  "B0031JZMXW": {
+   "geprueft": "2026-12-31T08:25:31+00:00",
+   "grund": "Senkung schon 193 h alt",
+   "kategorie": "Fashion",
+   "preis": 1495,
+   "rabatt": 0.4612612612612612,
+   "rang": 13852,
+   "referenz": 2775,
+   "titel": "DUNLOP Wellie Shoe, Gartenschuhe für Damen & Herren, Schwarz, Größe 44"
   },
   "B005T3TAA4": {
    "geprueft": "2026-12-31T07:10:12+00:00",
@@ -82,25 +92,35 @@
    "referenz": 1799,
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
-  "B08JH5JK34": {
-   "geprueft": "2026-12-31T07:10:12+00:00",
-   "grund": "Senkung schon 203 h alt",
-   "kategorie": "Fashion",
-   "preis": 995,
-   "rabatt": 0.4410112359550562,
-   "rang": 12192,
-   "referenz": 1780,
-   "titel": "Schiesser Mädchen 2 Pack Unterhemd Unterwäsche Feinripp"
+  "B084T5RJ9P": {
+   "geprueft": "2026-12-31T08:25:31+00:00",
+   "grund": "Senkung schon 197 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 599,
+   "rabatt": 0.4417520969245107,
+   "rang": 681,
+   "referenz": 1073,
+   "titel": "fischer PowerFast II CTF 3,0 x 20, Spanplattenschraube (500 Stk.)…"
   },
-  "B0BT54BXH7": {
-   "geprueft": "2026-12-31T07:10:12+00:00",
-   "grund": "Senkung schon 230 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 1391,
-   "rabatt": 0.4196912807676262,
-   "rang": 7060,
-   "referenz": 2397,
-   "titel": "Tokyo Ghoul: Root A - Staffel 2 - Gesamtausgabe - DVD: Limited Edition"
+  "B0B24TSGPJ": {
+   "geprueft": "2026-12-31T08:25:31+00:00",
+   "grund": "Senkung schon 184 h alt",
+   "kategorie": "Fashion",
+   "preis": 795,
+   "rabatt": 0.45585215605749485,
+   "rang": 3825,
+   "referenz": 1461,
+   "titel": "Conte elegant NUANCE 40 DEN matte Feinstrumpfhose mit Seideneffekt"
+  },
+  "B0BTQ138SL": {
+   "geprueft": "2026-12-31T08:25:31+00:00",
+   "grund": "Senkung schon 279 h alt",
+   "kategorie": "Games",
+   "preis": 999,
+   "rabatt": 0.47586568730325285,
+   "rang": 16594,
+   "referenz": 1906,
+   "titel": "Freaks and Geeks Freaks and Geeks Harry Potter Hogwarts Legacy Logo…"
   },
   "B0BWDY98BF": {
    "geprueft": "2026-12-31T07:10:12+00:00",
@@ -131,28 +151,8 @@
    "rang": 431,
    "referenz": 2099,
    "titel": "HUNTER Neopren Vario Plus Hundehalsung"
-  },
-  "B0DYWG1CS8": {
-   "geprueft": "2026-12-31T07:10:12+00:00",
-   "grund": "Senkung schon 218 h alt",
-   "kategorie": "Fashion",
-   "preis": 559,
-   "rabatt": 0.4201244813278008,
-   "rang": 8788,
-   "referenz": 964,
-   "titel": "JAKO Unisex Tube Stutzen Dynamic, rot, L (Senior)"
-  },
-  "B0FKTJBW59": {
-   "geprueft": "2026-12-31T07:10:12+00:00",
-   "grund": "Senkung schon 287 h alt",
-   "kategorie": "Baby",
-   "preis": 799,
-   "rabatt": 0.4251798561151079,
-   "rang": 12223,
-   "referenz": 1390,
-   "titel": "Bayer Chic 2000 Puppenschlafsack | Puppenkleidung | Sternchen Türkis"
   }
  },
- "produkte": 3045,
- "tokens": 3510
+ "produkte": 4065,
+ "tokens": 4691
 }
