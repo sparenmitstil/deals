@@ -1,7 +1,158 @@
 {
- "cursor": 621,
+ "cursor": 1491,
  "datum": "2026-12-31",
- "knapp": {},
- "produkte": 0,
- "tokens": 0
+ "knapp": {
+  "B000NDCUVQ": {
+   "geprueft": "2026-12-31T04:57:46+00:00",
+   "grund": "Senkung schon 263 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 839,
+   "rabatt": 0.49151515151515146,
+   "rang": 4692,
+   "referenz": 1650,
+   "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
+  },
+  "B00352M8SW": {
+   "geprueft": "2026-12-31T04:57:46+00:00",
+   "grund": "Senkung schon 372 h alt",
+   "kategorie": "Haustier",
+   "preis": 1719,
+   "rabatt": 0.21828103683492495,
+   "rang": 38,
+   "referenz": 2199,
+   "titel": "animonda Vom Feinsten Katzenfutter nass Adult Vielfalt (32 x 100 g)"
+  },
+  "B00ID4CWZ6": {
+   "geprueft": "2026-12-31T04:57:46+00:00",
+   "grund": "Senkung schon 407 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3999,
+   "rabatt": 0.5000625078134766,
+   "rang": 15218,
+   "referenz": 7999,
+   "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
+  },
+  "B07X31B75C": {
+   "geprueft": "2026-12-31T04:57:46+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 531,
+   "rabatt": 0.09999999999999998,
+   "rang": 4688,
+   "referenz": 590,
+   "titel": "OPULIZE Pop Lesebrille 5er Pack Keck Rund Matt Rahmen…"
+  },
+  "B0BJVS7993": {
+   "geprueft": "2026-12-31T04:57:46+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Elektronik & Foto",
+   "preis": 4332,
+   "rabatt": 0.09993766881362975,
+   "rang": 9296,
+   "referenz": 4813,
+   "titel": "HOYA 3X Neutral Density Filters kit HD MkII IRND8/64/1000 ø49 mm"
+  },
+  "B0CNJXVWNY": {
+   "geprueft": "2026-12-31T04:57:46+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 2686,
+   "rabatt": 0.09986595174262736,
+   "rang": 20141,
+   "referenz": 2984,
+   "titel": "Levi's Retro High Skinny Western White"
+  },
+  "B0CRZFVPRV": {
+   "geprueft": "2026-12-31T04:57:46+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 4735,
+   "rabatt": 0.09998099220680479,
+   "rang": 1117,
+   "referenz": 5261,
+   "titel": "G-STAR Women's 3301 Skinny Jeans Blau (Faded Blue Geode…"
+  },
+  "B0DCPBWR1K": {
+   "geprueft": "2026-12-31T04:57:46+00:00",
+   "grund": "Senkung schon 198 h alt",
+   "kategorie": "Computer & Zubehör",
+   "preis": 890,
+   "rabatt": 0.363831308077198,
+   "rang": 18801,
+   "referenz": 1399,
+   "titel": "GLORIOUS GPBT Gradient (Orange - Rot) - Amerikanische QWERTY-Belegung"
+  },
+  "B0DD69PZF2": {
+   "geprueft": "2026-12-31T04:57:46+00:00",
+   "grund": "Senkung schon 170 h alt",
+   "kategorie": "Haustier",
+   "preis": 950,
+   "rabatt": 0.5474035254883278,
+   "rang": 431,
+   "referenz": 2099,
+   "titel": "HUNTER Neopren Vario Plus Hundehalsung"
+  },
+  "B0DJ9N17WL": {
+   "geprueft": "2026-12-31T04:57:46+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 1791,
+   "rabatt": 0.09999999999999998,
+   "rang": 3234,
+   "referenz": 1990,
+   "titel": "Puma SOFTRIDE Cosmic Street SLIPTECH Unisex-Sneaker, Gusseisen, 4.5 UK"
+  },
+  "B0DLQDL6MW": {
+   "geprueft": "2026-12-31T04:57:46+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 2629,
+   "rabatt": 0.09996576514892164,
+   "rang": 14946,
+   "referenz": 2921,
+   "titel": "Tommy Hilfiger Herren Hoodie Essential Terry mit Bauchtasche"
+  },
+  "B0F4X7BQCM": {
+   "geprueft": "2026-12-31T04:57:46+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 2198,
+   "rabatt": 0.09991809991809997,
+   "rang": 4411,
+   "referenz": 2442,
+   "titel": "G-STAR Herren Dakota Regular Straight Jeans"
+  },
+  "B0FDL33SF2": {
+   "geprueft": "2026-12-31T04:57:46+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 2377,
+   "rabatt": 0.09996213555471412,
+   "rang": 19220,
+   "referenz": 2641,
+   "titel": "Tommy Hilfiger Herren Jeans Hose Harlem Tapered Leg"
+  },
+  "B0FH54K12W": {
+   "geprueft": "2026-12-31T04:57:46+00:00",
+   "grund": "Senkung schon 173 h alt",
+   "kategorie": "Fashion",
+   "preis": 2630,
+   "rabatt": 0.14499349804941486,
+   "rang": 16885,
+   "referenz": 3076,
+   "titel": "Superfit Jungen Cooper SCHWARZ/HELLGRAU 10"
+  },
+  "B0FJFRF6SM": {
+   "geprueft": "2026-12-31T04:57:46+00:00",
+   "grund": "unter 5 €",
+   "kategorie": "Garten",
+   "preis": 399,
+   "rabatt": 0.11725663716814161,
+   "rang": 40,
+   "referenz": 452,
+   "titel": "TFA Dostmann Digitales Mini Luftfeuchtigkeitsmesser Innen"
+  }
+ },
+ "produkte": 1020,
+ "tokens": 1175
 }
