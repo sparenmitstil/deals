@@ -42,11 +42,11 @@
    "STAHLSAITEN MIT KERN - Saiten mit solidem und gestrandetem Stahlkern für den anspruchsvollsten Spieler"
   ],
   "gefunden": "2026-12-31T05:55:25+00:00",
-  "geprueft": "2026-12-31T12:56:24+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
   "kategorie": "Musikinstrumente & DJ-Equipment",
   "preis": 1625,
   "rabatt": 0.10022148394241415,
-  "rang": 16142,
+  "rang": 16297,
   "referenz": 1806,
   "titel": "D'Addario Kaplan Cello-Saite - Einzelsaite D"
  },
@@ -72,7 +72,7 @@
   "bild_url": "https://m.media-amazon.com/images/I/61Uc0dfHCDS.jpg",
   "bullets": [],
   "gefunden": "2026-12-31T12:56:24+00:00",
-  "geprueft": "2026-12-31T12:56:24+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 975,
   "rabatt": 0.18204697986577179,
@@ -227,23 +227,6 @@
   "referenz": 729,
   "titel": "GOURMET Gold Raffiniertes Ragout, mit Thunfisch, 12 x 85g"
  },
- "B01CSTQCWU": {
-  "asin": "B01CSTQCWU",
-  "bild_url": "https://m.media-amazon.com/images/I/41r8RmZfWgL.jpg",
-  "bullets": [
-   "LEICHT UND ATMUNGSAKTIV – Hält dich auch bei intensivsten Trainingseinheiten kühl und trocken",
-   "ELASTISCHER BUND MIT VERSTELLBAREM KORDELZUG – Individuelle, sichere Passform, die sich deinem Körper anpasst und…",
-   "VOLLSTÄNDIGE BEWEGUNGSFREIHEIT: Standard-Schnitt mit weitem Beinausschnitt für Komfort und Flexibilität bei…"
-  ],
-  "gefunden": "2026-12-31T12:56:24+00:00",
-  "geprueft": "2026-12-31T12:56:24+00:00",
-  "kategorie": "Fashion",
-  "preis": 649,
-  "rabatt": 0.4414802065404475,
-  "rang": 7020,
-  "referenz": 1162,
-  "titel": "Joma Herren Sport Shorts, 7XS - 2XL - Elastischer Bund mit Kordelzug - Nobel"
- },
  "B01FH07PBY": {
   "asin": "B01FH07PBY",
   "bild_url": "https://m.media-amazon.com/images/I/713AuJUcMBL.jpg",
@@ -344,6 +327,23 @@
   "referenz": 899,
   "titel": "Sing"
  },
+ "B06XKSR4R2": {
+  "asin": "B06XKSR4R2",
+  "bild_url": "https://m.media-amazon.com/images/I/71cUCeTyOjL.jpg",
+  "bullets": [
+   "PASSFORM: Bikini-Slip sitzt tief auf der Hüfte und bietet volle Bedeckung am Rücken",
+   "BIKINIHOSE: Ultimativer Tragekomfort für den Alltag, ein vielseitiges Must-have, das zu all Ihren Lieblingsoutfits passt",
+   "DETAILS: Entworfen mit weichem Gummiband an Bund und Beinausschnitt für Halt und Komfort. Mit gedrucktem Label am Bund"
+  ],
+  "gefunden": "2026-12-31T20:24:37+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
+  "kategorie": "Fashion",
+  "preis": 591,
+  "rabatt": 0.1004566210045662,
+  "rang": 1519,
+  "referenz": 657,
+  "titel": "Amazon Essentials Damen Bikini-Slip aus Baumwolle und Spandex (in Übergröße Erhältlich)"
+ },
  "B06XRQ5616": {
   "asin": "B06XRQ5616",
   "bild_url": "https://m.media-amazon.com/images/I/71DbN9zT6rL.jpg",
@@ -393,23 +393,6 @@
   "rang": 65,
   "referenz": 1782,
   "titel": "Blade Runner 2049 (4K-UHD+Blu-ray)"
- },
- "B077D55HXZ": {
-  "asin": "B077D55HXZ",
-  "bild_url": "https://m.media-amazon.com/images/I/61ycSx+Ao6L.jpg",
-  "bullets": [
-   "Schnelles Netzwerk: CAT7 LAN Kabel mit Cat6a RJ45 Steckern für bis zu 10 Gbit/s bei 500 MHz – ideal als Ethernet…",
-   "Flach und flexibel: Das dünne CAT7 Flachkabel lässt sich unauffällig unter Teppich, Laminat oder Parkett sowie hinter…",
-   "Stabile Verbindung: U/FTP PiMF Schirmung mit einzeln foliengeschirmten Adernpaaren reduziert Störungen und sorgt für…"
-  ],
-  "gefunden": "2026-12-30T20:13:40+00:00",
-  "geprueft": "2026-12-31T15:50:34+00:00",
-  "kategorie": "Computer & Zubehör",
-  "preis": 700,
-  "rabatt": 0.31170108161258603,
-  "rang": 2915,
-  "referenz": 1017,
-  "titel": "1aTTack.de CAT7 1x 7,5m flexibles Netzwerkkabel 10 Gbit/s - schwarz"
  },
  "B077YDPZDX": {
   "asin": "B077YDPZDX",
@@ -488,13 +471,30 @@
    "Untertitel: Englisch, Deutsch"
   ],
   "gefunden": "2026-12-31T08:25:31+00:00",
-  "geprueft": "2026-12-31T18:49:19+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 2974,
   "rabatt": 0.15004286939125466,
   "rang": 46,
   "referenz": 3499,
   "titel": "Harry Potter: The Complete Collection Blu-ray:"
+ },
+ "B07FB12Y2W": {
+  "asin": "B07FB12Y2W",
+  "bild_url": "https://m.media-amazon.com/images/I/519rkqgW-2L.jpg",
+  "bullets": [
+   "Gelb/Schwarz",
+   "Sweatshirt",
+   "Training"
+  ],
+  "gefunden": "2026-12-31T20:24:37+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
+  "kategorie": "Fashion",
+  "preis": 899,
+  "rabatt": 0.28022417934347477,
+  "rang": 12262,
+  "referenz": 1249,
+  "titel": "Joma Herren Sweatshirt Langarm - 6XS - 3XL - Winner"
  },
  "B07FQ48XGZ": {
   "asin": "B07FQ48XGZ",
@@ -512,23 +512,6 @@
   "rang": 5790,
   "referenz": 2995,
   "titel": "JACK & JONES Herren Jjitim Jjoriginal Am 782 50sps Noos Slim Jeans"
- },
- "B07FQRNHWM": {
-  "asin": "B07FQRNHWM",
-  "bild_url": "https://m.media-amazon.com/images/I/71moPuD6fgL.jpg",
-  "bullets": [
-   "Tischtennis wird bunter. 12-Ball-Set mit 6 unifarbenen und 6 zweifarbigen Tischtennisbällen",
-   "Die zweifarbige Ballversion hilft zudem dabei, die Drehung des Tischtennisballs früher zu erkennen und verbessert so…",
-   "Egal ob auf dem Schulhof oder im Gartenduell, mit den idealen Joola Colorato Tischtennisbällen hat man immer die Nase…"
-  ],
-  "gefunden": "2026-12-30T20:13:40+00:00",
-  "geprueft": "2026-12-31T15:50:34+00:00",
-  "kategorie": "Sport & Freizeit",
-  "preis": 690,
-  "rabatt": 0.3727272727272727,
-  "rang": 9399,
-  "referenz": 1100,
-  "titel": "Joola 42150 Tischtennis Ballset Colorato mit 12 Bunten Bällen Tischtennisbälle"
  },
  "B07G5TDB7C": {
   "asin": "B07G5TDB7C",
@@ -603,30 +586,13 @@
    "Sohle: Gummi"
   ],
   "gefunden": "2026-12-31T14:00:08+00:00",
-  "geprueft": "2026-12-31T14:00:08+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
   "kategorie": "Fashion",
   "preis": 3921,
   "rabatt": 0.10006885471654814,
   "rang": 18142,
   "referenz": 4357,
   "titel": "Sorel KIDS FLURRY Schneestiefel für Unisex Baby"
- },
- "B07L2RH55N": {
-  "asin": "B07L2RH55N",
-  "bild_url": "https://m.media-amazon.com/images/I/71Ui2RN3FjL.jpg",
-  "bullets": [
-   "Hundemantel ist warm: Diese hundemantel winter ist äußerlich aus langlebigem Polyester und das Innere ist mit…",
-   "Bauchknöpfe Design: Hundemantel winter mit Bauchknöpfen, so dass Sie leicht tragen und entziehen können, perfekt passt…",
-   "Hundemantel Wasserdicht Winddicht: Diese hunde wintermantel besteht aus wasserdichtem, winddichtem Polyester, um Ihren…"
-  ],
-  "gefunden": "2026-12-30T20:13:40+00:00",
-  "geprueft": "2026-12-30T20:13:40+00:00",
-  "kategorie": "Haustier",
-  "preis": 1601,
-  "rabatt": 0.10005621135469367,
-  "rang": 4136,
-  "referenz": 1779,
-  "titel": "ASENKU Hundemantel XS – wasserdichte Hundejacke Winter für kleine Hunde"
  },
  "B07MVRND3C": {
   "asin": "B07MVRND3C",
@@ -747,11 +713,11 @@
   "bild_url": "https://m.media-amazon.com/images/I/618LQ62FQ0L.jpg",
   "bullets": [],
   "gefunden": "2026-12-31T04:57:46+00:00",
-  "geprueft": "2026-12-31T12:56:24+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 594,
   "rabatt": 0.15021459227467815,
-  "rang": 3208,
+  "rang": 3862,
   "referenz": 699,
   "titel": "Peppa Pig - Gerald Giraffe ist schon groß und andere Geschichten"
  },
@@ -784,21 +750,6 @@
   "rang": 18582,
   "referenz": 1481,
   "titel": "Dodie Babyflasche, Antikolik Sensation+"
- },
- "B08D3W41MT": {
-  "asin": "B08D3W41MT",
-  "bild_url": "https://m.media-amazon.com/images/I/61F0ALTKZ4L.jpg",
-  "bullets": [
-   "Sohle färbt nicht ab - ideal für drinnen & draußen"
-  ],
-  "gefunden": "2026-12-31T12:56:24+00:00",
-  "geprueft": "2026-12-31T12:56:24+00:00",
-  "kategorie": "Fashion",
-  "preis": 1124,
-  "rabatt": 0.4522417153996101,
-  "rang": 1828,
-  "referenz": 2052,
-  "titel": "Superfit Jungen Fussbettpantoffel Pantoffeln, BLAU 8020, 24 EU"
  },
  "B08F79BQD3": {
   "asin": "B08F79BQD3",
@@ -843,11 +794,11 @@
    "Takao Abo"
   ],
   "gefunden": "2026-12-31T05:55:25+00:00",
-  "geprueft": "2026-12-31T12:56:24+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 719,
   "rabatt": 0.10012515644555697,
-  "rang": 5805,
+  "rang": 5807,
   "referenz": 799,
   "titel": "The Rising of the Shield Hero - Staffel 1 - Vol.3 - Blu-ray:"
  },
@@ -1202,6 +1153,23 @@
   "referenz": 6499,
   "titel": "OSRAM LED Base Classic A 60 Warmweiß 2700 K 8,5 W 806 lm"
  },
+ "B09WXSG1KK": {
+  "asin": "B09WXSG1KK",
+  "bild_url": "https://m.media-amazon.com/images/I/81jDrl9js2L.jpg",
+  "bullets": [
+   "Anime-Adaption eines weltweiten Manga-Millionen-Bestellers: In Deutschland ab Herbst 2021 bei MangaCult erhältlich",
+   "Staffel 2 - Volume 4: Enthält die spannenden Episoden der finalen Konfrontation in Kairo gegen Dio und seine mächtigen…",
+   "Deutsche Synchronisation: Der Shonen-Jump-Bestseller von Hirohiko Araki endlich auch mit deutscher Sprachausgabe…"
+  ],
+  "gefunden": "2026-12-31T20:24:37+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 1459,
+  "rabatt": 0.19923161361141606,
+  "rang": 4221,
+  "referenz": 1822,
+  "titel": "Jojo's Bizarre Adventure - Staffel 2 - Vol.4 - Blu-ray:"
+ },
  "B09YRJ8GTF": {
   "asin": "B09YRJ8GTF",
   "bild_url": "https://m.media-amazon.com/images/I/71-BHFt2xUL.jpg",
@@ -1236,23 +1204,6 @@
   "referenz": 5399,
   "titel": "Reebok Glide Ripple Clip"
  },
- "B0BM8C2K1T": {
-  "asin": "B0BM8C2K1T",
-  "bild_url": "https://m.media-amazon.com/images/I/71XjAx+VljL.jpg",
-  "bullets": [
-   "Das Familienunternehmen FALKE, gegründet 1895, basiert auf festen Werten: Bedingungslose Qualität, höchste…",
-   "Die Wandersocken für das Mittelgebirge aus geruchshemmender, atmungsaktiver Wolle und Funktionsmaterial halten Ihre…",
-   "Die mittelstarke Polsterung an den Belastungszonen der Thermosocken mit Bergsilhouetten Motiv bieten Ihnen einen hohen…"
-  ],
-  "gefunden": "2026-12-30T20:13:40+00:00",
-  "geprueft": "2026-12-31T15:50:34+00:00",
-  "kategorie": "Fashion",
-  "preis": 1350,
-  "rabatt": 0.32466233116558274,
-  "rang": 3549,
-  "referenz": 1999,
-  "titel": "FALKE Herren Wandersocken TK2 Explore Crest M So Wolle Funktionsmaterial antiblasen dick…"
- },
  "B0BPMJ24VJ": {
   "asin": "B0BPMJ24VJ",
   "bild_url": "https://m.media-amazon.com/images/I/41-etdO5eDL.jpg",
@@ -1279,11 +1230,11 @@
    "Feuchtigkeitsabsorbierendes AEROREADY"
   ],
   "gefunden": "2026-12-31T12:56:24+00:00",
-  "geprueft": "2026-12-31T12:56:24+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
   "kategorie": "Fashion",
   "preis": 549,
   "rabatt": 0.4504504504504504,
-  "rang": 10397,
+  "rang": 10038,
   "referenz": 999,
   "titel": "adidas Unisex Kinder Adi 23 Knee Socks, White/Team Royal Blue, 5-6 Years"
  },
@@ -1415,11 +1366,11 @@
    "Mittlere Bundhöhe"
   ],
   "gefunden": "2026-12-31T04:57:46+00:00",
-  "geprueft": "2026-12-31T12:56:24+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
   "kategorie": "Fashion",
   "preis": 4195,
   "rabatt": 0.4739152244795586,
-  "rang": 8910,
+  "rang": 8122,
   "referenz": 7974,
   "titel": "BOSS BMO Men Chino Tapered 10242156 01 020 3234"
  },
@@ -1439,6 +1390,23 @@
   "rang": 320,
   "referenz": 4100,
   "titel": "adidas Unisex Kinder Vl Court 3.0 Shoes, Bliss Lilac / Cloud White / Grey Two, 39 1/3 EU"
+ },
+ "B0C68JW9RV": {
+  "asin": "B0C68JW9RV",
+  "bild_url": "https://m.media-amazon.com/images/I/71U8KKcn7pL.jpg",
+  "bullets": [
+   "Slim Fit-Jeans",
+   "Slim Fit",
+   "Low Rise"
+  ],
+  "gefunden": "2026-12-31T20:24:37+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
+  "kategorie": "Fashion",
+  "preis": 1916,
+  "rabatt": 0.3718032786885246,
+  "rang": 15299,
+  "referenz": 3050,
+  "titel": "JACK & JONES JJIGLENN JJFELIX AM 446 NOOS"
  },
  "B0CBN7Q6K7": {
   "asin": "B0CBN7Q6K7",
@@ -1576,6 +1544,23 @@
   "referenz": 8396,
   "titel": "Levi's 80S Mom Jean Eroded Way"
  },
+ "B0CQKMR1Q1": {
+  "asin": "B0CQKMR1Q1",
+  "bild_url": "https://m.media-amazon.com/images/I/71Db4P+g1OL.jpg",
+  "bullets": [
+   "Robuste und wetterfeste Sporttasche, perfekt für Camping, Outdoor-Abenteuer oder Reisen",
+   "Einfacher Zugriff auf die Ausrüstung dank der großen Öffnung und der großen Öffnung",
+   "Lässt sich leicht in einen Rucksack verwandeln"
+  ],
+  "gefunden": "2026-12-31T20:24:37+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
+  "kategorie": "Fashion",
+  "preis": 13996,
+  "rabatt": 0.4918860047195498,
+  "rang": 19527,
+  "referenz": 27545,
+  "titel": "Thule Chasm 40 L Reisetasche Golden 40"
+ },
  "B0CRRWJKSD": {
   "asin": "B0CRRWJKSD",
   "bild_url": "https://m.media-amazon.com/images/I/81+IjjjtChL.jpg",
@@ -1619,11 +1604,11 @@
    "PERFEKTER ALLROUNDER: Die minimalistische Jeanshose zeichnet sich durch den besonders hohen Tragekomfort aus und ist…"
   ],
   "gefunden": "2026-12-31T12:56:24+00:00",
-  "geprueft": "2026-12-31T12:56:24+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
   "kategorie": "Fashion",
   "preis": 1448,
   "rabatt": 0.1901565995525727,
-  "rang": 16988,
+  "rang": 16714,
   "referenz": 1788,
   "titel": "Tommy Jeans Sylvia HGH SKN DH4288 Skinny Women's, Denim (Denim Black), 24W / 32L"
  },
@@ -1711,6 +1696,23 @@
   "rang": 662,
   "referenz": 930,
   "titel": "kwmobile Case für Google Pixel 9 Pro XL Hülle TPU Silikon"
+ },
+ "B0D6RR8QXZ": {
+  "asin": "B0D6RR8QXZ",
+  "bild_url": "https://m.media-amazon.com/images/I/71jypzvlNJL.jpg",
+  "bullets": [
+   "ORIGINALPASSFORM. Diese Jeans hat eine funktionale Passform und ist so konzipiert, dass Sie sie perfekt mit Ihren…",
+   "KLASSISCHE COWBOYJEANS. Hergestellt für authentische Cowboys und von Weltmeistern getragen, ist diese originale…",
+   "LANGLEBIGE MATERIALIEN. Es steht außer Frage, dass dieser Klassiker Verschleiß standhält. Hergestellt aus…"
+  ],
+  "gefunden": "2026-12-31T20:24:37+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
+  "kategorie": "Fashion",
+  "preis": 3360,
+  "rabatt": 0.23024054982817865,
+  "rang": 18622,
+  "referenz": 4365,
+  "titel": "Wrangler - Jeans Herren - Original Regular Bootcut Fit - 13Mwz"
  },
  "B0DBM4JK72": {
   "asin": "B0DBM4JK72",
@@ -1990,11 +1992,11 @@
    "LÄSSIGE PASSFORM: Der Regular Fit sorgt für eine entspannte Silhouette, ohne zu weit oder zu eng zu sein – sitzt…"
   ],
   "gefunden": "2026-12-31T12:56:24+00:00",
-  "geprueft": "2026-12-31T12:56:24+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
   "kategorie": "Fashion",
   "preis": 749,
   "rabatt": 0.4003202562049639,
-  "rang": 1939,
+  "rang": 1938,
   "referenz": 1249,
   "titel": "Urban Classics Herren T-Shirt Basic Tee"
  },
@@ -2134,6 +2136,23 @@
   "referenz": 6930,
   "titel": "G-STAR Herren 3301 Slim Jeans, Mehrfarben (Worn in lunar Blue Coated 51001-D930-H548)"
  },
+ "B0F4X9HT56": {
+  "asin": "B0F4X9HT56",
+  "bild_url": "https://m.media-amazon.com/images/I/71ncJSSLs9L.jpg",
+  "bullets": [
+   "Hosenschlitz mit Reißverschluss",
+   "5 Taschen",
+   "G-Star Label hinten"
+  ],
+  "gefunden": "2026-12-31T20:24:37+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
+  "kategorie": "Fashion",
+  "preis": 4985,
+  "rabatt": 0.10001805380032491,
+  "rang": 16052,
+  "referenz": 5539,
+  "titel": "G-STAR Damen 3301 Flare Jeans, Mehrfarben (Rinsed Ink Blue Coated D21290-D842-H432)"
+ },
  "B0F4XFD1PQ": {
   "asin": "B0F4XFD1PQ",
   "bild_url": "https://m.media-amazon.com/images/I/71gszlUeIUL.jpg",
@@ -2197,6 +2216,23 @@
   "rang": 16471,
   "referenz": 1015,
   "titel": "Amazon Essentials Herren Superweiches"
+ },
+ "B0F7Y4F4R2": {
+  "asin": "B0F7Y4F4R2",
+  "bild_url": "https://m.media-amazon.com/images/I/81e+kMKsEnL.jpg",
+  "bullets": [
+   "für Erwachsene",
+   "Niedrige Schulter",
+   "Box-Fit"
+  ],
+  "gefunden": "2026-12-31T20:24:37+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
+  "kategorie": "Fashion",
+  "preis": 1554,
+  "rabatt": 0.5199258572752549,
+  "rang": 9360,
+  "referenz": 3237,
+  "titel": "Viril Short L/S Knit Cardigan-Noos"
  },
  "B0F9FD7KMJ": {
   "asin": "B0F9FD7KMJ",
@@ -2266,23 +2302,6 @@
   "referenz": 4145,
   "titel": "Scotch & SODA Mott Chino"
  },
- "B0FDFLXLT5": {
-  "asin": "B0FDFLXLT5",
-  "bild_url": "https://m.media-amazon.com/images/I/71r1EhNTt+L.jpg",
-  "bullets": [
-   "SCHLICHT & ELEGANT: Das moderne Shirt zeichnet sich durch seinen klassischen Polokragen und hochwertige Material aus.…",
-   "OPTIMALE PASSFORM: Das Regular Fit Poloshirt ist ein zeitloser Klassiker, der durch seine bequeme Passform überzeugt.…",
-   "PREMIUM DESIGN: Das Oberteil mit zeitlosem Design liegt angenehm auf der Haut und zeichnet sich durch seinen hohen…"
-  ],
-  "gefunden": "2026-12-30T20:13:40+00:00",
-  "geprueft": "2026-12-30T20:13:40+00:00",
-  "kategorie": "Fashion",
-  "preis": 2230,
-  "rabatt": 0.10008071025020182,
-  "rang": 13262,
-  "referenz": 2478,
-  "titel": "Tommy Jeans Herren Poloshirt Tipped Regular Fit, Grau (Ice Grey Heather), M"
- },
  "B0FDGGP8F9": {
   "asin": "B0FDGGP8F9",
   "bild_url": "https://m.media-amazon.com/images/I/71Eb3j7EklL.jpg",
@@ -2300,23 +2319,6 @@
   "referenz": 1858,
   "titel": "Tommy Hilfiger Herren Hose Denton Chino Straight Fit, Grün (Dark Artichoke), 40W/30L"
  },
- "B0FDGGVCCP": {
-  "asin": "B0FDGGVCCP",
-  "bild_url": "https://m.media-amazon.com/images/I/71xnaX-9D4L.jpg",
-  "bullets": [
-   "SCHLICHT & ELEGANT: Das moderne Shirt zeichnet sich durch seinen klassischen Polokragen und das hochwertige Material…",
-   "OPTIMALE PASSFORM: Das Regular Fit Poloshirt ist ein zeitloser Klassiker, der durch seine bequeme Passform überzeugt.…",
-   "PREMIUM DESIGN: Das Oberteil mit zeitlosem Design liegt angenehm auf der Haut und zeichnet sich durch seinen hohen…"
-  ],
-  "gefunden": "2026-12-31T12:56:24+00:00",
-  "geprueft": "2026-12-31T12:56:24+00:00",
-  "kategorie": "Fashion",
-  "preis": 2436,
-  "rabatt": 0.10011082379017366,
-  "rang": 402,
-  "referenz": 2707,
-  "titel": "Tommy Hilfiger Herren Poloshirt Kurzarm 1985 Regular Fit, Orange (Orange Flash), XS"
- },
  "B0FDGL6135": {
   "asin": "B0FDGL6135",
   "bild_url": "https://m.media-amazon.com/images/I/71Baahqw7vL.jpg",
@@ -2333,23 +2335,6 @@
   "rang": 18677,
   "referenz": 2608,
   "titel": "Tommy Hilfiger Jungen Sweatshirt Varsity mit Rundhalsausschnitt"
- },
- "B0FDL33SF2": {
-  "asin": "B0FDL33SF2",
-  "bild_url": "https://m.media-amazon.com/images/I/71KXIOXn4sL.jpg",
-  "bullets": [
-   "IKONISCH & ZEITLOS: Die original Tommy Hilfiger Denim-Hose ist in lässigem Design gehalten. Der Klassiker im…",
-   "OPTIMALE PASSFORM: Die Tapered Fit Denim Hose mit schmal geschnittenem Bein formt eine schöne Silhouette und sitzt…",
-   "PERFEKTER ALLROUNDER: Die minimalistische Jeanshose zeichnet sich durch den besonders hohen Tragekomfort aus und ist…"
-  ],
-  "gefunden": "2026-12-31T12:56:24+00:00",
-  "geprueft": "2026-12-31T12:56:24+00:00",
-  "kategorie": "Fashion",
-  "preis": 2139,
-  "rabatt": 0.10012620950778295,
-  "rang": 19220,
-  "referenz": 2377,
-  "titel": "Tommy Hilfiger Herren Jeans Hose Harlem Tapered Leg, Blau (BAZ Indigo), 32W/34L"
  },
  "B0FDL5HKFG": {
   "asin": "B0FDL5HKFG",
@@ -2477,11 +2462,11 @@
    "Ob Walken oder Wandern- diese Trekkingsocken bieten Ihnen festen Schuhkontakt und eine hohe Dämpfung in Wanderschuhen…"
   ],
   "gefunden": "2026-12-31T04:57:46+00:00",
-  "geprueft": "2026-12-31T17:48:11+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
   "kategorie": "Fashion",
   "preis": 1200,
   "rabatt": 0.49979157982492706,
-  "rang": 16576,
+  "rang": 13806,
   "referenz": 2399,
   "titel": "FALKE Damen Wandersocken TK2 Explore Cool Short W Sso Lyocell Funktionsmaterial…"
  },
@@ -2553,6 +2538,23 @@
   "referenz": 3599,
   "titel": "TOM TAILOR Herren TTMARVIN Straight Jeans mit Stretch"
  },
+ "B0FT43WRRM": {
+  "asin": "B0FT43WRRM",
+  "bild_url": "https://m.media-amazon.com/images/I/71FEHnRWisL.jpg",
+  "bullets": [
+   "Reguläre Passform",
+   "Schnürsenkel",
+   "Obermaterial aus Nylon und Wildleder"
+  ],
+  "gefunden": "2026-12-31T20:24:37+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
+  "kategorie": "Fashion",
+  "preis": 3500,
+  "rabatt": 0.5050205062933106,
+  "rang": 549,
+  "referenz": 7071,
+  "titel": "adidas Herren Run 70S 2.0 Shoes, Dark Brown/Off White/Earth strata, 47 1/3 EU"
+ },
  "B0FVMDLS5Z": {
   "asin": "B0FVMDLS5Z",
   "bild_url": "https://m.media-amazon.com/images/I/61yJjMmdhqL.jpg",
@@ -2595,11 +2597,11 @@
    "STYLISCH - Dieses original Tommy Jeans Sweatshirt kommt in einem lässigen Design. Der Premium-Stoff und der klassische…"
   ],
   "gefunden": "2026-12-31T12:56:24+00:00",
-  "geprueft": "2026-12-31T12:56:24+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
   "kategorie": "Fashion",
   "preis": 1491,
   "rabatt": 0.10018105009052503,
-  "rang": 19303,
+  "rang": 19290,
   "referenz": 1657,
   "titel": "Tommy Jeans Damen Tjw Reg ESS Logo 1 Crew EXT DW0DW22829 Pullover Sweatshirt"
  },
@@ -2703,6 +2705,23 @@
   "referenz": 746,
   "titel": "PUMA Herren Teamliga Core Fußballsocken, Fluro Pink Pes-Puma Black, 3 EU"
  },
+ "B0FWM578Y9": {
+  "asin": "B0FWM578Y9",
+  "bild_url": "https://m.media-amazon.com/images/I/81yp2lkKorL.jpg",
+  "bullets": [
+   "Passform: Regulär",
+   "Gerippte Bündchen",
+   "Atmungsaktives Material"
+  ],
+  "gefunden": "2026-12-31T20:24:37+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
+  "kategorie": "Fashion",
+  "preis": 649,
+  "rabatt": 0.4732142857142857,
+  "rang": 11848,
+  "referenz": 1232,
+  "titel": "PUMA Herren Teamliga Core Fußballsocken, Fluro Pink Pes-Puma Black, 1 EU"
+ },
  "B0FXGSMQJW": {
   "asin": "B0FXGSMQJW",
   "bild_url": "https://m.media-amazon.com/images/I/81RgCmwVqxL.jpg",
@@ -2744,11 +2763,11 @@
    "95 Prozent Cotton 5 Prozent Elastane"
   ],
   "gefunden": "2026-12-31T12:56:24+00:00",
-  "geprueft": "2026-12-31T12:56:24+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
   "kategorie": "Fashion",
   "preis": 3594,
   "rabatt": 0.33444444444444443,
-  "rang": 3878,
+  "rang": 3911,
   "referenz": 5400,
   "titel": "BOSS Passenger 10256683 01"
  },
@@ -2852,6 +2871,23 @@
   "rabatt": 0.3487714720591433,
   "rang": 6073,
   "referenz": 4599,
+  "titel": "Schiesser Herren Schlafanzug lang - Nightwear Set"
+ },
+ "B0GBZCWGPX": {
+  "asin": "B0GBZCWGPX",
+  "bild_url": "https://m.media-amazon.com/images/I/51uUHPmYGTL.jpg",
+  "bullets": [
+   "langer Herren-Schlafanzug in Aqua-Blau",
+   "aus der SCHIESSER Serie „Casual Essentials“",
+   "unifarbenes Langarmshirt mit rundem Halsausschnitt"
+  ],
+  "gefunden": "2026-12-31T20:24:37+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
+  "kategorie": "Fashion",
+  "preis": 2995,
+  "rabatt": 0.5004170141784821,
+  "rang": 6076,
+  "referenz": 5995,
   "titel": "Schiesser Herren Schlafanzug lang - Nightwear Set"
  },
  "B0GBZK7RN7": {
@@ -2980,12 +3016,12 @@
    "Pull-Over"
   ],
   "gefunden": "2026-12-31T12:56:24+00:00",
-  "geprueft": "2026-12-31T12:56:24+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
   "kategorie": "Fashion",
-  "preis": 708,
-  "rabatt": 0.21594684385382057,
-  "rang": 11594,
-  "referenz": 903,
+  "preis": 637,
+  "rabatt": 0.1002824858757062,
+  "rang": 11586,
+  "referenz": 708,
   "titel": "s.Oliver Herren T-Shirt – Regular Fit, Crew Neck, Logo-Print, Jersey"
  },
  "B0GVKLXZWF": {
@@ -3121,7 +3157,7 @@
   "bild_url": "https://m.media-amazon.com/images/I/71qpVSRAxsL.jpg",
   "bullets": [],
   "gefunden": "2026-12-31T11:10:01+00:00",
-  "geprueft": "2026-12-31T18:49:19+00:00",
+  "geprueft": "2026-12-31T20:24:37+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 2719,
   "rabatt": 0.13269537480063798,

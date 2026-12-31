@@ -1,14 +1,14 @@
 {
- "cursor": 809,
+ "cursor": 1450,
  "datum": "2026-12-31",
  "knapp": {
   "B000NDCUVQ": {
-   "geprueft": "2026-12-31T12:56:24+00:00",
-   "grund": "Senkung schon 271 h alt",
+   "geprueft": "2026-12-31T20:24:37+00:00",
+   "grund": "Senkung schon 279 h alt",
    "kategorie": "Baumarkt",
    "preis": 839,
    "rabatt": 0.49151515151515146,
-   "rang": 4428,
+   "rang": 4861,
    "referenz": 1650,
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
   },
@@ -43,12 +43,12 @@
    "titel": "Gardinia Alu-Jalousie, Sicht-, Licht- und Blendschutz"
   },
   "B00ID4CWZ6": {
-   "geprueft": "2026-12-31T12:56:24+00:00",
-   "grund": "Senkung schon 415 h alt",
+   "geprueft": "2026-12-31T20:24:37+00:00",
+   "grund": "Senkung schon 423 h alt",
    "kategorie": "Spielzeug",
    "preis": 3999,
    "rabatt": 0.5000625078134766,
-   "rang": 15218,
+   "rang": 12721,
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
@@ -153,6 +153,6 @@
    "titel": "HUNTER Neopren Vario Plus Hundehalsung"
   }
  },
- "produkte": 16536,
- "tokens": 18092
+ "produkte": 17287,
+ "tokens": 18849
 }
