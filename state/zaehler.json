@@ -1,14 +1,14 @@
 {
- "cursor": 205,
+ "cursor": 952,
  "datum": "2026-12-31",
  "knapp": {
   "B000NDCUVQ": {
-   "geprueft": "2026-12-31T04:57:46+00:00",
-   "grund": "Senkung schon 263 h alt",
+   "geprueft": "2026-12-31T12:56:24+00:00",
+   "grund": "Senkung schon 271 h alt",
    "kategorie": "Baumarkt",
    "preis": 839,
    "rabatt": 0.49151515151515146,
-   "rang": 4692,
+   "rang": 4428,
    "referenz": 1650,
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
   },
@@ -43,8 +43,8 @@
    "titel": "Gardinia Alu-Jalousie, Sicht-, Licht- und Blendschutz"
   },
   "B00ID4CWZ6": {
-   "geprueft": "2026-12-31T04:57:46+00:00",
-   "grund": "Senkung schon 407 h alt",
+   "geprueft": "2026-12-31T12:56:24+00:00",
+   "grund": "Senkung schon 415 h alt",
    "kategorie": "Spielzeug",
    "preis": 3999,
    "rabatt": 0.5000625078134766,
@@ -143,16 +143,16 @@
    "titel": "Bambino Mio Wiederverwendbares Schwimmhöschen (9–12 kg)"
   },
   "B0DD69PZF2": {
-   "geprueft": "2026-12-31T04:57:46+00:00",
-   "grund": "Senkung schon 170 h alt",
+   "geprueft": "2026-12-31T12:56:24+00:00",
+   "grund": "Senkung schon 178 h alt",
    "kategorie": "Haustier",
    "preis": 950,
    "rabatt": 0.5474035254883278,
-   "rang": 431,
+   "rang": 439,
    "referenz": 2099,
    "titel": "HUNTER Neopren Vario Plus Hundehalsung"
   }
  },
- "produkte": 7759,
- "tokens": 9032
+ "produkte": 8637,
+ "tokens": 10069
 }
