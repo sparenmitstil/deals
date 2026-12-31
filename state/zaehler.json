@@ -1,5 +1,5 @@
 {
- "cursor": 1953,
+ "cursor": 419,
  "datum": "2026-12-31",
  "knapp": {
   "B000NDCUVQ": {
@@ -12,33 +12,23 @@
    "referenz": 1650,
    "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
   },
-  "B0031JZMXW": {
-   "geprueft": "2026-12-31T08:25:31+00:00",
-   "grund": "Senkung schon 193 h alt",
-   "kategorie": "Fashion",
-   "preis": 1495,
-   "rabatt": 0.4612612612612612,
-   "rang": 13852,
-   "referenz": 2775,
-   "titel": "DUNLOP Wellie Shoe, Gartenschuhe für Damen & Herren, Schwarz, Größe 44"
-  },
   "B005T3TAA4": {
-   "geprueft": "2026-12-31T07:10:12+00:00",
-   "grund": "Senkung schon 449 h alt",
+   "geprueft": "2026-12-31T14:54:52+00:00",
+   "grund": "Senkung schon 456 h alt",
    "kategorie": "Auto & Motorrad",
    "preis": 794,
    "rabatt": 0.6912908242612752,
-   "rang": 7828,
+   "rang": 6990,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
   "B00DF1F718": {
-   "geprueft": "2026-12-31T05:55:25+00:00",
-   "grund": "Senkung schon 190 h alt",
+   "geprueft": "2026-12-31T14:54:52+00:00",
+   "grund": "Senkung schon 199 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 1583,
    "rabatt": 0.5051578618318224,
-   "rang": 19217,
+   "rang": 19524,
    "referenz": 3199,
    "titel": "Gardinia Alu-Jalousie, Sicht-, Licht- und Blendschutz"
   },
@@ -53,12 +43,12 @@
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
   "B017GYE1Z2": {
-   "geprueft": "2026-12-31T07:10:12+00:00",
-   "grund": "Senkung schon 379 h alt",
+   "geprueft": "2026-12-31T14:54:52+00:00",
+   "grund": "Senkung schon 386 h alt",
    "kategorie": "Beleuchtung",
    "preis": 999,
    "rabatt": 0.6002400960384153,
-   "rang": 17034,
+   "rang": 16739,
    "referenz": 2499,
    "titel": "Smartwares Solar-Wandleuchte, 35 Lumen"
   },
@@ -73,24 +63,44 @@
    "titel": "Severin Kaffeemaschine mit Glaskanne"
   },
   "B07RN8PBTJ": {
-   "geprueft": "2026-12-31T07:10:12+00:00",
-   "grund": "Senkung schon 179 h alt",
+   "geprueft": "2026-12-31T14:54:52+00:00",
+   "grund": "Senkung schon 187 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 2445,
    "rabatt": 0.47912228376651045,
-   "rang": 4016,
+   "rang": 4582,
    "referenz": 4694,
    "titel": "Deco Company Aluminium-Jalousie zum Klemmen, Schiefer, 95 x 220 cm"
   },
   "B084DG1H6G": {
-   "geprueft": "2026-12-31T05:55:25+00:00",
-   "grund": "Senkung schon 276 h alt",
+   "geprueft": "2026-12-31T14:54:52+00:00",
+   "grund": "Senkung schon 285 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 799,
    "rabatt": 0.5558643690939411,
-   "rang": 18199,
+   "rang": 9119,
    "referenz": 1799,
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
+  },
+  "B08LNW8TLT": {
+   "geprueft": "2026-12-31T14:54:52+00:00",
+   "grund": "Senkung schon 172 h alt",
+   "kategorie": "Baby",
+   "preis": 1400,
+   "rabatt": 0.4736842105263158,
+   "rang": 12406,
+   "referenz": 2660,
+   "titel": "Splash About Happy Nappy Badanzug"
+  },
+  "B08TS4HW15": {
+   "geprueft": "2026-12-31T14:54:52+00:00",
+   "grund": "Senkung schon 175 h alt",
+   "kategorie": "Games",
+   "preis": 790,
+   "rabatt": 0.47298198799199465,
+   "rang": 15560,
+   "referenz": 1499,
+   "titel": "Steelplay - PS5 Ladestation, PS5 Controller Ladestation mit zwei…"
   },
   "B09GKWKZLJ": {
    "geprueft": "2026-12-31T12:03:29+00:00",
@@ -101,16 +111,6 @@
    "rang": 26691,
    "referenz": 2359,
    "titel": "SEAC Unisex-Adult Azzurra Schnorchelflossen für Erwachsene und…"
-  },
-  "B0B24TSGPJ": {
-   "geprueft": "2026-12-31T08:25:31+00:00",
-   "grund": "Senkung schon 184 h alt",
-   "kategorie": "Fashion",
-   "preis": 795,
-   "rabatt": 0.45585215605749485,
-   "rang": 3825,
-   "referenz": 1461,
-   "titel": "Conte elegant NUANCE 40 DEN matte Feinstrumpfhose mit Seideneffekt"
   },
   "B0BTQ138SL": {
    "geprueft": "2026-12-31T08:25:31+00:00",
@@ -133,12 +133,12 @@
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
   "B0CNT88NCX": {
-   "geprueft": "2026-12-31T07:10:12+00:00",
-   "grund": "Senkung schon 210 h alt",
+   "geprueft": "2026-12-31T14:54:52+00:00",
+   "grund": "Senkung schon 217 h alt",
    "kategorie": "Baby",
    "preis": 700,
    "rabatt": 0.4996426018584703,
-   "rang": 393,
+   "rang": 311,
    "referenz": 1399,
    "titel": "Bambino Mio Wiederverwendbares Schwimmhöschen (9–12 kg)"
   },
@@ -153,6 +153,6 @@
    "titel": "HUNTER Neopren Vario Plus Hundehalsung"
   }
  },
- "produkte": 9757,
- "tokens": 11250
+ "produkte": 10846,
+ "tokens": 12351
 }
