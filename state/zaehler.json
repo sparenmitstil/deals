@@ -1,5 +1,5 @@
 {
- "cursor": 1809,
+ "cursor": 205,
  "datum": "2026-12-31",
  "knapp": {
   "B000NDCUVQ": {
@@ -92,15 +92,15 @@
    "referenz": 1799,
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
-  "B084T5RJ9P": {
-   "geprueft": "2026-12-31T08:25:31+00:00",
-   "grund": "Senkung schon 197 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 599,
-   "rabatt": 0.4417520969245107,
-   "rang": 681,
-   "referenz": 1073,
-   "titel": "fischer PowerFast II CTF 3,0 x 20, Spanplattenschraube (500 Stk.)…"
+  "B09GKWKZLJ": {
+   "geprueft": "2026-12-31T12:03:29+00:00",
+   "grund": "Senkung schon 280 h alt",
+   "kategorie": "Sport & Freizeit",
+   "preis": 1149,
+   "rabatt": 0.512929207291225,
+   "rang": 26691,
+   "referenz": 2359,
+   "titel": "SEAC Unisex-Adult Azzurra Schnorchelflossen für Erwachsene und…"
   },
   "B0B24TSGPJ": {
    "geprueft": "2026-12-31T08:25:31+00:00",
@@ -153,6 +153,6 @@
    "titel": "HUNTER Neopren Vario Plus Hundehalsung"
   }
  },
- "produkte": 6841,
- "tokens": 7952
+ "produkte": 7759,
+ "tokens": 9032
 }
