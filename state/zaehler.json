@@ -1,5 +1,5 @@
 {
- "cursor": 1491,
+ "cursor": 2350,
  "datum": "2026-12-31",
  "knapp": {
   "B000NDCUVQ": {
@@ -22,6 +22,26 @@
    "referenz": 2199,
    "titel": "animonda Vom Feinsten Katzenfutter nass Adult Vielfalt (32 x 100 g)"
   },
+  "B009HP8B8M": {
+   "geprueft": "2026-12-31T05:55:25+00:00",
+   "grund": "Senkung schon 203 h alt",
+   "kategorie": "Lebensmittel & Getränke",
+   "preis": 1711,
+   "rabatt": 0.15797244094488194,
+   "rang": 78,
+   "referenz": 2032,
+   "titel": "Milka Naps Mix, 1 kg"
+  },
+  "B00DF1F718": {
+   "geprueft": "2026-12-31T05:55:25+00:00",
+   "grund": "Senkung schon 190 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 1583,
+   "rabatt": 0.5051578618318224,
+   "rang": 19217,
+   "referenz": 3199,
+   "titel": "Gardinia Alu-Jalousie, Sicht-, Licht- und Blendschutz"
+  },
   "B00ID4CWZ6": {
    "geprueft": "2026-12-31T04:57:46+00:00",
    "grund": "Senkung schon 407 h alt",
@@ -32,45 +52,65 @@
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
-  "B07X31B75C": {
-   "geprueft": "2026-12-31T04:57:46+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 531,
-   "rabatt": 0.09999999999999998,
-   "rang": 4688,
-   "referenz": 590,
-   "titel": "OPULIZE Pop Lesebrille 5er Pack Keck Rund Matt Rahmen…"
+  "B07ND8BD3K": {
+   "geprueft": "2026-12-31T05:55:25+00:00",
+   "grund": "Senkung schon 244 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 3304,
+   "rabatt": 0.5562122229684352,
+   "rang": 6695,
+   "referenz": 7445,
+   "titel": "Severin Kaffeemaschine mit Glaskanne"
   },
-  "B0BJVS7993": {
-   "geprueft": "2026-12-31T04:57:46+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+  "B084DG1H6G": {
+   "geprueft": "2026-12-31T05:55:25+00:00",
+   "grund": "Senkung schon 276 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 799,
+   "rabatt": 0.5558643690939411,
+   "rang": 18199,
+   "referenz": 1799,
+   "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
+  },
+  "B09QZFLWXD": {
+   "geprueft": "2026-12-31T05:55:25+00:00",
+   "grund": "Senkung schon 611 h alt",
+   "kategorie": "Fashion",
+   "preis": 699,
+   "rabatt": 0.3003003003003003,
+   "rang": 1132,
+   "referenz": 999,
+   "titel": "Urban Classics Damen T-Shirt Ladies Extended Shoulder Tee"
+  },
+  "B0BGVQS1JX": {
+   "geprueft": "2026-12-31T05:55:25+00:00",
+   "grund": "Senkung schon 224 h alt",
+   "kategorie": "Fashion",
+   "preis": 1997,
+   "rabatt": 0.2562383612662942,
+   "rang": 18944,
+   "referenz": 2685,
+   "titel": "Under Armour Jungen UA Rival Fleece Joggers Blau M"
+  },
+  "B0CD2HF2CF": {
+   "geprueft": "2026-12-31T05:55:25+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 20 %)",
    "kategorie": "Elektronik & Foto",
-   "preis": 4332,
-   "rabatt": 0.09993766881362975,
-   "rang": 9296,
-   "referenz": 4813,
-   "titel": "HOYA 3X Neutral Density Filters kit HD MkII IRND8/64/1000 ø49 mm"
+   "preis": 46500,
+   "rabatt": 0.13893672573745908,
+   "rang": 810,
+   "referenz": 54003,
+   "titel": "Panasonic TX-65MXW834, 65 Zoll 4K Ultra HD LED Smart 2023 TV"
   },
-  "B0CNJXVWNY": {
-   "geprueft": "2026-12-31T04:57:46+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 2686,
-   "rabatt": 0.09986595174262736,
-   "rang": 20141,
-   "referenz": 2984,
-   "titel": "Levi's Retro High Skinny Western White"
-  },
-  "B0CRZFVPRV": {
-   "geprueft": "2026-12-31T04:57:46+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 4735,
-   "rabatt": 0.09998099220680479,
-   "rang": 1117,
-   "referenz": 5261,
-   "titel": "G-STAR Women's 3301 Skinny Jeans Blau (Faded Blue Geode…"
+  "B0CDXPPHNX": {
+   "geprueft": "2026-12-31T05:55:25+00:00",
+   "grund": "Senkung schon 201 h alt",
+   "kategorie": "Garten",
+   "preis": 599,
+   "rabatt": 0.3979899497487437,
+   "rang": 12854,
+   "referenz": 995,
+   "titel": "Bestway Filterkartusche Gr. IV 14,2 x 25,4 cm"
   },
   "B0DCPBWR1K": {
    "geprueft": "2026-12-31T04:57:46+00:00",
@@ -92,46 +132,6 @@
    "referenz": 2099,
    "titel": "HUNTER Neopren Vario Plus Hundehalsung"
   },
-  "B0DJ9N17WL": {
-   "geprueft": "2026-12-31T04:57:46+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 1791,
-   "rabatt": 0.09999999999999998,
-   "rang": 3234,
-   "referenz": 1990,
-   "titel": "Puma SOFTRIDE Cosmic Street SLIPTECH Unisex-Sneaker, Gusseisen, 4.5 UK"
-  },
-  "B0DLQDL6MW": {
-   "geprueft": "2026-12-31T04:57:46+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 2629,
-   "rabatt": 0.09996576514892164,
-   "rang": 14946,
-   "referenz": 2921,
-   "titel": "Tommy Hilfiger Herren Hoodie Essential Terry mit Bauchtasche"
-  },
-  "B0F4X7BQCM": {
-   "geprueft": "2026-12-31T04:57:46+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 2198,
-   "rabatt": 0.09991809991809997,
-   "rang": 4411,
-   "referenz": 2442,
-   "titel": "G-STAR Herren Dakota Regular Straight Jeans"
-  },
-  "B0FDL33SF2": {
-   "geprueft": "2026-12-31T04:57:46+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 2377,
-   "rabatt": 0.09996213555471412,
-   "rang": 19220,
-   "referenz": 2641,
-   "titel": "Tommy Hilfiger Herren Jeans Hose Harlem Tapered Leg"
-  },
   "B0FH54K12W": {
    "geprueft": "2026-12-31T04:57:46+00:00",
    "grund": "Senkung schon 173 h alt",
@@ -142,17 +142,17 @@
    "referenz": 3076,
    "titel": "Superfit Jungen Cooper SCHWARZ/HELLGRAU 10"
   },
-  "B0FJFRF6SM": {
-   "geprueft": "2026-12-31T04:57:46+00:00",
-   "grund": "unter 5 €",
-   "kategorie": "Garten",
-   "preis": 399,
-   "rabatt": 0.11725663716814161,
-   "rang": 40,
-   "referenz": 452,
-   "titel": "TFA Dostmann Digitales Mini Luftfeuchtigkeitsmesser Innen"
+  "B0H2SD33YY": {
+   "geprueft": "2026-12-31T05:55:25+00:00",
+   "grund": "Senkung schon 183 h alt",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 18400,
+   "rabatt": 0.23330138755781493,
+   "rang": 1092,
+   "referenz": 23999,
+   "titel": "Braun Rasierer Herren Elektrisch Series 9 Sport, 9110si, Schwarz"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 2025,
+ "tokens": 2335
 }
