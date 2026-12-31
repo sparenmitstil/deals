@@ -1,5 +1,5 @@
 {
- "cursor": 419,
+ "cursor": 1384,
  "datum": "2026-12-31",
  "knapp": {
   "B000NDCUVQ": {
@@ -21,6 +21,16 @@
    "rang": 6990,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
+  },
+  "B0086VHY54": {
+   "geprueft": "2026-12-31T15:50:34+00:00",
+   "grund": "Senkung schon 260 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 599,
+   "rabatt": 0.5069958847736625,
+   "rang": 5918,
+   "referenz": 1215,
+   "titel": "Chernobyl Diaries DVD:"
   },
   "B00DF1F718": {
    "geprueft": "2026-12-31T14:54:52+00:00",
@@ -92,16 +102,6 @@
    "referenz": 2660,
    "titel": "Splash About Happy Nappy Badanzug"
   },
-  "B08TS4HW15": {
-   "geprueft": "2026-12-31T14:54:52+00:00",
-   "grund": "Senkung schon 175 h alt",
-   "kategorie": "Games",
-   "preis": 790,
-   "rabatt": 0.47298198799199465,
-   "rang": 15560,
-   "referenz": 1499,
-   "titel": "Steelplay - PS5 Ladestation, PS5 Controller Ladestation mit zwei…"
-  },
   "B09GKWKZLJ": {
    "geprueft": "2026-12-31T12:03:29+00:00",
    "grund": "Senkung schon 280 h alt",
@@ -113,8 +113,8 @@
    "titel": "SEAC Unisex-Adult Azzurra Schnorchelflossen für Erwachsene und…"
   },
   "B0BTQ138SL": {
-   "geprueft": "2026-12-31T08:25:31+00:00",
-   "grund": "Senkung schon 279 h alt",
+   "geprueft": "2026-12-31T15:50:34+00:00",
+   "grund": "Senkung schon 286 h alt",
    "kategorie": "Games",
    "preis": 999,
    "rabatt": 0.47586568730325285,
@@ -123,12 +123,12 @@
    "titel": "Freaks and Geeks Freaks and Geeks Harry Potter Hogwarts Legacy Logo…"
   },
   "B0BWDY98BF": {
-   "geprueft": "2026-12-31T07:10:12+00:00",
-   "grund": "Senkung schon 380 h alt",
+   "geprueft": "2026-12-31T15:50:34+00:00",
+   "grund": "Senkung schon 389 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 1912,
    "rabatt": 0.5096178507309567,
-   "rang": 4861,
+   "rang": 5064,
    "referenz": 3899,
    "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
@@ -153,6 +153,6 @@
    "titel": "HUNTER Neopren Vario Plus Hundehalsung"
   }
  },
- "produkte": 10846,
- "tokens": 12351
+ "produkte": 11934,
+ "tokens": 13451
 }
