@@ -1,5 +1,5 @@
 {
- "cursor": 776,
+ "cursor": 1773,
  "datum": "2027-01-01",
  "knapp": {
   "B000LRKTAI": {
@@ -11,16 +11,6 @@
    "rang": 6317,
    "referenz": 3187,
    "titel": "walther design Bilderrahmen Antireflexglas 50 x 60 cm Rahmenlose…"
-  },
-  "B000NDCUVQ": {
-   "geprueft": "2027-01-01T07:43:24+00:00",
-   "grund": "Senkung schon 290 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 839,
-   "rabatt": 0.49151515151515146,
-   "rang": 4862,
-   "referenz": 1650,
-   "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
   },
   "B001NPK4F2": {
    "geprueft": "2027-01-01T05:26:20+00:00",
@@ -41,6 +31,16 @@
    "rang": 6990,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
+  },
+  "B0086VHY54": {
+   "geprueft": "2027-01-01T09:36:59+00:00",
+   "grund": "Senkung schon 278 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 599,
+   "rabatt": 0.5069958847736625,
+   "rang": 9303,
+   "referenz": 1215,
+   "titel": "Chernobyl Diaries DVD:"
   },
   "B00DF1F718": {
    "geprueft": "2027-01-01T05:26:20+00:00",
@@ -153,6 +153,6 @@
    "titel": "Estée Lauder Double Wear 12-Hour Stay-in-Place Matte Powder Foundation"
   }
  },
- "produkte": 4930,
- "tokens": 5712
+ "produkte": 5950,
+ "tokens": 6894
 }
