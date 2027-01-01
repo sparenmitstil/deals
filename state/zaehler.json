@@ -1,26 +1,36 @@
 {
- "cursor": 2320,
+ "cursor": 697,
  "datum": "2027-01-01",
  "knapp": {
-  "B000NDCUXO": {
-   "geprueft": "2027-01-01T04:24:41+00:00",
-   "grund": "Senkung schon 235 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 799,
-   "rabatt": 0.11024498886414258,
-   "rang": 13055,
-   "referenz": 898,
-   "titel": "Bosch Accessories Professional Schalungs- und Installationsbohrer (Ø…"
+  "B001NPK4F2": {
+   "geprueft": "2027-01-01T05:26:20+00:00",
+   "grund": "Senkung schon 181 h alt",
+   "kategorie": "Musikinstrumente & DJ-Equipment",
+   "preis": 721,
+   "rabatt": 0.4954513645906228,
+   "rang": 11960,
+   "referenz": 1429,
+   "titel": "Rotosound Saiten für E-Gitarre Roto Nickel plated GREYS R13 Heavy…"
   },
-  "B00FRIH094": {
-   "geprueft": "2027-01-01T04:24:41+00:00",
-   "grund": "Senkung schon 215 h alt",
+  "B005T3TAA4": {
+   "geprueft": "2027-01-01T05:26:20+00:00",
+   "grund": "Senkung schon 471 h alt",
    "kategorie": "Auto & Motorrad",
-   "preis": 537,
-   "rabatt": 0.10200668896321075,
-   "rang": 76,
-   "referenz": 598,
-   "titel": "CarPlan Deionisiertes Wasser 2,5 L - Demineralisiert und kalkfrei"
+   "preis": 794,
+   "rabatt": 0.6912908242612752,
+   "rang": 6990,
+   "referenz": 2572,
+   "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
+  },
+  "B00DF1F718": {
+   "geprueft": "2027-01-01T05:26:20+00:00",
+   "grund": "Senkung schon 214 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 1583,
+   "rabatt": 0.5051578618318224,
+   "rang": 19513,
+   "referenz": 3199,
+   "titel": "Gardinia Alu-Jalousie, Sicht-, Licht- und Blendschutz"
   },
   "B07ND8BD3K": {
    "geprueft": "2027-01-01T04:24:41+00:00",
@@ -32,45 +42,95 @@
    "referenz": 7445,
    "titel": "Severin Kaffeemaschine mit Glaskanne"
   },
-  "B0851MGZCH": {
-   "geprueft": "2027-01-01T04:24:41+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+  "B084DG1H6G": {
+   "geprueft": "2027-01-01T05:26:20+00:00",
+   "grund": "Senkung schon 300 h alt",
    "kategorie": "DVD & Blu-ray",
-   "preis": 1314,
-   "rabatt": 0.09999999999999998,
-   "rang": 11266,
-   "referenz": 1460,
-   "titel": "Cells at Work! - Vol. 1 - DVD & Blu-ray: Mediabook"
+   "preis": 799,
+   "rabatt": 0.5558643690939411,
+   "rang": 9403,
+   "referenz": 1799,
+   "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
-  "B0BZSFSK5F": {
-   "geprueft": "2027-01-01T04:24:41+00:00",
-   "grund": "Senkung schon 205 h alt",
-   "kategorie": "Gewerbe, Industrie & Wissenschaft",
-   "preis": 699,
-   "rabatt": 0.12515644555694616,
-   "rang": 69,
-   "referenz": 799,
-   "titel": "HANSKA 100 Blau Nitril-Einweghandschuhe"
-  },
-  "B0CFVRYV9L": {
-   "geprueft": "2027-01-01T04:24:41+00:00",
-   "grund": "Senkung schon 348 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 999,
-   "rabatt": 0.16680567139282731,
-   "rang": 11715,
-   "referenz": 1199,
-   "titel": "Day Zero - limitiertes Mediabook Cover A - DVD + BD:"
-  },
-  "B0D8TNYBSW": {
-   "geprueft": "2027-01-01T04:24:41+00:00",
-   "grund": "Senkung schon 361 h alt",
+  "B08JH5JK34": {
+   "geprueft": "2027-01-01T05:26:20+00:00",
+   "grund": "Senkung schon 226 h alt",
    "kategorie": "Fashion",
-   "preis": 2400,
-   "rabatt": 0.2822966507177034,
-   "rang": 10098,
-   "referenz": 3344,
-   "titel": "New Era NFL Cincinnati Bengals Hoodie Herren & Damen Schwarz Gr. XXL"
+   "preis": 995,
+   "rabatt": 0.4410112359550562,
+   "rang": 16104,
+   "referenz": 1780,
+   "titel": "Schiesser Mädchen 2 Pack Unterhemd Unterwäsche Feinripp"
+  },
+  "B08LNW8TLT": {
+   "geprueft": "2027-01-01T05:26:20+00:00",
+   "grund": "Senkung schon 186 h alt",
+   "kategorie": "Baby",
+   "preis": 1400,
+   "rabatt": 0.4736842105263158,
+   "rang": 12419,
+   "referenz": 2660,
+   "titel": "Splash About Happy Nappy Badanzug"
+  },
+  "B0B71VWHJN": {
+   "geprueft": "2027-01-01T05:26:20+00:00",
+   "grund": "Senkung schon 174 h alt",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 15999,
+   "rabatt": 0.39839813491765064,
+   "rang": 172,
+   "referenz": 26594,
+   "titel": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste"
+  },
+  "B0BT54BXH7": {
+   "geprueft": "2027-01-01T05:26:20+00:00",
+   "grund": "Senkung schon 252 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1391,
+   "rabatt": 0.4196912807676262,
+   "rang": 3850,
+   "referenz": 2397,
+   "titel": "Tokyo Ghoul: Root A - Staffel 2 - Gesamtausgabe - DVD: Limited Edition"
+  },
+  "B0CDXPPHNX": {
+   "geprueft": "2027-01-01T05:26:20+00:00",
+   "grund": "Senkung schon 224 h alt",
+   "kategorie": "Garten",
+   "preis": 599,
+   "rabatt": 0.3979899497487437,
+   "rang": 18188,
+   "referenz": 995,
+   "titel": "Bestway Filterkartusche Gr. IV 14,2 x 25,4 cm"
+  },
+  "B0CJ2L3Y2M": {
+   "geprueft": "2027-01-01T05:26:20+00:00",
+   "grund": "Senkung schon 186 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 2490,
+   "rabatt": 0.5010020040080161,
+   "rang": 3043,
+   "referenz": 4990,
+   "titel": "Puzzle Potato Anti-Gravity - Rätselbox aus Holz für Erwachsene"
+  },
+  "B0CNT88NCX": {
+   "geprueft": "2027-01-01T05:26:20+00:00",
+   "grund": "Senkung schon 232 h alt",
+   "kategorie": "Baby",
+   "preis": 700,
+   "rabatt": 0.4996426018584703,
+   "rang": 311,
+   "referenz": 1399,
+   "titel": "Bambino Mio Wiederverwendbares Schwimmhöschen (9–12 kg)"
+  },
+  "B0CTKK44ZK": {
+   "geprueft": "2027-01-01T05:26:20+00:00",
+   "grund": "Senkung schon 170 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 1000,
+   "rabatt": 0.4997498749374687,
+   "rang": 8756,
+   "referenz": 1999,
+   "titel": "Janod, Magneti'Book Feuerwehr, Magnetisches Lernspiel, 60 Teile"
   },
   "B0DD69PZF2": {
    "geprueft": "2027-01-01T04:24:41+00:00",
@@ -82,77 +142,17 @@
    "referenz": 2099,
    "titel": "HUNTER Neopren Vario Plus Hundehalsung"
   },
-  "B0F1XKJ91X": {
-   "geprueft": "2027-01-01T04:24:41+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Sport & Freizeit",
-   "preis": 2106,
-   "rabatt": 0.09999999999999998,
-   "rang": 1239,
-   "referenz": 2340,
-   "titel": "adidas Unisex Mercedes - Amg Petronas Formula One Team Vl Court Shoes"
-  },
-  "B0F6YT1KLF": {
-   "geprueft": "2027-01-01T04:24:41+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 792,
-   "rabatt": 0.09999999999999998,
-   "rang": 21492,
-   "referenz": 880,
-   "titel": "PUMA teamLIGA26 Trainingsjacke"
-  },
-  "B0FDDH7WRF": {
-   "geprueft": "2027-01-01T04:24:41+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 1413,
-   "rabatt": 0.09999999999999998,
-   "rang": 14304,
-   "referenz": 1570,
-   "titel": "Tommy Hilfiger Damen Poloshirt Kurzarm 1985 Pique Regular Fit"
-  },
-  "B0FDFLXLT5": {
-   "geprueft": "2027-01-01T04:24:41+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 2007,
-   "rabatt": 0.09999999999999998,
-   "rang": 16058,
-   "referenz": 2230,
-   "titel": "Tommy Jeans Herren Poloshirt Tipped Regular Fit"
-  },
-  "B0FY6J7MM7": {
-   "geprueft": "2027-01-01T04:24:41+00:00",
-   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
-   "kategorie": "Fashion",
-   "preis": 4240,
-   "rabatt": 0.09997877308427083,
-   "rang": 16967,
-   "referenz": 4711,
-   "titel": "BOSS Sweatshirt"
-  },
-  "B0H1WMHNL1": {
-   "geprueft": "2027-01-01T04:24:41+00:00",
-   "grund": "Senkung schon 258 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 899,
-   "rabatt": 0.10010010010010006,
-   "rang": 82,
-   "referenz": 999,
-   "titel": "Kosmos Flip 7 Voll Fies Kartenspiel mit noch mehr Risiko"
-  },
-  "B0H2SD33YY": {
-   "geprueft": "2027-01-01T04:24:41+00:00",
-   "grund": "Senkung schon 205 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 18400,
-   "rabatt": 0.23330138755781493,
-   "rang": 1346,
-   "referenz": 23999,
-   "titel": "Braun Rasierer Herren Elektrisch Series 9 Sport, 9110si, Schwarz"
+  "B0FKTJBW59": {
+   "geprueft": "2027-01-01T05:26:20+00:00",
+   "grund": "Senkung schon 309 h alt",
+   "kategorie": "Baby",
+   "preis": 799,
+   "rabatt": 0.4251798561151079,
+   "rang": 10296,
+   "referenz": 1390,
+   "titel": "Bayer Chic 2000 Puppenschlafsack | Puppenkleidung | Sternchen Türkis"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 2040,
+ "tokens": 2350
 }
