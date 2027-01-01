@@ -1,5 +1,5 @@
 {
- "cursor": 2432,
+ "cursor": 1020,
  "datum": "2027-01-01",
  "knapp": {
   "B000LRKTAI": {
@@ -12,16 +12,6 @@
    "referenz": 3187,
    "titel": "walther design Bilderrahmen Antireflexglas 50 x 60 cm Rahmenlose…"
   },
-  "B001NPK4F2": {
-   "geprueft": "2027-01-01T13:43:17+00:00",
-   "grund": "Senkung schon 190 h alt",
-   "kategorie": "Musikinstrumente & DJ-Equipment",
-   "preis": 721,
-   "rabatt": 0.4954513645906228,
-   "rang": 12295,
-   "referenz": 1429,
-   "titel": "Rotosound Saiten für E-Gitarre Roto Nickel plated GREYS R13 Heavy…"
-  },
   "B005T3TAA4": {
    "geprueft": "2027-01-01T13:43:17+00:00",
    "grund": "Senkung schon 479 h alt",
@@ -31,6 +21,16 @@
    "rang": 8494,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
+  },
+  "B007B2FY6U": {
+   "geprueft": "2027-01-01T16:30:12+00:00",
+   "grund": "Senkung schon 242 h alt",
+   "kategorie": "Gewerbe, Industrie & Wissenschaft",
+   "preis": 2246,
+   "rabatt": 0.5540996624975183,
+   "rang": 18437,
+   "referenz": 5037,
+   "titel": "Klingspor 61371 - KM 613 - Kleinschleifmop"
   },
   "B0086VHY54": {
    "geprueft": "2027-01-01T09:36:59+00:00",
@@ -53,12 +53,12 @@
    "titel": "Gardinia Alu-Jalousie, Sicht-, Licht- und Blendschutz"
   },
   "B00ID4CWZ6": {
-   "geprueft": "2027-01-01T07:43:24+00:00",
-   "grund": "Senkung schon 434 h alt",
+   "geprueft": "2027-01-01T16:30:12+00:00",
+   "grund": "Senkung schon 443 h alt",
    "kategorie": "Spielzeug",
    "preis": 3999,
    "rabatt": 0.5000625078134766,
-   "rang": 12145,
+   "rang": 13309,
    "referenz": 7999,
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
@@ -153,6 +153,6 @@
    "titel": "Estée Lauder Double Wear 12-Hour Stay-in-Place Matte Powder Foundation"
   }
  },
- "produkte": 12159,
- "tokens": 13673
+ "produkte": 13287,
+ "tokens": 14812
 }
