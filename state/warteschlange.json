@@ -1,4 +1,19 @@
 {
+ "B000K7UDZK": {
+  "asin": "B000K7UDZK",
+  "bild_url": "https://m.media-amazon.com/images/I/71rhluSbqgL.jpg",
+  "bullets": [
+   "Netzteil"
+  ],
+  "gefunden": "2027-01-01T18:01:25+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
+  "kategorie": "DVD & Blu-ray",
+  "preis": 713,
+  "rabatt": 0.16018845700824502,
+  "rang": 33,
+  "referenz": 849,
+  "titel": "Schöne Bescherung Blu-ray:"
+ },
  "B000UJC9X2": {
   "asin": "B000UJC9X2",
   "bild_url": "https://m.media-amazon.com/images/I/611norHEokL.jpg",
@@ -80,6 +95,23 @@
   "referenz": 1192,
   "titel": "Le petit nicolas FR Import:"
  },
+ "B00A9BE858": {
+  "asin": "B00A9BE858",
+  "bild_url": "https://m.media-amazon.com/images/I/61z53UJKLFL.jpg",
+  "bullets": [
+   "Steckdosenleiste - 1x Eurostecker / FR-DE-Hybridsteckdose - 4x Frankreich-Steckdose (Typ E, CEE 7/5) - Netzschalter",
+   "Maximale Spannung: 250V - Maximaler Strom: 10A - Leistung: 2300W",
+   "Kabeltyp: H05VV-F3G 1 mm² – Rechtwinkliger Sicherheitsstecker für mehr Sicherheit bei Berührung - Kindersicherung/…"
+  ],
+  "gefunden": "2027-01-01T18:01:25+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
+  "kategorie": "Baumarkt",
+  "preis": 779,
+  "rabatt": 0.37829209896249005,
+  "rang": 695,
+  "referenz": 1253,
+  "titel": "PremiumCord Steckdosenleiste mit Netzschalter 2 m, 4 Steckdosen 230 V"
+ },
  "B00B4R1ZPM": {
   "asin": "B00B4R1ZPM",
   "bild_url": "https://m.media-amazon.com/images/I/61vg5JrHtgL.jpg",
@@ -89,7 +121,7 @@
    "Enthält 60 Batterien"
   ],
   "gefunden": "2027-01-01T17:25:14+00:00",
-  "geprueft": "2027-01-01T17:25:14+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
   "kategorie": "Elektronik & Foto",
   "preis": 2146,
   "rabatt": 0.42681623931623935,
@@ -157,6 +189,23 @@
   "rabatt": 0.17774851876234365,
   "rang": 20324,
   "referenz": 3038,
+  "titel": "Triumph Damen BH Delicate Doreen N, ohne Bügel"
+ },
+ "B00N4OPT9G": {
+  "asin": "B00N4OPT9G",
+  "bild_url": "https://m.media-amazon.com/images/I/514mEh3aWVL.jpg",
+  "bullets": [
+   "BH ohne Polsterung und ohne Bügel",
+   "Cups aus zarter Spitze",
+   "Angenehm breitere Träger"
+  ],
+  "gefunden": "2027-01-01T18:01:25+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
+  "kategorie": "Fashion",
+  "preis": 2498,
+  "rabatt": 0.2464555052790347,
+  "rang": 20322,
+  "referenz": 3315,
   "titel": "Triumph Damen BH Delicate Doreen N, ohne Bügel"
  },
  "B00N4OPTBY": {
@@ -236,13 +285,29 @@
    "Universelle Kompatibilität: Die Logitech Maus funktioniert mit jedem Windows-PC, Mac oder Laptop - egal, welcher…"
   ],
   "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-01T17:25:14+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
   "kategorie": "Computer & Zubehör",
   "preis": 1169,
   "rabatt": 0.42328564380858413,
   "rang": 1185,
   "referenz": 2027,
   "titel": "Logitech M185 Kabellose Maus, 2,4 GHz mit USB-Nano-Empfänger"
+ },
+ "B012TFGL5G": {
+  "asin": "B012TFGL5G",
+  "bild_url": "https://m.media-amazon.com/images/I/61-R49RfAVS.jpg",
+  "bullets": [
+   "ACTIVISION",
+   "87548EU"
+  ],
+  "gefunden": "2027-01-01T18:01:25+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
+  "kategorie": "Games",
+  "preis": 1699,
+  "rabatt": 0.40112795206203733,
+  "rang": 13077,
+  "referenz": 2837,
+  "titel": "Skylanders Superchargers: Fahrzeug - Dive Bomber"
  },
  "B017NEHD4G": {
   "asin": "B017NEHD4G",
@@ -366,11 +431,11 @@
    "Shavua ve Yom"
   ],
   "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-01T17:25:14+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 599,
   "rabatt": 0.42292870905587665,
-  "rang": 11708,
+  "rang": 11711,
   "referenz": 1038,
   "titel": "Ein Tag wie kein anderer"
  },
@@ -406,23 +471,6 @@
   "rang": 3607,
   "referenz": 1017,
   "titel": "1aTTack.de CAT7 1x 7,5m flexibles Netzwerkkabel 10 Gbit/s - schwarz"
- },
- "B078L3TY45": {
-  "asin": "B078L3TY45",
-  "bild_url": "https://m.media-amazon.com/images/I/71xjUfU2s4L.jpg",
-  "bullets": [
-   "LÄNGERE FRISCHE FÜR OBST & GEMÜSE: Diese innovative Kühlschrankmatte fördert die Luftzirkulation unter Lebensmitteln…",
-   "SAUBERER KÜHLSCHRANK OHNE AUFWAND: Die Matte schließt Feuchtigkeit und Schmutz zuverlässig ein, schützt Ablagen vor…",
-   "OPTIMALES KLIMA DURCH DOPPELSCHICHT: Kühlschrankmatten mit zweilagigem Schaumstoff mit grober Oberseite für…"
-  ],
-  "gefunden": "2026-12-31T17:48:11+00:00",
-  "geprueft": "2027-01-01T07:43:24+00:00",
-  "kategorie": "Elektro-Großgeräte",
-  "preis": 599,
-  "rabatt": 0.3002336448598131,
-  "rang": 1462,
-  "referenz": 856,
-  "titel": "Tescoma Kühlschrankmatte antibakteriell, 47x30 cm, absorbiert Feuchtigkeit"
  },
  "B079SJ1DTG": {
   "asin": "B079SJ1DTG",
@@ -543,23 +591,6 @@
   "referenz": 1100,
   "titel": "Joola 42150 Tischtennis Ballset Colorato mit 12 Bunten Bällen Tischtennisbälle"
  },
- "B07GVXHYF5": {
-  "asin": "B07GVXHYF5",
-  "bild_url": "https://m.media-amazon.com/images/I/71+IP4REXIL.jpg",
-  "bullets": [
-   "Shrek - Der Draufgänger Held Blu-ray:",
-   "PHYSISCHE FOLIE",
-   "Universal Pictures"
-  ],
-  "gefunden": "2026-12-31T17:48:11+00:00",
-  "geprueft": "2027-01-01T12:27:27+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 849,
-  "rabatt": 0.1501501501501501,
-  "rang": 6167,
-  "referenz": 999,
-  "titel": "Shrek - Der tollkühne Held"
- },
  "B07JJH13W7": {
   "asin": "B07JJH13W7",
   "bild_url": "https://m.media-amazon.com/images/I/61tDhhxsoEL.jpg",
@@ -657,23 +688,6 @@
   "rang": 10958,
   "referenz": 4990,
   "titel": "Rieker Herren Stiefel 37662-00 schwarz / 00 Gr. 45"
- },
- "B07V9ZYXBQ": {
-  "asin": "B07V9ZYXBQ",
-  "bild_url": "https://m.media-amazon.com/images/I/81doFcP-2jL.jpg",
-  "bullets": [
-   "Obermaterial aus Glattleder",
-   "Flauschiges Samtvelour-Futter",
-   "Extra weiche Decksohle"
-  ],
-  "gefunden": "2026-12-31T17:48:11+00:00",
-  "geprueft": "2026-12-31T17:48:11+00:00",
-  "kategorie": "Fashion",
-  "preis": 3743,
-  "rabatt": 0.2498997995991984,
-  "rang": 11622,
-  "referenz": 4990,
-  "titel": "Rieker Herren Stiefel 37662-00 schwarz / 00 Gr. 46"
  },
  "B07VB8RPWJ": {
   "asin": "B07VB8RPWJ",
@@ -867,23 +881,6 @@
   "referenz": 1422,
   "titel": "Amazon Essentials Damen Soft-Touch Zopfmuster Winter-Pullover mit Trichterausschnitt"
  },
- "B08WJBRKJS": {
-  "asin": "B08WJBRKJS",
-  "bild_url": "https://m.media-amazon.com/images/I/51gqZ3eueUL.jpg",
-  "bullets": [
-   "Obermaterial aus hochwertigem Echtleder",
-   "atmungsaktives und leicht wärmendes Textilfutter",
-   "Komfortweite für mehr Platz"
-  ],
-  "gefunden": "2026-12-31T17:48:11+00:00",
-  "geprueft": "2027-01-01T12:27:27+00:00",
-  "kategorie": "Fashion",
-  "preis": 4493,
-  "rabatt": 0.24991652754590987,
-  "rang": 10453,
-  "referenz": 5990,
-  "titel": "Remonte D3970-01"
- },
  "B08Y597YP7": {
   "asin": "B08Y597YP7",
   "bild_url": "https://m.media-amazon.com/images/I/61D2eYOF2HL.jpg",
@@ -901,23 +898,6 @@
   "referenz": 2699,
   "titel": "Joma Herren Trainingsanzug, 8XS - 3XL"
  },
- "B094RDKD4N": {
-  "asin": "B094RDKD4N",
-  "bild_url": "https://m.media-amazon.com/images/I/81wx9yS4VYL.jpg",
-  "bullets": [
-   "FANTASIA. Damen-Flip-Flops im klassischen Design, die sich durch Vielseitigkeit und Funktionalität auszeichnen. Sie…",
-   "MODERNES DESIGN. Die seitlichen Riemen mit metallischem Finish sorgen für einen modernen Touch. Dieses Detail vereint…",
-   "KOMFORT UND HALT. Ergonomie ist der entscheidende Faktor dieses Modells, dessen Sohle Komfort und Halt bietet. Die…"
-  ],
-  "gefunden": "2026-12-31T17:48:11+00:00",
-  "geprueft": "2027-01-01T12:27:27+00:00",
-  "kategorie": "Fashion",
-  "preis": 1000,
-  "rabatt": 0.375,
-  "rang": 10988,
-  "referenz": 1600,
-  "titel": "Havaianas Fantasia Damen FlipFlop Ballet Rose 41 EU"
- },
  "B0968S1DJ2": {
   "asin": "B0968S1DJ2",
   "bild_url": "https://m.media-amazon.com/images/I/71vRoDeSaQL.jpg",
@@ -932,23 +912,6 @@
   "rang": 5272,
   "referenz": 1777,
   "titel": "PIECES Female Sweatshirt PCCHILLI"
- },
- "B0968S68JY": {
-  "asin": "B0968S68JY",
-  "bild_url": "https://m.media-amazon.com/images/I/81fqrF8UcgL.jpg",
-  "bullets": [
-   "einfarbiger Schal",
-   "langer Damenschal",
-   "weicher Damenschal"
-  ],
-  "gefunden": "2026-12-31T17:48:11+00:00",
-  "geprueft": "2027-01-01T12:27:27+00:00",
-  "kategorie": "Fashion",
-  "preis": 1345,
-  "rabatt": 0.375,
-  "rang": 14998,
-  "referenz": 2152,
-  "titel": "PIECES Damen Pcjira Scarf Noos Schal, Natural/Aop:leo, Einheitsgröße"
  },
  "B096KRPW3Y": {
   "asin": "B096KRPW3Y",
@@ -983,23 +946,6 @@
   "rang": 4490,
   "referenz": 2100,
   "titel": "Amazon Essentials Herren Leichte Outdoor Fleecejacke mit Durchgehendem Reißverschluss"
- },
- "B096YN5THN": {
-  "asin": "B096YN5THN",
-  "bild_url": "https://m.media-amazon.com/images/I/71UVzcj75OL.jpg",
-  "bullets": [
-   "STRAIGHT FIT: Passt mit leichter Leichtigkeit an Hüfte und Oberschenkel mit geradem Bein. Sitzt an der Taille",
-   "FUNKTIONSMATERIAL: Trainieren Sie selbstbewusst mit dieser leichten Golfhose aus feuchtigkeitsableitendem, leicht…",
-   "GOLF-STYLING: Entwickelt für optimale Leistung und ganztägigen Komfort auf und abseits des Golfplatzes. Der aktive…"
-  ],
-  "gefunden": "2026-12-31T17:48:11+00:00",
-  "geprueft": "2027-01-01T15:33:48+00:00",
-  "kategorie": "Fashion",
-  "preis": 1312,
-  "rabatt": 0.10013717421124824,
-  "rang": 2914,
-  "referenz": 1458,
-  "titel": "Amazon Essentials Herren Straight-Fit-Stretch Knitterarm Golfhose, Marineblau, 38W / 29L"
  },
  "B097KY2DMX": {
   "asin": "B097KY2DMX",
@@ -1064,40 +1010,6 @@
   "rang": 12615,
   "referenz": 6036,
   "titel": "Remonte D8671-81"
- },
- "B09R7ZY7QF": {
-  "asin": "B09R7ZY7QF",
-  "bild_url": "https://m.media-amazon.com/images/I/51aI90ro-1L.jpg",
-  "bullets": [
-   "KLASSISCHES BASIC: Herren T-Shirt mit regulärer Passform und geripptem Rundhalsausschnitt – ein unverzichtbares…",
-   "HOHER TRAGEKOMFORT: Gefertigt aus reiner Baumwolle – atmungsaktiv, hautfreundlich und pflegeleicht, perfekt geeignet…",
-   "VIELSEITIG KOMBINIERBAR: Ob solo getragen, unter einem Hemd oder als Layering-Piece – das Shirt passt zu Jeans, Shorts…"
-  ],
-  "gefunden": "2026-12-31T17:48:11+00:00",
-  "geprueft": "2027-01-01T12:27:27+00:00",
-  "kategorie": "Fashion",
-  "preis": 541,
-  "rabatt": 0.4627606752730884,
-  "rang": 812,
-  "referenz": 1007,
-  "titel": "Build Your Brand Herren Basic T-Shirt Rundhals, Taxi Yellow, 5XL"
- },
- "B09RPBNY2T": {
-  "asin": "B09RPBNY2T",
-  "bild_url": "https://m.media-amazon.com/images/I/71JWyO7ltfL.jpg",
-  "bullets": [
-   "Lena Mosaik ist ein farbenfrohes Steckspiel für Kinder, mit dem wunderbare Motive nach eigenen Ideen immer wieder neu…",
-   "Mosaiksteckspiel mit 120 Steckern mit einem Durchmesser von ca. 15 mm, welche in den 4 Farben blau, grün, gelb und rot…",
-   "Für die ersten Versuche sind auf der Rückseite der Packung Steckvorlagen mit tollen Mosaikmotiven vorhanden, sodass…"
-  ],
-  "gefunden": "2027-01-01T13:43:17+00:00",
-  "geprueft": "2027-01-01T17:25:14+00:00",
-  "kategorie": "Spielzeug",
-  "preis": 863,
-  "rabatt": 0.4292328042328042,
-  "rang": 18236,
-  "referenz": 1512,
-  "titel": "LENA 35627 - Mosaik Steckspiel Set, Steckmosaik mit 120 transparente Stecker"
  },
  "B09RWVYVLG": {
   "asin": "B09RWVYVLG",
@@ -1167,6 +1079,23 @@
   "referenz": 999,
   "titel": "EGLO GU10 Lampe 2er-Set, 2 LED Spots, Reflektorlampe"
  },
+ "B0B1N2W85N": {
+  "asin": "B0B1N2W85N",
+  "bild_url": "https://m.media-amazon.com/images/I/61UdHKB6LeL.jpg",
+  "bullets": [
+   "TPU-Fersenclip",
+   "Schaft und Zunge gepolstert",
+   "Logo an Ferse und Markenfenster"
+  ],
+  "gefunden": "2027-01-01T18:01:25+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
+  "kategorie": "Fashion",
+  "preis": 3199,
+  "rabatt": 0.40748286719762916,
+  "rang": 11553,
+  "referenz": 5399,
+  "titel": "Reebok Glide Ripple Clip"
+ },
  "B0B27ZNHTM": {
   "asin": "B0B27ZNHTM",
   "bild_url": "https://m.media-amazon.com/images/I/61BSLbmIkAL.jpg",
@@ -1193,7 +1122,7 @@
    "REINER BAUMWOLL-DENIM: Gefertigt aus robustem Denim aus 100 % Baumwolle. Das Material ist strapazierfähig, formstabil…"
   ],
   "gefunden": "2027-01-01T10:34:13+00:00",
-  "geprueft": "2027-01-01T10:34:13+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
   "kategorie": "Fashion",
   "preis": 5943,
   "rabatt": 0.22110091743119265,
@@ -1370,6 +1299,23 @@
   "rang": 8295,
   "referenz": 1908,
   "titel": "Große Größen Plusgröße Original MagicLift-Stütz-BH ohne Bügel Nr. 1000, Gletscher, 125G"
+ },
+ "B0C355RLMH": {
+  "asin": "B0C355RLMH",
+  "bild_url": "https://m.media-amazon.com/images/I/714+sW0TD2L.jpg",
+  "bullets": [
+   "Duschdas 3-in-1 Duschgel & Shampoo For Men für Haut und Haar mit Fresh-Energy-Duftformel sorgt für ein erfrischendes…",
+   "Duschbad für die tägliche Anwendung mit dermatologisch getesteter Hautverträglichkeit",
+   "pH-hautneutrales Duschgel und Shampoo mit erfrischend-herbem Duft nach Kräutern für 12 Stunden Duft-Erlebnis"
+  ],
+  "gefunden": "2027-01-01T18:01:25+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
+  "kategorie": "Kosmetik",
+  "preis": 663,
+  "rabatt": 0.38268156424581,
+  "rang": 2310,
+  "referenz": 1074,
+  "titel": "Duschdas Duschgel For Men 6 x 225 ml"
  },
  "B0C541L3Y9": {
   "asin": "B0C541L3Y9",
@@ -1737,7 +1683,7 @@
    "Waves 3D Audio für PC - Tauche ein in die Mitte des Schlachtfelds mit voller Kontrolle, um jeden Aspekt deines Audios…"
   ],
   "gefunden": "2027-01-01T13:43:17+00:00",
-  "geprueft": "2027-01-01T15:33:48+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
   "kategorie": "Games",
   "preis": 5882,
   "rabatt": 0.10878787878787877,
@@ -2376,11 +2322,11 @@
    "REGULÄRE PASSFORM: Silhouette mit regulärer Passform für angenehmen Alltagskomfort."
   ],
   "gefunden": "2027-01-01T05:26:20+00:00",
-  "geprueft": "2027-01-01T05:26:20+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
   "kategorie": "Fashion",
   "preis": 3705,
   "rabatt": 0.3595505617977528,
-  "rang": 841,
+  "rang": 873,
   "referenz": 5785,
   "titel": "Reebok Classic Leather"
  },
@@ -2485,23 +2431,6 @@
   "rang": 14219,
   "referenz": 979,
   "titel": "Tommy Hilfiger Herren T-Shirt Kurzarm Brand Love Text Box aus Baumwolle, Weiß (White), XXL"
- },
- "B0FDGL6135": {
-  "asin": "B0FDGL6135",
-  "bild_url": "https://m.media-amazon.com/images/I/71Baahqw7vL.jpg",
-  "bullets": [
-   "IKONISCH & ZEITLOS: Das vielseitige Oberteil zeichnet sich durch den besonders hohen Tragekomfort aus, egal ob im…",
-   "OPTIMALE PASSFORM: Das zeitlose Design des casual Pullovers schmeichelt jeder Körperform. Außerdem eignet sich das…",
-   "STYLISCH: Das original Tommy Hilfiger Sweatshirt ist in lässigem Design gehalten. Das komfortable Loungewear Oberteil…"
-  ],
-  "gefunden": "2026-12-31T17:48:11+00:00",
-  "geprueft": "2027-01-01T04:24:41+00:00",
-  "kategorie": "Fashion",
-  "preis": 1901,
-  "rabatt": 0.27108895705521474,
-  "rang": 18676,
-  "referenz": 2608,
-  "titel": "Tommy Hilfiger Jungen Sweatshirt Varsity mit Rundhalsausschnitt"
  },
  "B0FDGM11HL": {
   "asin": "B0FDGM11HL",
@@ -2805,6 +2734,53 @@
   "referenz": 1210,
   "titel": "TOM TAILOR Damen T-Shirt"
  },
+ "B0FT437KTX": {
+  "asin": "B0FT437KTX",
+  "bild_url": "https://m.media-amazon.com/images/I/71C868uyGaL.jpg",
+  "bullets": [],
+  "gefunden": "2027-01-01T18:01:25+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
+  "kategorie": "Fashion",
+  "preis": 2937,
+  "rabatt": 0.18979310344827582,
+  "rang": 8230,
+  "referenz": 3625,
+  "titel": "adidas Herren Technochaos 2000 Shoes, Grey Four/tech Grey met./core Black, 36 2/3 EU"
+ },
+ "B0FTG3K15J": {
+  "asin": "B0FTG3K15J",
+  "bild_url": "https://m.media-amazon.com/images/I/51iyZTFeq4L.jpg",
+  "bullets": [
+   "Entwickelt für eine Standardpassform",
+   "Riemen für einfaches Hineinschlüpfen.",
+   "Bietet dir jeden Tag und überall Komfort. Die CLOUDFOAM-Dämpfung sorgt für ein reaktionsfreudiges und weiches…"
+  ],
+  "gefunden": "2027-01-01T18:01:25+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
+  "kategorie": "Fashion",
+  "preis": 1599,
+  "rabatt": 0.20010005002501252,
+  "rang": 846,
+  "referenz": 1999,
+  "titel": "adidas Unisex Adilette Shower Sandal, Crystal Linen/Core White/Khaki Six, 44.5 EU"
+ },
+ "B0FTYZ8PBF": {
+  "asin": "B0FTYZ8PBF",
+  "bild_url": "https://m.media-amazon.com/images/I/71KBwlE+Y3L.jpg",
+  "bullets": [
+   "Regulär geschnitten",
+   "Hauptmaterial: 100% Polyester(100% Recycelt)",
+   "Single Jersey"
+  ],
+  "gefunden": "2027-01-01T18:01:25+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
+  "kategorie": "Fashion",
+  "preis": 2100,
+  "rabatt": 0.18918918918918914,
+  "rang": 4106,
+  "referenz": 2590,
+  "titel": "adidas Damen Adi365 Running Climacool Shirt, Power pink, L"
+ },
  "B0FVDV7QNZ": {
   "asin": "B0FVDV7QNZ",
   "bild_url": "https://m.media-amazon.com/images/I/71NvCiLrK8L.jpg",
@@ -2853,23 +2829,6 @@
   "rang": 21933,
   "referenz": 1579,
   "titel": "Calvin Klein Herren 350Terry EU Sp Graphic Jogger LV04LG212G Sweatpants"
- },
- "B0FW4T2TGN": {
-  "asin": "B0FW4T2TGN",
-  "bild_url": "https://m.media-amazon.com/images/I/718TvaiyHML.jpg",
-  "bullets": [
-   "REGULAR FIT: Gerade Passform an den Schultern, der Brust und der Taille",
-   "BAUMWOLL-PIQUÉ: Piqué aus 100% Baumwolle bietet Struktur und Atmungsaktivität",
-   "KLASSISCHES POLOSHIRT: Vielseitiges Design, geeignet für Freizeit und Business-Casual-Anlässe"
-  ],
-  "gefunden": "2026-12-31T17:48:11+00:00",
-  "geprueft": "2027-01-01T12:27:27+00:00",
-  "kategorie": "Fashion",
-  "preis": 640,
-  "rabatt": 0.1677503250975293,
-  "rang": 1824,
-  "referenz": 769,
-  "titel": "Amazon Essentials Herren Regular Fit Baumwolle Poloshirt, Lavendel, XXL"
  },
  "B0FWLJJYQL": {
   "asin": "B0FWLJJYQL",
@@ -2961,13 +2920,30 @@
    "88 Prozent Cotton 12 Prozent Polyester"
   ],
   "gefunden": "2027-01-01T10:34:13+00:00",
-  "geprueft": "2027-01-01T10:34:13+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
   "kategorie": "Fashion",
   "preis": 3887,
   "rabatt": 0.27100525131282815,
-  "rang": 12588,
+  "rang": 12587,
   "referenz": 5332,
   "titel": "BOSS SW Collar Full Zip 10280170 01"
+ },
+ "B0FY6K55K7": {
+  "asin": "B0FY6K55K7",
+  "bild_url": "https://m.media-amazon.com/images/I/71HjCAdYYSL.jpg",
+  "bullets": [
+   "Herren-Poloshirt für den täglichen Einsatz – angenehmer Sitz, der sich den Bewegungen des Körpers anpasst",
+   "Vielseitiges Design, das sich problemlos mit verschiedenen Outfits kombinieren lässt",
+   "Praktischer Schnitt für den Alltag, der Bewegungsfreiheit und Tragekomfort miteinander verbindet"
+  ],
+  "gefunden": "2027-01-01T18:01:25+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
+  "kategorie": "Fashion",
+  "preis": 2524,
+  "rabatt": 0.10017825311942963,
+  "rang": 1662,
+  "referenz": 2805,
+  "titel": "BOSS Pio 1 10277278 01"
  },
  "B0FZCVWDDD": {
   "asin": "B0FZCVWDDD",
@@ -3103,6 +3079,23 @@
   "referenz": 4999,
   "titel": "Skechers Damen Glide-Step Pro Turnschuhe, Plum Mesh Synthetic Peach Trim, 36.5 EU"
  },
+ "B0GBZG38SH": {
+  "asin": "B0GBZG38SH",
+  "bild_url": "https://m.media-amazon.com/images/I/51TbVbG0QZL.jpg",
+  "bullets": [
+   "langer Herren-Schlafanzug mit rotem Oberteil und karierter Hose in Praline-Braun und Rot",
+   "aus der SCHIESSER Serie „Casual Essentials“",
+   "unifarbenes Langarmshirt mit rundem Halsausschnitt"
+  ],
+  "gefunden": "2027-01-01T18:01:25+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
+  "kategorie": "Fashion",
+  "preis": 2995,
+  "rabatt": 0.3454982517482518,
+  "rang": 5754,
+  "referenz": 4576,
+  "titel": "Schiesser Herren Schlafanzug lang - Nightwear Set"
+ },
  "B0GBZK69HH": {
   "asin": "B0GBZK69HH",
   "bild_url": "https://m.media-amazon.com/images/I/51uUHPmYGTL.jpg",
@@ -3222,6 +3215,23 @@
   "referenz": 4499,
   "titel": "Crocs Getaway Strappy, braun, 34 EU"
  },
+ "B0GT9LGBT4": {
+  "asin": "B0GT9LGBT4",
+  "bild_url": "https://m.media-amazon.com/images/I/51ewpWgdaiL.jpg",
+  "bullets": [
+   "Jerseyshirt",
+   "V-Ausschnitt",
+   "Kurzarm"
+  ],
+  "gefunden": "2027-01-01T18:01:25+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
+  "kategorie": "Fashion",
+  "preis": 1300,
+  "rabatt": 0.2777777777777778,
+  "rang": 4491,
+  "referenz": 1800,
+  "titel": "Street One Damen 3116837 Blush Berry 44"
+ },
  "B0GVC7RWPW": {
   "asin": "B0GVC7RWPW",
   "bild_url": "https://m.media-amazon.com/images/I/61vQUKgfv-L.jpg",
@@ -3263,11 +3273,11 @@
    "Der sichere Reißverschluss sorgt dafür, dass der Inhalt während des täglichen Gebrauchs sicher aufbewahrt wird"
   ],
   "gefunden": "2027-01-01T10:34:13+00:00",
-  "geprueft": "2027-01-01T10:34:13+00:00",
+  "geprueft": "2027-01-01T18:01:25+00:00",
   "kategorie": "Bürobedarf & Schreibwaren",
   "preis": 840,
   "rabatt": 0.4,
-  "rang": 18133,
+  "rang": 18197,
   "referenz": 1400,
   "titel": "EASTPAK Benchmark Federmäppchen, kompakt"
  },
