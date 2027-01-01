@@ -1,5 +1,5 @@
 {
- "cursor": 1168,
+ "cursor": 2189,
  "datum": "2027-01-01",
  "knapp": {
   "B000LRKTAI": {
@@ -73,12 +73,12 @@
    "titel": "See No Evil 2 (uncut)"
   },
   "B07ND8BD3K": {
-   "geprueft": "2027-01-01T12:27:27+00:00",
-   "grund": "Senkung schon 275 h alt",
+   "geprueft": "2027-01-01T19:47:03+00:00",
+   "grund": "Senkung schon 282 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 3304,
    "rabatt": 0.5562122229684352,
-   "rang": 5885,
+   "rang": 5887,
    "referenz": 7445,
    "titel": "Severin Kaffeemaschine mit Glaskanne"
   },
@@ -133,8 +133,8 @@
    "titel": "Janod, Magneti'Book Feuerwehr, Magnetisches Lernspiel, 60 Teile"
   },
   "B0DD69PZF2": {
-   "geprueft": "2027-01-01T12:27:27+00:00",
-   "grund": "Senkung schon 202 h alt",
+   "geprueft": "2027-01-01T19:47:03+00:00",
+   "grund": "Senkung schon 209 h alt",
    "kategorie": "Haustier",
    "preis": 950,
    "rabatt": 0.5474035254883278,
@@ -153,6 +153,6 @@
    "titel": "Estée Lauder Double Wear 12-Hour Stay-in-Place Matte Powder Foundation"
   }
  },
- "produkte": 16037,
- "tokens": 17592
+ "produkte": 17166,
+ "tokens": 18730
 }
