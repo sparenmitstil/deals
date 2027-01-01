@@ -1,9 +1,33 @@
 {
  "datum": "2027-01-01",
- "deals": {},
+ "deals": {
+  "B0CSSTK8X3": {
+   "asin": "B0CSSTK8X3",
+   "bild_url": "https://m.media-amazon.com/images/I/81YaBHmcbVL.jpg",
+   "bullets": [
+    "Äußerst anpassungsfähig: Unser Spannbettlaken aus Baumwolljersey verfügt über einen 40 cm breiten Steg und ist für…",
+    "Maximale Strapazierfähigkeit: Unsere Spannbetttücher wurden für intensive Belastung entwickelt und bieten auch bei…",
+    "OEKO-TEX STANDARD 100 ZERTIFIZIERUNG: Garantiert ein Textil, das auf mehr als 1.000 gesundheitsschädliche Substanzen…"
+   ],
+   "gefunden": "2027-01-01T07:43:24+00:00",
+   "geprueft": "2027-01-01T07:43:24+00:00",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 713,
+   "preis_eingeplant": 713,
+   "push": true,
+   "rabatt": 0.6757617098681219,
+   "rang": 6787,
+   "referenz": 2199,
+   "slot": "2027-01-01T09:00:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Dreamzie%20-%20Spannbettlaken%20Boxspringbett%20-%2090x200cm%20%2F%20100x200cm%20-%20Baumwolle%2C%20gerade%20%E2%88%9267%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*Dreamzie - Spannbettlaken Boxspringbett - 90x200cm / 100x200cm - Baumwolle*\n📦 Küche, Haushalt & Wohnen\n\nVorher: ~21,99 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *7,13 €* (−67 %)\n\n• Äußerst anpassungsfähig: Unser Spannbettlaken aus Baumwolljersey verfügt über einen 40 cm breiten Steg und ist für…\n• Maximale Strapazierfähigkeit: Unsere Spannbetttücher wurden für intensive Belastung entwickelt und bieten auch bei…\n• OEKO-TEX STANDARD 100 ZERTIFIZIERUNG: Garantiert ein Textil, das auf mehr als 1.000 gesundheitsschädliche Substanzen…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0CSSTK8X3?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0CSSTK8X3\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 01.01.2027, 08:43 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "Dreamzie - Spannbettlaken Boxspringbett - 90x200cm / 100x200cm - Baumwolle"
+  }
+ },
  "slots": [
   {
-   "asin": null,
+   "asin": "B0CSSTK8X3",
    "zeit": "2027-01-01T09:00:00+00:00"
   },
   {

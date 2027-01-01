@@ -1,7 +1,27 @@
 {
- "cursor": 1520,
+ "cursor": 2398,
  "datum": "2027-01-01",
  "knapp": {
+  "B000LRKTAI": {
+   "geprueft": "2027-01-01T07:43:24+00:00",
+   "grund": "Senkung schon 189 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 1299,
+   "rabatt": 0.5924066520238469,
+   "rang": 6317,
+   "referenz": 3187,
+   "titel": "walther design Bilderrahmen Antireflexglas 50 x 60 cm Rahmenlose…"
+  },
+  "B000NDCUVQ": {
+   "geprueft": "2027-01-01T07:43:24+00:00",
+   "grund": "Senkung schon 290 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 839,
+   "rabatt": 0.49151515151515146,
+   "rang": 4862,
+   "referenz": 1650,
+   "titel": "Bosch Accessories Professional Hammerbohrer SDS-plus-5 (Ø 14 mm)"
+  },
   "B001NPK4F2": {
    "geprueft": "2027-01-01T05:26:20+00:00",
    "grund": "Senkung schon 181 h alt",
@@ -32,6 +52,26 @@
    "referenz": 3199,
    "titel": "Gardinia Alu-Jalousie, Sicht-, Licht- und Blendschutz"
   },
+  "B00ID4CWZ6": {
+   "geprueft": "2027-01-01T07:43:24+00:00",
+   "grund": "Senkung schon 434 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3999,
+   "rabatt": 0.5000625078134766,
+   "rang": 12145,
+   "referenz": 7999,
+   "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
+  },
+  "B07HQ9TB5N": {
+   "geprueft": "2027-01-01T07:43:24+00:00",
+   "grund": "Senkung schon 171 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 699,
+   "rabatt": 0.5401315789473684,
+   "rang": 6162,
+   "referenz": 1520,
+   "titel": "See No Evil 2 (uncut)"
+  },
   "B07ND8BD3K": {
    "geprueft": "2027-01-01T04:24:41+00:00",
    "grund": "Senkung schon 267 h alt",
@@ -42,16 +82,6 @@
    "referenz": 7445,
    "titel": "Severin Kaffeemaschine mit Glaskanne"
   },
-  "B07RN8PBTJ": {
-   "geprueft": "2027-01-01T06:22:29+00:00",
-   "grund": "Senkung schon 202 h alt",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 2445,
-   "rabatt": 0.47912228376651045,
-   "rang": 4384,
-   "referenz": 4694,
-   "titel": "Deco Company Aluminium-Jalousie zum Klemmen, Schiefer, 95 x 220 cm"
-  },
   "B084DG1H6G": {
    "geprueft": "2027-01-01T05:26:20+00:00",
    "grund": "Senkung schon 300 h alt",
@@ -61,46 +91,6 @@
    "rang": 9403,
    "referenz": 1799,
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
-  },
-  "B084T5RJ9P": {
-   "geprueft": "2027-01-01T06:22:29+00:00",
-   "grund": "Senkung schon 219 h alt",
-   "kategorie": "Baumarkt",
-   "preis": 599,
-   "rabatt": 0.4417520969245107,
-   "rang": 625,
-   "referenz": 1073,
-   "titel": "fischer PowerFast II CTF 3,0 x 20, Spanplattenschraube (500 Stk.)…"
-  },
-  "B08JH5JK34": {
-   "geprueft": "2027-01-01T05:26:20+00:00",
-   "grund": "Senkung schon 226 h alt",
-   "kategorie": "Fashion",
-   "preis": 995,
-   "rabatt": 0.4410112359550562,
-   "rang": 16104,
-   "referenz": 1780,
-   "titel": "Schiesser Mädchen 2 Pack Unterhemd Unterwäsche Feinripp"
-  },
-  "B08LNW8TLT": {
-   "geprueft": "2027-01-01T05:26:20+00:00",
-   "grund": "Senkung schon 186 h alt",
-   "kategorie": "Baby",
-   "preis": 1400,
-   "rabatt": 0.4736842105263158,
-   "rang": 12419,
-   "referenz": 2660,
-   "titel": "Splash About Happy Nappy Badanzug"
-  },
-  "B08TS4HW15": {
-   "geprueft": "2027-01-01T06:22:29+00:00",
-   "grund": "Senkung schon 190 h alt",
-   "kategorie": "Games",
-   "preis": 790,
-   "rabatt": 0.47298198799199465,
-   "rang": 15562,
-   "referenz": 1499,
-   "titel": "Steelplay - PS5 Ladestation, PS5 Controller Ladestation mit zwei…"
   },
   "B0BWDY98BF": {
    "geprueft": "2027-01-01T06:22:29+00:00",
@@ -151,8 +141,18 @@
    "rang": 439,
    "referenz": 2099,
    "titel": "HUNTER Neopren Vario Plus Hundehalsung"
+  },
+  "B0FJQCXW9J": {
+   "geprueft": "2027-01-01T07:43:24+00:00",
+   "grund": "Senkung schon 183 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 2465,
+   "rabatt": 0.5822033898305085,
+   "rang": 9046,
+   "referenz": 5900,
+   "titel": "Estée Lauder Double Wear 12-Hour Stay-in-Place Matte Powder Foundation"
   }
  },
- "produkte": 3005,
- "tokens": 3470
+ "produkte": 4025,
+ "tokens": 4645
 }
