@@ -1,19 +1,4 @@
 {
- "B00028F73A": {
-  "asin": "B00028F73A",
-  "bild_url": "https://m.media-amazon.com/images/I/61FqcapTJeL.jpg",
-  "bullets": [
-   "FSK 12"
-  ],
-  "gefunden": "2027-01-01T04:24:41+00:00",
-  "geprueft": "2027-01-01T16:30:12+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 799,
-  "rabatt": 0.44475330090340515,
-  "rang": 15988,
-  "referenz": 1439,
-  "titel": "Erdbeer & Schokolade"
- },
  "B000UJC9X2": {
   "asin": "B000UJC9X2",
   "bild_url": "https://m.media-amazon.com/images/I/611norHEokL.jpg",
@@ -95,6 +80,23 @@
   "referenz": 1192,
   "titel": "Le petit nicolas FR Import:"
  },
+ "B00B4R1ZPM": {
+  "asin": "B00B4R1ZPM",
+  "bild_url": "https://m.media-amazon.com/images/I/61vg5JrHtgL.jpg",
+  "bullets": [
+   "Größe 13",
+   "Made in Germany",
+   "Enthält 60 Batterien"
+  ],
+  "gefunden": "2027-01-01T17:25:14+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
+  "kategorie": "Elektronik & Foto",
+  "preis": 2146,
+  "rabatt": 0.42681623931623935,
+  "rang": 6002,
+  "referenz": 3744,
+  "titel": "60x Duracell Activair Typ 13 Orange Hörgerätebatterien"
+ },
  "B00BLE7FI4": {
   "asin": "B00BLE7FI4",
   "bild_url": "https://m.media-amazon.com/images/I/61QBDerK9aL.jpg",
@@ -157,6 +159,23 @@
   "referenz": 3038,
   "titel": "Triumph Damen BH Delicate Doreen N, ohne Bügel"
  },
+ "B00N4OPTBY": {
+  "asin": "B00N4OPTBY",
+  "bild_url": "https://m.media-amazon.com/images/I/514mEh3aWVL.jpg",
+  "bullets": [
+   "BH ohne Polsterung und ohne Bügel",
+   "Cups aus zarter Spitze",
+   "Angenehm breitere Träger"
+  ],
+  "gefunden": "2027-01-01T17:25:14+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
+  "kategorie": "Fashion",
+  "preis": 2498,
+  "rabatt": 0.24325961829748566,
+  "rang": 20322,
+  "referenz": 3301,
+  "titel": "Triumph Damen BH Delicate Doreen N, ohne Bügel"
+ },
  "B00STF97Q6": {
   "asin": "B00STF97Q6",
   "bild_url": "https://m.media-amazon.com/images/I/71g5ckCbvSL.jpg",
@@ -208,23 +227,6 @@
   "referenz": 1382,
   "titel": "Bébé-enfant Hydra bébé cream visage à l'avocat organic 40 ml"
  },
- "B010DDE69E": {
-  "asin": "B010DDE69E",
-  "bild_url": "https://m.media-amazon.com/images/I/81n+CvjgZvL.jpg",
-  "bullets": [
-   "LED - Stromsparende Leuchmittel dürfen in keinem Haushalt mehr fehlen. Mit diesem energiesparenden LED-Produkt…",
-   "ZULEITUNG - Dieses Qualitätsprodukt zeichnet sich ganz besonders durch seine außergewöhnliche lange Zuleitung aus.…",
-   "AMBIENTE - Zaubern Sie mit diesem wunderschönen Dekoobjekt ein unverwechselbares Ambiente in Ihrem Zuhause. Mit seiner…"
-  ],
-  "gefunden": "2026-12-31T16:51:11+00:00",
-  "geprueft": "2027-01-01T12:27:27+00:00",
-  "kategorie": "Beleuchtung",
-  "preis": 2096,
-  "rabatt": 0.10004293688278232,
-  "rang": 14912,
-  "referenz": 2329,
-  "titel": "Konstsmide LED Eisregen Lichtervorhang"
- },
  "B0118K7K4O": {
   "asin": "B0118K7K4O",
   "bild_url": "https://m.media-amazon.com/images/I/612vPy6f+cL.jpg",
@@ -234,7 +236,7 @@
    "Universelle Kompatibilität: Die Logitech Maus funktioniert mit jedem Windows-PC, Mac oder Laptop - egal, welcher…"
   ],
   "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-01T16:30:12+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
   "kategorie": "Computer & Zubehör",
   "preis": 1169,
   "rabatt": 0.42328564380858413,
@@ -285,7 +287,7 @@
    "Lieferumfang: Großpackung mit 12 Einzelportionen im 12er Pack (12 x 85g)"
   ],
   "gefunden": "2027-01-01T12:27:27+00:00",
-  "geprueft": "2027-01-01T15:33:48+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
   "kategorie": "Haustier",
   "preis": 540,
   "rabatt": 0.3076923076923077,
@@ -305,6 +307,23 @@
   "rang": 21448,
   "referenz": 934,
   "titel": "MANNHEIM - Neurosen zwischen Rhein und Neckar"
+ },
+ "B01MZILMRB": {
+  "asin": "B01MZILMRB",
+  "bild_url": "https://m.media-amazon.com/images/I/61vD1VlHpxL.jpg",
+  "bullets": [
+   "PREMIUMLEDER: Dieses Leder entspricht den höhchsten Qualitätsansprüchen.",
+   "BESONDERS SANFT: Weiche, doppelt gebuggte Verarbeitung schont Haut und Fell und sorgt für höchsten Tragekomfort.",
+   "HOCHWERTIGE HANDARBEIT: In Deutschland gefertigt und mit Liebe zum Detail verarbeitet – für anspruchsvolle Hundehalter."
+  ],
+  "gefunden": "2027-01-01T17:25:14+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
+  "kategorie": "Haustier",
+  "preis": 2096,
+  "rabatt": 0.10004293688278232,
+  "rang": 8160,
+  "referenz": 2329,
+  "titel": "HUNTER Porto Hundehalsband"
  },
  "B01N653EZB": {
   "asin": "B01N653EZB",
@@ -347,7 +366,7 @@
    "Shavua ve Yom"
   ],
   "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-01T16:30:12+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 599,
   "rabatt": 0.42292870905587665,
@@ -363,7 +382,7 @@
    "Produkttyp: PHYSICAL MOVIE"
   ],
   "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-01T15:33:48+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 1550,
   "rabatt": 0.1301907968574635,
@@ -448,7 +467,7 @@
    "Untertitel: Englisch, Deutsch"
   ],
   "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-01T14:34:58+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 2974,
   "rabatt": 0.15004286939125466,
@@ -470,6 +489,40 @@
   "preis": 2196,
   "rabatt": 0.2667779632721202,
   "rang": 3806,
+  "referenz": 2995,
+  "titel": "JACK & JONES Herren Jjitim Jjoriginal Am 782 50sps Noos Slim Jeans"
+ },
+ "B07FQ3Y2JG": {
+  "asin": "B07FQ3Y2JG",
+  "bild_url": "https://m.media-amazon.com/images/I/61vdceq2sxL.jpg",
+  "bullets": [
+   "Bund mit Gürtelschlaufen",
+   "Slim-Fit Jeans mit geradem Beinschnitt, leichter Faded-Look",
+   "Niedriger Taillensitz, klassischer Fünf-Pocket Style, Tabacco-Nähte, Gürtelschlaufen"
+  ],
+  "gefunden": "2027-01-01T17:25:14+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
+  "kategorie": "Fashion",
+  "preis": 2196,
+  "rabatt": 0.3120300751879699,
+  "rang": 5317,
+  "referenz": 3192,
+  "titel": "JACK & JONES Herren Jjitim Jjoriginal Am 781 50sps Noos Slim Jeans, Blue Denim, 34W / 34L"
+ },
+ "B07FQ48XGZ": {
+  "asin": "B07FQ48XGZ",
+  "bild_url": "https://m.media-amazon.com/images/I/815kMOIrTtL.jpg",
+  "bullets": [
+   "Slim Fit mit geradem Bein",
+   "Gerade geschnittener Slim Fit",
+   "Mittlere Taille"
+  ],
+  "gefunden": "2027-01-01T17:25:14+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
+  "kategorie": "Fashion",
+  "preis": 2196,
+  "rabatt": 0.2667779632721202,
+  "rang": 3809,
   "referenz": 2995,
   "titel": "JACK & JONES Herren Jjitim Jjoriginal Am 782 50sps Noos Slim Jeans"
  },
@@ -680,7 +733,7 @@
    "Vertrauen Sie uns, Sie brauchen diese Jeans in Ihrem Kleiderschrank."
   ],
   "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-01T09:36:59+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
   "kategorie": "Fashion",
   "preis": 2701,
   "rabatt": 0.13318356867779202,
@@ -732,6 +785,23 @@
   "rang": 12200,
   "referenz": 999,
   "titel": "Mortal Kombat Legends: Scorpion's Revenge Blu-ray:"
+ },
+ "B0851FKFXV": {
+  "asin": "B0851FKFXV",
+  "bild_url": "https://m.media-amazon.com/images/I/712ktJEf2NL.jpg",
+  "bullets": [
+   "Multifunktionaler Zerkleinerer zum Schneiden, Pürieren und Mischen von Gemüse, Nüssen, Obst etc., Für Saucen…",
+   "2 Edelstahlmesser einzeln oder zusammen verwendbar, Starker Motor (400 W) und großer Kunststoff-Becher (500 ml) mit…",
+   "Sichere und einfache Bedienung dank großen Impulsschalters, Standfest dank rutschfesten Gummirings, Automatikstopp bei…"
+  ],
+  "gefunden": "2027-01-01T17:25:14+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
+  "kategorie": "Küche, Haushalt & Wohnen",
+  "preis": 1299,
+  "rabatt": 0.39099859353023914,
+  "rang": 3562,
+  "referenz": 2133,
+  "titel": "Bestron elektrischer Multi-Zerkleinerer"
  },
  "B086PMKTJ7": {
   "asin": "B086PMKTJ7",
@@ -914,23 +984,6 @@
   "referenz": 2100,
   "titel": "Amazon Essentials Herren Leichte Outdoor Fleecejacke mit Durchgehendem Reißverschluss"
  },
- "B096YJB8W3": {
-  "asin": "B096YJB8W3",
-  "bild_url": "https://m.media-amazon.com/images/I/81OiWtrGajL.jpg",
-  "bullets": [
-   "SCHMALE PASSFORM: An der Hüfte sowie am Oberschenkel figurbetont, mit spitz zulaufendem Bein. Niedrige Taille.",
-   "PERFORMANCE-MATERIAL: Mit dieser leichten Golfhose aus feuchtigkeitsableitendem, leicht dehnbarem und knitterfreiem…",
-   "GOLF STYLING: Entwickelt für optimale Leistung und ganztägigen Komfort auf und neben dem Platz. Der elastische…"
-  ],
-  "gefunden": "2026-12-31T16:51:11+00:00",
-  "geprueft": "2027-01-01T15:33:48+00:00",
-  "kategorie": "Fashion",
-  "preis": 1257,
-  "rabatt": 0.3411949685534591,
-  "rang": 16863,
-  "referenz": 1908,
-  "titel": "Amazon Essentials Herren Slim-Fit-Stretch-Ganztags-Golfhose, Grau, 35W / 32L"
- },
  "B096YN5THN": {
   "asin": "B096YN5THN",
   "bild_url": "https://m.media-amazon.com/images/I/71UVzcj75OL.jpg",
@@ -1038,7 +1091,7 @@
    "Für die ersten Versuche sind auf der Rückseite der Packung Steckvorlagen mit tollen Mosaikmotiven vorhanden, sodass…"
   ],
   "gefunden": "2027-01-01T13:43:17+00:00",
-  "geprueft": "2027-01-01T16:30:12+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
   "kategorie": "Spielzeug",
   "preis": 863,
   "rabatt": 0.4292328042328042,
@@ -1215,23 +1268,6 @@
   "rang": 9427,
   "referenz": 999,
   "titel": "adidas Unisex Kinder Adi 23 Knee Socks, White/Team Royal Blue, 5-6 Years"
- },
- "B0BQRCV33X": {
-  "asin": "B0BQRCV33X",
-  "bild_url": "https://m.media-amazon.com/images/I/61IbYeiKCsL.jpg",
-  "bullets": [
-   "KLEID DAMEN ELEGANT FESTLICH – Anaya with Love präsentiert diese wunderschön gefertigten Festkleider für Damen in…",
-   "MAXI DAMENKLEIDER FESTLICH MIT SCHLITZ – Elegante Kleider, die über einen schicken V-Ausschnitt und einen bodenlangen…",
-   "A-LINIENFÖRMIGE, FESTLICHE KLEIDER ZUR HOCHZEIT FÜR GÄSTE: Mit dem A-Linien-Schnitt und der Empire-Taille sieht das…"
-  ],
-  "gefunden": "2026-12-31T16:51:11+00:00",
-  "geprueft": "2027-01-01T15:33:48+00:00",
-  "kategorie": "Fashion",
-  "preis": 2165,
-  "rabatt": 0.26109215017064846,
-  "rang": 22191,
-  "referenz": 2930,
-  "titel": "Anaya with Love Damen Womens Ladies Maxi One Cold Shoulder Dress with Slit Split…"
  },
  "B0BS9MV8Z2": {
   "asin": "B0BS9MV8Z2",
@@ -1556,6 +1592,23 @@
   "referenz": 965,
   "titel": "Old Spice Wolfthorn Deostick für Männer"
  },
+ "B0CNZ8NMXG": {
+  "asin": "B0CNZ8NMXG",
+  "bild_url": "https://m.media-amazon.com/images/I/51evac3PdHL.jpg",
+  "bullets": [
+   "Soft-BH mit atmungsaktiven, herausnehmbaren Pads",
+   "Hoher Support",
+   "Unsichtbare Technologie zwischen den Cup Schichten bietet zusätzlichen Halt"
+  ],
+  "gefunden": "2027-01-01T17:25:14+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
+  "kategorie": "Fashion",
+  "preis": 1999,
+  "rabatt": 0.28607142857142853,
+  "rang": 6371,
+  "referenz": 2800,
+  "titel": "Sloggi Women Zero Feel 2.0 Soft Bra 0 Perola L Plus"
+ },
  "B0CQ7DVHMZ": {
   "asin": "B0CQ7DVHMZ",
   "bild_url": "https://m.media-amazon.com/images/I/81vl7DPR6CL.jpg",
@@ -1565,11 +1618,11 @@
    "Von den Produzenten von HAPPY DEATH DAY"
   ],
   "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-01T09:36:59+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 799,
   "rabatt": 0.2910381543921916,
-  "rang": 7812,
+  "rang": 7816,
   "referenz": 1127,
   "titel": "Kinder des Zorns (Stephen King)"
  },
@@ -1650,11 +1703,11 @@
    "Größen 70B bis 85I"
   ],
   "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-01T09:36:59+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
   "kategorie": "Fashion",
   "preis": 1383,
   "rabatt": 0.1001951854261548,
-  "rang": 5034,
+  "rang": 5033,
   "referenz": 1537,
   "titel": "Champion Shock Absorber S5044 Ultimate Run Bra Sport-BH"
  },
@@ -2289,11 +2342,11 @@
    "REGULÄRE PASSFORM: Größengetreue, reguläre Passform für ganztägigen Komfort."
   ],
   "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-01T09:36:59+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
   "kategorie": "Fashion",
   "preis": 3600,
   "rabatt": 0.3998999833305551,
-  "rang": 6505,
+  "rang": 8587,
   "referenz": 5999,
   "titel": "Reebok Glide"
  },
@@ -2398,6 +2451,23 @@
   "rang": 5974,
   "referenz": 1885,
   "titel": "Triumph Amourette WP Olive Gold"
+ },
+ "B0FDGGLX1H": {
+  "asin": "B0FDGGLX1H",
+  "bild_url": "https://m.media-amazon.com/images/I/61Kr7zQzDLL.jpg",
+  "bullets": [
+   "IKONISCH & ZEITLOS: Das vielseitige Oberteil zeichnet sich durch den besonders hohen Tragekomfort aus, egal ob im…",
+   "OPTIMALE PASSFORM: Das zeitlose Design des casual Pullovers schmeichelt jeder Körperform. Außerdem eignet sich das…",
+   "STYLISCH: Das original Tommy Hilfiger Sweatshirt ist in lässigem Design gehalten. Das komfortable Loungewear Oberteil…"
+  ],
+  "gefunden": "2027-01-01T17:25:14+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
+  "kategorie": "Fashion",
+  "preis": 2534,
+  "rabatt": 0.13750850918992508,
+  "rang": 19116,
+  "referenz": 2938,
+  "titel": "Tommy Hilfiger Herren Sweatshirt Brand Love Stripe mit Rundhalsausschnitt"
  },
  "B0FDGH3YCL": {
   "asin": "B0FDGH3YCL",
@@ -2693,11 +2763,11 @@
    "kurzärmlig & mit V-Ausschnitt"
   ],
   "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-01T09:36:59+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
   "kategorie": "Fashion",
   "preis": 555,
   "rabatt": 0.19096209912536444,
-  "rang": 15318,
+  "rang": 18200,
   "referenz": 686,
   "titel": "TOM TAILOR Herren Basic T-Shirt mit V-Ausschnitt"
  },
@@ -3084,23 +3154,6 @@
   "referenz": 2447,
   "titel": "Schiesser Jungen 5 Pack Boxershort - 95/5 Baumwolle - Größe 92 bis 140"
  },
- "B0GF2VD1SY": {
-  "asin": "B0GF2VD1SY",
-  "bild_url": "https://m.media-amazon.com/images/I/61zLgDg6tjL.jpg",
-  "bullets": [
-   "Regular Fit Jeans mit mittelhohem Bund und geradem Bein",
-   "Leicht elastische Baumwolle",
-   "Leicht elastische Baumwolle"
-  ],
-  "gefunden": "2026-12-31T16:51:11+00:00",
-  "geprueft": "2027-01-01T15:33:48+00:00",
-  "kategorie": "Fashion",
-  "preis": 2417,
-  "rabatt": 0.10014892032762468,
-  "rang": 9546,
-  "referenz": 2686,
-  "titel": "MUSTANG Herren Style Tramper Straight Jeans Dunkelblau 34W / 38L"
- },
  "B0GF9HJFMS": {
   "asin": "B0GF9HJFMS",
   "bild_url": "https://m.media-amazon.com/images/I/616SmT2yCmL.jpg",
@@ -3252,6 +3305,21 @@
   "referenz": 1236,
   "titel": "Samsung Sport Band (S/M) ET-SNL34 für die Galaxy Watch9, Yellow"
  },
+ "B0H4QLSNG9": {
+  "asin": "B0H4QLSNG9",
+  "bild_url": "https://m.media-amazon.com/images/I/61MAB245PSL.jpg",
+  "bullets": [
+   "Object, Hose, Erwachsener, Weiter Beinschnitt, Elastisches Taille, Mittlere Taille"
+  ],
+  "gefunden": "2027-01-01T17:25:14+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
+  "kategorie": "Fashion",
+  "preis": 2694,
+  "rabatt": 0.33333333333333337,
+  "rang": 22656,
+  "referenz": 4041,
+  "titel": "Objlisa Wide Pant Noos"
+ },
  "B0H4QT4S7P": {
   "asin": "B0H4QT4S7P",
   "bild_url": "https://m.media-amazon.com/images/I/7144LuQqvsL.jpg",
@@ -3272,26 +3340,13 @@
   "bild_url": "https://m.media-amazon.com/images/I/815apZQOQZL.jpg",
   "bullets": [],
   "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-01T14:34:58+00:00",
+  "geprueft": "2027-01-01T17:25:14+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 2790,
   "rabatt": 0.20057306590257884,
   "rang": 51,
   "referenz": 3490,
   "titel": "Outlander - Season 8 (4 DVDs)"
- },
- "B0H6RQPGXD": {
-  "asin": "B0H6RQPGXD",
-  "bild_url": "https://m.media-amazon.com/images/I/71qpVSRAxsL.jpg",
-  "bullets": [],
-  "gefunden": "2027-01-01T12:27:27+00:00",
-  "geprueft": "2027-01-01T15:33:48+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 2719,
-  "rabatt": 0.13269537480063798,
-  "rang": 62,
-  "referenz": 3135,
-  "titel": "Obsession - Du sollst mich lieben (4K-UHD+Blu-ray)"
  },
  "B0HB5FZCFV": {
   "asin": "B0HB5FZCFV",
