@@ -1,5 +1,5 @@
 {
- "cursor": 2021,
+ "cursor": 514,
  "datum": "2027-01-01",
  "knapp": {
   "B000LRKTAI": {
@@ -13,22 +13,22 @@
    "titel": "walther design Bilderrahmen Antireflexglas 50 x 60 cm Rahmenlose…"
   },
   "B001NPK4F2": {
-   "geprueft": "2027-01-01T05:26:20+00:00",
-   "grund": "Senkung schon 181 h alt",
+   "geprueft": "2027-01-01T13:43:17+00:00",
+   "grund": "Senkung schon 190 h alt",
    "kategorie": "Musikinstrumente & DJ-Equipment",
    "preis": 721,
    "rabatt": 0.4954513645906228,
-   "rang": 11960,
+   "rang": 12295,
    "referenz": 1429,
    "titel": "Rotosound Saiten für E-Gitarre Roto Nickel plated GREYS R13 Heavy…"
   },
   "B005T3TAA4": {
-   "geprueft": "2027-01-01T05:26:20+00:00",
-   "grund": "Senkung schon 471 h alt",
+   "geprueft": "2027-01-01T13:43:17+00:00",
+   "grund": "Senkung schon 479 h alt",
    "kategorie": "Auto & Motorrad",
    "preis": 794,
    "rabatt": 0.6912908242612752,
-   "rang": 6990,
+   "rang": 8494,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
@@ -83,12 +83,12 @@
    "titel": "Severin Kaffeemaschine mit Glaskanne"
   },
   "B084DG1H6G": {
-   "geprueft": "2027-01-01T05:26:20+00:00",
-   "grund": "Senkung schon 300 h alt",
+   "geprueft": "2027-01-01T13:43:17+00:00",
+   "grund": "Senkung schon 308 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 799,
    "rabatt": 0.5558643690939411,
-   "rang": 9403,
+   "rang": 13553,
    "referenz": 1799,
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
@@ -123,12 +123,12 @@
    "titel": "Bambino Mio Wiederverwendbares Schwimmhöschen (9–12 kg)"
   },
   "B0CTKK44ZK": {
-   "geprueft": "2027-01-01T05:26:20+00:00",
-   "grund": "Senkung schon 170 h alt",
+   "geprueft": "2027-01-01T13:43:17+00:00",
+   "grund": "Senkung schon 179 h alt",
    "kategorie": "Spielzeug",
    "preis": 1000,
    "rabatt": 0.4997498749374687,
-   "rang": 8756,
+   "rang": 8796,
    "referenz": 1999,
    "titel": "Janod, Magneti'Book Feuerwehr, Magnetisches Lernspiel, 60 Teile"
   },
@@ -153,6 +153,6 @@
    "titel": "Estée Lauder Double Wear 12-Hour Stay-in-Place Matte Powder Foundation"
   }
  },
- "produkte": 8866,
- "tokens": 10291
+ "produkte": 9986,
+ "tokens": 11476
 }
