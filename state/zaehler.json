@@ -1,5 +1,5 @@
 {
- "cursor": 514,
+ "cursor": 1410,
  "datum": "2027-01-01",
  "knapp": {
   "B000LRKTAI": {
@@ -113,12 +113,12 @@
    "titel": "Puzzle Potato Anti-Gravity - Rätselbox aus Holz für Erwachsene"
   },
   "B0CNT88NCX": {
-   "geprueft": "2027-01-01T05:26:20+00:00",
-   "grund": "Senkung schon 232 h alt",
+   "geprueft": "2027-01-01T14:34:58+00:00",
+   "grund": "Senkung schon 241 h alt",
    "kategorie": "Baby",
    "preis": 700,
    "rabatt": 0.4996426018584703,
-   "rang": 311,
+   "rang": 340,
    "referenz": 1399,
    "titel": "Bambino Mio Wiederverwendbares Schwimmhöschen (9–12 kg)"
   },
@@ -153,6 +153,6 @@
    "titel": "Estée Lauder Double Wear 12-Hour Stay-in-Place Matte Powder Foundation"
   }
  },
- "produkte": 9986,
- "tokens": 11476
+ "produkte": 11011,
+ "tokens": 12513
 }
