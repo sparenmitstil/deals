@@ -1,14 +1,14 @@
 {
- "cursor": 1410,
+ "cursor": 2432,
  "datum": "2027-01-01",
  "knapp": {
   "B000LRKTAI": {
-   "geprueft": "2027-01-01T07:43:24+00:00",
-   "grund": "Senkung schon 189 h alt",
+   "geprueft": "2027-01-01T15:33:48+00:00",
+   "grund": "Senkung schon 197 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 1299,
    "rabatt": 0.5924066520238469,
-   "rang": 6317,
+   "rang": 6325,
    "referenz": 3187,
    "titel": "walther design Bilderrahmen Antireflexglas 50 x 60 cm Rahmenlose…"
   },
@@ -63,12 +63,12 @@
    "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
   "B07HQ9TB5N": {
-   "geprueft": "2027-01-01T07:43:24+00:00",
-   "grund": "Senkung schon 171 h alt",
+   "geprueft": "2027-01-01T15:33:48+00:00",
+   "grund": "Senkung schon 179 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 699,
    "rabatt": 0.5401315789473684,
-   "rang": 6162,
+   "rang": 9038,
    "referenz": 1520,
    "titel": "See No Evil 2 (uncut)"
   },
@@ -143,8 +143,8 @@
    "titel": "HUNTER Neopren Vario Plus Hundehalsung"
   },
   "B0FJQCXW9J": {
-   "geprueft": "2027-01-01T07:43:24+00:00",
-   "grund": "Senkung schon 183 h alt",
+   "geprueft": "2027-01-01T15:33:48+00:00",
+   "grund": "Senkung schon 191 h alt",
    "kategorie": "Kosmetik",
    "preis": 2465,
    "rabatt": 0.5822033898305085,
@@ -153,6 +153,6 @@
    "titel": "Estée Lauder Double Wear 12-Hour Stay-in-Place Matte Powder Foundation"
   }
  },
- "produkte": 11011,
- "tokens": 12513
+ "produkte": 12159,
+ "tokens": 13673
 }
