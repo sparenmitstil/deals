@@ -1,7 +1,158 @@
 {
- "cursor": 1450,
+ "cursor": 2320,
  "datum": "2027-01-01",
- "knapp": {},
- "produkte": 0,
- "tokens": 0
+ "knapp": {
+  "B000NDCUXO": {
+   "geprueft": "2027-01-01T04:24:41+00:00",
+   "grund": "Senkung schon 235 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 799,
+   "rabatt": 0.11024498886414258,
+   "rang": 13055,
+   "referenz": 898,
+   "titel": "Bosch Accessories Professional Schalungs- und Installationsbohrer (Ø…"
+  },
+  "B00FRIH094": {
+   "geprueft": "2027-01-01T04:24:41+00:00",
+   "grund": "Senkung schon 215 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 537,
+   "rabatt": 0.10200668896321075,
+   "rang": 76,
+   "referenz": 598,
+   "titel": "CarPlan Deionisiertes Wasser 2,5 L - Demineralisiert und kalkfrei"
+  },
+  "B07ND8BD3K": {
+   "geprueft": "2027-01-01T04:24:41+00:00",
+   "grund": "Senkung schon 267 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 3304,
+   "rabatt": 0.5562122229684352,
+   "rang": 6148,
+   "referenz": 7445,
+   "titel": "Severin Kaffeemaschine mit Glaskanne"
+  },
+  "B0851MGZCH": {
+   "geprueft": "2027-01-01T04:24:41+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1314,
+   "rabatt": 0.09999999999999998,
+   "rang": 11266,
+   "referenz": 1460,
+   "titel": "Cells at Work! - Vol. 1 - DVD & Blu-ray: Mediabook"
+  },
+  "B0BZSFSK5F": {
+   "geprueft": "2027-01-01T04:24:41+00:00",
+   "grund": "Senkung schon 205 h alt",
+   "kategorie": "Gewerbe, Industrie & Wissenschaft",
+   "preis": 699,
+   "rabatt": 0.12515644555694616,
+   "rang": 69,
+   "referenz": 799,
+   "titel": "HANSKA 100 Blau Nitril-Einweghandschuhe"
+  },
+  "B0CFVRYV9L": {
+   "geprueft": "2027-01-01T04:24:41+00:00",
+   "grund": "Senkung schon 348 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 999,
+   "rabatt": 0.16680567139282731,
+   "rang": 11715,
+   "referenz": 1199,
+   "titel": "Day Zero - limitiertes Mediabook Cover A - DVD + BD:"
+  },
+  "B0D8TNYBSW": {
+   "geprueft": "2027-01-01T04:24:41+00:00",
+   "grund": "Senkung schon 361 h alt",
+   "kategorie": "Fashion",
+   "preis": 2400,
+   "rabatt": 0.2822966507177034,
+   "rang": 10098,
+   "referenz": 3344,
+   "titel": "New Era NFL Cincinnati Bengals Hoodie Herren & Damen Schwarz Gr. XXL"
+  },
+  "B0DD69PZF2": {
+   "geprueft": "2027-01-01T04:24:41+00:00",
+   "grund": "Senkung schon 194 h alt",
+   "kategorie": "Haustier",
+   "preis": 950,
+   "rabatt": 0.5474035254883278,
+   "rang": 439,
+   "referenz": 2099,
+   "titel": "HUNTER Neopren Vario Plus Hundehalsung"
+  },
+  "B0F1XKJ91X": {
+   "geprueft": "2027-01-01T04:24:41+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Sport & Freizeit",
+   "preis": 2106,
+   "rabatt": 0.09999999999999998,
+   "rang": 1239,
+   "referenz": 2340,
+   "titel": "adidas Unisex Mercedes - Amg Petronas Formula One Team Vl Court Shoes"
+  },
+  "B0F6YT1KLF": {
+   "geprueft": "2027-01-01T04:24:41+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 792,
+   "rabatt": 0.09999999999999998,
+   "rang": 21492,
+   "referenz": 880,
+   "titel": "PUMA teamLIGA26 Trainingsjacke"
+  },
+  "B0FDDH7WRF": {
+   "geprueft": "2027-01-01T04:24:41+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 1413,
+   "rabatt": 0.09999999999999998,
+   "rang": 14304,
+   "referenz": 1570,
+   "titel": "Tommy Hilfiger Damen Poloshirt Kurzarm 1985 Pique Regular Fit"
+  },
+  "B0FDFLXLT5": {
+   "geprueft": "2027-01-01T04:24:41+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 2007,
+   "rabatt": 0.09999999999999998,
+   "rang": 16058,
+   "referenz": 2230,
+   "titel": "Tommy Jeans Herren Poloshirt Tipped Regular Fit"
+  },
+  "B0FY6J7MM7": {
+   "geprueft": "2027-01-01T04:24:41+00:00",
+   "grund": "Rabatt zu klein (braucht mehr als 10 %)",
+   "kategorie": "Fashion",
+   "preis": 4240,
+   "rabatt": 0.09997877308427083,
+   "rang": 16967,
+   "referenz": 4711,
+   "titel": "BOSS Sweatshirt"
+  },
+  "B0H1WMHNL1": {
+   "geprueft": "2027-01-01T04:24:41+00:00",
+   "grund": "Senkung schon 258 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 899,
+   "rabatt": 0.10010010010010006,
+   "rang": 82,
+   "referenz": 999,
+   "titel": "Kosmos Flip 7 Voll Fies Kartenspiel mit noch mehr Risiko"
+  },
+  "B0H2SD33YY": {
+   "geprueft": "2027-01-01T04:24:41+00:00",
+   "grund": "Senkung schon 205 h alt",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 18400,
+   "rabatt": 0.23330138755781493,
+   "rang": 1346,
+   "referenz": 23999,
+   "titel": "Braun Rasierer Herren Elektrisch Series 9 Sport, 9110si, Schwarz"
+  }
+ },
+ "produkte": 1020,
+ "tokens": 1175
 }
