@@ -1,5 +1,5 @@
 {
- "cursor": 2189,
+ "cursor": 286,
  "datum": "2027-01-01",
  "knapp": {
   "B000LRKTAI": {
@@ -13,12 +13,12 @@
    "titel": "walther design Bilderrahmen Antireflexglas 50 x 60 cm Rahmenlose…"
   },
   "B005T3TAA4": {
-   "geprueft": "2027-01-01T13:43:17+00:00",
-   "grund": "Senkung schon 479 h alt",
+   "geprueft": "2027-01-01T20:23:40+00:00",
+   "grund": "Senkung schon 486 h alt",
    "kategorie": "Auto & Motorrad",
    "preis": 794,
    "rabatt": 0.6912908242612752,
-   "rang": 8494,
+   "rang": 8493,
    "referenz": 2572,
    "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
@@ -83,8 +83,8 @@
    "titel": "Severin Kaffeemaschine mit Glaskanne"
   },
   "B084DG1H6G": {
-   "geprueft": "2027-01-01T13:43:17+00:00",
-   "grund": "Senkung schon 308 h alt",
+   "geprueft": "2027-01-01T20:23:40+00:00",
+   "grund": "Senkung schon 315 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 799,
    "rabatt": 0.5558643690939411,
@@ -123,12 +123,12 @@
    "titel": "Bambino Mio Wiederverwendbares Schwimmhöschen (9–12 kg)"
   },
   "B0CTKK44ZK": {
-   "geprueft": "2027-01-01T13:43:17+00:00",
-   "grund": "Senkung schon 179 h alt",
+   "geprueft": "2027-01-01T20:23:40+00:00",
+   "grund": "Senkung schon 185 h alt",
    "kategorie": "Spielzeug",
    "preis": 1000,
    "rabatt": 0.4997498749374687,
-   "rang": 8796,
+   "rang": 9665,
    "referenz": 1999,
    "titel": "Janod, Magneti'Book Feuerwehr, Magnetisches Lernspiel, 60 Teile"
   },
@@ -153,6 +153,6 @@
    "titel": "Estée Lauder Double Wear 12-Hour Stay-in-Place Matte Powder Foundation"
   }
  },
- "produkte": 17166,
- "tokens": 18730
+ "produkte": 17877,
+ "tokens": 19447
 }
