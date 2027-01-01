@@ -1,5 +1,5 @@
 {
- "cursor": 697,
+ "cursor": 1520,
  "datum": "2027-01-01",
  "knapp": {
   "B001NPK4F2": {
@@ -42,6 +42,16 @@
    "referenz": 7445,
    "titel": "Severin Kaffeemaschine mit Glaskanne"
   },
+  "B07RN8PBTJ": {
+   "geprueft": "2027-01-01T06:22:29+00:00",
+   "grund": "Senkung schon 202 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 2445,
+   "rabatt": 0.47912228376651045,
+   "rang": 4384,
+   "referenz": 4694,
+   "titel": "Deco Company Aluminium-Jalousie zum Klemmen, Schiefer, 95 x 220 cm"
+  },
   "B084DG1H6G": {
    "geprueft": "2027-01-01T05:26:20+00:00",
    "grund": "Senkung schon 300 h alt",
@@ -51,6 +61,16 @@
    "rang": 9403,
    "referenz": 1799,
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
+  },
+  "B084T5RJ9P": {
+   "geprueft": "2027-01-01T06:22:29+00:00",
+   "grund": "Senkung schon 219 h alt",
+   "kategorie": "Baumarkt",
+   "preis": 599,
+   "rabatt": 0.4417520969245107,
+   "rang": 625,
+   "referenz": 1073,
+   "titel": "fischer PowerFast II CTF 3,0 x 20, Spanplattenschraube (500 Stk.)…"
   },
   "B08JH5JK34": {
    "geprueft": "2027-01-01T05:26:20+00:00",
@@ -72,35 +92,25 @@
    "referenz": 2660,
    "titel": "Splash About Happy Nappy Badanzug"
   },
-  "B0B71VWHJN": {
-   "geprueft": "2027-01-01T05:26:20+00:00",
-   "grund": "Senkung schon 174 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 15999,
-   "rabatt": 0.39839813491765064,
-   "rang": 172,
-   "referenz": 26594,
-   "titel": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste"
+  "B08TS4HW15": {
+   "geprueft": "2027-01-01T06:22:29+00:00",
+   "grund": "Senkung schon 190 h alt",
+   "kategorie": "Games",
+   "preis": 790,
+   "rabatt": 0.47298198799199465,
+   "rang": 15562,
+   "referenz": 1499,
+   "titel": "Steelplay - PS5 Ladestation, PS5 Controller Ladestation mit zwei…"
   },
-  "B0BT54BXH7": {
-   "geprueft": "2027-01-01T05:26:20+00:00",
-   "grund": "Senkung schon 252 h alt",
+  "B0BWDY98BF": {
+   "geprueft": "2027-01-01T06:22:29+00:00",
+   "grund": "Senkung schon 404 h alt",
    "kategorie": "DVD & Blu-ray",
-   "preis": 1391,
-   "rabatt": 0.4196912807676262,
-   "rang": 3850,
-   "referenz": 2397,
-   "titel": "Tokyo Ghoul: Root A - Staffel 2 - Gesamtausgabe - DVD: Limited Edition"
-  },
-  "B0CDXPPHNX": {
-   "geprueft": "2027-01-01T05:26:20+00:00",
-   "grund": "Senkung schon 224 h alt",
-   "kategorie": "Garten",
-   "preis": 599,
-   "rabatt": 0.3979899497487437,
-   "rang": 18188,
-   "referenz": 995,
-   "titel": "Bestway Filterkartusche Gr. IV 14,2 x 25,4 cm"
+   "preis": 1912,
+   "rabatt": 0.5096178507309567,
+   "rang": 4894,
+   "referenz": 3899,
+   "titel": "Maken-ki! Battling Venus - Staffel 2 - Vol.2 - DVD:"
   },
   "B0CJ2L3Y2M": {
    "geprueft": "2027-01-01T05:26:20+00:00",
@@ -141,18 +151,8 @@
    "rang": 439,
    "referenz": 2099,
    "titel": "HUNTER Neopren Vario Plus Hundehalsung"
-  },
-  "B0FKTJBW59": {
-   "geprueft": "2027-01-01T05:26:20+00:00",
-   "grund": "Senkung schon 309 h alt",
-   "kategorie": "Baby",
-   "preis": 799,
-   "rabatt": 0.4251798561151079,
-   "rang": 10296,
-   "referenz": 1390,
-   "titel": "Bayer Chic 2000 Puppenschlafsack | Puppenkleidung | Sternchen Türkis"
   }
  },
- "produkte": 2040,
- "tokens": 2350
+ "produkte": 3005,
+ "tokens": 3470
 }
