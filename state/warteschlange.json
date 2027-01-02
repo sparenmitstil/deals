@@ -217,13 +217,30 @@
   "bild_url": "https://m.media-amazon.com/images/I/61mHRXm2vXL.jpg",
   "bullets": [],
   "gefunden": "2027-01-01T20:23:40+00:00",
-  "geprueft": "2027-01-01T20:23:40+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 799,
   "rabatt": 0.34987794955248164,
-  "rang": 13233,
+  "rang": 17643,
   "referenz": 1229,
   "titel": "Der Richter - Recht oder Ehre"
+ },
+ "B00SP30CTS": {
+  "asin": "B00SP30CTS",
+  "bild_url": "https://m.media-amazon.com/images/I/61orSEHh4HL.jpg",
+  "bullets": [
+   "Enthält 22g hochwertiges Protein pro Portion aus Molkenproteinkonzentrat zur Unterstützung deiner täglichen Ernährung…",
+   "Komplette Proteinquelle mit allen essentiellen Aminosäuren, einschließlich 5g natürlich vorkommender BCAAs pro Portion…",
+   "Lässt sich leicht mit Wasser oder Milch mischen und sorgt für einen cremigen, angenehmen Shake. Wenig Zucker – passend…"
+  ],
+  "gefunden": "2027-01-02T10:04:17+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
+  "kategorie": "Drogerie & Körperpflege",
+  "preis": 1799,
+  "rabatt": 0.10005002501250626,
+  "rang": 38,
+  "referenz": 1999,
+  "titel": "Bulk Pure Whey Protein Pulver, Vanille, 500g"
  },
  "B00STF97Q6": {
   "asin": "B00STF97Q6",
@@ -258,23 +275,6 @@
   "rang": 2986,
   "referenz": 1174,
   "titel": "KabelDirekt – VGA-Monitorkabel – 0,5m – D-Sub 15 – für PC, Beamer"
- },
- "B00TKMOQNQ": {
-  "asin": "B00TKMOQNQ",
-  "bild_url": "https://m.media-amazon.com/images/I/51Y96RQRIKL.jpg",
-  "bullets": [
-   "ROBUST UND WIDERSTANDSFÄHIG: Gefertigt aus hochwertigem Material für Langlebigkeit und Zuverlässigkeit im Alltag.",
-   "MAXIMALER TRAGEKOMFORT: Ergonomisches Design und weiche Polsterung garantieren Komfort für Ihren Hund – perfekt für…",
-   "STYLISH UND MODERN: Attraktives Design mit ansprechenden Farbkombinationen, die Funktionalität und Stil verbinden."
-  ],
-  "gefunden": "2027-01-02T06:05:07+00:00",
-  "geprueft": "2027-01-02T09:23:18+00:00",
-  "kategorie": "Haustier",
-  "preis": 1750,
-  "rabatt": 0.5038276155372838,
-  "rang": 821,
-  "referenz": 3527,
-  "titel": "HUNTER Verstellbare Führleine NEOPREN"
  },
  "B00ZY6NKXE": {
   "asin": "B00ZY6NKXE",
@@ -343,6 +343,23 @@
   "referenz": 1350,
   "titel": "FALKE Herren Wandersocken TK1 Adventure Cool M So Lyocell Funktionsmaterial antiblasen…"
  },
+ "B01C48JDDK": {
+  "asin": "B01C48JDDK",
+  "bild_url": "https://m.media-amazon.com/images/I/71Ubkllwz3L.jpg",
+  "bullets": [
+   "Nassfutter für ausgewachsene Katzen: Mit Fisch-Stückchen in Sauce",
+   "Fein geschnetzelte Thunfisch-Stückchen schonend zubereitet zu einem Ragout",
+   "Lieferumfang: Großpackung mit 12 Einzelportionen im 12er Pack (12 x 85g)"
+  ],
+  "gefunden": "2027-01-02T10:04:17+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
+  "kategorie": "Haustier",
+  "preis": 540,
+  "rabatt": 0.2592592592592593,
+  "rang": 41,
+  "referenz": 729,
+  "titel": "GOURMET Gold Raffiniertes Ragout, mit Thunfisch, 12 x 85g"
+ },
  "B01C48JDE4": {
   "asin": "B01C48JDE4",
   "bild_url": "https://m.media-amazon.com/images/I/719498FYHJL.jpg",
@@ -409,23 +426,6 @@
   "referenz": 657,
   "titel": "Amazon Essentials Damen Bikini-Slip aus Baumwolle und Spandex (in Übergröße Erhältlich)"
  },
- "B073FRVTC4": {
-  "asin": "B073FRVTC4",
-  "bild_url": "https://m.media-amazon.com/images/I/71ZMoUtBE0L.jpg",
-  "bullets": [
-   "Eine Woche und ein Tag (Shavua ve Yom)",
-   "Eine Woche und ein Tag",
-   "Shavua ve Yom"
-  ],
-  "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-02T04:19:04+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 599,
-  "rabatt": 0.42292870905587665,
-  "rang": 12398,
-  "referenz": 1038,
-  "titel": "Ein Tag wie kein anderer"
- },
  "B073WJT2X9": {
   "asin": "B073WJT2X9",
   "bild_url": "https://m.media-amazon.com/images/I/51Iiu1dTx0L.jpg",
@@ -441,22 +441,6 @@
   "rang": 75,
   "referenz": 3494,
   "titel": "Impitoyable 4k ultra hd Blu-ray: FR Import:"
- },
- "B0765FX7S3": {
-  "asin": "B0765FX7S3",
-  "bild_url": "https://m.media-amazon.com/images/I/91ypcQuYjUL.jpg",
-  "bullets": [
-   "Blade Runner 2049 4K, 1 UHD-Blu-ray",
-   "Produkttyp: PHYSICAL MOVIE"
-  ],
-  "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-02T07:55:01+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 1550,
-  "rabatt": 0.1301907968574635,
-  "rang": 69,
-  "referenz": 1782,
-  "titel": "Blade Runner 2049 (4K-UHD+Blu-ray)"
  },
  "B078L3TY45": {
   "asin": "B078L3TY45",
@@ -534,14 +518,31 @@
    "8 Filme",
    "Untertitel: Englisch, Deutsch"
   ],
-  "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-02T07:55:01+00:00",
+  "gefunden": "2027-01-02T10:04:17+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
   "kategorie": "DVD & Blu-ray",
   "preis": 2974,
   "rabatt": 0.15004286939125466,
   "rang": 47,
   "referenz": 3499,
   "titel": "Harry Potter: The Complete Collection Blu-ray:"
+ },
+ "B07FPNJ7ZF": {
+  "asin": "B07FPNJ7ZF",
+  "bild_url": "https://m.media-amazon.com/images/I/815kMOIrTtL.jpg",
+  "bullets": [
+   "Slim Fit mit geradem Bein",
+   "Gerade geschnittener Slim Fit",
+   "Mittlere Taille"
+  ],
+  "gefunden": "2027-01-02T10:04:17+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
+  "kategorie": "Fashion",
+  "preis": 2196,
+  "rabatt": 0.2667779632721202,
+  "rang": 3966,
+  "referenz": 2995,
+  "titel": "JACK & JONES Herren Jjitim Jjoriginal Am 782 50sps Noos Slim Jeans"
  },
  "B07FQ3Y2JG": {
   "asin": "B07FQ3Y2JG",
@@ -856,6 +857,23 @@
   "referenz": 1481,
   "titel": "Dodie Babyflasche, Antikolik Sensation+"
  },
+ "B08BTWBWY6": {
+  "asin": "B08BTWBWY6",
+  "bild_url": "https://m.media-amazon.com/images/I/61NJLSDoGBL.jpg",
+  "bullets": [
+   "VIELSEITIGE FARBEN: Von pastelligen Nuancen über erdige Töne bis hin zu leuchtenden Farben – die Gründl Wolle Big…",
+   "PFLEGELEICHT & FORMBESTÄNDIG: Das pflegeleichte Universalgarn ist problemlos bei 30 °C im Schonwaschgang waschbar und…",
+   "WEICH & HAUTFREUNDLICH: Das OEKO-TEX zertifizierte Universalgarn punktet mit seiner anschmiegsamen Haptik und seiner…"
+  ],
+  "gefunden": "2027-01-02T10:04:17+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
+  "kategorie": "Küche, Haushalt & Wohnen",
+  "preis": 808,
+  "rabatt": 0.16615067079463364,
+  "rang": 365,
+  "referenz": 969,
+  "titel": "Gründl Wolle Big Mamma uni 1 Knäuel 400 g, rot"
+ },
  "B08FC624JC": {
   "asin": "B08FC624JC",
   "bild_url": "https://m.media-amazon.com/images/I/81QaYTcRPwL.jpg",
@@ -957,6 +975,21 @@
   "rang": 11480,
   "referenz": 1600,
   "titel": "Havaianas Fantasia Damen FlipFlop Ballet Rose 41 EU"
+ },
+ "B0968QZV3G": {
+  "asin": "B0968QZV3G",
+  "bild_url": "https://m.media-amazon.com/images/I/71vRoDeSaQL.jpg",
+  "bullets": [
+   "Pcchilli Ls Sweat Noos Bc"
+  ],
+  "gefunden": "2027-01-02T10:04:17+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
+  "kategorie": "Fashion",
+  "preis": 1245,
+  "rabatt": 0.29938097917839057,
+  "rang": 5412,
+  "referenz": 1777,
+  "titel": "PIECES Pcchilli Ls Sweat Noos Bc"
  },
  "B0968S68JY": {
   "asin": "B0968S68JY",
@@ -1292,6 +1325,23 @@
   "referenz": 7630,
   "titel": "Levi's Herren 501 Original Fit Jeans Jeans, Crash Courses, 34W / 34L"
  },
+ "B0B3RQ4MZG": {
+  "asin": "B0B3RQ4MZG",
+  "bild_url": "https://m.media-amazon.com/images/I/71ePj6uygtS.jpg",
+  "bullets": [
+   "25 Millionen PC- und Laptop-Arbeitsspeichermodule verkauft",
+   "Einfache Installation – Das Aufrüsten Ihres Desktop-PCs mit RAM ist eine der einfachsten Möglichkeiten, die…",
+   "Das Hinzufügen von RAM steigert die Leistung Ihres PCs, sodass Sie Aufgaben schneller erledigen, ein flüssigeres…"
+  ],
+  "gefunden": "2027-01-02T10:04:17+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
+  "kategorie": "Computer & Zubehör",
+  "preis": 32102,
+  "rabatt": 0.40952065629253576,
+  "rang": 12542,
+  "referenz": 54366,
+  "titel": "Integral 32GB DDR4 RAM 3200MHz DIMM PC-Desktop-Arbeitsspeicher-Modul"
+ },
  "B0B6PL2JFR": {
   "asin": "B0B6PL2JFR",
   "bild_url": "https://m.media-amazon.com/images/I/615-GQ013uL.jpg",
@@ -1479,6 +1529,23 @@
   "referenz": 1799,
   "titel": "Oral-B Pro Sensitive Clean Aufsteckbürsten für elektrische Zahnbürste, 6 Stück"
  },
+ "B0C12PVGMH": {
+  "asin": "B0C12PVGMH",
+  "bild_url": "https://m.media-amazon.com/images/I/416YhjjW-+L.jpg",
+  "bullets": [
+   "Der superweiche Baumwollmix bietet den ganzen Tag lang Tragekomfort",
+   "Gerippter Kragen",
+   "Jeder macht grafische Ts... Aber Under Armour macht sie besser."
+  ],
+  "gefunden": "2027-01-02T10:04:17+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
+  "kategorie": "Fashion",
+  "preis": 1497,
+  "rabatt": 0.16833333333333333,
+  "rang": 8553,
+  "referenz": 1800,
+  "titel": "Under Armour Herren Sportstyle Logo Update T-Shirt Schwarz XXL"
+ },
  "B0C12YBWRX": {
   "asin": "B0C12YBWRX",
   "bild_url": "https://m.media-amazon.com/images/I/416YhjjW-+L.jpg",
@@ -1624,7 +1691,7 @@
    "KOMFORT UND SICHERHEIT Sie bieten Leichtigkeit, Flexibilität und eine ideale Passform Ihre rutschfeste Gummisohle…"
   ],
   "gefunden": "2027-01-01T12:27:27+00:00",
-  "geprueft": "2027-01-02T06:05:07+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
   "kategorie": "Fashion",
   "preis": 1000,
   "rabatt": 0.5,
@@ -1836,23 +1903,6 @@
   "referenz": 1421,
   "titel": "Sterntaler Beanie aus Microfleece Unisex"
  },
- "B0CS3V57YB": {
-  "asin": "B0CS3V57YB",
-  "bild_url": "https://m.media-amazon.com/images/I/61fCliiq7ML.jpg",
-  "bullets": [
-   "lauf-BH",
-   "Gummi-Label mit Logo",
-   "Größen 70B bis 85I"
-  ],
-  "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-02T06:57:51+00:00",
-  "kategorie": "Fashion",
-  "preis": 1383,
-  "rabatt": 0.1001951854261548,
-  "rang": 5033,
-  "referenz": 1537,
-  "titel": "Champion Shock Absorber S5044 Ultimate Run Bra Sport-BH"
- },
  "B0CSPSLPVF": {
   "asin": "B0CSPSLPVF",
   "bild_url": "https://m.media-amazon.com/images/I/41-uoWPGYoL.jpg",
@@ -1938,23 +1988,6 @@
   "referenz": 4200,
   "titel": "Under Armour Herren Edge SUEDE Shoes Schwarz 42"
  },
- "B0D1XYCVWC": {
-  "asin": "B0D1XYCVWC",
-  "bild_url": "https://m.media-amazon.com/images/I/71eegsYvj+L.jpg",
-  "bullets": [
-   "Bietet Tragekomfort",
-   "Einen originellen Look",
-   "Eine bequeme Passform"
-  ],
-  "gefunden": "2027-01-01T18:49:57+00:00",
-  "geprueft": "2027-01-02T09:23:18+00:00",
-  "kategorie": "Fashion",
-  "preis": 2999,
-  "rabatt": 0.508360655737705,
-  "rang": 15217,
-  "referenz": 6100,
-  "titel": "G-STAR Herren Morry FWD Regular Tapered Jeans"
- },
  "B0D1XZX4LJ": {
   "asin": "B0D1XZX4LJ",
   "bild_url": "https://m.media-amazon.com/images/I/71eegsYvj+L.jpg",
@@ -1964,13 +1997,30 @@
    "Eine bequeme Passform"
   ],
   "gefunden": "2027-01-01T15:33:48+00:00",
-  "geprueft": "2027-01-02T05:12:34+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
   "kategorie": "Fashion",
   "preis": 2999,
   "rabatt": 0.5,
   "rang": 15214,
   "referenz": 5998,
   "titel": "G-STAR Herren Morry FWD Regular Tapered Jeans"
+ },
+ "B0D2R67C1J": {
+  "asin": "B0D2R67C1J",
+  "bild_url": "https://m.media-amazon.com/images/I/51JtmwUNKxL.jpg",
+  "bullets": [
+   "Regular Fit",
+   "Fleece",
+   "Reguläre Länge"
+  ],
+  "gefunden": "2027-01-02T10:04:17+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
+  "kategorie": "Fashion",
+  "preis": 1995,
+  "rabatt": 0.15466101694915257,
+  "rang": 18298,
+  "referenz": 2360,
+  "titel": "PUMA Herren ESS No 1 Logo Sweatpants FL op Jogginghose, Black, S"
  },
  "B0D54JCMTY": {
   "asin": "B0D54JCMTY",
@@ -2083,11 +2133,11 @@
    "PUMA Formstrip an den seitlichen Seiten"
   ],
   "gefunden": "2027-01-01T13:43:17+00:00",
-  "geprueft": "2027-01-01T13:43:17+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
   "kategorie": "Fashion",
   "preis": 2878,
   "rabatt": 0.13182503770739062,
-  "rang": 506,
+  "rang": 501,
   "referenz": 3315,
   "titel": "Puma Carina 3.0 Damen-Sneaker, 3 0 White Black, 42.5 EU"
  },
@@ -2284,7 +2334,7 @@
    "G-STAR Label aus lederähnlichem Papiermaterial hinten"
   ],
   "gefunden": "2027-01-01T18:49:57+00:00",
-  "geprueft": "2027-01-01T18:49:57+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
   "kategorie": "Fashion",
   "preis": 3250,
   "rabatt": 0.5,
@@ -2460,6 +2510,23 @@
   "referenz": 5031,
   "titel": "adidas Unisex Hoops Mid Classic Shoes, FTWR White/FTWR White/Grey Two, 38 EU"
  },
+ "B0F1XDGSCJ": {
+  "asin": "B0F1XDGSCJ",
+  "bild_url": "https://m.media-amazon.com/images/I/61CELryR-XL.jpg",
+  "bullets": [
+   "Reguläre Passform",
+   "Schnürsenkel",
+   "Synthetik-Obermaterial"
+  ],
+  "gefunden": "2027-01-02T10:04:17+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
+  "kategorie": "Fashion",
+  "preis": 3430,
+  "rabatt": 0.28227662690939526,
+  "rang": 1704,
+  "referenz": 4779,
+  "titel": "adidas Unisex Hoops Mid Classic Shoes, FTWR White/FTWR White/Grey Two, 40 2/3 EU"
+ },
  "B0F2FJNRJR": {
   "asin": "B0F2FJNRJR",
   "bild_url": "https://m.media-amazon.com/images/I/61chbY43QKL.jpg",
@@ -2575,22 +2642,37 @@
   "referenz": 6890,
   "titel": "G-STAR Damen Contor 3D Wide Jeans, Blau (Rinsed D27690-D536-082), 27W / 32L"
  },
- "B0F4XZ1D9W": {
-  "asin": "B0F4XZ1D9W",
-  "bild_url": "https://m.media-amazon.com/images/I/71azuQrf7UL.jpg",
+ "B0F4XFT9WT": {
+  "asin": "B0F4XFT9WT",
+  "bild_url": "https://m.media-amazon.com/images/I/51dDO61MnrL.jpg",
   "bullets": [
-   "Mit dem zweiteiligen Regenanzug mit Fleece-Futter macht das Spielen und Herumtollen auch bei kaltem, schlechtem Wetter…",
-   "Dank der 5000 mm Wassersäule und verschweißten Nähten ist der Matschanzug wind- und wasserdicht.",
-   "Für mehr Sicherheit im Dunklen oder bei schlechtem Wetter sorgen die am Regenschutz angebrachten Reflektoren."
+   "Knopf- und Reißverschluss",
+   "5-Pocket-Design",
+   "Gürtelschlaufen"
   ],
-  "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-01T09:36:59+00:00",
+  "gefunden": "2027-01-02T10:04:17+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
   "kategorie": "Fashion",
-  "preis": 3093,
-  "rabatt": 0.2788528794590813,
-  "rang": 19670,
-  "referenz": 4289,
-  "titel": "Playshoes Regen-Set 2-teilig Matschhose Regenjacke gefüttert Grün-Grün 104"
+  "preis": 2116,
+  "rabatt": 0.18989280245022966,
+  "rang": 19647,
+  "referenz": 2612,
+  "titel": "G-STAR Herren Morry Tapered Chino, Grau (Faded Scoria Grey D26400-D537-H147), 28W / 34L"
+ },
+ "B0F62YXYM1": {
+  "asin": "B0F62YXYM1",
+  "bild_url": "https://m.media-amazon.com/images/I/71T3ct8sy8L.jpg",
+  "bullets": [
+   "Anzarun 2 Lite SLIPTECH"
+  ],
+  "gefunden": "2027-01-02T10:04:17+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
+  "kategorie": "Fashion",
+  "preis": 2202,
+  "rabatt": 0.1001225991009399,
+  "rang": 23173,
+  "referenz": 2447,
+  "titel": "PUMA ANZARUN 2 LITE SLIPTECH Sneaker, Unisex, kräftiges Grau/Weiß, 4.5 UK"
  },
  "B0F632JX29": {
   "asin": "B0F632JX29",
@@ -2671,6 +2753,23 @@
   "referenz": 869,
   "titel": "OLAPLEX N°.0.5 Kopfhaut Serum Feuchtigkeit, 50 ml"
  },
+ "B0F8P3JTK4": {
+  "asin": "B0F8P3JTK4",
+  "bild_url": "https://m.media-amazon.com/images/I/31dxTzDGEPL.jpg",
+  "bullets": [
+   "Blitzschnelles WiFi 6 – Streamen Sie Videos in höchster Qualität mit drahtlosen Geschwindigkeiten von bis zu 1800…",
+   "Flexibles Dualband – Sorgen Sie für die beste Verbindung Ihres PCs mit den 5 GHz- und 2,4 GHz-Bändern",
+   "Zwei Hochleistungsantennen – Verbinden Sie sich auch aus größerer Entfernung dank Hochleistungsantennen und…"
+  ],
+  "gefunden": "2027-01-02T10:04:17+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
+  "kategorie": "Computer & Zubehör",
+  "preis": 2199,
+  "rabatt": 0.12004801920768304,
+  "rang": 53,
+  "referenz": 2499,
+  "titel": "TP-Link Archer TX35U Plus WLAN Stick Für PC"
+ },
  "B0F98R4MY5": {
   "asin": "B0F98R4MY5",
   "bild_url": "https://m.media-amazon.com/images/I/81qH3MI2q6L.jpg",
@@ -2687,23 +2786,6 @@
   "rang": 7,
   "referenz": 1199,
   "titel": "Miracase Handyhalterung Auto Stabilere Doppelhaken: für Lüftung Universale"
- },
- "B0FBS3XVG6": {
-  "asin": "B0FBS3XVG6",
-  "bild_url": "https://m.media-amazon.com/images/I/61z9dgmVz7L.jpg",
-  "bullets": [
-   "FÜR DEN ALLTAG: Bequem und vielseitig für den täglichen Gebrauch.",
-   "IKONISCHE HERITAGE-RUNNING-SILHOUETTE: Zeitloses Retro-Runner-Design.",
-   "REGULÄRE PASSFORM: Größengetreue, reguläre Passform für ganztägigen Komfort."
-  ],
-  "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-02T04:19:04+00:00",
-  "kategorie": "Fashion",
-  "preis": 3600,
-  "rabatt": 0.3998999833305551,
-  "rang": 8587,
-  "referenz": 5999,
-  "titel": "Reebok Glide"
  },
  "B0FBS9MJT3": {
   "asin": "B0FBS9MJT3",
@@ -3035,7 +3117,7 @@
    "Bamboo"
   ],
   "gefunden": "2027-01-02T05:12:34+00:00",
-  "geprueft": "2027-01-02T05:12:34+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
   "kategorie": "Fashion",
   "preis": 6245,
   "rabatt": 0.5004,
@@ -3125,23 +3207,6 @@
   "rang": 18172,
   "referenz": 2180,
   "titel": "MUSTANG Damen Style Crosby Relaxed Slim Jeans Mittelblau 30W / 34L"
- },
- "B0FT2SRYKZ": {
-  "asin": "B0FT2SRYKZ",
-  "bild_url": "https://m.media-amazon.com/images/I/51ST5h6V2SL.jpg",
-  "bullets": [
-   "T-Shirt mit V-Ausschnitt und Logo-Stickerei. Aus Single-Jersey-Stoff aus Baumwolle.",
-   "Passform: Regular Fit - gerader Schnitt | Unser Model ist 187 cm groß und trägt Größe L",
-   "kurzärmlig & mit V-Ausschnitt"
-  ],
-  "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-01T17:25:14+00:00",
-  "kategorie": "Fashion",
-  "preis": 555,
-  "rabatt": 0.19096209912536444,
-  "rang": 18200,
-  "referenz": 686,
-  "titel": "TOM TAILOR Herren Basic T-Shirt mit V-Ausschnitt"
  },
  "B0FT3S3Q9R": {
   "asin": "B0FT3S3Q9R",
@@ -3339,6 +3404,40 @@
   "rang": 1788,
   "referenz": 2805,
   "titel": "BOSS Pio 1 10277278 01"
+ },
+ "B0FY7BCY16": {
+  "asin": "B0FY7BCY16",
+  "bild_url": "https://m.media-amazon.com/images/I/71hg8HsWeIL.jpg",
+  "bullets": [
+   "Das Spiel ist ein Gutschein im Code-in-a-Box-Format und enthält keine CD.",
+   "RENNSPORT bietet ein authentisches Rennerlebnis, das in enger Zusammenarbeit mit Automobilherstellern und…",
+   "Setze dich ans Steuer beliebter GT3-Fahrzeuge wie dem Porsche 911 GT3 R (992) und dem Aston Martin Vantage GT3 Evo…"
+  ],
+  "gefunden": "2027-01-02T10:04:17+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
+  "kategorie": "Games",
+  "preis": 1535,
+  "rabatt": 0.1002344665885111,
+  "rang": 17700,
+  "referenz": 1706,
+  "titel": "Rennsport (Download-Code in der Box) - PC (englische Version)"
+ },
+ "B0G1LDQ5K7": {
+  "asin": "B0G1LDQ5K7",
+  "bild_url": "https://m.media-amazon.com/images/I/51ACRtAvaQL.jpg",
+  "bullets": [
+   "Der besonders leichte HeatGear Stoff bietet ausgezeichnete Abdeckung ohne Zusatzgewicht",
+   "Mesh-Einsätze unter den Armen und am Rücken für strategische Belüftung",
+   "Das Material leitet Schweiß ab und trocknet sehr schnell"
+  ],
+  "gefunden": "2027-01-02T10:04:17+00:00",
+  "geprueft": "2027-01-02T10:04:17+00:00",
+  "kategorie": "Fashion",
+  "preis": 1797,
+  "rabatt": 0.14306151645207443,
+  "rang": 105,
+  "referenz": 2097,
+  "titel": "Under Armour Herren HeatGear Compression Shirt Blau XL"
  },
  "B0G1TR2HBZ": {
   "asin": "B0G1TR2HBZ",
@@ -3773,18 +3872,5 @@
   "rang": 22656,
   "referenz": 4041,
   "titel": "Objlisa Wide Pant Noos"
- },
- "B0H6P7HD3F": {
-  "asin": "B0H6P7HD3F",
-  "bild_url": "https://m.media-amazon.com/images/I/815apZQOQZL.jpg",
-  "bullets": [],
-  "gefunden": "2027-01-01T09:36:59+00:00",
-  "geprueft": "2027-01-02T07:55:01+00:00",
-  "kategorie": "DVD & Blu-ray",
-  "preis": 2790,
-  "rabatt": 0.20057306590257884,
-  "rang": 58,
-  "referenz": 3490,
-  "titel": "Outlander - Season 8 (4 DVDs)"
  }
 }

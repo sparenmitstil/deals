@@ -1,5 +1,5 @@
 {
- "cursor": 786,
+ "cursor": 1422,
  "datum": "2027-01-02",
  "knapp": {
   "B000LRKTAI": {
@@ -52,6 +52,16 @@
    "referenz": 1520,
    "titel": "See No Evil 2 (uncut)"
   },
+  "B07ND8BD3K": {
+   "geprueft": "2027-01-02T10:04:17+00:00",
+   "grund": "Senkung schon 296 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 3304,
+   "rabatt": 0.5562122229684352,
+   "rang": 5529,
+   "referenz": 7445,
+   "titel": "Severin Kaffeemaschine mit Glaskanne"
+  },
   "B084DG1H6G": {
    "geprueft": "2027-01-02T06:57:51+00:00",
    "grund": "Senkung schon 325 h alt",
@@ -61,16 +71,6 @@
    "rang": 13855,
    "referenz": 1799,
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
-  },
-  "B0CNT88NCX": {
-   "geprueft": "2027-01-02T04:19:04+00:00",
-   "grund": "Senkung schon 255 h alt",
-   "kategorie": "Baby",
-   "preis": 700,
-   "rabatt": 0.4996426018584703,
-   "rang": 346,
-   "referenz": 1399,
-   "titel": "Bambino Mio Wiederverwendbares Schwimmhöschen (9–12 kg)"
   },
   "B0CTKK44ZK": {
    "geprueft": "2027-01-02T06:57:51+00:00",
@@ -153,6 +153,6 @@
    "titel": "Romon Kühlschrankthermometer, Schwarz Digitales Thermometer mit Haken"
   }
  },
- "produkte": 6142,
- "tokens": 7240
+ "produkte": 6802,
+ "tokens": 8062
 }
