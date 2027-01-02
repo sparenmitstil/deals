@@ -1,9 +1,33 @@
 {
  "datum": "2027-01-02",
- "deals": {},
+ "deals": {
+  "B0CSSPX8XG": {
+   "asin": "B0CSSPX8XG",
+   "bild_url": "https://m.media-amazon.com/images/I/814bkjj1ayL.jpg",
+   "bullets": [
+    "Äußerst anpassungsfähig: Unser Spannbettlaken aus Baumwolljersey verfügt über einen 18 cm breiten Steg und ist ideal…",
+    "Maximale Strapazierfähigkeit: Unsere Spannbetttücher wurden für intensive Belastung entwickelt und bieten auch bei…",
+    "OEKO-TEX STANDARD 100 ZERTIFIZIERUNG: Garantiert ein Textil, das auf mehr als 1.000 gesundheitsschädliche Substanzen…"
+   ],
+   "gefunden": "2027-01-02T05:12:34+00:00",
+   "geprueft": "2027-01-02T07:55:01+00:00",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 653,
+   "preis_eingeplant": 653,
+   "push": true,
+   "rabatt": 0.7178046672428695,
+   "rang": 6606,
+   "referenz": 2314,
+   "slot": "2027-01-02T09:00:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Dreamzie%20-%20Topper%20Spannbettlaken%20-%2090x200cm%20%2F%20100x200cm%20-%20100%25%20Baumwolle%2C%20gerade%20%E2%88%9271%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*Dreamzie - Topper Spannbettlaken - 90x200cm / 100x200cm - 100% Baumwolle*\n📦 Küche, Haushalt & Wohnen\n\nVorher: ~23,14 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *6,53 €* (−71 %)\n\n• Äußerst anpassungsfähig: Unser Spannbettlaken aus Baumwolljersey verfügt über einen 18 cm breiten Steg und ist ideal…\n• Maximale Strapazierfähigkeit: Unsere Spannbetttücher wurden für intensive Belastung entwickelt und bieten auch bei…\n• OEKO-TEX STANDARD 100 ZERTIFIZIERUNG: Garantiert ein Textil, das auf mehr als 1.000 gesundheitsschädliche Substanzen…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0CSSPX8XG?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0CSSPX8XG\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 02.01.2027, 08:55 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "Dreamzie - Topper Spannbettlaken - 90x200cm / 100x200cm - 100% Baumwolle"
+  }
+ },
  "slots": [
   {
-   "asin": null,
+   "asin": "B0CSSPX8XG",
    "zeit": "2027-01-02T09:00:00+00:00"
   },
   {
