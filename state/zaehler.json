@@ -1,7 +1,158 @@
 {
- "cursor": 286,
+ "cursor": 1156,
  "datum": "2027-01-02",
- "knapp": {},
- "produkte": 0,
- "tokens": 0
+ "knapp": {
+  "B000OF5TSY": {
+   "geprueft": "2027-01-02T04:19:04+00:00",
+   "grund": "Senkung schon 240 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 770,
+   "rabatt": 0.22845691382765532,
+   "rang": 1279,
+   "referenz": 998,
+   "titel": "REVLON Super Lustrous Lipstick Pearl Plum Baby 467"
+  },
+  "B00A7XPWYY": {
+   "geprueft": "2027-01-02T04:19:04+00:00",
+   "grund": "Senkung schon 247 h alt",
+   "kategorie": "Computer & Zubehör",
+   "preis": 13280,
+   "rabatt": 0.3461992910594722,
+   "rang": 13977,
+   "referenz": 20312,
+   "titel": "Transcend 64GB JetFlash 780 USB 3.1 Gen 1 USB Stick TS64GJF780 Schwarz"
+  },
+  "B00EPAB834": {
+   "geprueft": "2027-01-02T04:19:04+00:00",
+   "grund": "Senkung schon 202 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1999,
+   "rabatt": 0.3334444814938313,
+   "rang": 6284,
+   "referenz": 2999,
+   "titel": "500 Nations - Die Geschichte der Indianer - Limitierte Sammleredition"
+  },
+  "B08JH5JK34": {
+   "geprueft": "2027-01-02T04:19:04+00:00",
+   "grund": "Senkung schon 249 h alt",
+   "kategorie": "Fashion",
+   "preis": 995,
+   "rabatt": 0.4410112359550562,
+   "rang": 17891,
+   "referenz": 1780,
+   "titel": "Schiesser Mädchen 2 Pack Unterhemd Unterwäsche Feinripp"
+  },
+  "B08TS4HW15": {
+   "geprueft": "2027-01-02T04:19:04+00:00",
+   "grund": "Senkung schon 212 h alt",
+   "kategorie": "Games",
+   "preis": 790,
+   "rabatt": 0.47298198799199465,
+   "rang": 17190,
+   "referenz": 1499,
+   "titel": "Steelplay - PS5 Ladestation, PS5 Controller Ladestation mit zwei…"
+  },
+  "B09DJCLRGF": {
+   "geprueft": "2027-01-02T04:19:04+00:00",
+   "grund": "Senkung schon 222 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1032,
+   "rabatt": 0.39543057996485065,
+   "rang": 2616,
+   "referenz": 1707,
+   "titel": "Haikyu!!: To the Top - Staffel 4 + OVA zur Staffel 1 - Vol.3 - DVD:"
+  },
+  "B0B71VWHJN": {
+   "geprueft": "2027-01-02T04:19:04+00:00",
+   "grund": "Senkung schon 197 h alt",
+   "kategorie": "Drogerie & Körperpflege",
+   "preis": 15999,
+   "rabatt": 0.39839813491765064,
+   "rang": 192,
+   "referenz": 26594,
+   "titel": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste"
+  },
+  "B0BHBXBCRX": {
+   "geprueft": "2027-01-02T04:19:04+00:00",
+   "grund": "Senkung schon 259 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 1999,
+   "rabatt": 0.33807947019867546,
+   "rang": 274,
+   "referenz": 3020,
+   "titel": "Euphoria - Staffel 1 + 2"
+  },
+  "B0CNT88NCX": {
+   "geprueft": "2027-01-02T04:19:04+00:00",
+   "grund": "Senkung schon 255 h alt",
+   "kategorie": "Baby",
+   "preis": 700,
+   "rabatt": 0.4996426018584703,
+   "rang": 346,
+   "referenz": 1399,
+   "titel": "Bambino Mio Wiederverwendbares Schwimmhöschen (9–12 kg)"
+  },
+  "B0CQ7DVHMZ": {
+   "geprueft": "2027-01-02T04:19:04+00:00",
+   "grund": "Senkung schon 170 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 799,
+   "rabatt": 0.2910381543921916,
+   "rang": 7816,
+   "referenz": 1127,
+   "titel": "Kinder des Zorns (Stephen King)"
+  },
+  "B0D426H7D8": {
+   "geprueft": "2027-01-02T04:19:04+00:00",
+   "grund": "Senkung schon 245 h alt",
+   "kategorie": "Fashion",
+   "preis": 1095,
+   "rabatt": 0.33596118859915103,
+   "rang": 17578,
+   "referenz": 1649,
+   "titel": "NAME IT Girl T-Shirt Rippstrick"
+  },
+  "B0DYWG1CS8": {
+   "geprueft": "2027-01-02T04:19:04+00:00",
+   "grund": "Senkung schon 263 h alt",
+   "kategorie": "Fashion",
+   "preis": 559,
+   "rabatt": 0.4201244813278008,
+   "rang": 9589,
+   "referenz": 964,
+   "titel": "JAKO Unisex Tube Stutzen Dynamic, rot, L (Senior)"
+  },
+  "B0FKN6KY6C": {
+   "geprueft": "2027-01-02T04:19:04+00:00",
+   "grund": "Senkung schon 231 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 1308,
+   "rabatt": 0.3916279069767442,
+   "rang": 120,
+   "referenz": 2150,
+   "titel": "Erborian CC Cream Centella Getönte Tagescreme LSF 30, Deep 15 ml"
+  },
+  "B0G1ZCQQQD": {
+   "geprueft": "2027-01-02T04:19:04+00:00",
+   "grund": "Senkung schon 170 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 949,
+   "rabatt": 0.43846153846153846,
+   "rang": 6522,
+   "referenz": 1690,
+   "titel": "Marvel Spidey and His Amazing Friends supergroße Spidey Figur"
+  },
+  "B0G93MJSS1": {
+   "geprueft": "2027-01-02T04:19:04+00:00",
+   "grund": "Senkung schon 197 h alt",
+   "kategorie": "Fashion",
+   "preis": 4053,
+   "rabatt": 0.3180212014134276,
+   "rang": 2069,
+   "referenz": 5943,
+   "titel": "GEOX Junior Boy J FLEXYPER PLUS BOY ANKLE BOOTS BLACK/MILITARY 31 EU"
+  }
+ },
+ "produkte": 1020,
+ "tokens": 1175
 }
