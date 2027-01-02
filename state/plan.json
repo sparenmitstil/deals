@@ -1,6 +1,52 @@
 {
  "datum": "2027-01-02",
  "deals": {
+  "B0C6Y312JR": {
+   "asin": "B0C6Y312JR",
+   "bild_url": "https://m.media-amazon.com/images/I/61pQai9gHAL.jpg",
+   "bullets": [
+    "leichte, elastische Kinderhose",
+    "wind- und wasserabweisend, atmungsaktiv",
+    "weiches, warmes Micro-Suede-Futter"
+   ],
+   "gefunden": "2027-01-02T08:46:09+00:00",
+   "geprueft": "2027-01-02T08:46:09+00:00",
+   "kategorie": "Fashion",
+   "preis": 2623,
+   "preis_eingeplant": 2623,
+   "push": true,
+   "rabatt": 0.6500333555703803,
+   "rang": 14912,
+   "referenz": 7495,
+   "slot": "2027-01-02T09:25:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Jack%20Wolfskin%20Unisex%20Kinder%20Rascal%20Winter%20Pants%20K%20Wanderhose%2C%20Schwarz%2C%20128%20EU%2C%20gerade%20%E2%88%9265%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*Jack Wolfskin Unisex Kinder Rascal Winter Pants K Wanderhose, Schwarz, 128 EU*\n📦 Fashion\n\nVorher: ~74,95 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *26,23 €* (−65 %)\n\n• leichte, elastische Kinderhose\n• wind- und wasserabweisend, atmungsaktiv\n• weiches, warmes Micro-Suede-Futter\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0C6Y312JR?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0C6Y312JR\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 02.01.2027, 09:46 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "Jack Wolfskin Unisex Kinder Rascal Winter Pants K Wanderhose, Schwarz, 128 EU"
+  },
+  "B0CQ8CZGBN": {
+   "asin": "B0CQ8CZGBN",
+   "bild_url": "https://m.media-amazon.com/images/I/81BHaKz93yL.jpg",
+   "bullets": [
+    "Faserschreiber mit flexibler Pinselspitze",
+    "Ideal für Kalligrafie, Illustrationen & Skizzen",
+    "Tinte auf Wasserbasis"
+   ],
+   "gefunden": "2027-01-02T05:12:34+00:00",
+   "geprueft": "2027-01-02T08:46:09+00:00",
+   "kategorie": "Bürobedarf & Schreibwaren",
+   "preis": 1111,
+   "preis_eingeplant": 1111,
+   "push": true,
+   "rabatt": 0.637402088772846,
+   "rang": 2176,
+   "referenz": 3064,
+   "slot": "2027-01-02T09:55:00+00:00",
+   "status": "offen",
+   "teilen": "https://wa.me/?text=Schau%20mal%3A%20Pentel%20SES15C-FBX%20Brush%20Sign%20Pen%20neon-rot%2C%20Faserschreiber%2C%20pinsel%C3%A4hnliche%20Spitze%2C%2010%20St%C3%BCck%2C%20gerade%20%E2%88%9263%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
+   "text": "#Anzeige · Amazon-Deal\n\n*Pentel SES15C-FBX Brush Sign Pen neon-rot, Faserschreiber, pinselähnliche Spitze, 10 Stück*\n📦 Bürobedarf & Schreibwaren\n\nVorher: ~30,64 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *11,11 €* (−63 %)\n\n• Faserschreiber mit flexibler Pinselspitze\n• Ideal für Kalligrafie, Illustrationen & Skizzen\n• Tinte auf Wasserbasis\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0CQ8CZGBN?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0CQ8CZGBN\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 02.01.2027, 09:46 Uhr, kann sich inzwischen geändert haben._",
+   "titel": "Pentel SES15C-FBX Brush Sign Pen neon-rot, Faserschreiber, pinselähnliche Spitze, 10 Stück"
+  },
   "B0CSSPX8XG": {
    "asin": "B0CSSPX8XG",
    "bild_url": "https://m.media-amazon.com/images/I/814bkjj1ayL.jpg",
@@ -10,7 +56,7 @@
     "OEKO-TEX STANDARD 100 ZERTIFIZIERUNG: Garantiert ein Textil, das auf mehr als 1.000 gesundheitsschädliche Substanzen…"
    ],
    "gefunden": "2027-01-02T05:12:34+00:00",
-   "geprueft": "2027-01-02T07:55:01+00:00",
+   "geprueft": "2027-01-02T08:46:09+00:00",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 653,
    "preis_eingeplant": 653,
@@ -21,7 +67,8 @@
    "slot": "2027-01-02T09:00:00+00:00",
    "status": "offen",
    "teilen": "https://wa.me/?text=Schau%20mal%3A%20Dreamzie%20-%20Topper%20Spannbettlaken%20-%2090x200cm%20%2F%20100x200cm%20-%20100%25%20Baumwolle%2C%20gerade%20%E2%88%9271%20%25%20%F0%9F%91%89%20Mehr%20Deals%20in%20diesem%20WhatsApp-Kanal%3A%20https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029VbEZ6oFA2pLCSnPoPB0Q",
-   "text": "#Anzeige · Amazon-Deal\n\n*Dreamzie - Topper Spannbettlaken - 90x200cm / 100x200cm - 100% Baumwolle*\n📦 Küche, Haushalt & Wohnen\n\nVorher: ~23,14 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *6,53 €* (−71 %)\n\n• Äußerst anpassungsfähig: Unser Spannbettlaken aus Baumwolljersey verfügt über einen 18 cm breiten Steg und ist ideal…\n• Maximale Strapazierfähigkeit: Unsere Spannbetttücher wurden für intensive Belastung entwickelt und bieten auch bei…\n• OEKO-TEX STANDARD 100 ZERTIFIZIERUNG: Garantiert ein Textil, das auf mehr als 1.000 gesundheitsschädliche Substanzen…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0CSSPX8XG?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0CSSPX8XG\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 02.01.2027, 08:55 Uhr, kann sich inzwischen geändert haben._",
+   "text": "#Anzeige · Amazon-Deal\n\n*Dreamzie - Topper Spannbettlaken - 90x200cm / 100x200cm - 100% Baumwolle*\n📦 Küche, Haushalt & Wohnen\n\nVorher: ~23,14 €~ (Tiefstpreis der letzten 30 Tage)\nJetzt: *6,53 €* (−71 %)\n\n• Äußerst anpassungsfähig: Unser Spannbettlaken aus Baumwolljersey verfügt über einen 18 cm breiten Steg und ist ideal…\n• Maximale Strapazierfähigkeit: Unsere Spannbetttücher wurden für intensive Belastung entwickelt und bieten auch bei…\n• OEKO-TEX STANDARD 100 ZERTIFIZIERUNG: Garantiert ein Textil, das auf mehr als 1.000 gesundheitsschädliche Substanzen…\n\n👉 Zum Angebot: https://www.amazon.de/dp/B0CSSPX8XG?tag=sparmitstil-21\n\n📤 An Freunde schicken: https://sparenmitstil.github.io/deals/s/B0CSSPX8XG\n\nReagier mit: ❤️ gekauft · 👍 mehr davon · 😢 zu teuer\n\n_Preis vom 02.01.2027, 09:46 Uhr, kann sich inzwischen geändert haben._",
+   "tg": true,
    "titel": "Dreamzie - Topper Spannbettlaken - 90x200cm / 100x200cm - 100% Baumwolle"
   }
  },
@@ -31,11 +78,11 @@
    "zeit": "2027-01-02T09:00:00+00:00"
   },
   {
-   "asin": null,
+   "asin": "B0C6Y312JR",
    "zeit": "2027-01-02T09:25:00+00:00"
   },
   {
-   "asin": null,
+   "asin": "B0CQ8CZGBN",
    "zeit": "2027-01-02T09:55:00+00:00"
   },
   {

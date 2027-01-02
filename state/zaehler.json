@@ -1,5 +1,5 @@
 {
- "cursor": 1877,
+ "cursor": 223,
  "datum": "2027-01-02",
  "knapp": {
   "B000LRKTAI": {
@@ -102,16 +102,6 @@
    "referenz": 2099,
    "titel": "HUNTER Neopren Vario Plus Hundehalsung"
   },
-  "B0DDLZVMHH": {
-   "geprueft": "2027-01-02T05:12:34+00:00",
-   "grund": "Senkung schon 170 h alt",
-   "kategorie": "Elektronik & Foto",
-   "preis": 1988,
-   "rabatt": 0.497852993180096,
-   "rang": 4418,
-   "referenz": 3959,
-   "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16, Transparent/Braun"
-  },
   "B0DYPF9BJ6": {
    "geprueft": "2027-01-02T06:57:51+00:00",
    "grund": "Senkung schon 194 h alt",
@@ -151,8 +141,18 @@
    "rang": 9187,
    "referenz": 5900,
    "titel": "Estée Lauder Double Wear 12-Hour Stay-in-Place Matte Powder Foundation"
+  },
+  "B0H1439M51": {
+   "geprueft": "2027-01-02T08:46:09+00:00",
+   "grund": "Senkung schon 191 h alt",
+   "kategorie": "Elektro-Großgeräte",
+   "preis": 599,
+   "rabatt": 0.587465564738292,
+   "rang": 849,
+   "referenz": 1452,
+   "titel": "Romon Kühlschrankthermometer, Schwarz Digitales Thermometer mit Haken"
   }
  },
- "produkte": 4700,
- "tokens": 5478
+ "produkte": 5562,
+ "tokens": 6500
 }
