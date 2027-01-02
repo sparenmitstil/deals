@@ -1,10 +1,10 @@
 {
- "cursor": 1856,
+ "cursor": 2414,
  "datum": "2027-01-02",
  "knapp": {
   "B000LRKTAI": {
-   "geprueft": "2027-01-02T05:12:34+00:00",
-   "grund": "Senkung schon 211 h alt",
+   "geprueft": "2027-01-02T11:15:26+00:00",
+   "grund": "Senkung schon 217 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 1299,
    "rabatt": 0.5924066520238469,
@@ -42,19 +42,9 @@
    "referenz": 3199,
    "titel": "Gardinia Alu-Jalousie, Sicht-, Licht- und Blendschutz"
   },
-  "B00ID4CWZ6": {
-   "geprueft": "2027-01-02T06:05:07+00:00",
-   "grund": "Senkung schon 456 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 3999,
-   "rabatt": 0.5000625078134766,
-   "rang": 13327,
-   "referenz": 7999,
-   "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
-  },
   "B07HQ9TB5N": {
-   "geprueft": "2027-01-02T05:12:34+00:00",
-   "grund": "Senkung schon 192 h alt",
+   "geprueft": "2027-01-02T11:15:26+00:00",
+   "grund": "Senkung schon 198 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 699,
    "rabatt": 0.5401315789473684,
@@ -83,12 +73,12 @@
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
   "B0D65PV1DY": {
-   "geprueft": "2027-01-02T05:12:34+00:00",
-   "grund": "Senkung schon 173 h alt",
+   "geprueft": "2027-01-02T11:15:26+00:00",
+   "grund": "Senkung schon 179 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 509,
    "rabatt": 0.6523224043715847,
-   "rang": 17642,
+   "rang": 18429,
    "referenz": 1464,
    "titel": "OtterBox React Hülle für Samsung Galaxy A55 5G, Schwarz"
   },
@@ -102,6 +92,16 @@
    "referenz": 2099,
    "titel": "HUNTER Neopren Vario Plus Hundehalsung"
   },
+  "B0DJ6T98V5": {
+   "geprueft": "2027-01-02T11:15:26+00:00",
+   "grund": "Senkung schon 179 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 682,
+   "rabatt": 0.6689320388349514,
+   "rang": 16944,
+   "referenz": 2060,
+   "titel": "OtterBox React Hülle für Samsung Galaxy S24 Ultra, Stardust"
+  },
   "B0DYPF9BJ6": {
    "geprueft": "2027-01-02T06:57:51+00:00",
    "grund": "Senkung schon 194 h alt",
@@ -113,8 +113,8 @@
    "titel": "WELEDA Bio Happiness XXL Duschgel vegan"
   },
   "B0FH5WX4XX": {
-   "geprueft": "2027-01-02T05:12:34+00:00",
-   "grund": "Senkung schon 173 h alt",
+   "geprueft": "2027-01-02T11:15:26+00:00",
+   "grund": "Senkung schon 179 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 1309,
    "rabatt": 0.7024323709934076,
@@ -123,8 +123,8 @@
    "titel": "OtterBox Clear Case mit MagSafe für iPhone 16 Pro, Rosefinch"
   },
   "B0FH5WXB9J": {
-   "geprueft": "2027-01-02T05:12:34+00:00",
-   "grund": "Senkung schon 173 h alt",
+   "geprueft": "2027-01-02T11:15:26+00:00",
+   "grund": "Senkung schon 179 h alt",
    "kategorie": "Elektronik & Foto",
    "preis": 919,
    "rabatt": 0.6935645215071691,
@@ -133,12 +133,12 @@
    "titel": "OtterBox Slim & Sturdy MagSafe Hülle für iPhone 16, Solar Wind"
   },
   "B0FJQCXW9J": {
-   "geprueft": "2027-01-02T05:12:34+00:00",
-   "grund": "Senkung schon 205 h alt",
+   "geprueft": "2027-01-02T11:15:26+00:00",
+   "grund": "Senkung schon 211 h alt",
    "kategorie": "Kosmetik",
    "preis": 2465,
    "rabatt": 0.5822033898305085,
-   "rang": 9187,
+   "rang": 10940,
    "referenz": 5900,
    "titel": "Estée Lauder Double Wear 12-Hour Stay-in-Place Matte Powder Foundation"
   },
@@ -153,6 +153,6 @@
    "titel": "Romon Kühlschrankthermometer, Schwarz Digitales Thermometer mit Haken"
   }
  },
- "produkte": 7360,
- "tokens": 8780
+ "produkte": 8050,
+ "tokens": 9478
 }
