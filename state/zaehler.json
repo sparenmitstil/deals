@@ -1,5 +1,5 @@
 {
- "cursor": 106,
+ "cursor": 901,
  "datum": "2027-01-02",
  "knapp": {
   "B000LRKTAI": {
@@ -63,12 +63,12 @@
    "titel": "Severin Kaffeemaschine mit Glaskanne"
   },
   "B084DG1H6G": {
-   "geprueft": "2027-01-02T06:57:51+00:00",
-   "grund": "Senkung schon 325 h alt",
+   "geprueft": "2027-01-02T16:39:47+00:00",
+   "grund": "Senkung schon 335 h alt",
    "kategorie": "DVD & Blu-ray",
    "preis": 799,
    "rabatt": 0.5558643690939411,
-   "rang": 13855,
+   "rang": 18066,
    "referenz": 1799,
    "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
@@ -153,6 +153,6 @@
    "titel": "Romon Kühlschrankthermometer, Schwarz Digitales Thermometer mit Haken"
   }
  },
- "produkte": 13559,
- "tokens": 15101
+ "produkte": 14388,
+ "tokens": 15938
 }
