@@ -1,5 +1,5 @@
 {
- "cursor": 2243,
+ "cursor": 678,
  "datum": "2027-01-02",
  "knapp": {
   "B000LRKTAI": {
@@ -53,12 +53,12 @@
    "titel": "See No Evil 2 (uncut)"
   },
   "B07ND8BD3K": {
-   "geprueft": "2027-01-02T10:04:17+00:00",
-   "grund": "Senkung schon 296 h alt",
+   "geprueft": "2027-01-02T18:45:07+00:00",
+   "grund": "Senkung schon 305 h alt",
    "kategorie": "Küche, Haushalt & Wohnen",
    "preis": 3304,
    "rabatt": 0.5562122229684352,
-   "rang": 5529,
+   "rang": 5528,
    "referenz": 7445,
    "titel": "Severin Kaffeemaschine mit Glaskanne"
   },
@@ -153,6 +153,6 @@
    "titel": "Romon Kühlschrankthermometer, Schwarz Digitales Thermometer mit Haken"
   }
  },
- "produkte": 15890,
- "tokens": 17457
+ "produkte": 16863,
+ "tokens": 18441
 }
