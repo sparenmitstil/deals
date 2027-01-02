@@ -1,5 +1,5 @@
 {
- "cursor": 1685,
+ "cursor": 294,
  "datum": "2027-01-02",
  "knapp": {
   "B000LRKTAI": {
@@ -13,8 +13,8 @@
    "titel": "walther design Bilderrahmen Antireflexglas 50 x 60 cm Rahmenlose…"
   },
   "B005T3TAA4": {
-   "geprueft": "2027-01-02T06:57:51+00:00",
-   "grund": "Senkung schon 496 h alt",
+   "geprueft": "2027-01-02T13:47:43+00:00",
+   "grund": "Senkung schon 503 h alt",
    "kategorie": "Auto & Motorrad",
    "preis": 794,
    "rabatt": 0.6912908242612752,
@@ -32,15 +32,15 @@
    "referenz": 5037,
    "titel": "Klingspor 61371 - KM 613 - Kleinschleifmop"
   },
-  "B00DF1F718": {
-   "geprueft": "2027-01-02T10:40:07+00:00",
-   "grund": "Senkung schon 243 h alt",
-   "kategorie": "Küche, Haushalt & Wohnen",
-   "preis": 1583,
-   "rabatt": 0.5051578618318224,
-   "rang": 16841,
-   "referenz": 3199,
-   "titel": "Gardinia Alu-Jalousie, Sicht-, Licht- und Blendschutz"
+  "B017GYE1Z2": {
+   "geprueft": "2027-01-02T13:47:43+00:00",
+   "grund": "Senkung schon 433 h alt",
+   "kategorie": "Beleuchtung",
+   "preis": 999,
+   "rabatt": 0.6002400960384153,
+   "rang": 17178,
+   "referenz": 2499,
+   "titel": "Smartwares Solar-Wandleuchte, 35 Lumen"
   },
   "B07HQ9TB5N": {
    "geprueft": "2027-01-02T11:15:26+00:00",
@@ -153,6 +153,6 @@
    "titel": "Romon Kühlschrankthermometer, Schwarz Digitales Thermometer mit Haken"
   }
  },
- "produkte": 9862,
- "tokens": 11362
+ "produkte": 11010,
+ "tokens": 12521
 }
