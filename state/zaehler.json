@@ -1,5 +1,5 @@
 {
- "cursor": 171,
+ "cursor": 918,
  "datum": "2027-01-02",
  "knapp": {
   "B000LRKTAI": {
@@ -11,6 +11,16 @@
    "rang": 6080,
    "referenz": 3187,
    "titel": "walther design Bilderrahmen Antireflexglas 50 x 60 cm Rahmenlose…"
+  },
+  "B005T3TAA4": {
+   "geprueft": "2027-01-02T06:57:51+00:00",
+   "grund": "Senkung schon 496 h alt",
+   "kategorie": "Auto & Motorrad",
+   "preis": 794,
+   "rabatt": 0.6912908242612752,
+   "rang": 8674,
+   "referenz": 2572,
+   "titel": "cartrend Radkappen Active, 16 Zoll, für alle gängigen Stahlfelgen"
   },
   "B007B2FY6U": {
    "geprueft": "2027-01-02T06:05:07+00:00",
@@ -42,35 +52,15 @@
    "referenz": 1520,
    "titel": "See No Evil 2 (uncut)"
   },
-  "B08JH5JK34": {
-   "geprueft": "2027-01-02T04:19:04+00:00",
-   "grund": "Senkung schon 249 h alt",
-   "kategorie": "Fashion",
-   "preis": 995,
-   "rabatt": 0.4410112359550562,
-   "rang": 17891,
-   "referenz": 1780,
-   "titel": "Schiesser Mädchen 2 Pack Unterhemd Unterwäsche Feinripp"
-  },
-  "B08TS4HW15": {
-   "geprueft": "2027-01-02T04:19:04+00:00",
-   "grund": "Senkung schon 212 h alt",
-   "kategorie": "Games",
-   "preis": 790,
-   "rabatt": 0.47298198799199465,
-   "rang": 17190,
-   "referenz": 1499,
-   "titel": "Steelplay - PS5 Ladestation, PS5 Controller Ladestation mit zwei…"
-  },
-  "B09229SZSH": {
-   "geprueft": "2027-01-02T06:05:07+00:00",
-   "grund": "Senkung schon 182 h alt",
-   "kategorie": "Fashion",
-   "preis": 695,
-   "rabatt": 0.4930707512764405,
-   "rang": 159,
-   "referenz": 1371,
-   "titel": "Nur Die 2er Pack Goodbye Laufmaschen 20 DEN Strumpfhose verhindert…"
+  "B084DG1H6G": {
+   "geprueft": "2027-01-02T06:57:51+00:00",
+   "grund": "Senkung schon 325 h alt",
+   "kategorie": "DVD & Blu-ray",
+   "preis": 799,
+   "rabatt": 0.5558643690939411,
+   "rang": 13855,
+   "referenz": 1799,
+   "titel": "Die Rückkehr im Schatten des Adlers - Special Edition Blu-ray:"
   },
   "B0CNT88NCX": {
    "geprueft": "2027-01-02T04:19:04+00:00",
@@ -81,6 +71,16 @@
    "rang": 346,
    "referenz": 1399,
    "titel": "Bambino Mio Wiederverwendbares Schwimmhöschen (9–12 kg)"
+  },
+  "B0CTKK44ZK": {
+   "geprueft": "2027-01-02T06:57:51+00:00",
+   "grund": "Senkung schon 196 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 1000,
+   "rabatt": 0.4997498749374687,
+   "rang": 9515,
+   "referenz": 1999,
+   "titel": "Janod, Magneti'Book Feuerwehr, Magnetisches Lernspiel, 60 Teile"
   },
   "B0D65PV1DY": {
    "geprueft": "2027-01-02T05:12:34+00:00",
@@ -112,6 +112,16 @@
    "referenz": 3959,
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16, Transparent/Braun"
   },
+  "B0DYPF9BJ6": {
+   "geprueft": "2027-01-02T06:57:51+00:00",
+   "grund": "Senkung schon 194 h alt",
+   "kategorie": "Kosmetik",
+   "preis": 1044,
+   "rabatt": 0.5121495327102803,
+   "rang": 2447,
+   "referenz": 2140,
+   "titel": "WELEDA Bio Happiness XXL Duschgel vegan"
+  },
   "B0FH5WX4XX": {
    "geprueft": "2027-01-02T05:12:34+00:00",
    "grund": "Senkung schon 173 h alt",
@@ -141,18 +151,8 @@
    "rang": 9187,
    "referenz": 5900,
    "titel": "Estée Lauder Double Wear 12-Hour Stay-in-Place Matte Powder Foundation"
-  },
-  "B0FM8MJF8W": {
-   "geprueft": "2027-01-02T05:12:34+00:00",
-   "grund": "Senkung schon 171 h alt",
-   "kategorie": "Computer & Zubehör",
-   "preis": 3411,
-   "rabatt": 0.4843537414965986,
-   "rang": 16958,
-   "referenz": 6615,
-   "titel": "OtterBox Statement Studio Hülle für iPad Air 13 Zoll (M4/M3/M2), Grau"
   }
  },
- "produkte": 2830,
- "tokens": 3295
+ "produkte": 3715,
+ "tokens": 4335
 }
