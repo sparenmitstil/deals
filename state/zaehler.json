@@ -1,5 +1,5 @@
 {
- "cursor": 1902,
+ "cursor": 106,
  "datum": "2027-01-02",
  "knapp": {
   "B000LRKTAI": {
@@ -103,12 +103,12 @@
    "titel": "OtterBox React Hülle für Samsung Galaxy S24 Ultra, Stardust"
   },
   "B0DYPF9BJ6": {
-   "geprueft": "2027-01-02T06:57:51+00:00",
-   "grund": "Senkung schon 194 h alt",
+   "geprueft": "2027-01-02T15:57:15+00:00",
+   "grund": "Senkung schon 203 h alt",
    "kategorie": "Kosmetik",
    "preis": 1044,
    "rabatt": 0.5121495327102803,
-   "rang": 2447,
+   "rang": 2346,
    "referenz": 2140,
    "titel": "WELEDA Bio Happiness XXL Duschgel vegan"
   },
@@ -153,6 +153,6 @@
    "titel": "Romon Kühlschrankthermometer, Schwarz Digitales Thermometer mit Haken"
   }
  },
- "produkte": 12747,
- "tokens": 14278
+ "produkte": 13559,
+ "tokens": 15101
 }
