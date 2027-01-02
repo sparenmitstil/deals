@@ -1,5 +1,5 @@
 {
- "cursor": 1911,
+ "cursor": 171,
  "datum": "2027-01-02",
  "knapp": {
   "B000LRKTAI": {
@@ -11,6 +11,26 @@
    "rang": 6080,
    "referenz": 3187,
    "titel": "walther design Bilderrahmen Antireflexglas 50 x 60 cm Rahmenlose…"
+  },
+  "B007B2FY6U": {
+   "geprueft": "2027-01-02T06:05:07+00:00",
+   "grund": "Senkung schon 255 h alt",
+   "kategorie": "Gewerbe, Industrie & Wissenschaft",
+   "preis": 2246,
+   "rabatt": 0.5540996624975183,
+   "rang": 19634,
+   "referenz": 5037,
+   "titel": "Klingspor 61371 - KM 613 - Kleinschleifmop"
+  },
+  "B00ID4CWZ6": {
+   "geprueft": "2027-01-02T06:05:07+00:00",
+   "grund": "Senkung schon 456 h alt",
+   "kategorie": "Spielzeug",
+   "preis": 3999,
+   "rabatt": 0.5000625078134766,
+   "rang": 13327,
+   "referenz": 7999,
+   "titel": "Eichhorn Rollbahn, 7-teilig, ab 1 Jahr"
   },
   "B07HQ9TB5N": {
    "geprueft": "2027-01-02T05:12:34+00:00",
@@ -42,25 +62,15 @@
    "referenz": 1499,
    "titel": "Steelplay - PS5 Ladestation, PS5 Controller Ladestation mit zwei…"
   },
-  "B09DJCLRGF": {
-   "geprueft": "2027-01-02T04:19:04+00:00",
-   "grund": "Senkung schon 222 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 1032,
-   "rabatt": 0.39543057996485065,
-   "rang": 2616,
-   "referenz": 1707,
-   "titel": "Haikyu!!: To the Top - Staffel 4 + OVA zur Staffel 1 - Vol.3 - DVD:"
-  },
-  "B0B71VWHJN": {
-   "geprueft": "2027-01-02T04:19:04+00:00",
-   "grund": "Senkung schon 197 h alt",
-   "kategorie": "Drogerie & Körperpflege",
-   "preis": 15999,
-   "rabatt": 0.39839813491765064,
-   "rang": 192,
-   "referenz": 26594,
-   "titel": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste"
+  "B09229SZSH": {
+   "geprueft": "2027-01-02T06:05:07+00:00",
+   "grund": "Senkung schon 182 h alt",
+   "kategorie": "Fashion",
+   "preis": 695,
+   "rabatt": 0.4930707512764405,
+   "rang": 159,
+   "referenz": 1371,
+   "titel": "Nur Die 2er Pack Goodbye Laufmaschen 20 DEN Strumpfhose verhindert…"
   },
   "B0CNT88NCX": {
    "geprueft": "2027-01-02T04:19:04+00:00",
@@ -82,6 +92,16 @@
    "referenz": 1464,
    "titel": "OtterBox React Hülle für Samsung Galaxy A55 5G, Schwarz"
   },
+  "B0DD69PZF2": {
+   "geprueft": "2027-01-02T06:05:07+00:00",
+   "grund": "Senkung schon 219 h alt",
+   "kategorie": "Haustier",
+   "preis": 950,
+   "rabatt": 0.5474035254883278,
+   "rang": 472,
+   "referenz": 2099,
+   "titel": "HUNTER Neopren Vario Plus Hundehalsung"
+  },
   "B0DDLZVMHH": {
    "geprueft": "2027-01-02T05:12:34+00:00",
    "grund": "Senkung schon 170 h alt",
@@ -91,16 +111,6 @@
    "rang": 4418,
    "referenz": 3959,
    "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16, Transparent/Braun"
-  },
-  "B0DYWG1CS8": {
-   "geprueft": "2027-01-02T04:19:04+00:00",
-   "grund": "Senkung schon 263 h alt",
-   "kategorie": "Fashion",
-   "preis": 559,
-   "rabatt": 0.4201244813278008,
-   "rang": 9589,
-   "referenz": 964,
-   "titel": "JAKO Unisex Tube Stutzen Dynamic, rot, L (Senior)"
   },
   "B0FH5WX4XX": {
    "geprueft": "2027-01-02T05:12:34+00:00",
@@ -141,18 +151,8 @@
    "rang": 16958,
    "referenz": 6615,
    "titel": "OtterBox Statement Studio Hülle für iPad Air 13 Zoll (M4/M3/M2), Grau"
-  },
-  "B0G1ZCQQQD": {
-   "geprueft": "2027-01-02T04:19:04+00:00",
-   "grund": "Senkung schon 170 h alt",
-   "kategorie": "Spielzeug",
-   "preis": 949,
-   "rabatt": 0.43846153846153846,
-   "rang": 6522,
-   "referenz": 1690,
-   "titel": "Marvel Spidey and His Amazing Friends supergroße Spidey Figur"
   }
  },
- "produkte": 1925,
- "tokens": 2235
+ "produkte": 2830,
+ "tokens": 3295
 }
