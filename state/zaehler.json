@@ -1,5 +1,5 @@
 {
- "cursor": 1286,
+ "cursor": 1902,
  "datum": "2027-01-02",
  "knapp": {
   "B000LRKTAI": {
@@ -83,12 +83,12 @@
    "titel": "OtterBox React Hülle für Samsung Galaxy A55 5G, Schwarz"
   },
   "B0DD69PZF2": {
-   "geprueft": "2027-01-02T06:05:07+00:00",
-   "grund": "Senkung schon 219 h alt",
+   "geprueft": "2027-01-02T15:16:42+00:00",
+   "grund": "Senkung schon 229 h alt",
    "kategorie": "Haustier",
    "preis": 950,
    "rabatt": 0.5474035254883278,
-   "rang": 472,
+   "rang": 528,
    "referenz": 2099,
    "titel": "HUNTER Neopren Vario Plus Hundehalsung"
   },
@@ -153,6 +153,6 @@
    "titel": "Romon Kühlschrankthermometer, Schwarz Digitales Thermometer mit Haken"
   }
  },
- "produkte": 12019,
- "tokens": 13542
+ "produkte": 12747,
+ "tokens": 14278
 }
