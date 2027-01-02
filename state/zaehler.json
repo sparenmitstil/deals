@@ -1,36 +1,26 @@
 {
- "cursor": 1156,
+ "cursor": 1911,
  "datum": "2027-01-02",
  "knapp": {
-  "B000OF5TSY": {
-   "geprueft": "2027-01-02T04:19:04+00:00",
-   "grund": "Senkung schon 240 h alt",
-   "kategorie": "Kosmetik",
-   "preis": 770,
-   "rabatt": 0.22845691382765532,
-   "rang": 1279,
-   "referenz": 998,
-   "titel": "REVLON Super Lustrous Lipstick Pearl Plum Baby 467"
+  "B000LRKTAI": {
+   "geprueft": "2027-01-02T05:12:34+00:00",
+   "grund": "Senkung schon 211 h alt",
+   "kategorie": "Küche, Haushalt & Wohnen",
+   "preis": 1299,
+   "rabatt": 0.5924066520238469,
+   "rang": 6080,
+   "referenz": 3187,
+   "titel": "walther design Bilderrahmen Antireflexglas 50 x 60 cm Rahmenlose…"
   },
-  "B00A7XPWYY": {
-   "geprueft": "2027-01-02T04:19:04+00:00",
-   "grund": "Senkung schon 247 h alt",
-   "kategorie": "Computer & Zubehör",
-   "preis": 13280,
-   "rabatt": 0.3461992910594722,
-   "rang": 13977,
-   "referenz": 20312,
-   "titel": "Transcend 64GB JetFlash 780 USB 3.1 Gen 1 USB Stick TS64GJF780 Schwarz"
-  },
-  "B00EPAB834": {
-   "geprueft": "2027-01-02T04:19:04+00:00",
-   "grund": "Senkung schon 202 h alt",
+  "B07HQ9TB5N": {
+   "geprueft": "2027-01-02T05:12:34+00:00",
+   "grund": "Senkung schon 192 h alt",
    "kategorie": "DVD & Blu-ray",
-   "preis": 1999,
-   "rabatt": 0.3334444814938313,
-   "rang": 6284,
-   "referenz": 2999,
-   "titel": "500 Nations - Die Geschichte der Indianer - Limitierte Sammleredition"
+   "preis": 699,
+   "rabatt": 0.5401315789473684,
+   "rang": 9496,
+   "referenz": 1520,
+   "titel": "See No Evil 2 (uncut)"
   },
   "B08JH5JK34": {
    "geprueft": "2027-01-02T04:19:04+00:00",
@@ -72,16 +62,6 @@
    "referenz": 26594,
    "titel": "Philips Sonicare DiamondClean 9000 elektrische Zahnbürste"
   },
-  "B0BHBXBCRX": {
-   "geprueft": "2027-01-02T04:19:04+00:00",
-   "grund": "Senkung schon 259 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 1999,
-   "rabatt": 0.33807947019867546,
-   "rang": 274,
-   "referenz": 3020,
-   "titel": "Euphoria - Staffel 1 + 2"
-  },
   "B0CNT88NCX": {
    "geprueft": "2027-01-02T04:19:04+00:00",
    "grund": "Senkung schon 255 h alt",
@@ -92,25 +72,25 @@
    "referenz": 1399,
    "titel": "Bambino Mio Wiederverwendbares Schwimmhöschen (9–12 kg)"
   },
-  "B0CQ7DVHMZ": {
-   "geprueft": "2027-01-02T04:19:04+00:00",
-   "grund": "Senkung schon 170 h alt",
-   "kategorie": "DVD & Blu-ray",
-   "preis": 799,
-   "rabatt": 0.2910381543921916,
-   "rang": 7816,
-   "referenz": 1127,
-   "titel": "Kinder des Zorns (Stephen King)"
+  "B0D65PV1DY": {
+   "geprueft": "2027-01-02T05:12:34+00:00",
+   "grund": "Senkung schon 173 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 509,
+   "rabatt": 0.6523224043715847,
+   "rang": 17642,
+   "referenz": 1464,
+   "titel": "OtterBox React Hülle für Samsung Galaxy A55 5G, Schwarz"
   },
-  "B0D426H7D8": {
-   "geprueft": "2027-01-02T04:19:04+00:00",
-   "grund": "Senkung schon 245 h alt",
-   "kategorie": "Fashion",
-   "preis": 1095,
-   "rabatt": 0.33596118859915103,
-   "rang": 17578,
-   "referenz": 1649,
-   "titel": "NAME IT Girl T-Shirt Rippstrick"
+  "B0DDLZVMHH": {
+   "geprueft": "2027-01-02T05:12:34+00:00",
+   "grund": "Senkung schon 170 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 1988,
+   "rabatt": 0.497852993180096,
+   "rang": 4418,
+   "referenz": 3959,
+   "titel": "OtterBox Defender XT MagSafe Hülle für iPhone 16, Transparent/Braun"
   },
   "B0DYWG1CS8": {
    "geprueft": "2027-01-02T04:19:04+00:00",
@@ -122,15 +102,45 @@
    "referenz": 964,
    "titel": "JAKO Unisex Tube Stutzen Dynamic, rot, L (Senior)"
   },
-  "B0FKN6KY6C": {
-   "geprueft": "2027-01-02T04:19:04+00:00",
-   "grund": "Senkung schon 231 h alt",
+  "B0FH5WX4XX": {
+   "geprueft": "2027-01-02T05:12:34+00:00",
+   "grund": "Senkung schon 173 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 1309,
+   "rabatt": 0.7024323709934076,
+   "rang": 16881,
+   "referenz": 4399,
+   "titel": "OtterBox Clear Case mit MagSafe für iPhone 16 Pro, Rosefinch"
+  },
+  "B0FH5WXB9J": {
+   "geprueft": "2027-01-02T05:12:34+00:00",
+   "grund": "Senkung schon 173 h alt",
+   "kategorie": "Elektronik & Foto",
+   "preis": 919,
+   "rabatt": 0.6935645215071691,
+   "rang": 7586,
+   "referenz": 2999,
+   "titel": "OtterBox Slim & Sturdy MagSafe Hülle für iPhone 16, Solar Wind"
+  },
+  "B0FJQCXW9J": {
+   "geprueft": "2027-01-02T05:12:34+00:00",
+   "grund": "Senkung schon 205 h alt",
    "kategorie": "Kosmetik",
-   "preis": 1308,
-   "rabatt": 0.3916279069767442,
-   "rang": 120,
-   "referenz": 2150,
-   "titel": "Erborian CC Cream Centella Getönte Tagescreme LSF 30, Deep 15 ml"
+   "preis": 2465,
+   "rabatt": 0.5822033898305085,
+   "rang": 9187,
+   "referenz": 5900,
+   "titel": "Estée Lauder Double Wear 12-Hour Stay-in-Place Matte Powder Foundation"
+  },
+  "B0FM8MJF8W": {
+   "geprueft": "2027-01-02T05:12:34+00:00",
+   "grund": "Senkung schon 171 h alt",
+   "kategorie": "Computer & Zubehör",
+   "preis": 3411,
+   "rabatt": 0.4843537414965986,
+   "rang": 16958,
+   "referenz": 6615,
+   "titel": "OtterBox Statement Studio Hülle für iPad Air 13 Zoll (M4/M3/M2), Grau"
   },
   "B0G1ZCQQQD": {
    "geprueft": "2027-01-02T04:19:04+00:00",
@@ -141,18 +151,8 @@
    "rang": 6522,
    "referenz": 1690,
    "titel": "Marvel Spidey and His Amazing Friends supergroße Spidey Figur"
-  },
-  "B0G93MJSS1": {
-   "geprueft": "2027-01-02T04:19:04+00:00",
-   "grund": "Senkung schon 197 h alt",
-   "kategorie": "Fashion",
-   "preis": 4053,
-   "rabatt": 0.3180212014134276,
-   "rang": 2069,
-   "referenz": 5943,
-   "titel": "GEOX Junior Boy J FLEXYPER PLUS BOY ANKLE BOOTS BLACK/MILITARY 31 EU"
   }
  },
- "produkte": 1020,
- "tokens": 1175
+ "produkte": 1925,
+ "tokens": 2235
 }
